@@ -29,7 +29,7 @@ export function SmartImage({
 
   return (
     <div
-      className={`relative overflow-hidden bg-[#121216] ${
+      className={`relative overflow-hidden bg-[#101219] ${
         aspectRatio === '4/3' ? 'aspect-[4/3]' : aspectRatio === '16/9' ? 'aspect-[16/9]' : 'aspect-square'
       } ${className}`}
     >

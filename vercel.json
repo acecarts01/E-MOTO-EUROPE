@@ -12,6 +12,11 @@
       ],
       "destination": "https://emoto-europe.de/:path*",
       "permanent": true
+    },
+    {
+      "source": "/:prefix*/shop/e-bike-umbausaetze/250w-street-legal-pedelec-umbaussatz-stvzo/",
+      "destination": "/:prefix*/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194/",
+      "permanent": true
     }
   ],
   "headers": [

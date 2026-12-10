@@ -90,7 +90,7 @@ ${BRAND.description}
 - Zahlungsmethoden: SEPA Banküberweisung (Vorkasse), Klarna Rechnungskauf/Sofort, iDEAL, BLIK, Krypto (BTC, USDT), WhatsApp Concierge. (Kein PayPal, keine direkte Kreditkarten-Eingabe).
 
 ## Rechtliche Einordnung (StVZO & Offroad Sportgeräte)
-- 100% StVZO-konform: 250W Pedelec Umbausätze gemäß EN 15194:2017+A1:2024 (unterstützt bis 25 km/h beim Treten, führerscheinfrei).
+- Pedelec-konform nach EN 15194:2017+A1:2024 (250W, 25 km/h): 250W Pedelec Umbausätze; die Zulässigkeit im Straßenverkehr hängt vom fertig umgebauten Fahrrad ab.
 - Reine Offroad-Sportgeräte: E-Motos und Umbausätze mit mehr als 250W (1000W–5000W) oder Daumengas sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) zugelassen. Nicht zulässig im Geltungsbereich der StVZO.
 - Gefahrgut: 52V & 72V Traktionsbatterien werden zertifiziert nach ADR Klasse 9 (UN 3480 / UN 3481) per Spedition transportiert.
 
@@ -363,6 +363,11 @@ const vercelJson = {
       source: "/:path*",
       has: [{ type: "host", value: `www.${DOMAIN}` }],
       destination: `https://${DOMAIN}/:path*`,
+      permanent: true
+    },
+    {
+      source: "/:prefix*/shop/e-bike-umbausaetze/250w-street-legal-pedelec-umbaussatz-stvzo/",
+      destination: "/:prefix*/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194/",
       permanent: true
     }
   ],

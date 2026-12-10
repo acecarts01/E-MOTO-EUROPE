@@ -26,15 +26,25 @@ export async function generateMetadata({
   const product = PRODUCTS.find(p => p.slug === slug);
   if (!product) return {};
 
+  let loc: any = {};
+  try {
+    const msgs = (await import(`@/src/messages/${locale}.json`)).default as any;
+    loc = (msgs.products || []).find((p: any) => p.slug === slug) || {};
+  } catch {}
+  const heading = loc.metaTitle || product.name;
+  const desc = loc.shortDescription || product.shortDescription;
+  const kw: string[] = loc.keywords ? [loc.keywords.primary, ...(loc.keywords.secondary || []), ...(loc.keywords.tags || [])] : [];
+
   return {
-    title: `${product.name} | ${SITE.name}`,
-    description: `${product.shortDescription}`,
+    title: `${heading} | ${SITE.name}`,
+    description: desc,
+    ...(kw.length ? { keywords: kw } : {}),
     alternates: {
       canonical: `https://${SITE.domain}/${locale}/shop/${product.category}/${product.slug}/`,
     },
     openGraph: {
-      title: `${product.name} | ${SITE.name}`,
-      description: product.shortDescription,
+      title: `${heading} | ${SITE.name}`,
+      description: desc,
       images: [{ url: `https://${SITE.domain}${product.images[0]}` }],
     },
     other: {

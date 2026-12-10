@@ -61,7 +61,7 @@ function SearchContent() {
   });
 
   return (
-    <div className="py-12 bg-[#09090c]">
+    <div className="py-12 bg-[#070910]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Breadcrumb */}
@@ -81,17 +81,17 @@ function SearchContent() {
         </p>
 
         {/* Search Input Box */}
-        <div className="bg-[#121218] border border-white/10 rounded-2xl p-6 sm:p-8 mb-12 space-y-6 shadow-2xl relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-64 h-64 bg-[#FF3B30]/5 rounded-full blur-3xl pointer-events-none" />
+        <div className="bg-[#11131A] border border-white/10 rounded-2xl p-6 sm:p-8 mb-12 space-y-6 shadow-2xl relative overflow-hidden">
+          <div className="absolute top-0 right-0 w-64 h-64 bg-[#2F6BFF]/5 rounded-full blur-3xl pointer-events-none" />
           
           <div className="relative z-10">
-            <Search className="w-5 h-5 text-[#FF3B30] absolute left-4 top-1/2 -translate-y-1/2" />
+            <Search className="w-5 h-5 text-[#7FA8FF] absolute left-4 top-1/2 -translate-y-1/2" />
             <input
               type="search"
               value={searchTerm}
               onChange={e => setSearchTerm(e.target.value)}
               placeholder={t.searchPage?.placeholder || "Suchbegriff..."}
-              className="w-full bg-white/[0.02] border border-white/10 rounded-xl pl-12 pr-4 py-4 text-white text-base focus:outline-none focus:border-[#FF3B30] transition-colors font-sans"
+              className="w-full bg-white/[0.02] border border-white/10 rounded-xl pl-12 pr-4 py-4 text-white text-base focus:outline-none focus:border-[#2F6BFF] transition-colors font-sans"
             />
           </div>
 
@@ -103,7 +103,7 @@ function SearchContent() {
               onClick={() => setSelectedStVZO('all')}
               className={`px-4 py-1.5 rounded-lg border transition-all ${
                 selectedStVZO === 'all' 
-                  ? 'bg-[#FF3B30] border-[#FF3B30] text-white font-bold' 
+                  ? 'bg-[#2F6BFF] border-[#2F6BFF] text-white font-bold' 
                   : 'bg-white/[0.03] border-white/5 text-slate-400 hover:text-white'
               }`}
             >
@@ -119,7 +119,7 @@ function SearchContent() {
               }`}
             >
               <ShieldCheck className="w-4 h-4" />
-              <span>{t.shopPage?.filterStVZOOnly || '100% StVZO'}</span>
+              <span>{t.shopPage?.filterStVZOOnly || 'EN 15194 Pedelec'}</span>
             </button>
             <button
               type="button"
@@ -142,12 +142,12 @@ function SearchContent() {
           {/* Products Results */}
           <div>
             <div className="text-xs font-bold text-white font-mono uppercase tracking-[0.2em] mb-6 flex items-center gap-3">
-              <ShoppingBag className="w-4 h-4 text-[#FF3B30]" />
+              <ShoppingBag className="w-4 h-4 text-[#7FA8FF]" />
               <span>{t.searchPage?.productsFound || 'Produkte'} ({matchingProducts.length})</span>
             </div>
 
             {matchingProducts.length === 0 ? (
-              <div className="bg-[#121218] border border-white/5 rounded-2xl p-12 text-center text-slate-500 text-xs font-mono uppercase tracking-widest shadow-inner">
+              <div className="bg-[#11131A] border border-white/5 rounded-2xl p-12 text-center text-slate-500 text-xs font-mono uppercase tracking-widest shadow-inner">
                 {t.searchPage?.noResults || 'Keine Treffer.'}
               </div>
             ) : (
@@ -155,7 +155,7 @@ function SearchContent() {
                 {matchingProducts.map(p => (
                   <div
                     key={p.slug}
-                    className="bg-[#121218] border border-white/5 rounded-2xl overflow-hidden hover:border-[#FF3B30] transition-all flex flex-col group shadow-xl"
+                    className="bg-[#11131A] border border-white/5 rounded-2xl overflow-hidden hover:border-[#2F6BFF] transition-all flex flex-col group shadow-xl"
                   >
                     <div className="relative aspect-[4/3] bg-black overflow-hidden">
                       <SmartImage
@@ -163,12 +163,12 @@ function SearchContent() {
                         alt={p.name}
                         aspectRatio="4/3"
                       />
-                      <div className="absolute top-2.5 left-2.5 bg-[#FF3B30] text-white text-[9px] font-mono font-bold px-2 py-0.5 rounded shadow-lg uppercase">
+                      <div className="absolute top-2.5 left-2.5 bg-[#2F6BFF] text-white text-[9px] font-mono font-bold px-2 py-0.5 rounded shadow-lg uppercase">
                         {p.badge}
                       </div>
                       <div className="absolute bottom-2.5 left-2.5 bg-black/80 backdrop-blur-sm px-2 py-0.5 rounded text-[9px] font-mono border border-white/10">
                         {p.isStVZO ? (
-                          <span className="text-emerald-400 font-bold">100% StVZO</span>
+                          <span className="text-emerald-400 font-bold">EN 15194 Pedelec</span>
                         ) : (
                           <span className="text-amber-400 font-bold">OFFROAD</span>
                         )}
@@ -177,7 +177,7 @@ function SearchContent() {
 
                     <div className="p-4 flex-1 flex flex-col justify-between space-y-4">
                       <div>
-                        <h3 className="text-xs font-bold text-white group-hover:text-[#FF3B30] transition-colors line-clamp-2 leading-snug font-mono">
+                        <h3 className="text-xs font-bold text-white group-hover:text-[#7FA8FF] transition-colors line-clamp-2 leading-snug font-mono">
                           <Link href={`/shop/${p.category}/${p.slug}` as any}>
                             {p.name}
                           </Link>
@@ -193,7 +193,7 @@ function SearchContent() {
                         </div>
                         <Link
                           href={`/shop/${p.category}/${p.slug}` as any}
-                          className="px-3 py-1.5 bg-white/[0.03] hover:bg-[#FF3B30] text-slate-300 hover:text-white text-[10px] font-mono font-bold rounded-lg border border-white/5 transition-all"
+                          className="px-3 py-1.5 bg-white/[0.03] hover:bg-[#2F6BFF] text-slate-300 hover:text-white text-[10px] font-mono font-bold rounded-lg border border-white/5 transition-all"
                         >
                           {t.shopPage?.details || 'Details'}
                         </Link>
@@ -209,7 +209,7 @@ function SearchContent() {
           {matchingPosts.length > 0 && (
             <div className="pt-12 border-t border-white/5">
               <div className="text-xs font-bold text-white font-mono uppercase tracking-[0.2em] mb-6 flex items-center gap-3">
-                <FileText className="w-4 h-4 text-[#00F0FF]" />
+                <FileText className="w-4 h-4 text-[#FFB020]" />
                 <span>{t.searchPage?.articlesFound || 'Magazin'} ({matchingPosts.length})</span>
               </div>
 
@@ -218,9 +218,9 @@ function SearchContent() {
                     <Link
                     key={post.slug}
                     href={`/magazin/${post.slug}` as any}
-                    className="p-5 bg-[#121218] border border-white/5 rounded-2xl hover:border-[#FF3B30] transition-all block group shadow-lg"
+                    className="p-5 bg-[#11131A] border border-white/5 rounded-2xl hover:border-[#2F6BFF] transition-all block group shadow-lg"
                   >
-                    <div className="text-sm font-bold text-white group-hover:text-[#FF3B30] transition-colors font-mono">
+                    <div className="text-sm font-bold text-white group-hover:text-[#7FA8FF] transition-colors font-mono">
                       {post.title}
                     </div>
                     <div className="text-xs text-slate-500 mt-2 line-clamp-2 font-sans leading-relaxed">

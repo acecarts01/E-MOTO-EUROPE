@@ -1,0 +1,1063 @@
+﻿market,language,keyword,volume,kd,kd_source,semrush_intent,class,page
+AT,de,"alpinestars",6600,26,old,N,N,h-alpinestars
+AT,de,"cube e bike",6600,18,refreshed,IT,T,h-ebike
+AT,de,"stark varg",6600,33,refreshed,I,I,h-stark
+AT,de,"e bike kaufen",5400,42,refreshed,T,T,ebikes
+AT,de,"ktm e bike",4400,14,refreshed,IT,T,h-ebike
+AT,de,"sur ron light bee",3600,12,refreshed,I,I,m-lightbee
+AT,de,"e bike fully",2400,15,refreshed,I,I,emtb
+AT,de,"haibike",1900,18,refreshed,C,C,h-ebike
+AT,de,"e motorrad",1900,,,I,I,home
+AT,de,"elektro motorrad",1900,19,refreshed,IT,T,home
+AT,de,"elektromotorrad",1900,30,refreshed,N,N,home
+AT,de,"e bike damen",1600,13,refreshed,IC,C,women
+AT,de,"e mountainbike",1600,22,refreshed,C,C,emtb
+AT,de,"fox racing",1300,17,refreshed,N,N,h-fox
+AT,de,"fiido",1000,31,refreshed,N,N,h-ebike
+AT,de,"specialized e bike",1000,17,refreshed,I,I,h-ebike
+AT,de,"leatt",880,19,refreshed,N,N,h-leatt
+AT,de,"elektro motocross",880,9,refreshed,I,I,emotos
+AT,de,"e bike herren",720,14,refreshed,I,I,women
+AT,de,"e motocross",720,13,refreshed,I,I,emotos
+AT,de,"s pedelec",720,13,refreshed,I,I,speed
+AT,de,"vanmoof",590,28,old,N,N,h-ebike
+AT,de,"e bike günstig",590,12,refreshed,C,C,ebikes
+AT,de,"orbea e bike",480,14,refreshed,N,N,h-ebike
+AT,de,"e klapprad",320,25,refreshed,C,C,folding
+AT,de,"motocross stiefel",320,9,refreshed,I,I,boots
+AT,de,"e bike test",260,30,refreshed,I,C,g-best
+AT,de,"e lastenrad",260,23,refreshed,C,C,cargo
+AT,de,"elektro motocross kinder",260,14,refreshed,I,I,kids
+AT,de,"e crossbike",260,11,refreshed,I,I,emotos
+AT,de,"elektro cross",260,10,refreshed,I,I,emotos
+AT,de,"bafang",210,14,refreshed,I,I,h-bafang
+AT,de,"e bike förderung",210,32,refreshed,I,I,subsidies
+AT,de,"e bike angebot",210,16,refreshed,IC,T,ebikes
+AT,de,"e dirt bike",210,4,refreshed,I,I,emotos
+AT,de,"elektro enduro",210,13,refreshed,I,I,emotos
+AT,de,"e trekkingbike",170,12,refreshed,I,I,city
+AT,de,"elektro motocross erwachsene",170,4,old,I,I,emotos
+AT,de,"lastenrad förderung",170,28,refreshed,I,I,subsidies
+AT,de,"motocross handschuhe",170,9,refreshed,IT,T,gloves
+AT,de,"e mtb test",140,30,old,C,C,g-best
+AT,de,"fatbike e bike",140,11,old,I,I,fat
+AT,de,"kinder elektro motorrad",140,14,refreshed,I,I,kids
+AT,de,"motocross ausrüstung",140,11,refreshed,I,I,gear
+AT,de,"sur ron kaufen",140,10,refreshed,T,T,h-surron
+AT,de,"e moto",140,17,refreshed,N,N,emotos
+AT,de,"elektro dirt bike",140,4,refreshed,I,I,emotos
+AT,de,"elektro dirtbike",140,4,refreshed,I,I,emotos
+AT,de,"gazelle e bike",110,15,refreshed,C,C,h-ebike
+AT,de,"motocross brustpanzer",110,11,refreshed,IT,T,armour
+AT,de,"sur ron preis",110,11,refreshed,T,T,h-surron
+AT,de,"e enduro",110,16,refreshed,I,I,emotos
+AT,de,"e bike preis",90,40,refreshed,T,T,ebikes
+AT,de,"e motorrad kaufen",90,19,refreshed,T,T,home
+AT,de,"e bike reichweite",70,24,refreshed,I,I,g-range
+AT,de,"e bike umbausatz mit akku",50,7,old,I,I,kits
+AT,de,"crosshelm kinder",40,18,refreshed,I,I,
+AT,de,"e bike akku 36v",40,14,refreshed,I,I,
+AT,de,"e bike akku lagern",30,12,refreshed,I,I,
+AT,de,"e bike online shop",30,2,refreshed,C,T,ebikes
+AT,de,"e citybike",30,13,refreshed,IC,C,
+AT,de,"e mtb kaufen",30,12,refreshed,T,T,emtb
+AT,de,"elektro crossbike",30,4,refreshed,I,I,
+AT,de,"elektro motocross kaufen",30,15,refreshed,T,T,emotos
+AT,de,"elektro pocket bike",30,3,refreshed,I,I,
+AT,de,"mittelmotor umbausatz",30,4,refreshed,IT,T,motor
+AT,de,"motocross protektoren",30,9,refreshed,I,I,
+AT,de,"e bike akku preis",30,12,refreshed,T,T,battery
+AT,de,"motocross helm kaufen",30,12,refreshed,T,T,helmet
+AT,de,"s pedelec kaufen",30,11,refreshed,T,T,speed
+AT,de,"72v akku",20,4,refreshed,I,I,
+AT,de,"bafang umbausatz",20,17,refreshed,I,I,
+AT,de,"e bike akku 48v",20,7,refreshed,I,I,
+AT,de,"e bike daumengas",20,6,refreshed,I,I,
+AT,de,"e bike display",20,12,refreshed,I,I,
+AT,de,"e bike händler",20,46,refreshed,C,T,ebikes
+AT,de,"e bike ratenkauf",20,10,refreshed,I,I,
+AT,de,"e bike versand",20,8,refreshed,I,I,
+AT,de,"elektro enduro kaufen",20,13,refreshed,T,T,emotos
+AT,de,"elektro pit bike",20,4,refreshed,I,I,
+AT,de,"motocross nackenschutz",20,,,,I,
+AT,de,"sur ron tuning",20,2,refreshed,IT,T,parts
+AT,de,"welches e bike",20,17,refreshed,I,Q,
+AT,de,"e bike akku kaufen",20,19,refreshed,T,T,battery
+AT,de,"e klapprad günstig",20,,,,C,
+AT,de,"e mtb angebot",20,9,refreshed,IC,T,emtb
+AT,de,"e mtb günstig",20,13,refreshed,IT,T,emtb
+AT,de,"motocross helm günstig",20,6,refreshed,I,C,
+AT,de,"motocross stiefel günstig",20,,,,C,
+AT,de,"s pedelec günstig",20,8,refreshed,C,C,
+AT,de,"e trekkingbike kaufen",20,,,,T,city
+AT,de,"elektro cross kaufen",20,15,refreshed,T,T,emotos
+AT,de,"elektro motorrad günstig",20,10,refreshed,I,C,
+AT,de,"elektro motorrad kaufen",20,19,refreshed,T,T,home
+AT,de,"elektromotorrad kaufen",20,14,refreshed,T,T,home
+CH,de,"alpinestars",5400,15,refreshed,N,N,h-alpinestars
+CH,de,"cube e bike",5400,23,refreshed,N,N,h-ebike
+CH,de,"e bike kaufen",4400,33,refreshed,T,T,ebikes
+CH,de,"stark varg",4400,21,refreshed,I,I,h-stark
+CH,de,"sur ron light bee",2900,6,refreshed,I,I,m-lightbee
+CH,de,"e mountainbike",1900,18,refreshed,C,C,emtb
+CH,de,"elektro motorrad",1900,25,refreshed,I,I,home
+CH,de,"elektromotorrad",1900,,,,I,home
+CH,de,"e bike damen",1300,13,refreshed,C,C,women
+CH,de,"haibike",1300,15,refreshed,T,T,h-ebike
+CH,de,"e motorrad",1300,21,refreshed,IT,T,home
+CH,de,"ktm e bike",1000,11,refreshed,IT,T,h-ebike
+CH,de,"s pedelec",1000,17,refreshed,C,C,speed
+CH,de,"specialized e bike",1000,21,old,IT,T,h-ebike
+CH,de,"leatt",880,15,old,N,N,h-leatt
+CH,de,"e bike fully",720,18,refreshed,I,I,emtb
+CH,de,"fox racing",720,18,refreshed,N,N,h-fox
+CH,de,"e bike günstig",720,32,refreshed,C,C,ebikes
+CH,de,"e ride pro",590,9,refreshed,N,N,h-eridepro
+CH,de,"vanmoof",590,32,refreshed,N,N,h-ebike
+CH,de,"orbea e bike",480,11,refreshed,N,N,h-ebike
+CH,de,"bafang",390,14,refreshed,I,I,h-bafang
+CH,de,"e bike herren",390,12,refreshed,C,C,women
+CH,de,"e bike test",390,27,refreshed,IC,C,g-best
+CH,de,"elektro motocross",390,13,refreshed,I,I,emotos
+CH,de,"e motocross",320,10,refreshed,I,I,emotos
+CH,de,"super73",260,15,old,N,N,h-ebike
+CH,de,"e dirt bike",260,6,refreshed,I,I,emotos
+CH,de,"fiido",210,29,old,N,N,h-ebike
+CH,de,"e moto",210,15,refreshed,N,N,emotos
+CH,de,"elektro dirt bike",170,6,refreshed,IT,T,emotos
+CH,de,"elektro dirtbike",170,6,refreshed,IT,T,emotos
+CH,de,"kinder elektro motorrad",140,16,refreshed,IT,T,kids
+CH,de,"e crossbike",140,9,refreshed,I,I,emotos
+CH,de,"elektro enduro",140,,,I,I,emotos
+CH,de,"e mtb test",110,21,refreshed,IC,C,g-best
+CH,de,"e trekkingbike",110,13,refreshed,I,I,city
+CH,de,"elektro pocket bike",110,5,refreshed,I,I,kids
+CH,de,"gazelle e bike",110,15,old,C,C,h-ebike
+CH,de,"motocross stiefel",110,9,refreshed,I,I,boots
+CH,de,"sur ron kaufen",110,10,refreshed,T,T,h-surron
+CH,de,"e citybike",90,10,refreshed,C,C,city
+CH,de,"e mtb kaufen",90,9,refreshed,T,T,emtb
+CH,de,"motocross ausrüstung",90,9,old,I,I,gear
+CH,de,"motocross handschuhe",40,7,refreshed,I,I,
+CH,de,"crosshelm kinder",30,,,,I,
+CH,de,"e bike akku 36v",30,11,refreshed,I,I,
+CH,de,"e bike online shop",30,10,refreshed,I,T,ebikes
+CH,de,"e klapprad",30,19,refreshed,IC,C,
+CH,de,"elektro crossbike",30,8,refreshed,I,I,
+CH,de,"fatbike e bike",30,10,refreshed,IT,T,fat
+CH,de,"mittelmotor umbausatz",30,11,refreshed,IT,T,motor
+CH,de,"motocross protektoren",30,9,refreshed,IT,T,armour
+CH,de,"motocross helm kaufen",30,,,,T,helmet
+CH,de,"s pedelec kaufen",30,,,,T,speed
+CH,de,"elektro cross",30,,,,I,
+CH,de,"72v akku",20,5,refreshed,I,I,
+CH,de,"bafang umbausatz",20,10,refreshed,I,I,
+CH,de,"e bike akku 48v",20,,,,I,
+CH,de,"e bike akku lagern",20,,,,I,
+CH,de,"e bike händler",20,23,refreshed,C,T,ebikes
+CH,de,"e bike ladegerät 48v",20,6,refreshed,I,I,
+CH,de,"e bike ratenkauf",20,5,refreshed,I,I,
+CH,de,"e bike reichweite",20,,,,I,
+CH,de,"e bike versand",20,9,refreshed,I,I,
+CH,de,"e lastenrad",20,15,refreshed,IT,T,cargo
+CH,de,"elektro motocross kaufen",20,17,refreshed,T,T,emotos
+CH,de,"elektro motocross kinder",20,7,refreshed,IT,T,kids
+CH,de,"elektro pit bike",20,4,refreshed,I,I,
+CH,de,"motocross nackenschutz",20,9,refreshed,I,I,
+CH,de,"pedelec vs s pedelec",20,,,,C,
+CH,de,"sur ron tuning",20,,,,I,
+CH,de,"welches e bike",20,17,refreshed,I,Q,
+CH,de,"e bike akku kaufen",20,10,refreshed,T,T,battery
+CH,de,"e bike angebot",20,15,refreshed,I,T,ebikes
+CH,de,"e bike preis",20,,,,T,ebikes
+CH,de,"e motocross kaufen",20,9,refreshed,T,T,emotos
+CH,de,"e mtb günstig",20,10,refreshed,C,C,
+CH,de,"motocross brille kaufen",20,,,,T,goggles
+CH,de,"motocross helm günstig",20,6,refreshed,I,C,
+CH,de,"motocross stiefel kaufen",20,,,,T,boots
+CH,de,"s pedelec günstig",20,17,refreshed,C,C,
+CH,de,"sur ron preis",20,19,refreshed,T,T,h-surron
+CH,de,"e enduro",20,,,,I,
+CH,de,"elektro cross kaufen",20,9,refreshed,T,T,emotos
+CH,de,"elektro motorrad günstig",20,20,refreshed,I,C,
+CH,de,"elektro motorrad kaufen",20,13,refreshed,T,T,home
+CH,de,"elektromotorrad kaufen",20,8,refreshed,T,T,home
+CZ,cs,"elektrokola",22200,30,refreshed,C,C,ebikes
+CZ,cs,"elektrokolo",22200,33,refreshed,C,C,ebikes
+CZ,cs,"elektricka motorka",5400,11,refreshed,I,I,home
+CZ,cs,"stark varg",4400,14,refreshed,I,I,h-stark
+CZ,cs,"alpinestars",3600,14,refreshed,IT,T,h-alpinestars
+CZ,cs,"elektromotorka",3600,20,refreshed,IT,T,home
+CZ,cs,"cube elektrokolo",2400,15,refreshed-pre,C,C,h-ebike
+CZ,cs,"talaria komodo",2400,12,refreshed-pre,I,I,m-komodo
+CZ,cs,"skladaci elektrokolo",1600,11,refreshed-pre,IT,T,folding
+CZ,cs,"haibike",1300,15,refreshed,I,I,h-ebike
+CZ,cs,"sur ron light bee",1000,9,refreshed-pre,I,I,m-lightbee
+CZ,cs,"fox racing",720,12,refreshed-pre,IT,T,h-fox
+CZ,cs,"leatt",720,14,refreshed-pre,N,N,h-leatt
+CZ,cs,"elektrokolo akce",390,10,refreshed,I,C,ebikes
+CZ,cs,"bafang",320,13,refreshed-pre,I,I,h-bafang
+CZ,cs,"elektricky pitbike",210,5,refreshed,I,I,kids
+CZ,cs,"fiido",210,25,refreshed-pre,N,N,h-ebike
+CZ,cs,"detska motokrosova helma",170,4,refreshed,I,I,helmet
+CZ,cs,"elektricke enduro",170,5,refreshed,IT,T,emotos
+CZ,cs,"motokrosove obleceni",170,,,,I,gear
+CZ,cs,"motokrosove rukavice",170,9,refreshed-pre,I,I,gloves
+CZ,cs,"sur ron storm bee",170,6,refreshed-pre,I,I,m-stormbee
+CZ,cs,"elektricka motorka bazar",170,18,refreshed,IT,T,
+CZ,cs,"elektromotorka bazar",170,18,refreshed,I,I,
+CZ,cs,"horske elektrokolo",140,8,refreshed-pre,I,I,emtb
+CZ,cs,"elektrokolo cena",140,32,refreshed,I,T,ebikes
+CZ,cs,"fatbike elektrokolo",110,8,refreshed,IT,T,fat
+CZ,cs,"mestske elektrokolo",110,16,refreshed,I,I,city
+CZ,cs,"motokrosove boty",110,8,refreshed,I,I,boots
+CZ,cs,"elektricka motorka cross",110,8,refreshed,I,I,emotos
+CZ,cs,"celoodpruzene elektrokolo",90,9,refreshed,IT,T,emtb
+CZ,cs,"elektrokolo prodej",90,,,,T,ebikes
+CZ,cs,"chranic krku",50,7,refreshed,I,I,neck
+CZ,cs,"bafang sada",20,,,,I,
+CZ,cs,"baterie na elektrokolo 36v",20,,,,I,
+CZ,cs,"baterie na elektrokolo 48v",20,,,,I,
+CZ,cs,"dojezd elektrokola",20,,,,I,
+CZ,cs,"plyn na elektrokolo",20,,,,I,
+CZ,cs,"stredovy motor bafang",20,,,,I,
+CZ,cs,"sur ron cena",20,3,refreshed,I,T,h-surron
+CZ,cs,"sur ron homologace",20,1,refreshed,I,I,
+CZ,cs,"sur ron prodej",20,,,,T,h-surron
+CZ,cs,"elektromotorka cena",20,6,refreshed,I,T,home
+DE,de,"cube e bike",49500,37,refreshed,IT,T,h-ebike
+DE,de,"stark varg",33100,34,old,I,I,h-stark
+DE,de,"e bike damen",27100,33,refreshed,I,I,women
+DE,de,"alpinestars",22200,48,refreshed,N,N,h-alpinestars
+DE,de,"e bike herren",22200,25,refreshed,C,C,women
+DE,de,"haibike",22200,20,refreshed,NC,C,h-ebike
+DE,de,"e bike kaufen",18100,50,refreshed,T,T,ebikes
+DE,de,"ktm e bike",18100,17,refreshed,IT,T,h-ebike
+DE,de,"e motorrad",14800,25,refreshed,IC,C,home
+DE,de,"elektro motorrad",14800,27,refreshed,I,I,home
+DE,de,"e mountainbike",12100,45,refreshed,C,C,emtb
+DE,de,"tenways",12100,30,old,N,N,h-ebike
+DE,de,"fiido",9900,45,old,N,N,h-ebike
+DE,de,"gazelle e bike",9900,19,refreshed,NC,C,h-ebike
+DE,de,"s pedelec",9900,35,refreshed,I,I,speed
+DE,de,"vanmoof",9900,48,refreshed,N,N,h-ebike
+DE,de,"e bike fully",8100,25,refreshed,C,C,emtb
+DE,de,"elektromotorrad",8100,,,N,N,home
+DE,de,"specialized e bike",6600,19,refreshed,IT,T,h-ebike
+DE,de,"fox racing",5400,21,refreshed,N,N,h-fox
+DE,de,"engwe",4400,24,old,N,N,h-ebike
+DE,de,"leatt",4400,17,refreshed,N,N,h-leatt
+DE,de,"e klapprad",3600,38,refreshed,I,I,folding
+DE,de,"e bike günstig",3600,19,refreshed,C,C,ebikes
+DE,de,"e bike test",2900,29,refreshed,IC,C,g-best
+DE,de,"e lastenrad",2900,30,refreshed,I,I,cargo
+DE,de,"e ride pro",2900,15,refreshed,N,N,h-eridepro
+DE,de,"fatbike e bike",2900,20,refreshed,I,I,fat
+DE,de,"sur ron ultra bee",2900,14,refreshed,I,I,m-ultrabee
+DE,de,"e crossbike",2400,12,refreshed,I,I,emotos
+DE,de,"bafang",1900,15,refreshed,IT,T,h-bafang
+DE,de,"orbea e bike",1900,21,refreshed,IT,T,h-ebike
+DE,de,"motocross stiefel",1300,12,refreshed,I,I,boots
+DE,de,"talaria xxx",1300,14,refreshed,I,I,m-xxx
+DE,de,"stark varg preis",1300,17,refreshed,T,T,h-stark
+DE,de,"elektro enduro",1300,6,refreshed,I,I,emotos
+DE,de,"e bike ratenkauf",1000,24,refreshed,I,I,finance
+DE,de,"e dirt bike",1000,14,refreshed,IT,T,emotos
+DE,de,"elektro cross",1000,11,refreshed,I,I,emotos
+DE,de,"e bike display",880,16,refreshed,IT,T,throttle
+DE,de,"e motocross",880,6,refreshed,I,I,emotos
+DE,de,"motocross handschuhe",880,10,refreshed,I,I,gloves
+DE,de,"super73",880,17,refreshed,N,N,h-ebike
+DE,de,"e enduro",880,10,refreshed,C,C,emotos
+DE,de,"elektro motocross",880,4,refreshed,I,I,emotos
+DE,de,"e bike reichweite",720,30,refreshed,I,I,g-range
+DE,de,"sur ron light bee",720,8,refreshed,I,I,m-lightbee
+DE,de,"talaria sting",720,10,old,I,I,m-sting
+DE,de,"s pedelec kaufen",720,26,refreshed,T,T,speed
+DE,de,"e moto",720,42,refreshed,N,N,emotos
+DE,de,"crosshelm kinder",590,14,refreshed,I,I,helmet
+DE,de,"e mtb test",590,31,refreshed,IC,C,g-best
+DE,de,"elektro crossmotorrad",590,14,refreshed,C,C,emotos
+DE,de,"kinder elektro motorrad",590,8,refreshed,I,I,kids
+DE,de,"elektro dirt bike",590,17,refreshed,I,I,emotos
+DE,de,"elektro crossbike",480,8,refreshed,I,I,emotos
+DE,de,"e bike angebot",480,20,refreshed,IC,T,ebikes
+DE,de,"e bike umbausatz mit akku",390,23,refreshed,IT,T,kits
+DE,de,"elektro pocket bike",390,14,refreshed,I,I,kids
+DE,de,"lastenrad förderung",390,42,refreshed,I,I,subsidies
+DE,de,"motocross brustpanzer",390,12,refreshed,I,I,armour
+DE,de,"e bike preis",390,49,refreshed,T,T,ebikes
+DE,de,"stark varg kaufen",390,12,refreshed,T,T,h-stark
+DE,de,"e motorrad kaufen",390,11,refreshed,T,T,home
+DE,de,"72v akku",320,10,refreshed,I,I,battery
+DE,de,"e bike online shop",320,15,refreshed,C,T,ebikes
+DE,de,"motocross ausrüstung",320,16,refreshed,I,I,gear
+DE,de,"elektro dirtbike",320,9,refreshed,I,I,emotos
+DE,de,"e bike akku lagern",260,20,old,I,I,g-range
+DE,de,"e mtb kaufen",260,24,refreshed,T,T,emtb
+DE,de,"e trekkingbike",260,23,refreshed,I,I,city
+DE,de,"motocross protektoren",260,8,refreshed,I,I,armour
+DE,de,"e bike akku kaufen",260,20,refreshed,T,T,battery
+DE,de,"sur ron kaufen",260,3,refreshed,T,T,h-surron
+DE,de,"elektro motorrad kaufen",260,19,refreshed,T,T,home
+DE,de,"e bike akku 36v",210,18,refreshed,IT,T,battery
+DE,de,"e bike förderung",210,30,refreshed,I,I,subsidies
+DE,de,"e bike händler",210,63,refreshed,C,T,ebikes
+DE,de,"e citybike",210,23,refreshed,I,I,city
+DE,de,"elektro motocross erwachsene",210,7,refreshed,I,I,emotos
+DE,de,"elektro pit bike",170,15,refreshed,I,I,kids
+DE,de,"sur ron tuning",170,3,refreshed,I,I,parts
+DE,de,"welches e bike",170,26,refreshed,I,Q,
+DE,de,"sur ron preis",170,7,refreshed,T,T,h-surron
+DE,de,"elektromotorrad kaufen",170,24,refreshed,T,T,home
+DE,de,"e klapprad kaufen",140,22,refreshed,T,T,folding
+DE,de,"e dirt bike straßenzulassung",110,8,refreshed,IC,C,g-legal
+DE,de,"e lastenrad kaufen",110,12,refreshed,T,T,cargo
+DE,de,"sur ron light bee kaufen",110,6,refreshed,T,T,m-lightbee
+DE,de,"e bike motocross",110,,,I,I,emotos
+DE,de,"e bike akku 48v",90,9,refreshed,I,I,battery
+DE,de,"e bike daumengas",90,7,refreshed,I,I,throttle
+DE,de,"e mtb günstig",90,14,refreshed,C,C,emtb
+DE,de,"elektro motorrad günstig",90,23,refreshed,C,C,home
+DE,de,"e bike versand",70,8,refreshed,I,I,shipping
+DE,de,"elektro motocross kinder",70,10,refreshed,I,I,kids
+DE,de,"motocross nackenschutz",70,10,refreshed,I,I,neck
+DE,de,"motocross helm kaufen",70,18,refreshed,T,T,helmet
+DE,de,"s pedelec günstig",70,9,refreshed,C,C,speed
+DE,de,"e motorrad günstig",70,22,refreshed,C,C,home
+DE,de,"bafang umbausatz",50,10,refreshed,I,I,kits
+DE,de,"e lastenrad günstig",50,28,refreshed,C,C,cargo
+DE,de,"e mtb angebot",40,10,refreshed,C,T,emtb
+DE,de,"e bike klarna",30,10,refreshed,TN,T,finance
+DE,de,"segway dirt ebike",30,18,refreshed,TN,T,h-segway
+DE,de,"sur ron ersatzteile",30,0,refreshed,IT,T,parts
+DE,de,"talaria ersatzteile",30,3,refreshed,I,I,
+DE,de,"motocross helm günstig",30,15,refreshed,I,C,
+DE,de,"sur ron günstig",30,12,refreshed,IT,T,h-surron
+DE,de,"akku versand gefahrgut",20,21,refreshed,I,I,
+DE,de,"e bike akku 52v",20,6,refreshed,IT,T,battery
+DE,de,"e bike großhandel",20,38,refreshed,C,C,
+DE,de,"e bike ladegerät 48v",20,9,refreshed,IT,T,charger
+DE,de,"e bike tuning legal",20,,,,I,
+DE,de,"e dirt bike kaufen",20,9,refreshed,T,T,emotos
+DE,de,"elektro enduro kaufen",20,17,refreshed,T,T,emotos
+DE,de,"elektro motocross kaufen",20,25,refreshed,T,T,emotos
+DE,de,"elektro motorrad offroad",20,0,refreshed,C,C,
+DE,de,"mittelmotor umbausatz",20,4,refreshed,IT,T,motor
+DE,de,"nabenmotor umbausatz",20,10,refreshed,IT,T,motor
+DE,de,"pedelec vs s pedelec",20,15,refreshed,IC,C,
+DE,de,"sur ron vs talaria",20,,,,C,
+DE,de,"sur ron zulassung",20,4,refreshed,IT,T,g-legal
+DE,de,"talaria straßenzulassung",20,1,refreshed,IT,T,g-legal
+DE,de,"talaria tuning",20,0,refreshed,I,I,
+DE,de,"bafang mittelmotor kaufen",20,13,refreshed,T,T,motor
+DE,de,"e bike akku günstig",20,19,refreshed,IT,T,battery
+DE,de,"e bike akku preis",20,14,refreshed,T,T,battery
+DE,de,"e bike umbausatz günstig",20,,,,C,
+DE,de,"e bike umbausatz kaufen",20,17,refreshed,T,T,kits
+DE,de,"e klapprad günstig",20,20,refreshed,T,T,folding
+DE,de,"e lastenrad preis",20,26,refreshed,T,T,cargo
+DE,de,"e motocross kaufen",20,9,refreshed,T,T,emotos
+DE,de,"e mtb preis",20,26,refreshed,T,T,emtb
+DE,de,"fatbike e bike kaufen",20,10,refreshed,T,T,fat
+DE,de,"motocross brille kaufen",20,10,refreshed,T,T,goggles
+DE,de,"motocross stiefel günstig",20,11,refreshed,IT,T,boots
+DE,de,"motocross stiefel kaufen",20,11,refreshed,T,T,boots
+DE,de,"s pedelec preis",20,19,refreshed,T,T,speed
+DE,de,"talaria kaufen",20,4,refreshed,T,T,h-talaria
+DE,de,"talaria preis",20,10,refreshed,TN,T,h-talaria
+DE,de,"talaria sting kaufen",20,6,refreshed,T,T,m-sting
+DE,de,"e trekkingbike günstig",20,,,,C,
+DE,de,"e trekkingbike kaufen",20,,,,T,city
+DE,de,"e crossbike kaufen",20,12,refreshed,T,T,emotos
+DE,de,"e motorrad preis",20,12,refreshed,T,T,home
+DE,de,"elektro cross kaufen",20,25,refreshed,T,T,emotos
+DE,de,"elektro motorrad preis",20,12,refreshed,T,T,home
+DE,de,"elektro motorrad shop",20,20,refreshed,C,T,home
+DE,de,"elektro offroad motorrad",20,3,refreshed,I,I,
+DE,de,"elektromotorrad günstig",20,22,refreshed,C,C,
+DE,de,"elektromotorrad preis",20,10,refreshed,C,T,home
+ES,es,"bicicleta electrica",33100,40,refreshed,C,C,ebikes
+ES,es,"moto electrica",18100,30,refreshed,C,C,home
+ES,es,"alpinestars",14800,25,refreshed,NC,C,h-alpinestars
+ES,es,"stark varg",12100,22,refreshed,N,N,h-stark
+ES,es,"ebike",6600,47,refreshed,NC,C,ebikes
+ES,es,"bicicleta electrica plegable",3600,20,refreshed,C,C,folding
+ES,es,"engwe",3600,20,old,N,N,h-ebike
+ES,es,"fiido",3600,25,old,N,N,h-ebike
+ES,es,"fox racing",2900,20,refreshed,N,N,h-fox
+ES,es,"leatt",2400,36,refreshed,TN,T,h-leatt
+ES,es,"stark varg precio",2400,15,refreshed,T,T,h-stark
+ES,es,"haibike",1900,22,refreshed,N,N,h-ebike
+ES,es,"bicicleta electrica barata",1600,13,refreshed,I,C,ebikes
+ES,es,"gafas motocross",1300,12,refreshed,I,I,goggles
+ES,es,"botas motocross",1000,16,refreshed,C,C,boots
+ES,es,"moto enduro electrica",1000,11,refreshed,I,I,emotos
+ES,es,"moto cross electrica",1000,10,refreshed,I,I,emotos
+ES,es,"bicicleta electrica urbana",720,22,refreshed,C,C,city
+ES,es,"casco motocross niño",720,42,refreshed,I,I,helmet
+ES,es,"peto motocross",720,8,refreshed,I,I,armour
+ES,es,"comprar bicicleta electrica",720,25,refreshed,T,T,ebikes
+ES,es,"moto electrica precio",720,11,refreshed,T,T,home
+ES,es,"bicicleta de montaña electrica",590,11,refreshed,I,I,emtb
+ES,es,"fat bike electrica",590,11,refreshed,I,I,fat
+ES,es,"bafang",480,11,refreshed,I,I,h-bafang
+ES,es,"guantes motocross",480,11,refreshed,I,I,gloves
+ES,es,"bicicleta electrica precio",480,41,refreshed,T,T,ebikes
+ES,es,"bicicleta electrica doble suspension",390,11,refreshed,I,I,emtb
+ES,es,"equipacion motocross",390,8,refreshed,I,I,gear
+ES,es,"pit bike electrica",390,8,refreshed,I,I,kids
+ES,es,"sur ron light bee",390,5,refreshed,I,I,m-lightbee
+ES,es,"talaria sting",390,15,refreshed,N,N,m-sting
+ES,es,"comprar moto electrica",390,29,refreshed,T,T,home
+ES,es,"moto electrica barata",390,12,refreshed,C,C,home
+ES,es,"moto electrica cross",390,8,refreshed,I,I,emotos
+ES,es,"e ride pro",320,7,refreshed,TN,T,h-eridepro
+ES,es,"mejor bicicleta electrica",320,13,refreshed,IC,C,g-best
+ES,es,"bicicleta electrica oferta",260,12,refreshed,I,C,ebikes
+ES,es,"bicicleta electrica plegable barata",260,21,refreshed,C,C,folding
+ES,es,"bicicleta electrica de carga",210,17,refreshed,IT,T,cargo
+ES,es,"cargador bicicleta electrica",210,12,refreshed,IT,T,charger
+ES,es,"talaria xxx",210,8,refreshed,I,I,m-xxx
+ES,es,"cube bicicleta electrica",170,10,refreshed,N,N,h-ebike
+ES,es,"orbea bicicleta electrica",170,15,refreshed,N,N,h-ebike
+ES,es,"sur ron ultra bee",170,6,refreshed,I,I,m-ultrabee
+ES,es,"sur ron precio",170,6,refreshed,T,T,h-surron
+ES,es,"collarin motocross",140,9,refreshed,I,I,neck
+ES,es,"kit bafang",140,6,refreshed,N,N,kits
+ES,es,"moto electrica off road",110,8,refreshed,I,I,emotos
+ES,es,"tienda bicicletas electricas",110,42,refreshed,C,T,shop
+ES,es,"dirt bike electrica",90,8,refreshed,I,I,emotos
+ES,es,"bicicleta electrica montaña barata",90,14,refreshed,C,C,emtb
+ES,es,"sur ron light bee precio",90,4,refreshed,T,T,m-lightbee
+ES,es,"acelerador bicicleta electrica",70,7,refreshed,I,I,throttle
+ES,es,"moto electrica de campo",70,8,refreshed,I,I,emotos
+ES,es,"bicicleta electrica a plazos",50,12,refreshed,C,C,finance
+ES,es,"moto enduro electrica precio",50,7,refreshed,T,T,emotos
+ES,es,"talaria precio",50,11,refreshed,TN,T,h-talaria
+ES,es,"kit conversion bicicleta electrica",40,15,refreshed,I,I,
+ES,es,"bicicleta electrica plegable precio",40,12,refreshed,T,T,folding
+ES,es,"comprar stark varg",40,,,T,T,h-stark
+ES,es,"moto electrica venta",40,24,refreshed,I,T,home
+ES,es,"ayudas bicicleta electrica",30,20,refreshed,C,C,
+ES,es,"bateria bicicleta electrica 36v",20,7,refreshed,I,I,
+ES,es,"bateria bicicleta electrica 48v",20,9,refreshed,I,I,
+ES,es,"display bicicleta electrica",20,,,,I,
+ES,es,"moto cross electrica adulto",20,8,refreshed,IC,C,
+ES,es,"moto cross electrica matriculable",20,3,refreshed,I,I,
+ES,es,"motor central bicicleta",20,7,refreshed,IT,T,motor
+ES,es,"motor rueda bicicleta electrica",20,5,refreshed,I,I,
+ES,es,"sur ron matriculable",20,5,refreshed,I,I,
+ES,es,"bicicleta electrica montaña oferta",20,7,refreshed,IC,C,
+ES,es,"bicicleta electrica plegable oferta",20,12,refreshed,I,C,
+ES,es,"botas motocross oferta",20,3,refreshed,IT,T,boots
+ES,es,"casco motocross oferta",20,5,refreshed,I,C,
+ES,es,"casco motocross precio",20,9,refreshed,T,T,helmet
+ES,es,"comprar bateria bicicleta electrica",20,9,refreshed,T,T,battery
+ES,es,"comprar bicicleta electrica montaña",20,12,refreshed,T,T,emtb
+ES,es,"comprar bicicleta electrica plegable",20,20,refreshed,T,T,folding
+ES,es,"comprar casco motocross",20,12,refreshed,T,T,helmet
+ES,es,"comprar fat bike electrica",20,14,refreshed,T,T,fat
+ES,es,"comprar sur ron",20,3,refreshed,T,T,h-surron
+ES,es,"fat bike electrica barata",20,14,refreshed,I,C,
+ES,es,"fat bike electrica precio",20,8,refreshed,T,T,fat
+ES,es,"moto cross electrica precio",20,7,refreshed,T,T,emotos
+ES,es,"stark varg barata",20,7,refreshed,I,C,
+ES,es,"sur ron barata",20,26,refreshed,C,C,
+ES,es,"moto electrica cross precio",20,5,refreshed,T,T,emotos
+ES,es,"moto electrica oferta",20,24,refreshed,T,T,home
+FR,fr,"velo electrique",165000,57,refreshed,I,I,ebikes
+FR,fr,"moto electrique",49500,25,refreshed,T,T,home
+FR,fr,"vtt electrique",33100,34,refreshed,I,I,emtb
+FR,fr,"stark varg",18100,23,refreshed,N,N,h-stark
+FR,fr,"alpinestars",14800,44,refreshed,N,N,h-alpinestars
+FR,fr,"engwe",12100,22,refreshed,I,I,h-ebike
+FR,fr,"velo cargo electrique",12100,31,refreshed,I,I,cargo
+FR,fr,"fat bike electrique",9900,19,refreshed,I,I,fat
+FR,fr,"velo electrique femme",9900,19,refreshed,C,C,women
+FR,fr,"fiido",8100,39,old,N,N,h-ebike
+FR,fr,"velo electrique pliant",8100,34,refreshed,I,I,folding
+FR,fr,"moto cross electrique",6600,13,refreshed,I,I,emotos
+FR,fr,"aide achat velo electrique",4400,39,refreshed,IT,T,subsidies
+FR,fr,"fox racing",4400,26,refreshed,N,N,h-fox
+FR,fr,"velo electrique pas cher",4400,25,refreshed,T,T,ebikes
+FR,fr,"bafang",3600,18,refreshed,I,I,h-bafang
+FR,fr,"moto electrique adulte",3600,21,refreshed,I,I,home
+FR,fr,"cube velo electrique",2900,22,refreshed,IT,T,h-ebike
+FR,fr,"haibike",2900,29,refreshed,NC,C,h-ebike
+FR,fr,"prime velo electrique",2400,36,refreshed,I,I,subsidies
+FR,fr,"velo electrique prix",2400,28,refreshed,T,T,ebikes
+FR,fr,"sur ron light bee",1900,15,old,I,I,m-lightbee
+FR,fr,"vtt electrique tout suspendu",1900,13,refreshed,I,I,emtb
+FR,fr,"bottes moto cross",1600,13,refreshed,I,I,boots
+FR,fr,"casque moto cross enfant",1600,14,refreshed,I,I,helmet
+FR,fr,"chargeur velo electrique",1600,13,refreshed,I,I,charger
+FR,fr,"equipement moto cross",1600,18,refreshed,C,C,gear
+FR,fr,"leatt",1600,16,refreshed,IT,T,h-leatt
+FR,fr,"lunette moto cross",1600,12,refreshed,I,I,goggles
+FR,fr,"moto cross electrique adulte",1600,16,old,I,I,emotos
+FR,fr,"sur ron ultra bee",1600,8,refreshed,I,I,m-ultrabee
+FR,fr,"velo electrique ville",1300,21,refreshed,I,I,city
+FR,fr,"velo electrique promo",1000,19,refreshed,I,C,ebikes
+FR,fr,"moto electrique cross",1000,,,IT,T,emotos
+FR,fr,"kit conversion velo electrique",880,37,refreshed,I,I,kits
+FR,fr,"magasin velo electrique",880,44,refreshed,C,T,ebikes
+FR,fr,"velo electrique 45 km/h",880,14,refreshed,I,I,speed
+FR,fr,"stark varg prix",880,19,refreshed,T,T,h-stark
+FR,fr,"sur ron prix",880,,,T,T,h-surron
+FR,fr,"autonomie velo electrique",720,13,refreshed,I,I,g-range
+FR,fr,"dirt bike electrique",720,12,refreshed,I,I,emotos
+FR,fr,"moto electrique tout terrain",720,12,refreshed,I,I,emotos
+FR,fr,"pare pierre moto cross",720,13,old,IC,C,armour
+FR,fr,"talaria sting",720,26,refreshed,I,I,m-sting
+FR,fr,"vtt electrique pas cher",720,,,I,C,emtb
+FR,fr,"batterie velo electrique 36v",590,26,refreshed,I,I,battery
+FR,fr,"e ride pro",590,8,refreshed,I,I,h-eridepro
+FR,fr,"enduro electrique",590,10,refreshed,I,I,emotos
+FR,fr,"gants moto cross",590,13,refreshed,I,I,gloves
+FR,fr,"meilleur vtt electrique",590,14,old,C,C,g-best
+FR,fr,"moto electrique pas cher",590,19,refreshed,T,T,home
+FR,fr,"acheter velo electrique",480,28,refreshed,T,T,ebikes
+FR,fr,"velo electrique pliant pas cher",480,23,refreshed,I,C,folding
+FR,fr,"vtt electrique promo",480,,,I,C,emtb
+FR,fr,"moto tout terrain electrique",480,,,I,I,emotos
+FR,fr,"casque moto cross pas cher",390,,,C,C,helmet
+FR,fr,"moto electrique occasion",390,16,refreshed,C,C,
+FR,fr,"moto electrique prix",390,,,T,T,home
+FR,fr,"accelerateur velo electrique",260,10,refreshed,I,I,throttle
+FR,fr,"moto cross electrique enfant",260,10,refreshed,I,I,kids
+FR,fr,"batterie velo electrique prix",260,,,,T,battery
+FR,fr,"kit bafang",210,10,refreshed,I,I,kits
+FR,fr,"fat bike electrique pas cher",210,19,refreshed,C,C,fat
+FR,fr,"sur ron pas cher",210,10,refreshed,I,C,h-surron
+FR,fr,"vtt electrique prix",210,,,T,T,emtb
+FR,fr,"batterie velo electrique 48v",170,9,refreshed,I,I,battery
+FR,fr,"orbea velo electrique",170,8,refreshed,I,I,h-ebike
+FR,fr,"sur ron homologué",170,17,refreshed,I,I,g-legal
+FR,fr,"moto cross electrique homologuée",140,8,old,I,I,g-legal
+FR,fr,"specialized velo electrique",140,20,refreshed,N,N,h-ebike
+FR,fr,"talaria xxx",140,24,refreshed,I,I,m-xxx
+FR,fr,"bottes moto cross pas cher",140,,,I,C,boots
+FR,fr,"moto electrique adulte pas cher",140,,,T,T,home
+FR,fr,"pit bike electrique",110,10,refreshed,I,I,kids
+FR,fr,"velo electrique paiement en plusieurs fois",110,7,refreshed,I,I,finance
+FR,fr,"moto cross electrique pas cher",110,10,refreshed,I,C,emotos
+FR,fr,"talaria prix",110,,,T,T,h-talaria
+FR,fr,"velo cargo electrique pas cher",110,,,C,C,cargo
+FR,fr,"pieces sur ron",90,4,refreshed,I,I,parts
+FR,fr,"moteur pedalier",70,9,refreshed,I,I,motor
+FR,fr,"pieces talaria",70,6,refreshed,I,I,parts
+FR,fr,"sur ron light bee prix",70,4,refreshed,T,T,m-lightbee
+FR,fr,"velo cargo electrique prix",70,,,T,T,cargo
+FR,fr,"moto cross electrique adulte pas cher",70,,,I,C,emotos
+FR,fr,"moto cross electrique prix",50,,,,T,emotos
+FR,fr,"moto cross electrique occasion",50,8,refreshed,IT,T,
+FR,fr,"moto electrique cross prix",50,,,,T,emotos
+FR,fr,"afficheur velo electrique",40,10,refreshed,IT,T,throttle
+FR,fr,"fat bike electrique prix",30,,,,T,fat
+FR,fr,"acheter moto electrique",30,8,refreshed,T,T,home
+FR,fr,"minerve moto cross",20,,,,I,
+FR,fr,"sur ron ou talaria",20,27,refreshed,C,C,
+FR,fr,"acheter batterie velo electrique",20,,,,T,battery
+FR,fr,"acheter casque moto cross",20,28,refreshed,T,T,helmet
+FR,fr,"acheter fat bike electrique",20,,,,T,fat
+FR,fr,"acheter sur ron",20,,,,T,h-surron
+FR,fr,"acheter velo electrique pliant",20,25,refreshed,T,T,folding
+FR,fr,"acheter vtt electrique",20,,,,T,emtb
+FR,fr,"casque moto cross prix",20,,,,T,helmet
+FR,fr,"casque moto cross promo",20,8,refreshed,I,C,
+FR,fr,"enduro electrique prix",20,14,refreshed,TN,T,emotos
+FR,fr,"kit conversion velo electrique pas cher",20,,,,C,
+FR,fr,"lunette moto cross pas cher",20,9,refreshed,I,C,
+FR,fr,"segway x260 pas cher",20,,,,C,
+FR,fr,"segway x260 prix",20,18,refreshed,T,T,h-segway
+FR,fr,"talaria pas cher",20,,,,C,
+FR,fr,"velo electrique pliant prix",20,,,,T,folding
+FR,fr,"acheter moto electrique adulte",20,20,refreshed,T,T,home
+FR,fr,"dirt bike electrique pas cher",20,,,,C,
+FR,fr,"enduro electrique occasion",20,6,refreshed,IT,T,
+FR,fr,"moto cross electrique adulte occasion",20,10,refreshed,IT,T,
+FR,fr,"moto cross electrique adulte prix",20,,,,T,emotos
+FR,fr,"moto electrique adulte occasion",20,10,refreshed,IT,T,
+FR,fr,"moto electrique adulte prix",20,,,,T,home
+FR,fr,"moto electrique cross pas cher",20,11,refreshed,I,C,
+FR,fr,"moto electrique vente",20,32,refreshed,IT,T,home
+IT,it,"bici elettrica",90500,37,refreshed,C,C,ebikes
+IT,it,"alpinestars",27100,40,refreshed,N,N,h-alpinestars
+IT,it,"moto elettrica",18100,19,refreshed,C,C,home
+IT,it,"ebike",14800,30,refreshed,C,C,ebikes
+IT,it,"stark varg",14800,27,refreshed,N,N,h-stark
+IT,it,"engwe",12100,22,refreshed,T,T,h-ebike
+IT,it,"bici elettrica pieghevole",6600,20,refreshed,C,C,folding
+IT,it,"fiido",6600,41,old,N,N,h-ebike
+IT,it,"haibike",3600,23,refreshed,NC,C,h-ebike
+IT,it,"mtb elettrica",3600,23,refreshed,C,C,emtb
+IT,it,"fat bike elettrica",2400,10,refreshed,I,I,fat
+IT,it,"fox racing",2400,25,refreshed,N,N,h-fox
+IT,it,"bici elettrica offerta",2400,29,refreshed,IC,C,ebikes
+IT,it,"leatt",1900,19,old,NC,C,h-leatt
+IT,it,"stark varg prezzo",1900,15,refreshed,T,T,h-stark
+IT,it,"moto cross elettrica",1900,11,refreshed,I,I,emotos
+IT,it,"acceleratore bici elettrica",1600,12,refreshed,I,I,throttle
+IT,it,"negozio bici elettriche",1600,27,refreshed,C,T,shop
+IT,it,"bici elettrica economica",1600,28,refreshed,IC,C,ebikes
+IT,it,"bici elettrica a rate",1000,11,refreshed,C,C,finance
+IT,it,"cargo bike elettrica",1000,15,refreshed,I,I,cargo
+IT,it,"kit conversione bici elettrica",1000,12,old,I,I,kits
+IT,it,"talaria sting",880,13,refreshed,N,N,m-sting
+IT,it,"bici elettrica prezzo",880,28,refreshed,T,T,ebikes
+IT,it,"moto elettrica cross",880,20,refreshed,I,I,emotos
+IT,it,"bafang",720,13,refreshed,N,N,h-bafang
+IT,it,"cube bici elettrica",720,19,refreshed,I,I,h-ebike
+IT,it,"pit bike elettrica",720,9,refreshed,I,I,kids
+IT,it,"stivali cross",720,12,refreshed,I,I,boots
+IT,it,"batteria bici elettrica 36v",480,22,refreshed,I,I,battery
+IT,it,"bici elettrica da città",480,20,refreshed,I,I,city
+IT,it,"specialized bici elettrica",480,20,old,T,T,h-ebike
+IT,it,"sur ron light bee",480,11,refreshed,IN,N,m-lightbee
+IT,it,"sur ron ultra bee",480,11,refreshed,I,I,m-ultrabee
+IT,it,"talaria prezzo",480,12,refreshed,T,T,h-talaria
+IT,it,"moto elettrica prezzo",480,13,refreshed,T,T,home
+IT,it,"autonomia bici elettrica",390,15,old,I,I,g-range
+IT,it,"moto cross elettrica adulti",390,10,refreshed,I,I,emotos
+IT,it,"pettorina cross",390,11,refreshed,I,I,armour
+IT,it,"bici elettrica vendita",390,12,refreshed,C,T,ebikes
+IT,it,"bonus bici elettrica",320,38,refreshed,I,I,subsidies
+IT,it,"display bici elettrica",320,8,refreshed,I,I,throttle
+IT,it,"e ride pro",320,8,refreshed,N,N,h-eridepro
+IT,it,"enduro elettrica",320,12,old,I,I,emotos
+IT,it,"mtb elettrica biammortizzata",320,7,refreshed,IC,C,emtb
+IT,it,"abbigliamento cross",260,16,refreshed,C,C,gear
+IT,it,"batteria bici elettrica 48v",260,9,refreshed,I,I,battery
+IT,it,"caricabatterie bici elettrica",260,10,refreshed,IT,T,charger
+IT,it,"casco cross bambino",260,9,refreshed,I,I,helmet
+IT,it,"dirt bike elettrica",260,8,refreshed,I,I,emotos
+IT,it,"guanti cross",260,14,refreshed,C,C,gloves
+IT,it,"kit bafang",260,8,refreshed,I,I,kits
+IT,it,"occhiali cross",170,13,refreshed,C,C,goggles
+IT,it,"talaria xxx",170,15,refreshed,C,C,m-xxx
+IT,it,"sur ron prezzo",170,15,refreshed,T,T,h-surron
+IT,it,"incentivi bici elettrica",140,43,refreshed,I,I,subsidies
+IT,it,"batteria bici elettrica prezzo",140,8,refreshed,T,T,battery
+IT,it,"moto elettrica economica",140,10,refreshed,C,C,home
+IT,it,"moto cross elettrica bambini",110,12,refreshed,I,I,kids
+IT,it,"orbea bici elettrica",110,18,refreshed,N,N,h-ebike
+IT,it,"bici elettrica pieghevole economica",110,14,refreshed,C,C,folding
+IT,it,"mtb elettrica economica",110,14,refreshed,IT,T,emtb
+IT,it,"moto elettrica fuoristrada",90,9,refreshed,I,I,emotos
+IT,it,"bici elettrica pieghevole offerta",90,13,refreshed,IC,C,folding
+IT,it,"mtb elettrica offerta",90,11,refreshed,C,C,emtb
+IT,it,"moto cross elettrica adulti prezzo",90,7,refreshed,T,T,emotos
+IT,it,"migliore mtb elettrica",70,8,refreshed,C,C,g-best
+IT,it,"fat bike elettrica offerta",70,20,refreshed,I,C,fat
+IT,it,"sur ron light bee prezzo",50,8,refreshed,T,T,m-lightbee
+IT,it,"moto elettrica vendita",50,12,refreshed,C,T,home
+IT,it,"motore centrale bici",40,9,refreshed,IT,T,motor
+IT,it,"fat bike elettrica economica",40,,,,C,
+IT,it,"stivali cross offerta",40,9,refreshed,C,C,
+IT,it,"moto elettrica off road",40,,,,I,
+IT,it,"collare cross",30,6,refreshed,I,I,
+IT,it,"motore ruota bici elettrica",20,8,refreshed,I,I,
+IT,it,"ricambi talaria",20,7,refreshed,I,I,
+IT,it,"sur ron omologata",20,6,refreshed,IT,T,g-legal
+IT,it,"bici elettrica pieghevole prezzo",20,14,refreshed,T,T,folding
+IT,it,"cargo bike elettrica prezzo",20,6,refreshed,T,T,cargo
+IT,it,"casco cross offerta",20,8,refreshed,I,C,
+IT,it,"casco cross prezzo",20,9,refreshed,T,T,helmet
+IT,it,"enduro elettrica prezzo",20,8,refreshed,T,T,emotos
+IT,it,"fat bike elettrica prezzo",20,5,refreshed,T,T,fat
+IT,it,"kit conversione bici elettrica prezzo",20,8,refreshed,T,T,kits
+IT,it,"moto cross elettrica economica",20,7,refreshed,C,C,
+IT,it,"moto cross elettrica prezzo",20,6,refreshed,T,T,emotos
+IT,it,"mtb elettrica prezzo",20,14,refreshed,T,T,emtb
+IT,it,"pit bike elettrica prezzo",20,7,refreshed,T,T,kids
+IT,it,"talaria economica",20,,,,C,
+NL,nl,"elektrische fiets",135000,67,refreshed,C,C,ebikes
+NL,nl,"fatbike",110000,59,refreshed,C,C,fat
+NL,nl,"tenways",22200,23,refreshed,NC,C,h-ebike
+NL,nl,"e bike",14800,50,refreshed,C,C,ebikes
+NL,nl,"elektrische fiets dames",14800,46,refreshed,C,C,women
+NL,nl,"fatbike kopen",14800,67,refreshed,T,T,fat
+NL,nl,"speed pedelec",12100,39,refreshed,C,C,speed
+NL,nl,"vanmoof",12100,27,refreshed,N,N,h-ebike
+NL,nl,"elektrische bakfiets",9900,44,refreshed,C,C,cargo
+NL,nl,"elektrische vouwfiets",9900,29,refreshed,C,C,folding
+NL,nl,"gazelle e bike",9900,35,refreshed,NC,C,h-ebike
+NL,nl,"alpinestars",6600,40,refreshed,N,N,h-alpinestars
+NL,nl,"elektrische mountainbike",6600,24,refreshed,C,C,emtb
+NL,nl,"stark varg",6600,23,refreshed,I,I,h-stark
+NL,nl,"beste elektrische fiets",5400,24,refreshed,I,C,g-best
+NL,nl,"fiido",5400,28,old,N,N,h-ebike
+NL,nl,"elektrische fiets kopen",4400,69,refreshed,T,T,ebikes
+NL,nl,"elektrische fiets aanbieding",4400,42,refreshed,C,C,ebikes
+NL,nl,"goedkope elektrische fiets",4400,50,refreshed,C,C,ebikes
+NL,nl,"engwe",2900,21,old,N,N,h-ebike
+NL,nl,"elektrische crossmotor",2900,12,refreshed,C,C,emotos
+NL,nl,"elektrische motor",2900,15,refreshed,C,C,home
+NL,nl,"elektrische fiets dames aanbieding",1900,47,refreshed,C,C,women
+NL,nl,"cube e bike",1600,23,refreshed,I,I,h-ebike
+NL,nl,"super73",1600,20,refreshed,N,N,h-ebike
+NL,nl,"goedkope fatbike",1600,37,refreshed,C,C,fat
+NL,nl,"bafang",1300,13,refreshed,I,I,h-bafang
+NL,nl,"e mtb",1300,21,refreshed,C,C,emtb
+NL,nl,"elektrische stadsfiets",1300,42,refreshed,C,C,city
+NL,nl,"fox racing",1300,25,refreshed,IN,N,h-fox
+NL,nl,"nekbrace",1300,14,refreshed,I,I,neck
+NL,nl,"haibike",1000,17,refreshed,NC,C,h-ebike
+NL,nl,"elektrische vouwfiets kopen",1000,27,refreshed,T,T,folding
+NL,nl,"ombouwset elektrische fiets",880,28,refreshed,C,C,kits
+NL,nl,"elektrische bakfiets kopen",880,45,refreshed,T,T,cargo
+NL,nl,"speed pedelec kopen",880,18,refreshed,T,T,speed
+NL,nl,"elektrische dirtbike",720,13,refreshed,IT,T,emotos
+NL,nl,"gashendel elektrische fiets",720,15,refreshed,I,I,throttle
+NL,nl,"oplader elektrische fiets",720,11,refreshed,C,C,charger
+NL,nl,"fatbike aanbieding",720,49,refreshed,IT,T,fat
+NL,nl,"fatbike prijs",720,42,refreshed,T,T,fat
+NL,nl,"stark varg prijs",720,14,refreshed,C,T,h-stark
+NL,nl,"sur ron kopen",720,9,refreshed,T,T,h-surron
+NL,nl,"crossbril",590,9,refreshed,IT,T,goggles
+NL,nl,"elektrische vouwfiets aanbieding",590,30,refreshed,IT,T,folding
+NL,nl,"crosslaarzen",480,10,refreshed,I,I,boots
+NL,nl,"display elektrische fiets",480,12,refreshed,I,I,throttle
+NL,nl,"elektrische crossmotor kind",480,11,refreshed,C,C,kids
+NL,nl,"fatbike regels",480,38,refreshed,I,I,g-legal
+NL,nl,"leatt",480,7,refreshed,I,I,h-leatt
+NL,nl,"elektrische bakfiets aanbieding",480,35,refreshed,C,C,cargo
+NL,nl,"actieradius elektrische fiets",390,23,refreshed,I,I,g-range
+NL,nl,"fatbike elektrisch",390,44,refreshed,T,T,fat
+NL,nl,"talaria sting",390,8,old,I,I,m-sting
+NL,nl,"speed pedelec aanbieding",390,19,refreshed,IT,T,speed
+NL,nl,"elektrische fiets lease",320,25,refreshed,I,I,finance
+NL,nl,"goedkope elektrische bakfiets",320,39,refreshed,C,C,cargo
+NL,nl,"elektrische crosser",320,10,refreshed,I,I,emotos
+NL,nl,"crosshandschoenen",260,5,refreshed,IT,T,gloves
+NL,nl,"crosskleding",260,17,refreshed,C,C,gear
+NL,nl,"elektrische pitbike",260,14,refreshed,C,C,kids
+NL,nl,"sur ron light bee",260,5,refreshed,I,I,m-lightbee
+NL,nl,"sur ron ultra bee",260,8,refreshed,I,I,m-ultrabee
+NL,nl,"talaria xxx",260,7,refreshed,I,I,m-xxx
+NL,nl,"elektrische mountainbike kopen",260,23,refreshed,T,T,emtb
+NL,nl,"goedkope elektrische fiets dames",260,15,refreshed,C,C,women
+NL,nl,"sur ron prijs",260,9,refreshed,T,T,h-surron
+NL,nl,"crosshelm kind",210,9,refreshed,C,C,helmet
+NL,nl,"e bike winkel",210,68,refreshed,C,T,ebikes
+NL,nl,"elektrische fiets prijs",210,51,refreshed,T,T,ebikes
+NL,nl,"elektrische mountainbike aanbieding",210,25,refreshed,C,C,emtb
+NL,nl,"accu elektrische fiets kopen",170,22,refreshed,T,T,battery
+NL,nl,"e crossmotor",170,12,refreshed,C,C,emotos
+NL,nl,"goedkope elektrische vouwfiets",140,20,refreshed,I,C,folding
+NL,nl,"elektrische motor kopen",140,12,refreshed,T,T,home
+NL,nl,"elektrische motorcross",110,19,refreshed,N,N,emotos
+NL,nl,"elektrische fiets dames kopen",90,13,refreshed,T,T,women
+NL,nl,"goedkope elektrische mountainbike",90,26,refreshed,C,C,emtb
+NL,nl,"stark varg kopen",90,12,refreshed,T,T,h-stark
+NL,nl,"elektrische dirtbike kopen",70,6,refreshed,T,T,emotos
+NL,nl,"crosshelm kopen",50,9,refreshed,T,T,helmet
+NL,nl,"goedkope speed pedelec",50,7,refreshed,C,C,speed
+NL,nl,"speed pedelec prijs",50,19,refreshed,T,T,speed
+NL,nl,"accu elektrische fiets prijs",40,18,refreshed,T,T,battery
+NL,nl,"crossbril kopen",40,9,refreshed,T,T,goggles
+NL,nl,"bafang ombouwset",30,5,refreshed,IT,T,kits
+NL,nl,"elektrische crossmotor kopen",30,9,refreshed,T,T,emotos
+NL,nl,"beste elektrische crossmotor",20,6,refreshed,I,C,
+NL,nl,"bodyprotector cross",20,5,refreshed,I,I,
+NL,nl,"elektrische enduro",20,9,refreshed,I,I,
+NL,nl,"middenmotor ombouwset",20,4,refreshed,C,C,
+NL,nl,"sur ron onderdelen",20,2,refreshed,I,I,
+NL,nl,"voorwielmotor ombouwset",20,5,refreshed,IT,T,kits
+NL,nl,"bafang middenmotor kopen",20,10,refreshed,T,T,kits
+NL,nl,"crosshelm aanbieding",20,18,refreshed,IT,T,helmet
+NL,nl,"crosslaarzen aanbieding",20,3,refreshed,I,C,
+NL,nl,"crosslaarzen kopen",20,9,refreshed,T,T,boots
+NL,nl,"elektrische bakfiets prijs",20,6,refreshed,T,T,cargo
+NL,nl,"elektrische crossmotor prijs",20,3,refreshed,T,T,emotos
+NL,nl,"elektrische fiets dames prijs",20,41,refreshed,T,T,women
+NL,nl,"elektrische mountainbike prijs",20,17,refreshed,T,T,emtb
+NL,nl,"elektrische stadsfiets kopen",20,32,refreshed,T,T,city
+NL,nl,"elektrische vouwfiets prijs",20,20,refreshed,T,T,folding
+NL,nl,"goedkope accu elektrische fiets",20,19,refreshed,C,C,
+NL,nl,"goedkope crossbril",20,7,refreshed,T,T,goggles
+NL,nl,"goedkope crosshelm",20,11,refreshed,T,T,helmet
+NL,nl,"goedkope crosslaarzen",20,7,refreshed,C,C,
+NL,nl,"goedkope elektrische stadsfiets",20,44,refreshed,T,T,city
+NL,nl,"talaria kopen",20,6,refreshed,T,T,h-talaria
+NL,nl,"elektrische crossmotor te koop",20,14,refreshed,T,T,emotos
+NL,nl,"elektrische enduro te koop",20,6,refreshed,T,T,emotos
+NL,nl,"elektrische motor prijs",20,7,refreshed,T,T,home
+NL,nl,"elektrische motor te koop",20,9,refreshed,T,T,home
+NL,nl,"elektrische motorcross kopen",20,9,refreshed,T,T,emotos
+NL,nl,"elektrische offroad motor",20,7,refreshed,IT,T,emotos
+NL,nl,"goedkope elektrische motor",20,9,refreshed,I,C,
+PL,pl,"rower elektryczny",110000,60,refreshed,C,C,ebikes
+PL,pl,"ebike",18100,30,refreshed,T,T,ebikes
+PL,pl,"stark varg",14800,23,refreshed-pre,I,I,h-stark
+PL,pl,"cross elektryczny",12100,20,refreshed,I,I,emotos
+PL,pl,"motor elektryczny",12100,12,refreshed,I,I,home
+PL,pl,"alpinestars",9900,20,refreshed-pre,N,N,h-alpinestars
+PL,pl,"sur ron light bee",8100,12,refreshed,I,I,m-lightbee
+PL,pl,"motocykl elektryczny",8100,11,refreshed,I,I,home
+PL,pl,"engwe",5400,24,refreshed-pre,TN,T,h-ebike
+PL,pl,"fiido",4400,26,refreshed-pre,N,N,h-ebike
+PL,pl,"buty crossowe",3600,12,refreshed,I,I,boots
+PL,pl,"dofinansowanie do roweru elektrycznego",3600,14,refreshed-pre,I,I,subsidies
+PL,pl,"haibike",3600,23,refreshed-pre,I,I,h-ebike
+PL,pl,"rower elektryczny skladany",3600,15,refreshed,IT,T,folding
+PL,pl,"elektryczny cross",3600,,,I,I,emotos
+PL,pl,"leatt",2900,12,refreshed,N,N,h-leatt
+PL,pl,"talaria komodo",2900,11,refreshed-pre,I,I,m-komodo
+PL,pl,"cross elektryczny dla dzieci",1900,11,refreshed,IT,T,kids
+PL,pl,"cube rower elektryczny",1900,16,refreshed,I,I,h-ebike
+PL,pl,"sur ron storm bee",1900,12,refreshed-pre,I,I,m-stormbee
+PL,pl,"bafang",1300,20,refreshed,N,N,h-bafang
+PL,pl,"fatbike elektryczny",1300,15,refreshed,I,I,fat
+PL,pl,"fox racing",1300,39,refreshed,N,N,h-fox
+PL,pl,"rower elektryczny miejski",1000,27,refreshed,IT,T,city
+PL,pl,"sur ron cena",1000,15,refreshed,I,T,h-surron
+PL,pl,"bateria do roweru elektrycznego 36v",720,12,refreshed,I,I,battery
+PL,pl,"gogle crossowe",720,10,refreshed,I,I,goggles
+PL,pl,"rower elektryczny cena",720,50,refreshed,I,T,ebikes
+PL,pl,"tani rower elektryczny",720,31,refreshed,I,C,ebikes
+PL,pl,"rower elektryczny na raty",590,13,refreshed,I,I,finance
+PL,pl,"rowery elektryczne cena",590,47,refreshed,I,T,ebikes
+PL,pl,"motocross elektryczny",590,11,refreshed,I,I,emotos
+PL,pl,"najlepszy rower elektryczny",480,12,refreshed,I,C,g-best
+PL,pl,"pit bike elektryczny",480,8,refreshed-pre,IT,T,kids
+PL,pl,"rower elektryczny cargo",480,17,refreshed,IT,T,cargo
+PL,pl,"manetka do roweru elektrycznego",390,18,refreshed,IT,T,throttle
+PL,pl,"motor elektryczny cross",390,10,refreshed,I,I,emotos
+PL,pl,"rekawice crossowe",390,7,refreshed,I,I,gloves
+PL,pl,"rower elektryczny promocja",390,17,refreshed,I,C,ebikes
+PL,pl,"bateria do roweru elektrycznego 48v",320,7,refreshed-pre,I,I,battery
+PL,pl,"enduro elektryczny",320,9,refreshed,I,I,emotos
+PL,pl,"rowery elektryczne promocja",260,11,refreshed,C,C,ebikes
+PL,pl,"motocykl elektryczny cross",260,9,refreshed,I,I,emotos
+PL,pl,"stabilizator karku",210,16,refreshed,I,I,neck
+PL,pl,"silnik centralny do roweru",170,8,refreshed,I,I,motor
+PL,pl,"sklep rowery elektryczne",170,9,refreshed,C,T,ebikes
+PL,pl,"zasieg roweru elektrycznego",170,7,refreshed,I,I,g-range
+PL,pl,"rowery elektryczne sklep",170,55,refreshed,C,T,ebikes
+PL,pl,"rower elektryczny sklep",50,51,refreshed,C,T,ebikes
+PL,pl,"motor elektryczny cena",40,6,refreshed,I,T,home
+PL,pl,"silnik w piascie",30,,,,I,
+PL,pl,"motocykl elektryczny sklep",30,31,refreshed,C,T,emotos
+PL,pl,"bafang zestaw",20,2,refreshed,IT,T,kits
+PL,pl,"zestaw bafang",20,4,refreshed,I,I,
+PL,pl,"bateria do roweru elektrycznego cena",20,7,refreshed,I,T,battery
+PL,pl,"sur ron light bee cena",20,5,refreshed,I,T,m-lightbee
+PL,pl,"tani zestaw do konwersji roweru",20,9,refreshed,I,C,
+PL,pl,"elektryczny cross cena",20,14,refreshed,I,T,emotos
+PT,pt,"moto eletrica",18100,16,refreshed,C,C,home
+PT,pt,"mota eletrica",14800,16,refreshed,C,C,home
+PT,pt,"alpinestars",6600,26,refreshed-pre,N,N,h-alpinestars
+PT,pt,"ebike",5400,19,refreshed,C,C,ebikes
+PT,pt,"bicicleta eletrica",4400,17,refreshed,C,C,ebikes
+PT,pt,"stark varg",2900,22,refreshed-pre,IT,T,h-stark
+PT,pt,"bicicleta eletrica dobravel",1000,10,refreshed,I,I,folding
+PT,pt,"botas motocross",880,13,refreshed,I,I,boots
+PT,pt,"fiido",880,21,refreshed-pre,I,I,h-ebike
+PT,pt,"fox racing",720,36,refreshed-pre,N,N,h-fox
+PT,pt,"equipamento motocross",480,15,refreshed,C,C,gear
+PT,pt,"oculos motocross",480,14,refreshed,I,I,goggles
+PT,pt,"bicicleta eletrica preço",480,11,refreshed,T,T,ebikes
+PT,pt,"moto cross eletrica",480,11,refreshed,I,I,emotos
+PT,pt,"moto eletrica preço",480,7,refreshed,T,T,home
+PT,pt,"colete motocross",390,8,refreshed,IT,T,armour
+PT,pt,"luvas motocross",260,10,refreshed,I,I,gloves
+PT,pt,"capacete motocross criança",210,10,refreshed,I,I,helmet
+PT,pt,"haibike",210,10,refreshed,I,I,h-ebike
+PT,pt,"bicicleta eletrica barata",210,,,C,C,ebikes
+PT,pt,"pit bike eletrica",170,7,refreshed,I,I,kids
+PT,pt,"comprar bicicleta eletrica",170,,,T,T,ebikes
+PT,pt,"mota eletrica cross",170,,,I,I,emotos
+PT,pt,"bafang",110,30,refreshed,N,N,h-bafang
+PT,pt,"fat bike eletrica",110,10,refreshed-pre,I,I,fat
+PT,pt,"mota cross eletrica",110,10,refreshed,I,I,
+PT,pt,"motor bicicleta eletrica",110,10,refreshed-pre,IT,T,motor
+PT,pt,"mota eletrica barata",110,13,refreshed,C,C,home
+PT,pt,"moto eletrica barata",110,,,,C,home
+PT,pt,"comprar moto eletrica",70,10,refreshed,T,T,home
+PT,pt,"bicicleta eletrica cidade",30,7,refreshed,IC,C,
+PT,pt,"btt eletrica",30,,,,I,
+PT,pt,"carregador bicicleta eletrica",30,,,,I,
+PT,pt,"comprar mota eletrica",30,,,,T,home
+PT,pt,"moto eletrica venda",30,18,refreshed,IT,T,home
+PT,pt,"acelerador bicicleta eletrica",20,,,,I,
+PT,pt,"autonomia bicicleta eletrica",20,,,,I,
+PT,pt,"bateria bicicleta eletrica",20,,,,I,
+PT,pt,"bicicleta eletrica de carga",20,,,,I,
+PT,pt,"incentivo bicicleta eletrica",20,11,refreshed,I,I,
+PT,pt,"loja bicicletas eletricas",20,20,refreshed,C,T,shop
+PT,pt,"melhor bicicleta eletrica",20,,,,C,
+PT,pt,"bicicleta eletrica dobravel preço",20,8,refreshed,T,T,folding
+PT,pt,"bicicleta eletrica promoção",20,6,refreshed,IT,T,ebikes
+UK,en,"electric bike",90500,53,refreshed,IC,C,ebikes
+UK,en,"ebike",49500,54,refreshed,I,I,ebikes
+UK,en,"stark varg",27100,43,refreshed,I,I,h-stark
+UK,en,"alpinestars",14800,41,refreshed,N,N,h-alpinestars
+UK,en,"electric motorbike",14800,20,refreshed,I,I,home
+UK,en,"electric mountain bike",12100,28,refreshed,IC,C,emtb
+UK,en,"ebike conversion kit",8100,48,refreshed,I,I,kits
+UK,en,"folding electric bike",8100,31,refreshed,IC,C,folding
+UK,en,"haibike",5400,16,refreshed,T,T,h-ebike
+UK,en,"engwe",4400,16,refreshed,I,I,h-ebike
+UK,en,"fox racing",4400,35,refreshed,I,I,h-fox
+UK,en,"fiido",3600,29,refreshed,TN,T,h-ebike
+UK,en,"talaria sting",3600,13,old,I,I,m-sting
+UK,en,"cheap electric bike",3600,26,refreshed,C,C,ebikes
+UK,en,"e ride pro",2900,13,refreshed,N,N,h-eridepro
+UK,en,"electric bike shop",2900,66,refreshed,NC,T,ebikes
+UK,en,"neck brace",2900,13,refreshed,I,I,neck
+UK,en,"e mtb",2400,26,refreshed,I,I,emtb
+UK,en,"fat tyre electric bike",2400,11,refreshed,IC,C,fat
+UK,en,"electric motorbike uk",2400,41,refreshed,I,I,emotos
+UK,en,"electric cargo bike",1900,21,refreshed,C,C,cargo
+UK,en,"electric dirt bike adults",1900,15,refreshed,I,I,emotos
+UK,en,"full suspension electric mountain bike",1900,16,refreshed,C,C,emtb
+UK,en,"motocross boots",1900,15,refreshed,I,I,boots
+UK,en,"specialized ebike",1900,25,refreshed,T,T,h-ebike
+UK,en,"talaria xxx",1900,14,refreshed,C,C,m-xxx
+UK,en,"electric bike for sale",1900,22,refreshed,T,T,ebikes
+UK,en,"best ebike",1600,28,refreshed,C,C,g-best
+UK,en,"cube ebike",1600,14,refreshed,I,I,h-ebike
+UK,en,"ebike shop",1600,55,refreshed,C,T,ebikes
+UK,en,"electric hybrid bike",1600,16,refreshed,IC,C,city
+UK,en,"leatt",1600,34,refreshed,N,N,h-leatt
+UK,en,"tenways",1600,16,refreshed,N,N,h-ebike
+UK,en,"72v battery",1300,5,refreshed,I,I,battery
+UK,en,"ebike throttle",1300,9,refreshed,I,I,throttle
+UK,en,"electric dirt bike for kids",1300,14,refreshed,I,I,kids
+UK,en,"electric motocross bike",1300,9,refreshed,I,I,emotos
+UK,en,"electric pit bike",1300,19,refreshed,I,I,kids
+UK,en,"kids electric dirt bike",1300,13,refreshed,I,I,kids
+UK,en,"motocross gear",1300,48,refreshed,I,I,gear
+UK,en,"orbea ebike",1300,11,refreshed,N,N,h-ebike
+UK,en,"super73",1300,44,refreshed,N,N,h-ebike
+UK,en,"sur ron light bee",1300,19,refreshed,I,I,m-lightbee
+UK,en,"buy electric bike",1300,,,T,T,ebikes
+UK,en,"electric bike price",1300,37,refreshed,T,T,ebikes
+UK,en,"electric off road bike",1300,12,refreshed,I,I,emotos
+UK,en,"bafang",1000,16,old,N,N,h-bafang
+UK,en,"best electric mountain bike",1000,26,refreshed,C,C,g-best
+UK,en,"ebike charger",1000,18,refreshed,I,I,charger
+UK,en,"motocross goggles",1000,9,refreshed,I,I,goggles
+UK,en,"sur ron ultra bee",1000,23,old,I,I,m-ultrabee
+UK,en,"motocross gloves",880,12,refreshed,I,I,gloves
+UK,en,"52v battery",720,15,refreshed,I,I,battery
+UK,en,"kids motocross helmet",720,7,refreshed,I,I,helmet
+UK,en,"electric mountain bike for sale",720,13,refreshed,T,T,emtb
+UK,en,"motocross body armour",590,10,refreshed,I,I,armour
+UK,en,"electric dirt bike uk",590,12,refreshed,I,I,emotos
+UK,en,"ebike battery 48v",480,8,refreshed,I,I,battery
+UK,en,"electric city bike",480,28,refreshed,IC,C,city
+UK,en,"gazelle ebike",480,27,refreshed,IN,N,h-ebike
+UK,en,"stark varg price",480,,,T,T,h-stark
+UK,en,"ebike finance",390,15,refreshed,I,I,finance
+UK,en,"cheap electric dirt bike",390,14,refreshed,I,C,emotos
+UK,en,"ebike display",320,26,refreshed,I,I,throttle
+UK,en,"ebike laws uk",320,17,refreshed,I,I,
+UK,en,"ebike range",320,22,refreshed,IC,C,g-range
+UK,en,"cheap ebike conversion kit",320,28,refreshed,I,C,kits
+UK,en,"cheap electric mountain bike",320,,,C,C,emtb
+UK,en,"sur ron for sale",320,16,refreshed,T,T,h-surron
+UK,en,"electric motorbike for sale",320,20,refreshed,T,T,home
+UK,en,"best electric dirt bike",260,9,refreshed,C,C,g-best
+UK,en,"electric bike for women",260,10,refreshed,IC,C,women
+UK,en,"electric dirt bike for sale",260,9,refreshed,T,T,emotos
+UK,en,"electric trail bike",260,22,refreshed,I,I,emotos
+UK,en,"stark varg for sale",260,9,refreshed,T,T,h-stark
+UK,en,"bafang conversion kit",210,7,refreshed,I,I,kits
+UK,en,"talaria parts",210,7,old,N,N,parts
+UK,en,"cheap folding electric bike",210,31,refreshed,C,C,folding
+UK,en,"sur ron price",210,20,refreshed,T,T,h-surron
+UK,en,"electric motorbike price",210,19,refreshed,T,T,home
+UK,en,"ebike battery 36v",170,5,refreshed,I,I,battery
+UK,en,"electric enduro bike",170,13,refreshed,I,I,emotos
+UK,en,"mid drive conversion kit",170,10,refreshed,I,I,kits
+UK,en,"road legal electric dirt bike",170,6,refreshed,I,I,
+UK,en,"sur ron upgrades",170,4,refreshed,I,I,parts
+UK,en,"sur ron light bee price",170,,,T,T,m-lightbee
+UK,en,"sur ron parts",140,4,refreshed,I,I,parts
+UK,en,"buy folding electric bike",140,32,refreshed,T,T,folding
+UK,en,"folding electric bike for sale",140,17,refreshed,T,T,folding
+UK,en,"electric motorbike off road",110,15,refreshed,I,I,emotos
+UK,en,"buy electric mountain bike",110,24,refreshed,T,T,emtb
+UK,en,"cheap motocross boots",110,9,refreshed,C,C,boots
+UK,en,"cheap talaria",110,,,IC,C,h-talaria
+UK,en,"sur ron light bee for sale",110,16,refreshed,T,T,m-lightbee
+UK,en,"talaria for sale",110,,,T,T,h-talaria
+UK,en,"e dirt bike uk",110,12,refreshed,I,I,emotos
+UK,en,"l1e",90,13,refreshed,I,I,g-legal
+UK,en,"motocross boots for sale",90,,,,T,boots
+UK,en,"buy electric motorbike",90,16,refreshed,T,T,home
+UK,en,"cheap electric motorbike",90,19,refreshed,I,C,home
+UK,en,"cheap sur ron",70,,,,C,h-surron
+UK,en,"ebike battery for sale",70,16,refreshed,T,T,battery
+UK,en,"e dirt bike for sale",70,12,refreshed,T,T,emotos
+UK,en,"sur ron vs talaria",50,,,,C,compare
+UK,en,"buy sur ron",50,20,refreshed,T,T,h-surron
+UK,en,"cheap ebike battery",50,17,refreshed,IT,T,battery
+UK,en,"cheap stark varg",50,,,,C,h-stark
+UK,en,"electric cargo bike for sale",40,8,refreshed,T,T,cargo
+UK,en,"electric motocross bike for sale",40,18,refreshed,T,T,emotos
+UK,en,"ebike battery storage",30,9,refreshed,I,I,
+UK,en,"cheap motocross helmet",30,9,refreshed,IT,T,helmet
+UK,en,"ebike battery price",30,,,,T,battery
+UK,en,"motocross helmet for sale",30,,,,T,helmet
+UK,en,"talaria price",30,,,,T,h-talaria
+UK,en,"talaria sting for sale",30,,,,T,m-sting
+UK,en,"electric off road bike uk",30,10,refreshed,I,I,
+UK,en,"electric trail bike uk",30,5,refreshed,C,C,
+UK,en,"are electric dirt bikes road legal",20,8,refreshed,I,Q,
+UK,en,"electric dirt bike shop",20,24,refreshed,C,T,emotos
+UK,en,"hub motor conversion kit",20,17,refreshed,I,I,
+UK,en,"is sur ron road legal",20,3,refreshed,I,Q,
+UK,en,"segway dirt ebike",20,22,refreshed,TN,T,h-segway
+UK,en,"sur ron or talaria",20,11,refreshed,IC,C,
+UK,en,"talaria upgrades",20,1,refreshed,I,I,
+UK,en,"72v battery price",20,16,refreshed,T,T,battery
+UK,en,"buy alpinestars boots",20,9,refreshed,T,T,boots
+UK,en,"buy ebike battery",20,20,refreshed,T,T,battery
+UK,en,"buy electric cargo bike",20,8,refreshed,T,T,cargo
+UK,en,"buy electric dirt bike",20,14,refreshed,T,T,emotos
+UK,en,"buy motocross boots",20,11,refreshed,T,T,boots
+UK,en,"buy motocross gloves",20,6,refreshed,T,T,gloves
+UK,en,"buy motocross helmet",20,,,,T,helmet
+UK,en,"buy stark varg",20,8,refreshed,T,T,h-stark
+UK,en,"buy talaria",20,4,refreshed,T,T,h-talaria
+UK,en,"buy talaria sting",20,,,,T,m-sting
+UK,en,"cheap 72v battery",20,1,refreshed,I,C,
+UK,en,"cheap alpinestars boots",20,16,refreshed,IT,T,boots
+UK,en,"cheap electric cargo bike",20,3,refreshed,C,C,
+UK,en,"cheap electric motocross bike",20,11,refreshed,IT,T,emotos
+UK,en,"cheap electric pit bike",20,3,refreshed,I,C,
+UK,en,"cheap fat tyre electric bike",20,10,refreshed,I,C,
+UK,en,"cheap motocross gloves",20,12,refreshed,C,C,
+UK,en,"cheap motocross goggles",20,11,refreshed,C,C,
+UK,en,"cheap talaria sting",20,,,,C,
+UK,en,"ebike charger price",20,7,refreshed,T,T,charger
+UK,en,"ebike conversion kit for sale",20,3,refreshed,T,T,kits
+UK,en,"ebike conversion kit price",20,42,refreshed,T,T,kits
+UK,en,"electric cargo bike price",20,10,refreshed,T,T,cargo
+UK,en,"electric dirt bike price",20,20,refreshed,T,T,emotos
+UK,en,"electric motocross bike price",20,16,refreshed,T,T,emotos
+UK,en,"electric mountain bike price",20,20,refreshed,T,T,emtb
+UK,en,"electric pit bike for sale",20,13,refreshed,T,T,kids
+UK,en,"folding electric bike price",20,21,refreshed,T,T,folding
+UK,en,"motocross gloves for sale",20,,,,T,gloves
+UK,en,"motocross goggles for sale",20,8,refreshed,T,T,goggles
+UK,en,"motocross helmet price",20,9,refreshed,T,T,helmet
+UK,en,"talaria sting price",20,11,refreshed,T,T,m-sting
+UK,en,"buy e dirt bike",20,14,refreshed,T,T,emotos
+UK,en,"cheap electric dirt bike uk",20,10,refreshed,I,C,
+UK,en,"cheap electric off road bike",20,20,refreshed,I,C,
+UK,en,"e dirt bike price",20,11,refreshed,T,T,emotos
+UK,en,"electric enduro bike for sale",20,7,refreshed,T,T,emotos
+UK,en,"electric enduro bike uk",20,11,refreshed,I,I,
+UK,en,"electric motocross bike uk",20,9,refreshed,I,I,
+UK,en,"electric motocross for sale",20,14,refreshed,T,T,emotos
+UK,en,"electric motocross uk",20,7,refreshed,I,I,
+UK,en,"electric motorbike shop",20,43,refreshed,C,T,home
+UK,en,"electric off road bike for sale",20,13,refreshed,T,T,emotos
+UK,en,"electric scrambler for sale",20,5,refreshed,T,T,emotos
+UK,en,"electric scrambler uk",20,10,refreshed,C,C,
+UK,en,"electric trail bike for sale",20,11,refreshed,T,T,emotos

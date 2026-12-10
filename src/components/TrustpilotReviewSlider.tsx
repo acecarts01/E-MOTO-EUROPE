@@ -124,18 +124,18 @@ export function TrustpilotReviewSlider() {
     <section
       id="reviews"
       aria-label="Kundenbewertungen und Trustpilot Erfahrungsberichte"
-      className="py-16 sm:py-24 bg-[#0d0d12] border-y border-white/5 relative overflow-hidden"
+      className="py-16 sm:py-24 bg-[#0C0E15] border-y border-white/5 relative overflow-hidden"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
     >
       {/* Background ambient lighting */}
       <div className="absolute top-0 left-1/4 w-[600px] h-[350px] bg-[#00b67a]/5 rounded-full blur-[140px] pointer-events-none" />
-      <div className="absolute bottom-0 right-1/4 w-[500px] h-[300px] bg-[#00F0FF]/5 rounded-full blur-[130px] pointer-events-none" />
+      <div className="absolute bottom-0 right-1/4 w-[500px] h-[300px] bg-[#FFB020]/5 rounded-full blur-[130px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-12">
         
         {/* TRUSTPILOT AUTHORITY HEADER CARD */}
-        <div className="bg-[#121218] border border-white/10 rounded-2xl p-6 sm:p-10 shadow-2xl relative overflow-hidden">
+        <div className="bg-[#11131A] border border-white/10 rounded-2xl p-6 sm:p-10 shadow-2xl relative overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             
             {/* Left: Trustpilot Badge & TrustScore */}
@@ -218,7 +218,7 @@ export function TrustpilotReviewSlider() {
               </div>
 
               <div className="flex items-start gap-3 text-xs text-slate-300">
-                <Truck className="w-5 h-5 text-[#00F0FF] shrink-0 mt-0.5" />
+                <Truck className="w-5 h-5 text-[#FFB020] shrink-0 mt-0.5" />
                 <div>
                   <div className="font-bold text-white font-mono">ADR 9 Gefahrgut-Logistik</div>
                   <div className="text-[11px] text-slate-400">Dachser & Schenker Spedition mit telefonischer Avisierung.</div>
@@ -260,7 +260,7 @@ export function TrustpilotReviewSlider() {
                 className={`px-3.5 py-2 rounded-lg text-xs font-mono font-semibold transition-all ${
                   activeCategory === cat.id
                     ? 'bg-[#00b67a] text-white shadow-lg shadow-[#00b67a]/20'
-                    : 'bg-[#14141c] text-slate-400 hover:text-white hover:bg-[#1b1b26] border border-white/5'
+                    : 'bg-[#13151C] text-slate-400 hover:text-white hover:bg-[#1A1C23] border border-white/5'
                 }`}
               >
                 {cat.label}
@@ -294,7 +294,7 @@ export function TrustpilotReviewSlider() {
             <button
               type="button"
               onClick={handlePrev}
-              className="p-2 bg-[#14141c] hover:bg-[#1d1d28] text-white rounded-lg border border-white/10 transition-colors focus-visible:ring-2 focus-visible:ring-[#00b67a]"
+              className="p-2 bg-[#13151C] hover:bg-[#1C1E25] text-white rounded-lg border border-white/10 transition-colors focus-visible:ring-2 focus-visible:ring-[#00b67a]"
               aria-label="Vorherige Bewertungen"
             >
               <ChevronLeft className="w-5 h-5" />
@@ -304,7 +304,7 @@ export function TrustpilotReviewSlider() {
             <button
               type="button"
               onClick={handleNext}
-              className="p-2 bg-[#14141c] hover:bg-[#1d1d28] text-white rounded-lg border border-white/10 transition-colors focus-visible:ring-2 focus-visible:ring-[#00b67a]"
+              className="p-2 bg-[#13151C] hover:bg-[#1C1E25] text-white rounded-lg border border-white/10 transition-colors focus-visible:ring-2 focus-visible:ring-[#00b67a]"
               aria-label="Nächste Bewertungen"
             >
               <ChevronRight className="w-5 h-5" />
@@ -344,7 +344,7 @@ export function TrustpilotReviewSlider() {
                   key={review.id}
                   className="w-full md:w-1/2 lg:w-1/3 shrink-0 px-2 sm:px-3"
                 >
-                  <article className="h-full bg-[#121218] border border-white/10 hover:border-[#00b67a]/50 rounded-2xl p-6 sm:p-7 flex flex-col justify-between transition-all shadow-xl group hover:-translate-y-1 relative">
+                  <article className="h-full bg-[#11131A] border border-white/10 hover:border-[#00b67a]/50 rounded-2xl p-6 sm:p-7 flex flex-col justify-between transition-all shadow-xl group hover:-translate-y-1 relative">
                     
                     {/* Top: Stars & Relative Timestamp */}
                     <div className="space-y-4">
@@ -404,7 +404,7 @@ export function TrustpilotReviewSlider() {
                         </div>
                         <Link
                           href={`/shop/${review.category === 'parts' ? 'komponenten-drivetrain' : review.category === 'akkus' ? 'akkus-ladetechnik' : review.category === 'kits' ? 'e-bike-umbausaetze' : 'komplette-e-motos'}/${review.productSlug}/` as any}
-                          className="text-xs font-mono font-bold text-[#00F0FF] hover:underline line-clamp-1 block"
+                          className="text-xs font-mono font-bold text-[#FFB020] hover:underline line-clamp-1 block"
                         >
                           {review.productName} →
                         </Link>
@@ -474,7 +474,7 @@ export function TrustpilotReviewSlider() {
               href={TRUSTPILOT_STATS.trustpilotUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2 bg-[#14141c] hover:bg-[#1d1d28] text-white rounded-lg border border-white/10 font-bold transition-colors"
+              className="inline-flex items-center gap-2 px-4 py-2 bg-[#13151C] hover:bg-[#1C1E25] text-white rounded-lg border border-white/10 font-bold transition-colors"
             >
               <span>Alle 487+ auf Trustpilot</span>
               <ExternalLink className="w-3.5 h-3.5 text-[#00b67a]" />

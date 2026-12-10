@@ -22,7 +22,7 @@ async function B2BConfirmationContent({
   const company = (searchParams.company as string) || (locale === 'de' ? 'Ihr Unternehmen' : 'Your Company');
 
   return (
-    <div className="py-24 bg-[#09090c] text-slate-100 min-h-screen font-mono uppercase tracking-tight">
+    <div className="py-24 bg-[#070910] text-slate-100 min-h-screen font-mono uppercase tracking-tight">
       <div className="max-w-4xl mx-auto px-4 space-y-12">
         <div className="text-center space-y-4">
           <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 mb-4 shadow-2xl rotate-3">
@@ -37,7 +37,7 @@ async function B2BConfirmationContent({
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          <div className="bg-[#121218] border border-white/10 rounded-2xl p-8 space-y-6 normal-case font-sans shadow-2xl relative overflow-hidden">
+          <div className="bg-[#11131A] border border-white/10 rounded-2xl p-8 space-y-6 normal-case font-sans shadow-2xl relative overflow-hidden">
             <div className="absolute top-0 right-0 w-32 h-32 bg-cyan-500/5 blur-[80px] pointer-events-none" />
             <h2 className="text-xl font-bold text-white font-mono uppercase tracking-tight">Status: In Prüfung</h2>
             <p className="text-slate-300 leading-relaxed">
@@ -51,7 +51,7 @@ async function B2BConfirmationContent({
             </div>
           </div>
 
-          <div className="bg-[#121218] border border-white/10 rounded-2xl p-8 space-y-6 normal-case font-sans shadow-2xl">
+          <div className="bg-[#11131A] border border-white/10 rounded-2xl p-8 space-y-6 normal-case font-sans shadow-2xl">
             <h2 className="text-xl font-bold text-white font-mono uppercase tracking-tight">Ihre B2B Vorteile</h2>
             <ul className="space-y-4">
               {[

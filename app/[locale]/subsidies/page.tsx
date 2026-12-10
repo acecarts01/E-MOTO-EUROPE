@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: locale === 'de' || locale === 'de-CH' 
       ? `E-Mobilitäts-Förderrechner & Zuschüsse | ${SITE.name}`
       : `E-Mobility Subsidy Calculator & Grants | ${SITE.name}`,
-    description: 'Berechnen Sie staatliche Förderzuschüsse von Kommunen, Bundesländern und BAFA für den gewerblichen Einsatz und 100% StVZO-konforme Pedelec-Systeme.',
+    description: 'Berechnen Sie staatliche Förderzuschüsse von Kommunen, Bundesländern und BAFA für den gewerblichen Einsatz und EN-15194-konforme Pedelec-Systeme.',
     alternates: {
       canonical: alternates.canonical,
       languages: alternates.languages,

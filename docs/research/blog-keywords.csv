@@ -1,0 +1,244 @@
+﻿post,market,role,keyword,volume,kd,intent
+lastenrad,DE,main,"e-bike lastenräder",1000,21,T
+lastenrad,DE,secondary,"lastenrad kaufen",720,25,T
+lastenrad,DE,secondary,"cube lastenräder",320,21,T
+lastenrad,DE,secondary,"fiido t2 longtail lasten-e-bike",110,18,T
+lastenrad,DE,secondary,"cube lastenrad",2400,23,C
+lastenrad,DE,secondary,"e-bikes lastenräder",1300,17,C
+lastenrad,DE,secondary,"bestes lastenrad für hunde",260,10,C
+lastenrad,DE,secondary,"e bikes lastenrad",260,25,C
+lastenrad,DE,product-secondary,"tern gsd kaufen",20,10,(product primary)
+lastenrad,DE,product-secondary,"urban arrow family preis",20,9,(product primary)
+lastenrad,DE,product-secondary,"babboe curve kaufen",20,8,(product primary)
+lastenrad,DE,product-secondary,"tern hsd",590,10,(product primary)
+orbea,DE,main,"e bike orbea",1600,20,T
+orbea,DE,secondary,"orbea gravelbike",880,21,T
+orbea,DE,secondary,"orbea mtb",720,27,T
+orbea,DE,secondary,"electric bike orbea",320,21,T
+orbea,DE,secondary,"orbea denna",720,20,C
+orbea,DE,secondary,"orbea electric mountain bikes",480,15,C
+orbea,DE,secondary,"orbea rise h10",390,11,C
+orbea,DE,product-secondary,"cube reaction hybrid kaufen",30,5,(product primary)
+orbea,DE,product-secondary,"cube stereo hybrid kaufen",20,10,(product primary)
+orbea,DE,product-secondary,"ktm macina preis",20,15,(product primary)
+orbea,DE,product-secondary,"cube kathmandu hybrid kaufen",20,9,(product primary)
+cube,DE,main,"cube light e mtb",320,23,T
+cube,DE,secondary,"cube e bike kaufen",320,25,T
+cube,DE,secondary,"e bike kaufen cube",170,28,T
+cube,DE,secondary,"cube e bike günstig kaufen",110,20,T
+cube,DE,secondary,"e bike cube kaufen",70,17,T
+cube,DE,secondary,"cube e bikes mtb",210,22,C
+cube,DE,secondary,"cube e bike ladegerät",110,10,C
+cube,DE,product-secondary,"cube reaction hybrid kaufen",30,5,(product primary)
+cube,DE,product-secondary,"cube stereo hybrid kaufen",20,10,(product primary)
+cube,DE,product-secondary,"ktm macina preis",20,15,(product primary)
+cube,DE,product-secondary,"cube kathmandu hybrid kaufen",20,9,(product primary)
+ktmkalk,DE,main,"ktm e bikes kaufen",260,21,T
+ktmkalk,DE,secondary,"e bike kalkhoff kaufen",140,13,T
+ktmkalk,DE,secondary,"kalkhoff e bike kaufen",140,22,T
+ktmkalk,DE,secondary,"e bike kaufen kalkhoff",110,20,T
+ktmkalk,DE,secondary,"giant ladegerät e bike",110,21,T
+ktmkalk,DE,secondary,"ktm e bike kaufen",90,14,T
+ktmkalk,DE,secondary,"ktm e mtb bike",390,13,C
+ktmkalk,DE,secondary,"ktm e mtb",390,17,C
+ktmkalk,DE,secondary,"e bike ktm mtb",320,19,C
+ktmkalk,DE,secondary,"e bike mtb ktm",260,12,C
+ktmkalk,DE,secondary,"akku für e bike kalkhoff",210,12,C
+ktmkalk,DE,product-secondary,"cube reaction hybrid kaufen",30,5,(product primary)
+ktmkalk,DE,product-secondary,"cube stereo hybrid kaufen",20,10,(product primary)
+ktmkalk,DE,product-secondary,"ktm macina preis",20,15,(product primary)
+ktmkalk,DE,product-secondary,"cube kathmandu hybrid kaufen",20,9,(product primary)
+specialized,DE,main,"specialized turbo levo alloy",320,18,T
+specialized,DE,secondary,"specialized turbo kenevo",260,10,T
+specialized,DE,secondary,"specialized turbo tero x6",320,23,C
+specialized,DE,secondary,"specialized turbo levo 4 pro",170,9,C
+specialized,DE,product-secondary,"cube reaction hybrid kaufen",30,5,(product primary)
+specialized,DE,product-secondary,"cube stereo hybrid kaufen",20,10,(product primary)
+specialized,DE,product-secondary,"ktm macina preis",20,15,(product primary)
+specialized,DE,product-secondary,"cube kathmandu hybrid kaufen",20,9,(product primary)
+fiido,DE,main,"fiido c11 straßenzulassung",210,19,T
+fiido,DE,secondary,"engwe zip kaufen",140,10,T
+fiido,DE,secondary,"fiido x 2025",140,23,T
+fiido,DE,secondary,"engwe ep2 pro",110,9,C
+fiido,DE,secondary,"engwe shop deutschland",110,11,C
+fiido,DE,product-secondary,"kalkhoff endeavour kaufen",20,10,(product primary)
+fiido,DE,product-secondary,"fiido c21 kaufen",20,9,(product primary)
+fiido,DE,product-secondary,"vanmoof s3",2400,17,(product primary)
+fiido,DE,product-secondary,"fiido c11 kaufen",20,10,(product primary)
+spedelec,DE,main,"pedelec s kaufen",480,22,T
+spedelec,DE,secondary,"s-pedelec kaufen",320,19,T
+spedelec,DE,secondary,"e bike 45 km h kaufen",170,20,T
+spedelec,DE,secondary,"s pedelec 45 km h kaufen",90,13,T
+spedelec,DE,secondary,"s-pedelecs kaufen",90,26,T
+spedelec,DE,secondary,"e bike pedelec s pedelec",480,25,C
+spedelec,DE,secondary,"s pedelec e bike",210,18,C
+spedelec,DE,secondary,"pedelec s pedelec e bike",110,26,C
+spedelec,DE,secondary,"s pedelec 45 km h test",90,21,C
+spedelec,DE,product-secondary,"cube reaction hybrid kaufen",30,5,(product primary)
+spedelec,DE,product-secondary,"cube stereo hybrid kaufen",20,10,(product primary)
+spedelec,DE,product-secondary,"ktm macina preis",20,15,(product primary)
+spedelec,DE,product-secondary,"cube kathmandu hybrid kaufen",20,9,(product primary)
+raten,DE,main,"e bike auf raten kaufen",720,10,T
+raten,DE,secondary,"e-bike auf raten kaufen",390,11,T
+raten,DE,secondary,"e bike kaufen auf raten",140,19,T
+raten,DE,secondary,"e bike in raten kaufen",70,18,T
+raten,DE,product-secondary,"cube reaction hybrid kaufen",30,5,(product primary)
+raten,DE,product-secondary,"cube stereo hybrid kaufen",20,10,(product primary)
+raten,DE,product-secondary,"ktm macina preis",20,15,(product primary)
+raten,DE,product-secondary,"cube kathmandu hybrid kaufen",20,9,(product primary)
+mittelmotor,DE,main,"e bike motor kaufen",90,10,T
+mittelmotor,DE,secondary,"e bike 120 nm drehmoment kaufen",210,26,T
+mittelmotor,DE,secondary,"e-bike mit pinion getriebe kaufen",140,15,T
+mittelmotor,DE,secondary,"e bike mittelmotor kaufen",70,10,T
+mittelmotor,DE,secondary,"e bike kaufen mittelmotor",70,12,T
+mittelmotor,DE,secondary,"e bike mit mittelmotor kaufen",70,13,T
+mittelmotor,DE,secondary,"e bike mit rücktrittbremse kaufen",70,13,T
+mittelmotor,DE,secondary,"e-bikes mit mittelmotor",480,13,C
+mittelmotor,DE,secondary,"e bike damen mit mittelmotor",320,11,C
+mittelmotor,DE,secondary,"e bikes damen mittelmotor",320,11,C
+mittelmotor,DE,secondary,"damen e bike mit mittelmotor",320,14,C
+mittelmotor,DE,tag,"damen e bike mittelmotor",320,15,C
+mittelmotor,DE,tag,"e bike mit mittelmotor und rücktrittbremse",210,10,C
+mittelmotor,DE,tag,"e bike mittelmotor testsieger",210,19,C
+mittelmotor,DE,tag,"damen die besten e bikes mit mittelmotor und rücktrittbremse",170,11,C
+mittelmotor,DE,tag,"e bike mit mittelmotor günstig",170,19,C
+mittelmotor,DE,tag,"die besten e-bikes mit mittelmotor und rücktrittbremse",140,9,C
+mittelmotor,DE,tag,"e bikes mit mittelmotor und rücktrittbremse",140,10,C
+mittelmotor,DE,tag,"günstige e bike mit mittelmotor",140,10,C
+mittelmotor,DE,tag,"e-bikes mit mittelmotor und rücktrittbremse",140,11,C
+mittelmotor,DE,tag,"e bike mittelmotor günstig",140,18,C
+mittelmotor,DE,product-secondary,"cube reaction hybrid kaufen",30,5,(product primary)
+mittelmotor,DE,product-secondary,"cube stereo hybrid kaufen",20,10,(product primary)
+mittelmotor,DE,product-secondary,"ktm macina preis",20,15,(product primary)
+mittelmotor,DE,product-secondary,"cube kathmandu hybrid kaufen",20,9,(product primary)
+damen,DE,main,"damen e bike kaufen",720,26,T
+damen,DE,secondary,"e bike damen kaufen",590,26,T
+damen,DE,secondary,"e bike kaufen damen",140,21,T
+damen,DE,secondary,"damen e-bikes kaufen",110,25,T
+damen,DE,secondary,"e bike günstig kaufen damen",70,18,T
+damen,DE,secondary,"damen e bike günstig kaufen",70,19,T
+damen,DE,secondary,"e bike damen günstig",1300,26,C
+damen,DE,secondary,"damen e bikes günstig",1000,26,C
+damen,DE,secondary,"günstige damen e bikes",390,20,C
+damen,DE,secondary,"e mtb damen",260,13,C
+damen,DE,secondary,"e bike günstig damen",170,22,C
+damen,DE,tag,"e bikes damen günstig",110,12,C
+damen,DE,tag,"damen e bike mit mittelmotor und rücktrittbremse tiefeinstieg",90,8,C
+damen,DE,tag,"damen e-bike mit mittelmotor und rücktrittbremse tiefeinstieg",90,8,C
+damen,DE,tag,"e bike damen günstig und gut",90,22,C
+damen,DE,product-secondary,"cube reaction hybrid kaufen",30,5,(product primary)
+damen,DE,product-secondary,"cube stereo hybrid kaufen",20,10,(product primary)
+damen,DE,product-secondary,"ktm macina preis",20,15,(product primary)
+damen,DE,product-secondary,"cube kathmandu hybrid kaufen",20,9,(product primary)
+herren,DE,main,"herren e bike günstig",480,22,T
+herren,DE,secondary,"herren e bike kaufen",480,28,T
+herren,DE,secondary,"günstige herren e bikes",390,22,C
+herren,DE,secondary,"günstige e bikes herren",320,26,C
+herren,DE,secondary,"günstiges e bike herren",260,25,C
+herren,DE,secondary,"günstiges herren e bike",210,22,C
+herren,DE,secondary,"günstig e bike herren",210,27,C
+herren,DE,secondary,"günstige herren e-bikes",170,25,C
+herren,DE,secondary,"e bike günstig herren",140,22,C
+herren,DE,secondary,"e bike mittelmotor herren",110,18,C
+herren,DE,secondary,"e bike kaufen herren",110,18,C
+herren,DE,product-secondary,"cube reaction hybrid kaufen",30,5,(product primary)
+herren,DE,product-secondary,"cube stereo hybrid kaufen",20,10,(product primary)
+herren,DE,product-secondary,"ktm macina preis",20,15,(product primary)
+herren,DE,product-secondary,"cube kathmandu hybrid kaufen",20,9,(product primary)
+guenstig,DE,main,"e bikes online kaufen",320,27,T
+guenstig,DE,secondary,"fahrräder e bike kaufen",140,18,T
+guenstig,DE,secondary,"e bike kaufen 28 zoll",70,18,T
+guenstig,DE,secondary,"e bikes günstiger",480,15,C
+guenstig,DE,secondary,"günstiger e bike",260,28,C
+guenstig,DE,secondary,"e bike fully günstig",140,19,C
+guenstig,DE,secondary,"günstige gute e bikes",140,19,C
+guenstig,DE,secondary,"günstige e bikes test",140,28,C
+guenstig,DE,secondary,"bestes günstiges e bike",110,10,C
+guenstig,DE,secondary,"e bike mountainbike günstig",110,22,C
+guenstig,DE,secondary,"günstig gute e bikes",110,28,C
+guenstig,DE,product-secondary,"cube reaction hybrid kaufen",30,5,(product primary)
+guenstig,DE,product-secondary,"cube stereo hybrid kaufen",20,10,(product primary)
+guenstig,DE,product-secondary,"ktm macina preis",20,15,(product primary)
+guenstig,DE,product-secondary,"cube kathmandu hybrid kaufen",20,9,(product primary)
+emtb,DE,main,"e bike fully kaufen",140,15,T
+emtb,DE,secondary,"mtb fully e",4400,22,C
+emtb,DE,secondary,"e mtb fully",3600,20,C
+emtb,DE,secondary,"mtb e fully",2400,22,C
+emtb,DE,secondary,"light e mtb",1900,16,C
+emtb,DE,secondary,"e fully mtb",1600,27,C
+emtb,DE,secondary,"e mtb fullys",1300,19,C
+emtb,DE,secondary,"e-mtb fully",1000,25,C
+emtb,DE,secondary,"e mtb hardtail",880,15,C
+emtb,DE,secondary,"light e mtb fully",320,18,C
+emtb,DE,secondary,"e-mtb hardtail",260,17,C
+emtb,DE,tag,"mtb fully e bike",260,22,C
+emtb,DE,tag,"e mtb fully test",260,24,C
+emtb,DE,tag,"leichtes e mtb",210,13,C
+emtb,DE,tag,"e mtb leicht",210,14,C
+emtb,DE,tag,"light e-mtb",210,15,C
+emtb,DE,tag,"mtb fully e-bike",210,23,C
+emtb,DE,product-secondary,"cube reaction hybrid kaufen",30,5,(product primary)
+emtb,DE,product-secondary,"cube stereo hybrid kaufen",20,10,(product primary)
+emtb,DE,product-secondary,"ktm macina preis",20,15,(product primary)
+emtb,DE,product-secondary,"cube kathmandu hybrid kaufen",20,9,(product primary)
+trekking,DE,main,"trekking e bike kaufen",90,14,T
+trekking,DE,secondary,"gravel e bike kaufen",70,18,T
+trekking,DE,product-secondary,"cube reaction hybrid kaufen",30,5,(product primary)
+trekking,DE,product-secondary,"cube stereo hybrid kaufen",20,10,(product primary)
+trekking,DE,product-secondary,"ktm macina preis",20,15,(product primary)
+trekking,DE,product-secondary,"cube kathmandu hybrid kaufen",20,9,(product primary)
+klapp,DE,main,"klapp e bike kaufen",110,22,T
+klapp,DE,secondary,"e-bike liegerad dreirad kaufen",70,12,T
+klapp,DE,secondary,"klapprad elektro leicht",260,26,C
+klapp,DE,secondary,"fatbike e bike testsieger",210,9,C
+klapp,DE,secondary,"elektro klapprad test",140,15,C
+klapp,DE,secondary,"fatbike e-bike testsieger",140,17,C
+klapp,DE,secondary,"klappräder elektro 20 zoll",140,23,C
+klapp,DE,secondary,"e bike 20 zoll fatbike",70,15,C
+klapp,DE,product-secondary,"brompton electric kaufen",20,23,(product primary)
+klapp,DE,product-secondary,"gocycle g4",260,8,(product primary)
+akku,DE,main,"e bike akkus kaufen",260,15,T
+akku,DE,secondary,"e-bike ladestation kaufen",110,11,T
+akku,DE,secondary,"e bike ladestation kaufen",110,19,T
+akku,DE,secondary,"akku für e bike kaufen",70,24,T
+akku,DE,secondary,"ladegerät für e bike",590,16,C
+akku,DE,secondary,"akku für e bike",590,27,C
+akku,DE,product-secondary,"sur ron akku",140,3,(product primary)
+akku,DE,product-secondary,"sur ron controller",70,3,(product primary)
+akku,DE,product-secondary,"sur ron throttle",40,4,(product primary)
+kinder,DE,main,"kinder elektro motorrad",590,10,C
+kinder,DE,secondary,"elektro motorrad kinder ab 8 jahre",260,13,C
+kinder,DE,product-secondary,"talaria komodo kaufen",70,2,(product primary)
+kinder,DE,product-secondary,"stark varg sm preis",110,12,(product primary)
+kinder,DE,product-secondary,"stark varg ex kaufen",110,5,(product primary)
+kinder,DE,product-secondary,"sur ron ultra bee preis",110,11,(product primary)
+dirt,DE,main,"elektro motorrad 125 ccm kaufen",880,21,T
+dirt,DE,secondary,"elektro motorrad 11kw kaufen",260,10,T
+dirt,DE,secondary,"elektro motorräder kaufen",110,12,T
+dirt,DE,secondary,"stark varg supermoto preis",90,17,T
+dirt,DE,secondary,"sur ron bike kaufen",70,10,T
+dirt,DE,secondary,"talaria xxx black edition 2024",390,14,C
+dirt,DE,secondary,"125 ccm motorrad elektro",260,24,C
+dirt,DE,secondary,"talaria sting l1e",170,6,C
+dirt,DE,secondary,"125er elektro motorräder",140,18,C
+dirt,DE,secondary,"talaria xxxpro",110,10,C
+dirt,DE,secondary,"elektro motorrad 50 km/h",110,19,C
+dirt,DE,product-secondary,"talaria komodo kaufen",70,2,(product primary)
+dirt,DE,product-secondary,"stark varg sm preis",110,12,(product primary)
+dirt,DE,product-secondary,"stark varg ex kaufen",110,5,(product primary)
+dirt,DE,product-secondary,"sur ron ultra bee preis",110,11,(product primary)
+ukdirt,UK,main,"electric dirt bikes for sale",210,17,T
+ukdirt,UK,secondary,"dirt bikes electric",140,16,T
+ukdirt,UK,secondary,"cheap electric dirt bikes for adults",110,19,T
+ukdirt,UK,secondary,"top rated electric dirt bikes",210,20,C
+ukdirt,UK,secondary,"electric dirt bike best",140,14,C
+ukdirt,UK,product-secondary,"talaria komodo price",70,6,(product primary)
+ukdirt,UK,product-secondary,"sur ron ultra bee price",70,22,(product primary)
+ukdirt,UK,product-secondary,"talaria mx5 for sale",20,14,(product primary)
+ukdirt,UK,product-secondary,"e ride pro sr for sale",20,7,(product primary)
+ukkit,UK,main,"best ebike conversion kit",260,26,C
+ukkit,UK,secondary,"best ebike conversion kits",140,23,C
+ukkit,UK,product-secondary,"bafang display",140,16,(product primary)
+ukkit,UK,product-secondary,"bafang nabenmotor for sale",0,,(product primary)
+ukkit,UK,product-secondary,"bafang bbs01",40,5,(product primary)
+ukkit,UK,product-secondary,"bafang bbs02 for sale",0,,(product primary)

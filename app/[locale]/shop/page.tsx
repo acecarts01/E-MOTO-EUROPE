@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: locale === 'de' || locale === 'de-CH' 
       ? `E-Motos, Umbausätze & 72V Komponenten kaufen | ${SITE.name}`
       : `Buy E-Motos, Conversion Kits & 72V Components | ${SITE.name}`,
-    description: 'Wählen Sie zwischen 100% StVZO-konformen Pedelec-Umbausätzen und kompromisslosen Offroad-Sportgeräten. Schneller Versand aus Deutschland.',
+    description: 'Wählen Sie zwischen EN-15194-konformen Pedelec-Umbausätzen und kompromisslosen Offroad-Sportgeräten. Schneller Versand aus Deutschland.',
     alternates: {
       canonical: alternates.canonical,
       languages: alternates.languages,

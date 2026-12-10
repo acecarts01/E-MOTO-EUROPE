@@ -25,6 +25,8 @@ export interface ProductSpec {
   bms?: string;
   voltageRange?: string;
   peakPower?: string;
+  motor?: string;
+  certification?: string;
   features?: string;
   cooling?: string;
   current?: string;
@@ -181,19 +183,19 @@ export const CHAT = {
 export const BRAND = {
   foundingYear: '2021',
   foundingLocation: 'Freising bei München, Deutschland',
-  description: 'Europas spezialisierter Fachbetrieb für High-Performance E-Motos, Hochvolt-Umbausätze (1000W–5000W), 72V Traktionsbatterien nach ADR Klasse 9 sowie 100% StVZO-konforme Pedelec-Systeme.',
+  description: 'Europas spezialisierter Fachbetrieb für High-Performance E-Motos, Hochvolt-Umbausätze (1000W–5000W), 72V Traktionsbatterien nach ADR Klasse 9 sowie EN-15194-konforme Pedelec-Systeme.',
   milestones: [
     { year: '2021', event: 'Gründung des Entwicklungs- und Werkstattstandorts in Freising bei München mit Fokus auf bürstenlose Hochleistungs-Elektroantriebe.' },
     { year: '2022', event: 'Inbetriebnahme des ersten stationären Prüfstands (Dyno) zur Validierung realer Dauerleistungen und thermischer Lastkurven.' },
     { year: '2023', event: 'Zertifizierung der ADR-Gefahrgutlogistik (Klasse 9) für den europaweiten Speditionsversand von Traktionsbatterien über 1000Wh.' },
     { year: '2024', event: 'Erweiterung des Sortiments um rennfertige E-Dirt-Bikes (ETM, Strike, Sur-Ron/Talaria Komponenten) und FOC Sinus-Controller.' },
-    { year: '2025', event: 'Einführung des 100% StVZO-konformen 250W Pedelec-Umbausatzes nach europäischer Norm EN 15194:2017+A1:2024.' },
+    { year: '2025', event: 'Einführung des EN-15194-konformen 250W Pedelec-Umbausatzes nach europäischer Norm EN 15194:2017+A1:2024.' },
     { year: '2026', event: 'Eröffnung des B2B-Großhandelsportals und Bereitstellung des automatisierten europäischen MCP & Agent-Commerce-Katalogs.' }
   ],
   differentiation: [
     'TÜV- und ingenieurgeprüfte Messdaten statt ungedeckter Marketingangaben (reale Dauer- vs. Peakleistung)',
     'Zertifizierte Gefahrgut-Logistik nach ADR Klasse 9 mit telefonischer Speditionsavisierung und Ladebordwand',
-    'Klare Trennung: 100% StVZO-konforme 250W Pedelecs vs. reine Offroad-Sportgeräte mit Aufklärungspflicht',
+    'Klare Trennung: EN-15194-konforme 250W Pedelecs vs. reine Offroad-Sportgeräte mit Aufklärungspflicht',
     'Eigene Fachwerkstatt in Bayern für Akku-Diagnostik, Controller-Mapping und Ersatzteilversorgung'
   ],
   sameAs: [
@@ -276,6 +278,20 @@ export const CATEGORIES: Category[] = [
       'ECE 22.06 Vollvisierhelme & Protektoren',
       'E-Prüfzeichen LED-Scheinwerfer & Blinkersätze',
       'Schwerlast Heckträger für Anhängerkupplung (bis 100kg)'
+    ]
+  },
+  {
+    "slug": "e-bikes-pedelecs",
+    "name": "E-Bikes & Pedelecs",
+    "nameEn": "E-Bikes & Pedelecs",
+    "description": "Elektrofahrräder, E-Mountainbikes, Lasten- und Falträder europäischer und internationaler Hersteller – lieferbar in die EU und die Schweiz.",
+    "legalStatus": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die jeweilige EU-Ausführung",
+    "icon": "Bike",
+    "image": "/images/cat-ebikes.webp",
+    "subcategories": [
+      "E-Mountainbikes & Fullys",
+      "Trekking-, City- & Lastenräder",
+      "Fatbikes & Falträder"
     ]
   }
 ];
@@ -391,17 +407,17 @@ export const PRODUCTS: Product[] = [
     images: ['/images/products/cnc-throttle-grip.webp']
   },
   {
-    slug: '250w-street-legal-pedelec-umbaussatz-stvzo',
-    name: '250W Street-Legal Pedelec Umbausatz (StVZO & EN 15194 Konform)',
+    slug: '250w-pedelec-umbausatz-en-15194',
+    name: '250W Pedelec Umbausatz (EN 15194 konform)',
     price: 689.00,
     category: 'e-bike-umbausaetze',
     categoryName: 'E-Bike Umbausätze & Motoren',
-    shortDescription: '100% legaler 250W Pedelec-Umbausatz für den Straßenverkehr nach StVZO mit Tretsensor und automatischer 25 km/h Abschaltung.',
-    description: 'Rüsten Sie Ihr Fahrrad vollkommen gesetzeskonform zum Pedelec um. Entspricht der europäischen Norm EN 15194:2017+A1:2024 und den Vorgaben des § 63a StVZO. Nenndauerleistung 250W, Motorunterstützung nur beim Treten bis max. 25 km/h. Führerschein-, helm- und versicherungsfrei in ganz Deutschland und der EU fahrbar. Inklusive 36V Rahmenakku, Drehmoment-Sensor-Tretlager und StVZO-Prüfbescheinigung.',
-    badge: '100% Straßenzulassung (StVZO)',
+    shortDescription: '250W Pedelec-Umbausatz nach EN 15194 mit Tretsensor und automatischer Abschaltung bei 25 km/h.',
+    description: 'Rüsten Sie Ihr Fahrrad zum Pedelec um. Der Satz entspricht EN 15194:2017+A1:2024: 250W Nenndauerleistung, Motorunterstützung nur beim Treten bis max. 25 km/h. Inklusive 36V Rahmenakku, Drehmoment-Sensor-Tretlager und Display mit Schiebehilfe.',
+    badge: 'Pedelec-konform EN 15194',
     featured: true,
     isStVZO: true,
-    legalNotice: 'Pedelec-konform nach EN 15194:2017+A1:2024 (250W, 25 km/h). Legal im Geltungsbereich der StVZO auf allen öffentlichen Straßen und Radwegen fahrbar.',
+    legalNotice: 'Pedelec-konform nach EN 15194:2017+A1:2024 (250W, 25 km/h). Die Zulässigkeit im Straßenverkehr hängt vom fertig umgebauten Fahrrad und der korrekten Montage ab und liegt in der Verantwortung des Betreibers. Akku: Gefahrguttransport gemäß ADR Klasse 9 (UN 3480).',
     specs: {
       power: '250 Watt Nenndauerleistung (EN 15194 zertifiziert)',
       torque: '55 Nm Drehmoment',
@@ -453,6 +469,3340 @@ export const PRODUCTS: Product[] = [
       weight: '1.1 kg'
     },
     images: ['/images/products/torp-tc500-controller.webp']
+  },
+  {
+    "slug": "sur-ron-light-bee-x",
+    "name": "Sur-Ron Light Bee X",
+    "price": 4048.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Sur-Ron Light Bee X – E-Offroad-Motorrad (Leistung 8 kW Peak / 4 kW, Akku 60 V / 2,4 kWh). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Sur-Ron Light Bee X ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Leistung 8 kW Peak / 4 kW; Akku 60 V / 2,4 kWh; Reichweite 76 km; Höchstgeschwindigkeit 75 km/h; Gewicht 57 kg; Typ / Rahmen Aluminium geschmiedet; Fahrwerk USD-Gabel 198 mm / Multi-Link 210 mm; Bremsen Hydraulische Scheibenbremse, 4-Kolben; Räder 19\" / 18\". Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Sur-Ron Light Bee X mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Sur-Ron",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "8 kW Peak / 4 kW",
+      "battery": "60 V / 2,4 kWh",
+      "range": "76 km",
+      "topSpeed": "75 km/h",
+      "weight": "57 kg",
+      "frame": "Aluminium geschmiedet",
+      "suspension": "USD-Gabel 198 mm / Multi-Link 210 mm",
+      "brakes": "Hydraulische Scheibenbremse, 4-Kolben",
+      "rim": "19\" / 18\""
+    },
+    "images": [
+      "/images/products/sur-ron-light-bee-x.webp",
+      "/images/products/sur-ron-light-bee-x-2.webp"
+    ]
+  },
+  {
+    "slug": "sur-ron-ultra-bee",
+    "name": "Sur-Ron Ultra Bee",
+    "price": 5060.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Sur-Ron Ultra Bee – E-Offroad-Motorrad (Leistung 12,5 kW Peak / 6 kW, Akku 74 V / 4,07 kWh). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Sur-Ron Ultra Bee ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Leistung 12,5 kW Peak / 6 kW; Akku 74 V / 4,07 kWh; Reichweite 100 km; Höchstgeschwindigkeit 90 km/h; Gewicht 85 kg; Typ / Rahmen Aluminium geschmiedet; Fahrwerk USD-Gabel 37 mm, 239 mm Federweg; Bremsen Hydraulische Scheibenbremse 240 mm; Räder 19\" / 19\". Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Sur-Ron Ultra Bee mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Sur-Ron",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "12,5 kW Peak / 6 kW",
+      "battery": "74 V / 4,07 kWh",
+      "range": "100 km",
+      "topSpeed": "90 km/h",
+      "weight": "85 kg",
+      "frame": "Aluminium geschmiedet",
+      "suspension": "USD-Gabel 37 mm, 239 mm Federweg",
+      "brakes": "Hydraulische Scheibenbremse 240 mm",
+      "rim": "19\" / 19\""
+    },
+    "images": [
+      "/images/products/sur-ron-ultra-bee.webp",
+      "/images/products/sur-ron-ultra-bee-2.webp"
+    ]
+  },
+  {
+    "slug": "sur-ron-storm-bee",
+    "name": "Sur-Ron Storm Bee",
+    "price": 7820.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Sur-Ron Storm Bee – E-Offroad-Motorrad (Leistung 22,5 kW Peak / 10 kW, Akku 104 V / 5,7 kWh). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Sur-Ron Storm Bee ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Leistung 22,5 kW Peak / 10 kW; Akku 104 V / 5,7 kWh; Reichweite 120 km; Höchstgeschwindigkeit 110 km/h; Gewicht 127 kg; Typ / Rahmen Aluminium geschmiedet; Fahrwerk USD-Gabel 47 mm, 290 mm Federweg; Bremsen Hydraulische Scheibenbremse; Räder 21\" / 18\". Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Sur-Ron Storm Bee mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Sur-Ron",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "22,5 kW Peak / 10 kW",
+      "battery": "104 V / 5,7 kWh",
+      "range": "120 km",
+      "topSpeed": "110 km/h",
+      "weight": "127 kg",
+      "frame": "Aluminium geschmiedet",
+      "suspension": "USD-Gabel 47 mm, 290 mm Federweg",
+      "brakes": "Hydraulische Scheibenbremse",
+      "rim": "21\" / 18\""
+    },
+    "images": [
+      "/images/products/sur-ron-storm-bee.webp",
+      "/images/products/sur-ron-storm-bee-2.webp"
+    ]
+  },
+  {
+    "slug": "sur-ron-light-bee-s",
+    "name": "Sur-Ron Light Bee S",
+    "price": 4890.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Sur-Ron Light Bee S – E-Offroad-Motorrad (Akku 60 V / 32 Ah). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Sur-Ron Light Bee S ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Akku 60 V / 32 Ah. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Sur-Ron Light Bee S mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Sur-Ron",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "battery": "60 V / 32 Ah"
+    },
+    "images": [
+      "/images/products/sur-ron-light-bee-s.webp",
+      "/images/products/sur-ron-light-bee-s-2.webp"
+    ]
+  },
+  {
+    "slug": "sur-ron-hyper-bee-kids",
+    "name": "Sur-Ron Hyper Bee (Kids)",
+    "price": 3568.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Sur-Ron Hyper Bee (Kids) – E-Offroad-Motorrad (Leistung 8 kW Peak / 2 kW, Akku 58 V / 1,28 kWh). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Sur-Ron Hyper Bee (Kids) ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Leistung 8 kW Peak / 2 kW; Akku 58 V / 1,28 kWh; Reichweite 56 km; Höchstgeschwindigkeit 64 km/h; Gewicht 39 kg; Typ / Rahmen Aluminium geschmiedet; Räder 14\" / 12\". Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Sur-Ron Hyper Bee (Kids) mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Sur-Ron",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "8 kW Peak / 2 kW",
+      "battery": "58 V / 1,28 kWh",
+      "range": "56 km",
+      "topSpeed": "64 km/h",
+      "weight": "39 kg",
+      "frame": "Aluminium geschmiedet",
+      "rim": "14\" / 12\""
+    },
+    "images": [
+      "/images/products/sur-ron-hyper-bee-kids.webp",
+      "/images/products/sur-ron-hyper-bee-kids-2.webp"
+    ]
+  },
+  {
+    "slug": "talaria-komodo",
+    "name": "Talaria Komodo",
+    "price": 5243.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Talaria Komodo – E-Offroad-Motorrad (Leistung 32 kW Peak / 8,6 kW, Akku 97,2 V / 4,37 kWh). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Talaria Komodo ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Leistung 32 kW Peak / 8,6 kW; Akku 97,2 V / 4,37 kWh; Reichweite 115 km; Höchstgeschwindigkeit 105 km/h; Gewicht 98 kg; Typ / Rahmen Aluminium 6061; Fahrwerk USD-Gabel 43 mm, 250 mm Federweg; Bremsen Hydraulische Scheibenbremse; Räder 21\" / 18\". Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Talaria Komodo mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Talaria",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "32 kW Peak / 8,6 kW",
+      "battery": "97,2 V / 4,37 kWh",
+      "range": "115 km",
+      "topSpeed": "105 km/h",
+      "weight": "98 kg",
+      "frame": "Aluminium 6061",
+      "suspension": "USD-Gabel 43 mm, 250 mm Federweg",
+      "brakes": "Hydraulische Scheibenbremse",
+      "rim": "21\" / 18\""
+    },
+    "images": [
+      "/images/products/talaria-komodo.webp",
+      "/images/products/talaria-komodo-2.webp"
+    ]
+  },
+  {
+    "slug": "talaria-x3",
+    "name": "Talaria X3",
+    "price": 3350.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Talaria X3 – E-Offroad-Motorrad (Akku 60 V / 40 Ah). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Talaria X3 ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Akku 60 V / 40 Ah. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Talaria X3 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Talaria",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "battery": "60 V / 40 Ah"
+    },
+    "images": [
+      "/images/products/talaria-x3.webp",
+      "/images/products/talaria-x3-2.webp"
+    ]
+  },
+  {
+    "slug": "talaria-mx5",
+    "name": "Talaria MX5",
+    "price": 5336.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Talaria MX5 – E-Offroad-Motorrad (Leistung 13,4 kW Peak / 5,5 kW, Akku 72 V / 2,88 kWh). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Talaria MX5 ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Leistung 13,4 kW Peak / 5,5 kW; Akku 72 V / 2,88 kWh; Reichweite 120 km; Höchstgeschwindigkeit 95 km/h; Gewicht 72 kg; Typ / Rahmen Aluminium 6061; Fahrwerk Gabel, 200 mm Federweg; Bremsen Hydraulische Scheibenbremse; Räder 19\" / 19\". Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Talaria MX5 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Talaria",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "13,4 kW Peak / 5,5 kW",
+      "battery": "72 V / 2,88 kWh",
+      "range": "120 km",
+      "topSpeed": "95 km/h",
+      "weight": "72 kg",
+      "frame": "Aluminium 6061",
+      "suspension": "Gabel, 200 mm Federweg",
+      "brakes": "Hydraulische Scheibenbremse",
+      "rim": "19\" / 19\""
+    },
+    "images": [
+      "/images/products/talaria-mx5.webp",
+      "/images/products/talaria-mx5-2.webp"
+    ]
+  },
+  {
+    "slug": "talaria-sting-r-mx4",
+    "name": "Talaria Sting R MX4",
+    "price": 4784.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Talaria Sting R MX4 – E-Offroad-Motorrad (Akku 60 V / 38–45 Ah, Typ / Rahmen Aluminium 6061). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Talaria Sting R MX4 ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Akku 60 V / 38–45 Ah; Typ / Rahmen Aluminium 6061. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Talaria Sting R MX4 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Talaria",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "battery": "60 V / 38–45 Ah",
+      "frame": "Aluminium 6061"
+    },
+    "images": [
+      "/images/products/talaria-sting-r-mx4.webp",
+      "/images/products/talaria-sting-r-mx4-2.webp"
+    ]
+  },
+  {
+    "slug": "talaria-xxx",
+    "name": "Talaria XXX",
+    "price": 4299.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Talaria XXX – E-Offroad-Motorrad (Akku 60 V, Gewicht 56 kg, Typ / Rahmen Aluminium 6061). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Talaria XXX ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Akku 60 V; Gewicht 56 kg; Typ / Rahmen Aluminium 6061; Bremsen Scheibenbremse 220 mm, 4-Kolben; Räder 19\" / 17\". Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Talaria XXX mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Talaria",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "battery": "60 V",
+      "weight": "56 kg",
+      "frame": "Aluminium 6061",
+      "brakes": "Scheibenbremse 220 mm, 4-Kolben",
+      "rim": "19\" / 17\""
+    },
+    "images": [
+      "/images/products/talaria-xxx.webp",
+      "/images/products/talaria-xxx-2.webp"
+    ]
+  },
+  {
+    "slug": "e-ride-pro-sr",
+    "name": "E Ride Pro SR",
+    "price": 5059.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "E Ride Pro SR – E-Offroad-Motorrad (Leistung 25 kW Peak / 10 kW, Akku 72 V / 3,6 kWh). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "E Ride Pro SR ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Leistung 25 kW Peak / 10 kW; Akku 72 V / 3,6 kWh; Reichweite 100 km; Höchstgeschwindigkeit 112 km/h; Gewicht 83 kg; Bremsen Hydraulische Scheibenbremse 220 mm; Räder 19\" / 18\". Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie E Ride Pro SR mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "E Ride Pro",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "25 kW Peak / 10 kW",
+      "battery": "72 V / 3,6 kWh",
+      "range": "100 km",
+      "topSpeed": "112 km/h",
+      "weight": "83 kg",
+      "brakes": "Hydraulische Scheibenbremse 220 mm",
+      "rim": "19\" / 18\""
+    },
+    "images": [
+      "/images/products/e-ride-pro-sr.webp",
+      "/images/products/e-ride-pro-sr-2.webp"
+    ]
+  },
+  {
+    "slug": "e-ride-pro-ss-3-0",
+    "name": "E Ride Pro SS 3.0",
+    "price": 5399.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "E Ride Pro SS 3.0 – E-Offroad-Motorrad (Leistung 15,8 kW Peak / 6 kW, Akku 72 V / 3,6 kWh). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "E Ride Pro SS 3.0 ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Leistung 15,8 kW Peak / 6 kW; Akku 72 V / 3,6 kWh; Reichweite 103 km; Höchstgeschwindigkeit 100 km/h; Gewicht 76 kg; Bremsen Hydraulische Scheibenbremse 220 mm; Räder 19\" / 18\". Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie E Ride Pro SS 3.0 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "E Ride Pro",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "15,8 kW Peak / 6 kW",
+      "battery": "72 V / 3,6 kWh",
+      "range": "103 km",
+      "topSpeed": "100 km/h",
+      "weight": "76 kg",
+      "brakes": "Hydraulische Scheibenbremse 220 mm",
+      "rim": "19\" / 18\""
+    },
+    "images": [
+      "/images/products/e-ride-pro-ss-3-0.webp",
+      "/images/products/e-ride-pro-ss-3-0-2.webp"
+    ]
+  },
+  {
+    "slug": "stark-varg-sm",
+    "name": "Stark Varg SM",
+    "price": 12990.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Stark Varg SM – E-Offroad-Motorrad (Leistung 60 kW Peak (80 PS), Akku 6 kWh). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Stark Varg SM ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Leistung 60 kW Peak (80 PS); Akku 6 kWh; Gewicht 110 kg; Typ / Rahmen Chromoly-Stahl; Fahrwerk KYB 48 mm, 290 mm Federweg; Bremsen Brembo 320 mm (radial); Räder 17\" / 17\". Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Stark Varg SM mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Stark Future",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "60 kW Peak (80 PS)",
+      "battery": "6 kWh",
+      "weight": "110 kg",
+      "frame": "Chromoly-Stahl",
+      "suspension": "KYB 48 mm, 290 mm Federweg",
+      "brakes": "Brembo 320 mm (radial)",
+      "rim": "17\" / 17\""
+    },
+    "images": [
+      "/images/products/stark-varg-sm.webp",
+      "/images/products/stark-varg-sm-2.webp"
+    ]
+  },
+  {
+    "slug": "stark-varg-ex",
+    "name": "Stark Varg EX",
+    "price": 12420.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Stark Varg EX – E-Offroad-Motorrad (Leistung 60 kW Peak (80 PS), Akku 6 kWh). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Stark Varg EX ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Leistung 60 kW Peak (80 PS); Akku 6 kWh; Gewicht 110 kg; Typ / Rahmen Chromoly-Stahl; Fahrwerk KYB Closed-Cartridge, 300 mm Federweg; Bremsen Brembo 260 mm; Räder 21\" / 18\". Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Stark Varg EX mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Stark Future",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "60 kW Peak (80 PS)",
+      "battery": "6 kWh",
+      "weight": "110 kg",
+      "frame": "Chromoly-Stahl",
+      "suspension": "KYB Closed-Cartridge, 300 mm Federweg",
+      "brakes": "Brembo 260 mm",
+      "rim": "21\" / 18\""
+    },
+    "images": [
+      "/images/products/stark-varg-ex.webp",
+      "/images/products/stark-varg-ex-2.webp"
+    ]
+  },
+  {
+    "slug": "stark-varg-mx",
+    "name": "Stark Varg MX",
+    "price": 12495.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Stark Varg MX – E-Offroad-Motorrad (Leistung 60 kW Peak (80 PS), Akku 6 kWh). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Stark Varg MX ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Leistung 60 kW Peak (80 PS); Akku 6 kWh; Gewicht 110 kg; Typ / Rahmen Hochfester Stahl; Fahrwerk KYB 48 mm, 310 mm Federweg; Bremsen Brembo 260 mm; Räder 21\" / 19\". Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Stark Varg MX mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Stark Future",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "60 kW Peak (80 PS)",
+      "battery": "6 kWh",
+      "weight": "110 kg",
+      "frame": "Hochfester Stahl",
+      "suspension": "KYB 48 mm, 310 mm Federweg",
+      "brakes": "Brembo 260 mm",
+      "rim": "21\" / 19\""
+    },
+    "images": [
+      "/images/products/stark-varg-mx.webp",
+      "/images/products/stark-varg-mx-2.webp"
+    ]
+  },
+  {
+    "slug": "ktm-freeride-e",
+    "name": "KTM Freeride E",
+    "price": 9999.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "KTM Freeride E – E-Offroad-Motorrad (Leistung 18 kW Peak / 9 kW, Akku 3,9 kWh). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "KTM Freeride E ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Leistung 18 kW Peak / 9 kW; Akku 3,9 kWh; Höchstgeschwindigkeit 80 km/h; Gewicht 111 kg; Typ / Rahmen Chrom-Molybdän-Stahl; Fahrwerk WP XACT USD, 250 mm Federweg; Bremsen Scheibenbremse 260 / 220 mm; Räder 21\" / 18\". Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie KTM Freeride E mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "KTM",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "18 kW Peak / 9 kW",
+      "battery": "3,9 kWh",
+      "topSpeed": "80 km/h",
+      "weight": "111 kg",
+      "frame": "Chrom-Molybdän-Stahl",
+      "suspension": "WP XACT USD, 250 mm Federweg",
+      "brakes": "Scheibenbremse 260 / 220 mm",
+      "rim": "21\" / 18\""
+    },
+    "images": [
+      "/images/products/ktm-freeride-e.webp",
+      "/images/products/ktm-freeride-e-2.webp"
+    ]
+  },
+  {
+    "slug": "segway-x260-dirt-ebike",
+    "name": "Segway X260 Dirt eBike",
+    "price": 5200.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Segway X260 Dirt eBike – E-Offroad-Motorrad (Leistung 5 kW Peak, Akku 60 V / 1,92 kWh). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Segway X260 Dirt eBike ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Leistung 5 kW Peak; Akku 60 V / 1,92 kWh; Reichweite 120 km; Höchstgeschwindigkeit 75 km/h; Gewicht 55 kg; Typ / Rahmen Aluminium geschmiedet; Fahrwerk USD-Gabel einstellbar / Multi-Link-Federbein; Bremsen Scheibenbremse; Räder 19\" / 19\". Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Segway X260 Dirt eBike mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Segway",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "5 kW Peak",
+      "battery": "60 V / 1,92 kWh",
+      "range": "120 km",
+      "topSpeed": "75 km/h",
+      "weight": "55 kg",
+      "frame": "Aluminium geschmiedet",
+      "suspension": "USD-Gabel einstellbar / Multi-Link-Federbein",
+      "brakes": "Scheibenbremse",
+      "rim": "19\" / 19\""
+    },
+    "images": [
+      "/images/products/segway-x260-dirt-ebike.webp",
+      "/images/products/segway-x260-dirt-ebike-2.webp"
+    ]
+  },
+  {
+    "slug": "segway-xyber",
+    "name": "Segway Xyber",
+    "price": 1850.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Segway Xyber – E-Bike im Moto-Style (Typ / Rahmen E-Moto Style). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Segway Xyber ist ein E-Bike im Moto-Style für Style, Komfort und Spaß abseits befestigter Wege. Technische Eckdaten: Typ / Rahmen E-Moto Style. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Segway Xyber mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Segway",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "frame": "E-Moto Style"
+    },
+    "images": [
+      "/images/products/segway-xyber.webp",
+      "/images/products/segway-xyber-2.webp"
+    ]
+  },
+  {
+    "slug": "engwe-m20",
+    "name": "ENGWE M20",
+    "price": 1199.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "ENGWE M20 – Fatbike mit Elektroantrieb (Leistung 250 W, Akku 624 Wh, Reichweite bis 150 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "ENGWE M20 ist ein Fatbike mit Elektroantrieb für Gelände, Sand, Schnee und Alltag. Technische Eckdaten: Leistung 250 W; Drehmoment 55 Nm; Akku 624 Wh; Reichweite bis 150 km; Höchstgeschwindigkeit 25 km/h; Gewicht 34,8 kg; Typ / Rahmen Fatbike. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie ENGWE M20 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "ENGWE",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "55 Nm",
+      "battery": "624 Wh",
+      "range": "bis 150 km",
+      "topSpeed": "25 km/h",
+      "weight": "34,8 kg",
+      "frame": "Fatbike"
+    },
+    "images": [
+      "/images/products/engwe-m20.webp",
+      "/images/products/engwe-m20-2.webp"
+    ]
+  },
+  {
+    "slug": "engwe-ep-2-pro",
+    "name": "ENGWE EP-2 Pro",
+    "price": 1049.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "ENGWE EP-2 Pro – Fatbike mit Elektroantrieb (Leistung 250 W, Akku 624 Wh, Reichweite bis 120 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "ENGWE EP-2 Pro ist ein Fatbike mit Elektroantrieb für Gelände, Sand, Schnee und Alltag. Technische Eckdaten: Leistung 250 W; Drehmoment 55 Nm; Akku 624 Wh; Reichweite bis 120 km; Höchstgeschwindigkeit 25 km/h; Gewicht 29,5 kg; Typ / Rahmen Fatbike Faltrad. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie ENGWE EP-2 Pro mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "ENGWE",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "55 Nm",
+      "battery": "624 Wh",
+      "range": "bis 120 km",
+      "topSpeed": "25 km/h",
+      "weight": "29,5 kg",
+      "frame": "Fatbike Faltrad"
+    },
+    "images": [
+      "/images/products/engwe-ep-2-pro.webp",
+      "/images/products/engwe-ep-2-pro-2.webp"
+    ]
+  },
+  {
+    "slug": "engwe-ep-2-boost",
+    "name": "ENGWE EP-2 Boost",
+    "price": 1079.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "ENGWE EP-2 Boost – Fatbike mit Elektroantrieb (Leistung 250 W, Akku 624 Wh). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "ENGWE EP-2 Boost ist ein Fatbike mit Elektroantrieb für Gelände, Sand, Schnee und Alltag. Technische Eckdaten: Leistung 250 W; Drehmoment 55 Nm; Akku 624 Wh; Reichweite bis 120 km; Höchstgeschwindigkeit 25 km/h; Gewicht 30 kg; Typ / Rahmen Fatbike Faltrad. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie ENGWE EP-2 Boost mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "ENGWE",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "55 Nm",
+      "battery": "624 Wh",
+      "range": "bis 120 km",
+      "topSpeed": "25 km/h",
+      "weight": "30 kg",
+      "frame": "Fatbike Faltrad"
+    },
+    "images": [
+      "/images/products/engwe-ep-2-boost.webp",
+      "/images/products/engwe-ep-2-boost-2.webp"
+    ]
+  },
+  {
+    "slug": "engwe-l20",
+    "name": "ENGWE L20",
+    "price": 1306.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "ENGWE L20 – Fatbike mit Elektroantrieb (Leistung 250 W, Akku 624–720 Wh, Reichweite bis 140 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "ENGWE L20 ist ein Fatbike mit Elektroantrieb für Gelände, Sand, Schnee und Alltag. Technische Eckdaten: Leistung 250 W; Drehmoment 50 Nm; Akku 624–720 Wh; Reichweite bis 140 km; Höchstgeschwindigkeit 25 km/h; Gewicht 34 kg; Typ / Rahmen Fatbike. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie ENGWE L20 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "ENGWE",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "50 Nm",
+      "battery": "624–720 Wh",
+      "range": "bis 140 km",
+      "topSpeed": "25 km/h",
+      "weight": "34 kg",
+      "frame": "Fatbike"
+    },
+    "images": [
+      "/images/products/engwe-l20.webp",
+      "/images/products/engwe-l20-2.webp"
+    ]
+  },
+  {
+    "slug": "engwe-e26",
+    "name": "ENGWE E26",
+    "price": 1549.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "ENGWE E26 – Fatbike mit Elektroantrieb (Leistung 250 W, Akku 768 Wh, Reichweite bis 140 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "ENGWE E26 ist ein Fatbike mit Elektroantrieb für Gelände, Sand, Schnee und Alltag. Technische Eckdaten: Leistung 250 W; Drehmoment 70 Nm; Akku 768 Wh; Reichweite bis 140 km; Höchstgeschwindigkeit 25 km/h; Gewicht 34,5 kg; Typ / Rahmen Fatbike. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie ENGWE E26 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "ENGWE",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "70 Nm",
+      "battery": "768 Wh",
+      "range": "bis 140 km",
+      "topSpeed": "25 km/h",
+      "weight": "34,5 kg",
+      "frame": "Fatbike"
+    },
+    "images": [
+      "/images/products/engwe-e26.webp",
+      "/images/products/engwe-e26-2.webp"
+    ]
+  },
+  {
+    "slug": "engwe-x26",
+    "name": "ENGWE X26",
+    "price": 1799.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "ENGWE X26 – Fatbike mit Elektroantrieb (Leistung 1200 W, Akku 960 Wh, Reichweite bis 100 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "ENGWE X26 ist ein Fatbike mit Elektroantrieb für Gelände, Sand, Schnee und Alltag. Technische Eckdaten: Leistung 1200 W; Drehmoment 70 Nm; Akku 960 Wh; Reichweite bis 100 km; Typ / Rahmen Fatbike Fully. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Diese Leistungsklasse ist nicht als Pedelec eingestuft. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie ENGWE X26 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "ENGWE",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "1200 W",
+      "torque": "70 Nm",
+      "battery": "960 Wh",
+      "range": "bis 100 km",
+      "frame": "Fatbike Fully"
+    },
+    "images": [
+      "/images/products/engwe-x26.webp",
+      "/images/products/engwe-x26-2.webp"
+    ]
+  },
+  {
+    "slug": "engwe-le20",
+    "name": "ENGWE LE20",
+    "price": 1306.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "ENGWE LE20 – Fatbike mit Elektroantrieb (Leistung 250 W, Akku 625–922 Wh, Reichweite bis 180 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "ENGWE LE20 ist ein Fatbike mit Elektroantrieb für Gelände, Sand, Schnee und Alltag. Technische Eckdaten: Leistung 250 W; Drehmoment 100 Nm; Akku 625–922 Wh; Reichweite bis 180 km; Höchstgeschwindigkeit 25 km/h; Gewicht 41,5 kg; Typ / Rahmen Fatbike. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie ENGWE LE20 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "ENGWE",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "100 Nm",
+      "battery": "625–922 Wh",
+      "range": "bis 180 km",
+      "topSpeed": "25 km/h",
+      "weight": "41,5 kg",
+      "frame": "Fatbike"
+    },
+    "images": [
+      "/images/products/engwe-le20.webp",
+      "/images/products/engwe-le20-2.webp"
+    ]
+  },
+  {
+    "slug": "engwe-t14",
+    "name": "ENGWE T14",
+    "price": 582.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "ENGWE T14 – Falt-E-Bike (Leistung 250 W, Akku 480 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "ENGWE T14 ist ein Falt-E-Bike für Pendler, Bahn, Auto und kleine Wohnungen. Technische Eckdaten: Leistung 250 W; Drehmoment 30 Nm; Akku 480 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 22,7 kg; Typ / Rahmen Faltrad. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie ENGWE T14 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "ENGWE",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "30 Nm",
+      "battery": "480 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "22,7 kg",
+      "frame": "Faltrad"
+    },
+    "images": [
+      "/images/products/engwe-t14.webp",
+      "/images/products/engwe-t14-2.webp"
+    ]
+  },
+  {
+    "slug": "engwe-engine-x",
+    "name": "ENGWE Engine X",
+    "price": 1299.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "ENGWE Engine X – Fatbike mit Elektroantrieb (Leistung 250 W, Akku 624 Wh, Reichweite bis 100 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "ENGWE Engine X ist ein Fatbike mit Elektroantrieb für Gelände, Sand, Schnee und Alltag. Technische Eckdaten: Leistung 250 W; Drehmoment 55 Nm; Akku 624 Wh; Reichweite bis 100 km; Höchstgeschwindigkeit 25 km/h; Gewicht 31,6 kg; Typ / Rahmen Fatbike Faltrad. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie ENGWE Engine X mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "ENGWE",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "55 Nm",
+      "battery": "624 Wh",
+      "range": "bis 100 km",
+      "topSpeed": "25 km/h",
+      "weight": "31,6 kg",
+      "frame": "Fatbike Faltrad"
+    },
+    "images": [
+      "/images/products/engwe-engine-x.webp",
+      "/images/products/engwe-engine-x-2.webp"
+    ]
+  },
+  {
+    "slug": "engwe-engine-pro",
+    "name": "ENGWE Engine Pro",
+    "price": 1699.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "ENGWE Engine Pro – Fatbike mit Elektroantrieb (Leistung 250 W, Akku 720–832 Wh). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "ENGWE Engine Pro ist ein Fatbike mit Elektroantrieb für Gelände, Sand, Schnee und Alltag. Technische Eckdaten: Leistung 250 W; Drehmoment 75 Nm; Akku 720–832 Wh; Reichweite bis 130 km; Höchstgeschwindigkeit 25 km/h; Gewicht 31,6 kg; Typ / Rahmen Fatbike Faltrad. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie ENGWE Engine Pro mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "ENGWE",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "75 Nm",
+      "battery": "720–832 Wh",
+      "range": "bis 130 km",
+      "topSpeed": "25 km/h",
+      "weight": "31,6 kg",
+      "frame": "Fatbike Faltrad"
+    },
+    "images": [
+      "/images/products/engwe-engine-pro.webp",
+      "/images/products/engwe-engine-pro-2.webp"
+    ]
+  },
+  {
+    "slug": "engwe-p275",
+    "name": "ENGWE P275",
+    "price": 999.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "ENGWE P275 – Trekking-E-Bike (Leistung 250 W, Akku 468–691 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "ENGWE P275 ist ein Trekking-E-Bike für Alltag, Radreisen und lange Touren. Technische Eckdaten: Leistung 250 W; Drehmoment 65 Nm; Akku 468–691 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 25,3 kg; Typ / Rahmen Trekking. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie ENGWE P275 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "ENGWE",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "65 Nm",
+      "battery": "468–691 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "25,3 kg",
+      "frame": "Trekking"
+    },
+    "images": [
+      "/images/products/engwe-p275.webp",
+      "/images/products/engwe-p275-2.webp"
+    ]
+  },
+  {
+    "slug": "fiido-c21",
+    "name": "Fiido C21",
+    "price": 864.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Fiido C21 – City-E-Bike (Leistung 250 W, Akku 360 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Fiido C21 ist ein City-E-Bike für den täglichen Weg zur Arbeit und in der Stadt. Technische Eckdaten: Leistung 250 W; Drehmoment 40 Nm; Akku 360 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 17,5 kg; Typ / Rahmen City. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Fiido C21 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Fiido",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "40 Nm",
+      "battery": "360 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "17,5 kg",
+      "frame": "City"
+    },
+    "images": [
+      "/images/products/fiido-c21.webp",
+      "/images/products/fiido-c21-2.webp"
+    ]
+  },
+  {
+    "slug": "fiido-c11",
+    "name": "Fiido C11",
+    "price": 969.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Fiido C11 – Falt-E-Bike (Leistung 250 W, Akku 499–500 Wh, Reichweite bis 104 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Fiido C11 ist ein Falt-E-Bike für Pendler, Bahn, Auto und kleine Wohnungen. Technische Eckdaten: Leistung 250 W; Drehmoment 55 Nm; Akku 499–500 Wh; Reichweite bis 104 km; Höchstgeschwindigkeit 25 km/h; Gewicht 24,5 kg; Typ / Rahmen Faltrad. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Fiido C11 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Fiido",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "55 Nm",
+      "battery": "499–500 Wh",
+      "range": "bis 104 km",
+      "topSpeed": "25 km/h",
+      "weight": "24,5 kg",
+      "frame": "Faltrad"
+    },
+    "images": [
+      "/images/products/fiido-c11.webp",
+      "/images/products/fiido-c11-2.webp"
+    ]
+  },
+  {
+    "slug": "fiido-m1-pro",
+    "name": "Fiido M1 Pro",
+    "price": 1199.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Fiido M1 Pro – Fatbike mit Elektroantrieb (Leistung 250 W, Akku 500–624 Wh). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Fiido M1 Pro ist ein Fatbike mit Elektroantrieb für Gelände, Sand, Schnee und Alltag. Technische Eckdaten: Leistung 250 W; Drehmoment 50 Nm; Akku 500–624 Wh; Reichweite bis 68 km; Höchstgeschwindigkeit 25 km/h; Gewicht 26,8 kg; Typ / Rahmen Fatbike. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Fiido M1 Pro mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Fiido",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "50 Nm",
+      "battery": "500–624 Wh",
+      "range": "bis 68 km",
+      "topSpeed": "25 km/h",
+      "weight": "26,8 kg",
+      "frame": "Fatbike"
+    },
+    "images": [
+      "/images/products/fiido-m1-pro.webp",
+      "/images/products/fiido-m1-pro-2.webp"
+    ]
+  },
+  {
+    "slug": "fiido-titan",
+    "name": "Fiido Titan",
+    "price": 1699.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Fiido Titan – Fatbike mit Elektroantrieb (Leistung 250 W, Akku 696 Wh, Reichweite bis 80 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Fiido Titan ist ein Fatbike mit Elektroantrieb für Gelände, Sand, Schnee und Alltag. Technische Eckdaten: Leistung 250 W; Drehmoment 55 Nm; Akku 696 Wh; Reichweite bis 80 km; Höchstgeschwindigkeit 25 km/h; Gewicht 38 kg; Typ / Rahmen Fatbike Cargo. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Fiido Titan mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Fiido",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "55 Nm",
+      "battery": "696 Wh",
+      "range": "bis 80 km",
+      "topSpeed": "25 km/h",
+      "weight": "38 kg",
+      "frame": "Fatbike Cargo"
+    },
+    "images": [
+      "/images/products/fiido-titan.webp",
+      "/images/products/fiido-titan-2.webp"
+    ]
+  },
+  {
+    "slug": "fiido-d11",
+    "name": "Fiido D11",
+    "price": 969.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Fiido D11 – Falt-E-Bike (Leistung 250 W, Akku 417–614 Wh, Reichweite bis 86 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Fiido D11 ist ein Falt-E-Bike für Pendler, Bahn, Auto und kleine Wohnungen. Technische Eckdaten: Leistung 250 W; Drehmoment 32 Nm; Akku 417–614 Wh; Reichweite bis 86 km; Höchstgeschwindigkeit 25 km/h; Gewicht 19,5 kg; Typ / Rahmen Faltrad. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Fiido D11 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Fiido",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "32 Nm",
+      "battery": "417–614 Wh",
+      "range": "bis 86 km",
+      "topSpeed": "25 km/h",
+      "weight": "19,5 kg",
+      "frame": "Faltrad"
+    },
+    "images": [
+      "/images/products/fiido-d11.webp",
+      "/images/products/fiido-d11-2.webp"
+    ]
+  },
+  {
+    "slug": "fiido-x",
+    "name": "Fiido X",
+    "price": 1499.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Fiido X – Falt-E-Bike (Leistung 250 W, Akku 370–614 Wh, Reichweite bis 130 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Fiido X ist ein Falt-E-Bike für Pendler, Bahn, Auto und kleine Wohnungen. Technische Eckdaten: Leistung 250 W; Drehmoment 32 Nm; Akku 370–614 Wh; Reichweite bis 130 km; Höchstgeschwindigkeit 25 km/h; Gewicht 19,8 kg; Typ / Rahmen Faltrad. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Fiido X mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Fiido",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "32 Nm",
+      "battery": "370–614 Wh",
+      "range": "bis 130 km",
+      "topSpeed": "25 km/h",
+      "weight": "19,8 kg",
+      "frame": "Faltrad"
+    },
+    "images": [
+      "/images/products/fiido-x.webp",
+      "/images/products/fiido-x-2.webp"
+    ]
+  },
+  {
+    "slug": "fiido-air",
+    "name": "Fiido Air",
+    "price": 1799.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Fiido Air – City-E-Bike (Leistung 250 W, Akku 370 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Fiido Air ist ein City-E-Bike für den täglichen Weg zur Arbeit und in der Stadt. Technische Eckdaten: Leistung 250 W; Drehmoment 35 Nm; Akku 370 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 13,75 kg; Typ / Rahmen City (Leichtbau). Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Fiido Air mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Fiido",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "35 Nm",
+      "battery": "370 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "13,75 kg",
+      "frame": "City (Leichtbau)"
+    },
+    "images": [
+      "/images/products/fiido-air.webp",
+      "/images/products/fiido-air-2.webp"
+    ]
+  },
+  {
+    "slug": "ado-air-20",
+    "name": "ADO Air 20",
+    "price": 1249.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "ADO Air 20 – Falt-E-Bike (Leistung 250 W, Akku 346 Wh, Reichweite bis 100 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "ADO Air 20 ist ein Falt-E-Bike für Pendler, Bahn, Auto und kleine Wohnungen. Technische Eckdaten: Leistung 250 W; Drehmoment 50 Nm; Akku 346 Wh; Reichweite bis 100 km; Höchstgeschwindigkeit 25 km/h; Gewicht 18 kg; Typ / Rahmen Faltrad. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie ADO Air 20 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "ADO",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "50 Nm",
+      "battery": "346 Wh",
+      "range": "bis 100 km",
+      "topSpeed": "25 km/h",
+      "weight": "18 kg",
+      "frame": "Faltrad"
+    },
+    "images": [
+      "/images/products/ado-air-20.webp",
+      "/images/products/ado-air-20-2.webp"
+    ]
+  },
+  {
+    "slug": "ado-air-28",
+    "name": "ADO Air 28",
+    "price": 1699.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "ADO Air 28 – City-E-Bike (Leistung 250 W, Akku 346–370 Wh, Reichweite bis 100 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "ADO Air 28 ist ein City-E-Bike für den täglichen Weg zur Arbeit und in der Stadt. Technische Eckdaten: Leistung 250 W; Drehmoment 42 Nm; Akku 346–370 Wh; Reichweite bis 100 km; Höchstgeschwindigkeit 25 km/h; Gewicht 23 kg; Typ / Rahmen City. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie ADO Air 28 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "ADO",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "42 Nm",
+      "battery": "346–370 Wh",
+      "range": "bis 100 km",
+      "topSpeed": "25 km/h",
+      "weight": "23 kg",
+      "frame": "City"
+    },
+    "images": [
+      "/images/products/ado-air-28.webp",
+      "/images/products/ado-air-28-2.webp"
+    ]
+  },
+  {
+    "slug": "ado-a20",
+    "name": "ADO A20",
+    "price": 829.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "ADO A20 – Falt-E-Bike (Leistung 250 W, Akku 36 V / 10,4 Ah, Reichweite bis 100 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "ADO A20 ist ein Falt-E-Bike für Pendler, Bahn, Auto und kleine Wohnungen. Technische Eckdaten: Leistung 250 W; Akku 36 V / 10,4 Ah; Reichweite bis 100 km; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen Faltrad. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie ADO A20 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "ADO",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "battery": "36 V / 10,4 Ah",
+      "range": "bis 100 km",
+      "topSpeed": "25 km/h",
+      "frame": "Faltrad"
+    },
+    "images": [
+      "/images/products/ado-a20.webp",
+      "/images/products/ado-a20-2.webp"
+    ]
+  },
+  {
+    "slug": "eleglide-m1-plus",
+    "name": "Eleglide M1 Plus",
+    "price": 643.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Eleglide M1 Plus – E-Mountainbike (Leistung 250 W, Akku 450 Wh, Reichweite bis 100 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Eleglide M1 Plus ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Akku 450 Wh; Reichweite bis 100 km; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen E-MTB Hardtail. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Eleglide M1 Plus mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Eleglide",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "battery": "450 Wh",
+      "range": "bis 100 km",
+      "topSpeed": "25 km/h",
+      "frame": "E-MTB Hardtail"
+    },
+    "images": [
+      "/images/products/eleglide-m1-plus.webp",
+      "/images/products/eleglide-m1-plus-2.webp"
+    ]
+  },
+  {
+    "slug": "eleglide-t1",
+    "name": "Eleglide T1",
+    "price": 849.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Eleglide T1 – Trekking-E-Bike (Leistung 250 W, Akku 468 Wh, Reichweite bis 100 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Eleglide T1 ist ein Trekking-E-Bike für Alltag, Radreisen und lange Touren. Technische Eckdaten: Leistung 250 W; Drehmoment 45 Nm; Akku 468 Wh; Reichweite bis 100 km; Höchstgeschwindigkeit 25 km/h; Gewicht 29 kg; Typ / Rahmen Trekking. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Eleglide T1 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Eleglide",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "45 Nm",
+      "battery": "468 Wh",
+      "range": "bis 100 km",
+      "topSpeed": "25 km/h",
+      "weight": "29 kg",
+      "frame": "Trekking"
+    },
+    "images": [
+      "/images/products/eleglide-t1.webp",
+      "/images/products/eleglide-t1-2.webp"
+    ]
+  },
+  {
+    "slug": "eleglide-c1",
+    "name": "Eleglide C1",
+    "price": 990.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Eleglide C1 – Falt-E-Bike (Leistung 250 W, Akku 522 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Eleglide C1 ist ein Falt-E-Bike für Pendler, Bahn, Auto und kleine Wohnungen. Technische Eckdaten: Leistung 250 W; Akku 522 Wh; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen Faltrad. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Eleglide C1 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Eleglide",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "battery": "522 Wh",
+      "topSpeed": "25 km/h",
+      "frame": "Faltrad"
+    },
+    "images": [
+      "/images/products/eleglide-c1.webp",
+      "/images/products/eleglide-c1-2.webp"
+    ]
+  },
+  {
+    "slug": "lankeleisi-mg740-plus",
+    "name": "Lankeleisi MG740 Plus",
+    "price": 1699.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Lankeleisi MG740 Plus – Fatbike mit Elektroantrieb (Leistung 2000 W, Akku 960 Wh). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Lankeleisi MG740 Plus ist ein Fatbike mit Elektroantrieb für Gelände, Sand, Schnee und Alltag. Technische Eckdaten: Leistung 2000 W; Akku 960 Wh; Reichweite bis 150 km; Typ / Rahmen Fatbike. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Diese Leistungsklasse ist nicht als Pedelec eingestuft. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Lankeleisi MG740 Plus mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Lankeleisi",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "2000 W",
+      "battery": "960 Wh",
+      "range": "bis 150 km",
+      "frame": "Fatbike"
+    },
+    "images": [
+      "/images/products/lankeleisi-mg740-plus.webp",
+      "/images/products/lankeleisi-mg740-plus-2.webp"
+    ]
+  },
+  {
+    "slug": "lankeleisi-rv800-plus",
+    "name": "Lankeleisi RV800 Plus",
+    "price": 2449.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Lankeleisi RV800 Plus – Fatbike mit Elektroantrieb (Leistung 1130 W, Reichweite bis 70 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Lankeleisi RV800 Plus ist ein Fatbike mit Elektroantrieb für Gelände, Sand, Schnee und Alltag. Technische Eckdaten: Leistung 1130 W; Reichweite bis 70 km; Typ / Rahmen Fatbike. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Diese Leistungsklasse ist nicht als Pedelec eingestuft. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Lankeleisi RV800 Plus mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Lankeleisi",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "1130 W",
+      "range": "bis 70 km",
+      "frame": "Fatbike"
+    },
+    "images": [
+      "/images/products/lankeleisi-rv800-plus.webp",
+      "/images/products/lankeleisi-rv800-plus-2.webp"
+    ]
+  },
+  {
+    "slug": "lankeleisi-x3000-plus",
+    "name": "Lankeleisi X3000 Plus",
+    "price": 1699.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Lankeleisi X3000 Plus – Fatbike mit Elektroantrieb (Akku 840–960 Wh, Typ / Rahmen Fatbike). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Lankeleisi X3000 Plus ist ein Fatbike mit Elektroantrieb für Gelände, Sand, Schnee und Alltag. Technische Eckdaten: Akku 840–960 Wh; Typ / Rahmen Fatbike. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Diese Leistungsklasse ist nicht als Pedelec eingestuft. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Lankeleisi X3000 Plus mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Lankeleisi",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "battery": "840–960 Wh",
+      "frame": "Fatbike"
+    },
+    "images": [
+      "/images/products/lankeleisi-x3000-plus.webp",
+      "/images/products/lankeleisi-x3000-plus-2.webp"
+    ]
+  },
+  {
+    "slug": "himiway-zebra",
+    "name": "Himiway Zebra",
+    "price": 2099.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Himiway Zebra – Fatbike mit Elektroantrieb (Leistung 250 W, Akku 960 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Himiway Zebra ist ein Fatbike mit Elektroantrieb für Gelände, Sand, Schnee und Alltag. Technische Eckdaten: Leistung 250 W; Drehmoment 86 Nm; Akku 960 Wh; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen Fatbike. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Himiway Zebra mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Himiway",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "86 Nm",
+      "battery": "960 Wh",
+      "topSpeed": "25 km/h",
+      "frame": "Fatbike"
+    },
+    "images": [
+      "/images/products/himiway-zebra.webp",
+      "/images/products/himiway-zebra-2.webp"
+    ]
+  },
+  {
+    "slug": "himiway-cruiser",
+    "name": "Himiway Cruiser",
+    "price": 1799.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Himiway Cruiser – Fatbike mit Elektroantrieb (Leistung 250 W, Akku 840 Wh, Reichweite 56–96 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Himiway Cruiser ist ein Fatbike mit Elektroantrieb für Gelände, Sand, Schnee und Alltag. Technische Eckdaten: Leistung 250 W; Drehmoment 80 Nm; Akku 840 Wh; Reichweite 56–96 km; Höchstgeschwindigkeit 25 km/h; Gewicht 32 kg; Typ / Rahmen Fatbike. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Himiway Cruiser mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Himiway",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "80 Nm",
+      "battery": "840 Wh",
+      "range": "56–96 km",
+      "topSpeed": "25 km/h",
+      "weight": "32 kg",
+      "frame": "Fatbike"
+    },
+    "images": [
+      "/images/products/himiway-cruiser.webp",
+      "/images/products/himiway-cruiser-2.webp"
+    ]
+  },
+  {
+    "slug": "himiway-d5",
+    "name": "Himiway D5",
+    "price": 2099.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Himiway D5 – Fatbike mit Elektroantrieb (Leistung 250 W, Akku 960 Wh, Reichweite bis 81 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Himiway D5 ist ein Fatbike mit Elektroantrieb für Gelände, Sand, Schnee und Alltag. Technische Eckdaten: Leistung 250 W; Drehmoment 86 Nm; Akku 960 Wh; Reichweite bis 81 km; Höchstgeschwindigkeit 25 km/h; Gewicht 36 kg; Typ / Rahmen Fatbike. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Himiway D5 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Himiway",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "86 Nm",
+      "battery": "960 Wh",
+      "range": "bis 81 km",
+      "topSpeed": "25 km/h",
+      "weight": "36 kg",
+      "frame": "Fatbike"
+    },
+    "images": [
+      "/images/products/himiway-d5.webp",
+      "/images/products/himiway-d5-2.webp"
+    ]
+  },
+  {
+    "slug": "cube-reaction-hybrid",
+    "name": "Cube Reaction Hybrid",
+    "price": 3300.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Cube Reaction Hybrid – E-Mountainbike (Leistung 250 W, Akku 600–800 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Cube Reaction Hybrid ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line CX; Drehmoment 85 Nm; Akku 600–800 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 26,9 kg; Typ / Rahmen E-MTB Hardtail. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Cube Reaction Hybrid mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Cube",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line CX",
+      "torque": "85 Nm",
+      "battery": "600–800 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "26,9 kg",
+      "frame": "E-MTB Hardtail"
+    },
+    "images": [
+      "/images/products/cube-reaction-hybrid.webp",
+      "/images/products/cube-reaction-hybrid-2.webp"
+    ]
+  },
+  {
+    "slug": "cube-stereo-hybrid",
+    "name": "Cube Stereo Hybrid",
+    "price": 3099.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Cube Stereo Hybrid – E-Mountainbike (Leistung 250 W, Akku 625–750 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Cube Stereo Hybrid ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line CX; Drehmoment 85 Nm; Akku 625–750 Wh; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen E-MTB Fully. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Cube Stereo Hybrid mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Cube",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line CX",
+      "torque": "85 Nm",
+      "battery": "625–750 Wh",
+      "topSpeed": "25 km/h",
+      "frame": "E-MTB Fully"
+    },
+    "images": [
+      "/images/products/cube-stereo-hybrid.webp",
+      "/images/products/cube-stereo-hybrid-2.webp"
+    ]
+  },
+  {
+    "slug": "cube-stereo-hybrid-160",
+    "name": "Cube Stereo Hybrid 160",
+    "price": 4200.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Cube Stereo Hybrid 160 – E-Mountainbike (Leistung 250 W, Akku 750 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Cube Stereo Hybrid 160 ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line CX; Drehmoment 85 Nm; Akku 750 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 23,9 kg; Typ / Rahmen E-MTB Fully 160 mm. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Cube Stereo Hybrid 160 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Cube",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line CX",
+      "torque": "85 Nm",
+      "battery": "750 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "23,9 kg",
+      "frame": "E-MTB Fully 160 mm"
+    },
+    "images": [
+      "/images/products/cube-stereo-hybrid-160.webp",
+      "/images/products/cube-stereo-hybrid-160-2.webp"
+    ]
+  },
+  {
+    "slug": "cube-kathmandu-hybrid",
+    "name": "Cube Kathmandu Hybrid",
+    "price": 3599.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Cube Kathmandu Hybrid – Trekking-E-Bike (Leistung 250 W, Akku 800 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Cube Kathmandu Hybrid ist ein Trekking-E-Bike für Alltag, Radreisen und lange Touren. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line CX; Drehmoment 85 Nm; Akku 800 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 27,5 kg; Typ / Rahmen Trekking. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Cube Kathmandu Hybrid mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Cube",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line CX",
+      "torque": "85 Nm",
+      "battery": "800 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "27,5 kg",
+      "frame": "Trekking"
+    },
+    "images": [
+      "/images/products/cube-kathmandu-hybrid.webp",
+      "/images/products/cube-kathmandu-hybrid-2.webp"
+    ]
+  },
+  {
+    "slug": "cube-touring-hybrid",
+    "name": "Cube Touring Hybrid",
+    "price": 2399.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Cube Touring Hybrid – Trekking-E-Bike (Leistung 250 W, Akku 800 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Cube Touring Hybrid ist ein Trekking-E-Bike für Alltag, Radreisen und lange Touren. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line; Drehmoment 90 Nm; Akku 800 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 26,1 kg; Typ / Rahmen Trekking. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Cube Touring Hybrid mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Cube",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line",
+      "torque": "90 Nm",
+      "battery": "800 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "26,1 kg",
+      "frame": "Trekking"
+    },
+    "images": [
+      "/images/products/cube-touring-hybrid.webp",
+      "/images/products/cube-touring-hybrid-2.webp"
+    ]
+  },
+  {
+    "slug": "cube-nuride-hybrid",
+    "name": "Cube Nuride Hybrid",
+    "price": 2729.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Cube Nuride Hybrid – Trekking-E-Bike (Leistung 250 W, Akku 600–800 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Cube Nuride Hybrid ist ein Trekking-E-Bike für Alltag, Radreisen und lange Touren. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line; Drehmoment 85 Nm; Akku 600–800 Wh; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen Trekking / Fitness. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Cube Nuride Hybrid mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Cube",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line",
+      "torque": "85 Nm",
+      "battery": "600–800 Wh",
+      "topSpeed": "25 km/h",
+      "frame": "Trekking / Fitness"
+    },
+    "images": [
+      "/images/products/cube-nuride-hybrid.webp",
+      "/images/products/cube-nuride-hybrid-2.webp"
+    ]
+  },
+  {
+    "slug": "cube-supreme-hybrid",
+    "name": "Cube Supreme Hybrid",
+    "price": 2509.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Cube Supreme Hybrid – Trekking-E-Bike (Leistung 250 W, Akku 500–625 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Cube Supreme Hybrid ist ein Trekking-E-Bike für Alltag, Radreisen und lange Touren. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line; Drehmoment 75 Nm; Akku 500–625 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 27,9 kg; Typ / Rahmen City / Trekking. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Cube Supreme Hybrid mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Cube",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line",
+      "torque": "75 Nm",
+      "battery": "500–625 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "27,9 kg",
+      "frame": "City / Trekking"
+    },
+    "images": [
+      "/images/products/cube-supreme-hybrid.webp",
+      "/images/products/cube-supreme-hybrid-2.webp"
+    ]
+  },
+  {
+    "slug": "haibike-trekking",
+    "name": "Haibike Trekking",
+    "price": 3539.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Haibike Trekking – Trekking-E-Bike (Leistung 250 W, Akku 630–800 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Haibike Trekking ist ein Trekking-E-Bike für Alltag, Radreisen und lange Touren. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line CX; Drehmoment 85 Nm; Akku 630–800 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 27,4 kg; Typ / Rahmen Trekking. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Haibike Trekking mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Haibike",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line CX",
+      "torque": "85 Nm",
+      "battery": "630–800 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "27,4 kg",
+      "frame": "Trekking"
+    },
+    "images": [
+      "/images/products/haibike-trekking.webp",
+      "/images/products/haibike-trekking-2.webp"
+    ]
+  },
+  {
+    "slug": "haibike-allmtn",
+    "name": "Haibike AllMtn",
+    "price": 3349.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Haibike AllMtn – E-Mountainbike (Leistung 250 W, Akku 800 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Haibike AllMtn ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Yamaha PW-X3; Drehmoment 85 Nm; Akku 800 Wh; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen E-MTB Fully. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Haibike AllMtn mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Haibike",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Yamaha PW-X3",
+      "torque": "85 Nm",
+      "battery": "800 Wh",
+      "topSpeed": "25 km/h",
+      "frame": "E-MTB Fully"
+    },
+    "images": [
+      "/images/products/haibike-allmtn.webp",
+      "/images/products/haibike-allmtn-2.webp"
+    ]
+  },
+  {
+    "slug": "haibike-sduro",
+    "name": "Haibike Sduro",
+    "price": 3499.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Haibike Sduro – E-Bike (Leistung 250 W, Akku 500 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Haibike Sduro ist ein E-Bike für Alltag und Freizeit. Technische Eckdaten: Leistung 250 W; Motor Yamaha PW-SE; Drehmoment 70 Nm; Akku 500 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 23,5 kg; Typ / Rahmen E-Bike. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Haibike Sduro mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Haibike",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Yamaha PW-SE",
+      "torque": "70 Nm",
+      "battery": "500 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "23,5 kg",
+      "frame": "E-Bike"
+    },
+    "images": [
+      "/images/products/haibike-sduro.webp",
+      "/images/products/haibike-sduro-2.webp"
+    ]
+  },
+  {
+    "slug": "haibike-hardseven",
+    "name": "Haibike Hardseven",
+    "price": 1800.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Haibike Hardseven – E-Mountainbike (Leistung 250 W, Akku 630–750 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Haibike Hardseven ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Yamaha PW-ST; Drehmoment 70 Nm; Akku 630–750 Wh; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen E-MTB Hardtail. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Haibike Hardseven mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Haibike",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Yamaha PW-ST",
+      "torque": "70 Nm",
+      "battery": "630–750 Wh",
+      "topSpeed": "25 km/h",
+      "frame": "E-MTB Hardtail"
+    },
+    "images": [
+      "/images/products/haibike-hardseven.webp",
+      "/images/products/haibike-hardseven-2.webp"
+    ]
+  },
+  {
+    "slug": "haibike-nduro",
+    "name": "Haibike Nduro",
+    "price": 4500.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Haibike Nduro – E-Mountainbike (Leistung 250 W, Akku 720 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Haibike Nduro ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Yamaha PW-X3; Drehmoment 85 Nm; Akku 720 Wh; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen E-MTB Enduro Fully. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Haibike Nduro mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Haibike",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Yamaha PW-X3",
+      "torque": "85 Nm",
+      "battery": "720 Wh",
+      "topSpeed": "25 km/h",
+      "frame": "E-MTB Enduro Fully"
+    },
+    "images": [
+      "/images/products/haibike-nduro.webp",
+      "/images/products/haibike-nduro-2.webp"
+    ]
+  },
+  {
+    "slug": "haibike-alltrack",
+    "name": "Haibike AllTrack",
+    "price": 2300.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Haibike AllTrack – E-Mountainbike (Leistung 250 W, Akku 720–800 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Haibike AllTrack ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line CX; Drehmoment 85 Nm; Akku 720–800 Wh; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen E-MTB Fully. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Haibike AllTrack mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Haibike",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line CX",
+      "torque": "85 Nm",
+      "battery": "720–800 Wh",
+      "topSpeed": "25 km/h",
+      "frame": "E-MTB Fully"
+    },
+    "images": [
+      "/images/products/haibike-alltrack.webp",
+      "/images/products/haibike-alltrack-2.webp"
+    ]
+  },
+  {
+    "slug": "bafang-bbs02-mid-drive-kit",
+    "name": "Bafang BBS02 Mid-Drive Kit",
+    "price": 659.0,
+    "category": "e-bike-umbausaetze",
+    "categoryName": "E-Bike Umbausätze & Motoren",
+    "shortDescription": "Bafang BBS02 Mid-Drive Kit – E-Bike Umbau- und Antriebskomponente (Leistung 750 W). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Bafang BBS02 Mid-Drive Kit ist eine Antriebskomponente zum Umbau und zur Aufrüstung von Elektrofahrrädern – bewährte Technik. Technische Eckdaten: Leistung 750 W; Drehmoment 120 Nm; Spannung 48 V; Typ / Rahmen Mittelmotor. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Eine Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) hängt von der gewählten Konfiguration ab. Bei E-MOTO Europe bestellen Sie Bafang BBS02 Mid-Drive Kit mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Bafang",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur bei entsprechender Konfiguration. Leistungsstärkere Konfigurationen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "750 W",
+      "torque": "120 Nm",
+      "voltage": "48 V",
+      "frame": "Mittelmotor"
+    },
+    "images": [
+      "/images/products/bafang-bbs02-mid-drive-kit.webp",
+      "/images/products/bafang-bbs02-mid-drive-kit-2.webp"
+    ]
+  },
+  {
+    "slug": "bafang-bbshd-mid-drive-kit",
+    "name": "Bafang BBSHD Mid-Drive Kit",
+    "price": 601.0,
+    "category": "e-bike-umbausaetze",
+    "categoryName": "E-Bike Umbausätze & Motoren",
+    "shortDescription": "Bafang BBSHD Mid-Drive Kit – E-Bike Umbau- und Antriebskomponente (Leistung 1000 W). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Bafang BBSHD Mid-Drive Kit ist eine Antriebskomponente zum Umbau und zur Aufrüstung von Elektrofahrrädern – bewährte Technik. Technische Eckdaten: Leistung 1000 W; Drehmoment 160 Nm; Spannung 48 V; Typ / Rahmen Mittelmotor. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Eine Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) hängt von der gewählten Konfiguration ab. Bei E-MOTO Europe bestellen Sie Bafang BBSHD Mid-Drive Kit mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Bafang",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur bei entsprechender Konfiguration. Leistungsstärkere Konfigurationen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "1000 W",
+      "torque": "160 Nm",
+      "voltage": "48 V",
+      "frame": "Mittelmotor"
+    },
+    "images": [
+      "/images/products/bafang-bbshd-mid-drive-kit.webp",
+      "/images/products/bafang-bbshd-mid-drive-kit-2.webp"
+    ]
+  },
+  {
+    "slug": "bafang-bbs01-mid-drive-kit",
+    "name": "Bafang BBS01 Mid-Drive Kit",
+    "price": 549.0,
+    "category": "e-bike-umbausaetze",
+    "categoryName": "E-Bike Umbausätze & Motoren",
+    "shortDescription": "Bafang BBS01 Mid-Drive Kit – E-Bike Umbau- und Antriebskomponente (Leistung 250 W). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Bafang BBS01 Mid-Drive Kit ist eine Antriebskomponente zum Umbau und zur Aufrüstung von Elektrofahrrädern – bewährte Technik. Technische Eckdaten: Leistung 250 W; Drehmoment 80 Nm; Spannung 36 / 48 V; Typ / Rahmen Mittelmotor. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Eine Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) hängt von der gewählten Konfiguration ab. Bei E-MOTO Europe bestellen Sie Bafang BBS01 Mid-Drive Kit mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Bafang",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur bei entsprechender Konfiguration. Leistungsstärkere Konfigurationen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "80 Nm",
+      "voltage": "36 / 48 V",
+      "frame": "Mittelmotor"
+    },
+    "images": [
+      "/images/products/bafang-bbs01-mid-drive-kit.webp",
+      "/images/products/bafang-bbs01-mid-drive-kit-2.webp"
+    ]
+  },
+  {
+    "slug": "bafang-m620-ultra-mid-drive-motor",
+    "name": "Bafang M620 (Ultra) Mid-Drive Motor",
+    "price": 989.0,
+    "category": "e-bike-umbausaetze",
+    "categoryName": "E-Bike Umbausätze & Motoren",
+    "shortDescription": "Bafang M620 (Ultra) Mid-Drive Motor – E-Bike Umbau- und Antriebskomponente (Leistung 1000 W). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Bafang M620 (Ultra) Mid-Drive Motor ist eine Antriebskomponente zum Umbau und zur Aufrüstung von Elektrofahrrädern – bewährte Technik. Technische Eckdaten: Leistung 1000 W; Drehmoment 160 Nm; Typ / Rahmen Mittelmotor. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Eine Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) hängt von der gewählten Konfiguration ab. Bei E-MOTO Europe bestellen Sie Bafang M620 (Ultra) Mid-Drive Motor mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Bafang",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur bei entsprechender Konfiguration. Leistungsstärkere Konfigurationen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "1000 W",
+      "torque": "160 Nm",
+      "frame": "Mittelmotor"
+    },
+    "images": [
+      "/images/products/bafang-m620-ultra-mid-drive-motor.webp",
+      "/images/products/bafang-m620-ultra-mid-drive-motor-2.webp"
+    ]
+  },
+  {
+    "slug": "bafang-hub-motor-kit",
+    "name": "Bafang Hub Motor Kit",
+    "price": 482.0,
+    "category": "e-bike-umbausaetze",
+    "categoryName": "E-Bike Umbausätze & Motoren",
+    "shortDescription": "Bafang Hub Motor Kit – E-Bike Umbau- und Antriebskomponente (Leistung 250 W). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Bafang Hub Motor Kit ist eine Antriebskomponente zum Umbau und zur Aufrüstung von Elektrofahrrädern – bewährte Technik. Technische Eckdaten: Leistung 250 W; Spannung 36 / 48 V; Typ / Rahmen Nabenmotor. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Eine Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) hängt von der gewählten Konfiguration ab. Bei E-MOTO Europe bestellen Sie Bafang Hub Motor Kit mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Bafang",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur bei entsprechender Konfiguration. Leistungsstärkere Konfigurationen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "voltage": "36 / 48 V",
+      "frame": "Nabenmotor"
+    },
+    "images": [
+      "/images/products/bafang-hub-motor-kit.webp",
+      "/images/products/bafang-hub-motor-kit-2.webp"
+    ]
+  },
+  {
+    "slug": "bafang-e-bike-display",
+    "name": "Bafang E-Bike Display",
+    "price": 111.0,
+    "category": "e-bike-umbausaetze",
+    "categoryName": "E-Bike Umbausätze & Motoren",
+    "shortDescription": "Bafang E-Bike Display – E-Bike Umbau- und Antriebskomponente (Ausstattung Speed / Battery / Assist level). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Bafang E-Bike Display ist eine Antriebskomponente zum Umbau und zur Aufrüstung von Elektrofahrrädern – bewährte Technik. Technische Eckdaten: Kompatibilität Bafang Mittel- & Nabenmotoren; Ausstattung Speed / Battery / Assist level. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Eine Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) hängt von der gewählten Konfiguration ab. Bei E-MOTO Europe bestellen Sie Bafang E-Bike Display mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Bafang",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur bei entsprechender Konfiguration. Leistungsstärkere Konfigurationen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "compatibility": "Bafang Mittel- & Nabenmotoren",
+      "features": "Speed / Battery / Assist level"
+    },
+    "images": [
+      "/images/products/bafang-e-bike-display.webp",
+      "/images/products/bafang-e-bike-display-2.webp"
+    ]
+  },
+  {
+    "slug": "sur-ron-battery-oem",
+    "name": "Sur-Ron Battery (OEM)",
+    "price": 2420.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Sur-Ron Battery (OEM) – Lithium-Traktionsakku (ADR 9) (). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Sur-Ron Battery (OEM) ist ein Lithium-Traktionsakku als Ersatz und Upgrade für Sur-Ron Modelle. Technische Eckdaten: Spannung 60 V / 72 V; Kompatibilität Sur-Ron Light Bee. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Sur-Ron Battery (OEM) mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Sur-Ron",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "60 V / 72 V",
+      "compatibility": "Sur-Ron Light Bee"
+    },
+    "images": [
+      "/images/products/sur-ron-battery-oem.webp",
+      "/images/products/sur-ron-battery-oem-2.webp"
+    ]
+  },
+  {
+    "slug": "sur-ron-controller",
+    "name": "Sur-Ron Controller",
+    "price": 949.0,
+    "category": "komponenten-drivetrain",
+    "categoryName": "Komponenten, Drivetrain & Cockpit",
+    "shortDescription": "Sur-Ron Controller – Ersatz- und Tuningteil (). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Sur-Ron Controller ist ein Ersatz- und Tuningteil für Elektro-Offroad-Fahrzeuge und kompatiblen Plattformen. Technische Eckdaten: Kompatibilität Sur-Ron Light Bee. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Kompatibilität mit Ihrem Modell prüfen wir vor dem Versand gern mit Ihnen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Bei E-MOTO Europe bestellen Sie Sur-Ron Controller mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Sur-Ron",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Offroad- und Tuning-Ersatzteil. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only).",
+    "specs": {
+      "compatibility": "Sur-Ron Light Bee"
+    },
+    "images": [
+      "/images/products/sur-ron-controller.webp",
+      "/images/products/sur-ron-controller-2.webp"
+    ]
+  },
+  {
+    "slug": "sur-ron-throttle",
+    "name": "Sur-Ron Throttle",
+    "price": 63.0,
+    "category": "komponenten-drivetrain",
+    "categoryName": "Komponenten, Drivetrain & Cockpit",
+    "shortDescription": "Sur-Ron Throttle – Ersatz- und Tuningteil (). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Sur-Ron Throttle ist ein Ersatz- und Tuningteil für Elektro-Offroad-Fahrzeuge und kompatiblen Plattformen. Technische Eckdaten: Kompatibilität Sur-Ron Light Bee. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Kompatibilität mit Ihrem Modell prüfen wir vor dem Versand gern mit Ihnen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Bei E-MOTO Europe bestellen Sie Sur-Ron Throttle mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Sur-Ron",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Offroad- und Tuning-Ersatzteil. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only).",
+    "specs": {
+      "compatibility": "Sur-Ron Light Bee"
+    },
+    "images": [
+      "/images/products/sur-ron-throttle.webp",
+      "/images/products/sur-ron-throttle-2.webp"
+    ]
+  },
+  {
+    "slug": "alpinestars-tech-7-mx-boots",
+    "name": "Alpinestars Tech 7 MX Boots",
+    "price": 384.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Alpinestars Tech 7 MX Boots – Motocross-Stiefel (Ausstattung Schnallen-Verschluss). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Alpinestars Tech 7 MX Boots sind Motocross-Stiefel für sicheren Halt, Knöchel- und Schienbeinschutz beim Offroad-Fahren. Technische Eckdaten: Ausstattung Schnallen-Verschluss; Material Mikrofaser. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Alpinestars Tech 7 MX Boots mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Alpinestars",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "features": "Schnallen-Verschluss",
+      "material": "Mikrofaser"
+    },
+    "images": [
+      "/images/products/alpinestars-tech-7-mx-boots.webp",
+      "/images/products/alpinestars-tech-7-mx-boots-2.webp"
+    ]
+  },
+  {
+    "slug": "alpinestars-tech-10-mx-boots",
+    "name": "Alpinestars Tech 10 MX Boots",
+    "price": 430.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Alpinestars Tech 10 MX Boots – Motocross-Stiefel (Zertifizierung EN 13634). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Alpinestars Tech 10 MX Boots sind Motocross-Stiefel für sicheren Halt, Knöchel- und Schienbeinschutz beim Offroad-Fahren. Technische Eckdaten: Zertifizierung EN 13634; Material Mikrofaser / Fiberglas. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Alpinestars Tech 10 MX Boots mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Alpinestars",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "certification": "EN 13634",
+      "material": "Mikrofaser / Fiberglas"
+    },
+    "images": [
+      "/images/products/alpinestars-tech-10-mx-boots.webp",
+      "/images/products/alpinestars-tech-10-mx-boots-2.webp"
+    ]
+  },
+  {
+    "slug": "alpinestars-tech-3-mx-boots",
+    "name": "Alpinestars Tech 3 MX Boots",
+    "price": 191.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Alpinestars Tech 3 MX Boots – Motocross-Stiefel (Ausstattung Schnallen-Verschluss). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Alpinestars Tech 3 MX Boots sind Motocross-Stiefel für sicheren Halt, Knöchel- und Schienbeinschutz beim Offroad-Fahren. Technische Eckdaten: Ausstattung Schnallen-Verschluss; Material Mikrofaser / Leder. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Alpinestars Tech 3 MX Boots mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Alpinestars",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "features": "Schnallen-Verschluss",
+      "material": "Mikrofaser / Leder"
+    },
+    "images": [
+      "/images/products/alpinestars-tech-3-mx-boots.webp",
+      "/images/products/alpinestars-tech-3-mx-boots-2.webp"
+    ]
+  },
+  {
+    "slug": "alpinestars-bionic-protector",
+    "name": "Alpinestars Bionic Protector",
+    "price": 187.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Alpinestars Bionic Protector – Schutzausrüstung (Zertifizierung EN 1621-1 / 1621-2 / 1621-3). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Alpinestars Bionic Protector ist Schutzausrüstung für Offroad-, Enduro- und Downhill-Einsätze. Technische Eckdaten: Zertifizierung EN 1621-1 / 1621-2 / 1621-3. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Alpinestars Bionic Protector mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Alpinestars",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "certification": "EN 1621-1 / 1621-2 / 1621-3"
+    },
+    "images": [
+      "/images/products/alpinestars-bionic-protector.webp",
+      "/images/products/alpinestars-bionic-protector-2.webp"
+    ]
+  },
+  {
+    "slug": "fox-v1-mx-helmet",
+    "name": "Fox V1 MX Helmet",
+    "price": 139.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Fox V1 MX Helmet – Motocross-Helm (Zertifizierung ECE 22.06 / DOT). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Fox V1 MX Helmet ist ein Motocross-Helm für Offroad-, Enduro- und E-Dirt-Bike-Fahrer. Technische Eckdaten: Zertifizierung ECE 22.06 / DOT; Material Polycarbonat. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Fox V1 MX Helmet mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Fox Racing",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "certification": "ECE 22.06 / DOT",
+      "material": "Polycarbonat"
+    },
+    "images": [
+      "/images/products/fox-v1-mx-helmet.webp",
+      "/images/products/fox-v1-mx-helmet-2.webp"
+    ]
+  },
+  {
+    "slug": "fox-v3-mx-helmet",
+    "name": "Fox V3 MX Helmet",
+    "price": 314.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Fox V3 MX Helmet – Motocross-Helm (Zertifizierung ECE 22.06 / DOT, Ausstattung MIPS). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Fox V3 MX Helmet ist ein Motocross-Helm für Offroad-, Enduro- und E-Dirt-Bike-Fahrer. Technische Eckdaten: Ausstattung MIPS; Zertifizierung ECE 22.06 / DOT; Material Composite. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Fox V3 MX Helmet mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Fox Racing",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "features": "MIPS",
+      "certification": "ECE 22.06 / DOT",
+      "material": "Composite"
+    },
+    "images": [
+      "/images/products/fox-v3-mx-helmet.webp",
+      "/images/products/fox-v3-mx-helmet-2.webp"
+    ]
+  },
+  {
+    "slug": "fox-v3-rs-mx-helmet",
+    "name": "Fox V3 RS MX Helmet",
+    "price": 382.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Fox V3 RS MX Helmet – Motocross-Helm (Zertifizierung ECE 22.06 / DOT, Ausstattung MIPS). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Fox V3 RS MX Helmet ist ein Motocross-Helm für Offroad-, Enduro- und E-Dirt-Bike-Fahrer. Technische Eckdaten: Ausstattung MIPS; Zertifizierung ECE 22.06 / DOT; Material Carbon. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Fox V3 RS MX Helmet mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Fox Racing",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "features": "MIPS",
+      "certification": "ECE 22.06 / DOT",
+      "material": "Carbon"
+    },
+    "images": [
+      "/images/products/fox-v3-rs-mx-helmet.webp",
+      "/images/products/fox-v3-rs-mx-helmet-2.webp"
+    ]
+  },
+  {
+    "slug": "fox-instinct-mx-boots",
+    "name": "Fox Instinct MX Boots",
+    "price": 367.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Fox Instinct MX Boots – Motocross-Stiefel (Ausstattung Schnallen-Verschluss). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Fox Instinct MX Boots sind Motocross-Stiefel für sicheren Halt, Knöchel- und Schienbeinschutz beim Offroad-Fahren. Technische Eckdaten: Ausstattung Schnallen-Verschluss; Material Mikrofaser / Fiberglas. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Fox Instinct MX Boots mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Fox Racing",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "features": "Schnallen-Verschluss",
+      "material": "Mikrofaser / Fiberglas"
+    },
+    "images": [
+      "/images/products/fox-instinct-mx-boots.webp",
+      "/images/products/fox-instinct-mx-boots-2.webp"
+    ]
+  },
+  {
+    "slug": "fox-comp-mx-boots",
+    "name": "Fox Comp MX Boots",
+    "price": 176.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Fox Comp MX Boots – Motocross-Stiefel (Ausstattung Schnallen-Verschluss). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Fox Comp MX Boots sind Motocross-Stiefel für sicheren Halt, Knöchel- und Schienbeinschutz beim Offroad-Fahren. Technische Eckdaten: Ausstattung Schnallen-Verschluss; Material Mikrofaser. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Fox Comp MX Boots mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Fox Racing",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "features": "Schnallen-Verschluss",
+      "material": "Mikrofaser"
+    },
+    "images": [
+      "/images/products/fox-comp-mx-boots.webp",
+      "/images/products/fox-comp-mx-boots-2.webp"
+    ]
+  },
+  {
+    "slug": "fox-titan-sport-protection",
+    "name": "Fox Titan Sport Protection",
+    "price": 84.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Fox Titan Sport Protection – Schutzausrüstung (Zertifizierung EN 1621-1 / 1621-2 / 1621-3). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Fox Titan Sport Protection ist Schutzausrüstung für Offroad-, Enduro- und Downhill-Einsätze. Technische Eckdaten: Zertifizierung EN 1621-1 / 1621-2 / 1621-3. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Fox Titan Sport Protection mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Fox Racing",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "certification": "EN 1621-1 / 1621-2 / 1621-3"
+    },
+    "images": [
+      "/images/products/fox-titan-sport-protection.webp",
+      "/images/products/fox-titan-sport-protection-2.webp"
+    ]
+  },
+  {
+    "slug": "fox-racing-mx-gloves",
+    "name": "Fox Racing MX Gloves",
+    "price": 33.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Fox Racing MX Gloves – Motocross-Handschuhe. Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Fox Racing MX Gloves sind Motocross-Handschuhe für festen Griff und Schutz auf Trail und Strecke. Detaillierte technische Daten und Ausstattungsvarianten senden wir Ihnen auf Anfrage zu. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Fox Racing MX Gloves mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Fox Racing",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {},
+    "images": [
+      "/images/products/fox-racing-mx-gloves.webp",
+      "/images/products/fox-racing-mx-gloves-2.webp"
+    ]
+  },
+  {
+    "slug": "leatt-neck-brace",
+    "name": "Leatt Neck Brace",
+    "price": 417.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Leatt Neck Brace – Schutzausrüstung. Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Leatt Neck Brace ist Schutzausrüstung für Offroad-, Enduro- und Downhill-Einsätze. Detaillierte technische Daten und Ausstattungsvarianten senden wir Ihnen auf Anfrage zu. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Leatt Neck Brace mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Leatt",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {},
+    "images": [
+      "/images/products/leatt-neck-brace.webp",
+      "/images/products/leatt-neck-brace-2.webp"
+    ]
+  },
+  {
+    "slug": "leatt-body-protector",
+    "name": "Leatt Body Protector",
+    "price": 303.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Leatt Body Protector – Schutzausrüstung (Zertifizierung EN 1621-2 / 1621-3). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Leatt Body Protector ist Schutzausrüstung für Offroad-, Enduro- und Downhill-Einsätze. Technische Eckdaten: Zertifizierung EN 1621-2 / 1621-3. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Leatt Body Protector mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Leatt",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "certification": "EN 1621-2 / 1621-3"
+    },
+    "images": [
+      "/images/products/leatt-body-protector.webp",
+      "/images/products/leatt-body-protector-2.webp"
+    ]
+  },
+  {
+    "slug": "leatt-moto-3-5-helmet",
+    "name": "Leatt Moto 3.5 Helmet",
+    "price": 187.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Leatt Moto 3.5 Helmet – Motocross-Helm (Zertifizierung ECE 22.06 / DOT). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Leatt Moto 3.5 Helmet ist ein Motocross-Helm für Offroad-, Enduro- und E-Dirt-Bike-Fahrer. Technische Eckdaten: Zertifizierung ECE 22.06 / DOT. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Leatt Moto 3.5 Helmet mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Leatt",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "certification": "ECE 22.06 / DOT"
+    },
+    "images": [
+      "/images/products/leatt-moto-3-5-helmet.webp",
+      "/images/products/leatt-moto-3-5-helmet-2.webp"
+    ]
+  },
+  {
+    "slug": "leatt-moto-7-5-helmet",
+    "name": "Leatt Moto 7.5 Helmet",
+    "price": 272.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Leatt Moto 7.5 Helmet – Motocross-Helm (Zertifizierung ECE 22.06 / DOT). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Leatt Moto 7.5 Helmet ist ein Motocross-Helm für Offroad-, Enduro- und E-Dirt-Bike-Fahrer. Technische Eckdaten: Zertifizierung ECE 22.06 / DOT; Material Carbon-Composite. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Leatt Moto 7.5 Helmet mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Leatt",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "certification": "ECE 22.06 / DOT",
+      "material": "Carbon-Composite"
+    },
+    "images": [
+      "/images/products/leatt-moto-7-5-helmet.webp",
+      "/images/products/leatt-moto-7-5-helmet-2.webp"
+    ]
+  },
+  {
+    "slug": "troy-lee-designs-se5-helmet",
+    "name": "Troy Lee Designs SE5 Helmet",
+    "price": 304.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Troy Lee Designs SE5 Helmet – Motocross-Helm (Zertifizierung ECE 22.06 / DOT, Ausstattung MIPS). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Troy Lee Designs SE5 Helmet ist ein Motocross-Helm für Offroad-, Enduro- und E-Dirt-Bike-Fahrer. Technische Eckdaten: Ausstattung MIPS; Zertifizierung ECE 22.06 / DOT. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Troy Lee Designs SE5 Helmet mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Troy Lee Designs",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "features": "MIPS",
+      "certification": "ECE 22.06 / DOT"
+    },
+    "images": [
+      "/images/products/troy-lee-designs-se5-helmet.webp",
+      "/images/products/troy-lee-designs-se5-helmet-2.webp"
+    ]
+  },
+  {
+    "slug": "ixs-trigger-helmet",
+    "name": "iXS Trigger Helmet",
+    "price": 175.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "iXS Trigger Helmet – Motocross-Helm (Zertifizierung EN 1078, Ausstattung MIPS). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "iXS Trigger Helmet ist ein Motocross-Helm für Offroad-, Enduro- und E-Dirt-Bike-Fahrer. Technische Eckdaten: Ausstattung MIPS; Zertifizierung EN 1078. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie iXS Trigger Helmet mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "iXS",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "features": "MIPS",
+      "certification": "EN 1078"
+    },
+    "images": [
+      "/images/products/ixs-trigger-helmet.webp",
+      "/images/products/ixs-trigger-helmet-2.webp"
+    ]
+  },
+  {
+    "slug": "specialized-turbo-levo",
+    "name": "Specialized Turbo Levo",
+    "price": 4500.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Specialized Turbo Levo – E-Mountainbike (Leistung 250 W, Akku 700–840 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Specialized Turbo Levo ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Specialized Full-Power; Drehmoment bis 111 Nm; Akku 700–840 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 24,72 kg; Typ / Rahmen E-MTB Fully. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Specialized Turbo Levo mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Specialized",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Specialized Full-Power",
+      "torque": "bis 111 Nm",
+      "battery": "700–840 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "24,72 kg",
+      "frame": "E-MTB Fully"
+    },
+    "images": [
+      "/images/products/specialized-turbo-levo.webp",
+      "/images/products/specialized-turbo-levo-2.webp"
+    ]
+  },
+  {
+    "slug": "orbea-wild",
+    "name": "Orbea Wild",
+    "price": 5999.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Orbea Wild – E-Mountainbike (Leistung 250 W, Akku 625–800 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Orbea Wild ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line CX; Drehmoment 85 Nm; Akku 625–800 Wh; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen E-MTB Enduro Fully. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Orbea Wild mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Orbea",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line CX",
+      "torque": "85 Nm",
+      "battery": "625–800 Wh",
+      "topSpeed": "25 km/h",
+      "frame": "E-MTB Enduro Fully"
+    },
+    "images": [
+      "/images/products/orbea-wild.webp",
+      "/images/products/orbea-wild-2.webp"
+    ]
+  },
+  {
+    "slug": "orbea-rise",
+    "name": "Orbea Rise",
+    "price": 3520.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Orbea Rise – E-Mountainbike (Leistung 250 W, Akku 420 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Orbea Rise ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Shimano EP8 RS; Drehmoment 60 Nm; Akku 420 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 16,3 kg; Typ / Rahmen E-MTB Fully (Light). Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Orbea Rise mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Orbea",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Shimano EP8 RS",
+      "torque": "60 Nm",
+      "battery": "420 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "16,3 kg",
+      "frame": "E-MTB Fully (Light)"
+    },
+    "images": [
+      "/images/products/orbea-rise.webp",
+      "/images/products/orbea-rise-2.webp"
+    ]
+  },
+  {
+    "slug": "ktm-macina",
+    "name": "KTM Macina",
+    "price": 4599.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "KTM Macina – E-Bike (Leistung 250 W, Akku 500–800 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "KTM Macina ist ein E-Bike für Alltag und Freizeit. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line CX; Akku 500–800 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 23,4 kg; Typ / Rahmen E-Bike. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie KTM Macina mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "KTM Fahrrad",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line CX",
+      "battery": "500–800 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "23,4 kg",
+      "frame": "E-Bike"
+    },
+    "images": [
+      "/images/products/ktm-macina.webp",
+      "/images/products/ktm-macina-2.webp"
+    ]
+  },
+  {
+    "slug": "tenways-cgo600",
+    "name": "Tenways CGO600",
+    "price": 1799.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Tenways CGO600 – City-E-Bike (Leistung 250 W, Akku 252–360 Wh, Reichweite bis 70 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Tenways CGO600 ist ein City-E-Bike für den täglichen Weg zur Arbeit und in der Stadt. Technische Eckdaten: Leistung 250 W; Drehmoment 40 Nm; Akku 252–360 Wh; Reichweite bis 70 km; Höchstgeschwindigkeit 25 km/h; Gewicht 16 kg; Typ / Rahmen City (Riemenantrieb). Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Tenways CGO600 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Tenways",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "40 Nm",
+      "battery": "252–360 Wh",
+      "range": "bis 70 km",
+      "topSpeed": "25 km/h",
+      "weight": "16 kg",
+      "frame": "City (Riemenantrieb)"
+    },
+    "images": [
+      "/images/products/tenways-cgo600.webp",
+      "/images/products/tenways-cgo600-2.webp"
+    ]
+  },
+  {
+    "slug": "vanmoof-s3",
+    "name": "VanMoof S3",
+    "price": 1699.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "VanMoof S3 – City-E-Bike (Leistung 250 W, Akku 504 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "VanMoof S3 ist ein City-E-Bike für den täglichen Weg zur Arbeit und in der Stadt. Technische Eckdaten: Leistung 250 W; Drehmoment 59 Nm; Akku 504 Wh; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen City. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie VanMoof S3 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "VanMoof",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "59 Nm",
+      "battery": "504 Wh",
+      "topSpeed": "25 km/h",
+      "frame": "City"
+    },
+    "images": [
+      "/images/products/vanmoof-s3.webp",
+      "/images/products/vanmoof-s3-2.webp"
+    ]
+  },
+  {
+    "slug": "kalkhoff-endeavour",
+    "name": "Kalkhoff Endeavour",
+    "price": 2810.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Kalkhoff Endeavour – Trekking-E-Bike (Leistung 250 W, Akku 540–600 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Kalkhoff Endeavour ist ein Trekking-E-Bike für Alltag, Radreisen und lange Touren. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line CX; Drehmoment 45 Nm; Akku 540–600 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 26,7 kg; Typ / Rahmen Trekking. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Kalkhoff Endeavour mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Kalkhoff",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line CX",
+      "torque": "45 Nm",
+      "battery": "540–600 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "26,7 kg",
+      "frame": "Trekking"
+    },
+    "images": [
+      "/images/products/kalkhoff-endeavour.webp",
+      "/images/products/kalkhoff-endeavour-2.webp"
+    ]
+  },
+  {
+    "slug": "cannondale-moterra",
+    "name": "Cannondale Moterra",
+    "price": 4799.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Cannondale Moterra – E-Mountainbike (Leistung 250 W, Akku 800 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Cannondale Moterra ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line CX; Drehmoment 85 Nm; Akku 800 Wh; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen E-MTB Fully. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Cannondale Moterra mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Cannondale",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line CX",
+      "torque": "85 Nm",
+      "battery": "800 Wh",
+      "topSpeed": "25 km/h",
+      "frame": "E-MTB Fully"
+    },
+    "images": [
+      "/images/products/cannondale-moterra.webp",
+      "/images/products/cannondale-moterra-2.webp"
+    ]
+  },
+  {
+    "slug": "gazelle-grenoble-c",
+    "name": "Gazelle Grenoble C",
+    "price": 4108.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Gazelle Grenoble C – City-E-Bike (Leistung 250 W, Akku 600 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Gazelle Grenoble C ist ein City-E-Bike für den täglichen Weg zur Arbeit und in der Stadt. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line; Drehmoment 75 Nm; Akku 600 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 27,6 kg; Typ / Rahmen Trekking. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Gazelle Grenoble C mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Gazelle",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line",
+      "torque": "75 Nm",
+      "battery": "600 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "27,6 kg",
+      "frame": "Trekking"
+    },
+    "images": [
+      "/images/products/gazelle-grenoble-c.webp",
+      "/images/products/gazelle-grenoble-c-2.webp"
+    ]
+  },
+  {
+    "slug": "tern-gsd",
+    "name": "Tern GSD",
+    "price": 4900.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Tern GSD – Lasten-E-Bike (Leistung 250 W, Akku 400–800 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Tern GSD ist ein Lasten-E-Bike für Kinder, Einkäufe und schwere Transporte. Technische Eckdaten: Leistung 250 W; Motor Bosch Cargo Line; Drehmoment 85 Nm; Akku 400–800 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 34,6 kg; Typ / Rahmen Cargo kompakt. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Tern GSD mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Tern",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Cargo Line",
+      "torque": "85 Nm",
+      "battery": "400–800 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "34,6 kg",
+      "frame": "Cargo kompakt"
+    },
+    "images": [
+      "/images/products/tern-gsd.webp",
+      "/images/products/tern-gsd-2.webp"
+    ]
+  },
+  {
+    "slug": "gazelle-paris-c7",
+    "name": "Gazelle Paris C7",
+    "price": 2349.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Gazelle Paris C7 – City-E-Bike (Leistung 250 W, Akku 400–500 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Gazelle Paris C7 ist ein City-E-Bike für den täglichen Weg zur Arbeit und in der Stadt. Technische Eckdaten: Leistung 250 W; Motor Bosch Active Line; Drehmoment 40 Nm; Akku 400–500 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 24,7 kg; Typ / Rahmen City. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Gazelle Paris C7 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Gazelle",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Active Line",
+      "torque": "40 Nm",
+      "battery": "400–500 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "24,7 kg",
+      "frame": "City"
+    },
+    "images": [
+      "/images/products/gazelle-paris-c7.webp",
+      "/images/products/gazelle-paris-c7-2.webp"
+    ]
+  },
+  {
+    "slug": "trek-rail",
+    "name": "Trek Rail",
+    "price": 5499.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Trek Rail – E-Mountainbike (Leistung 250 W, Akku 625–800 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Trek Rail ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line CX; Drehmoment 85 Nm; Akku 625–800 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 24,3 kg; Typ / Rahmen E-MTB Fully. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Trek Rail mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Trek",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line CX",
+      "torque": "85 Nm",
+      "battery": "625–800 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "24,3 kg",
+      "frame": "E-MTB Fully"
+    },
+    "images": [
+      "/images/products/trek-rail.webp",
+      "/images/products/trek-rail-2.webp"
+    ]
+  },
+  {
+    "slug": "tenways-ago-x",
+    "name": "Tenways AGO X",
+    "price": 1666.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Tenways AGO X – Trekking-E-Bike (Leistung 250 W, Akku 504–560 Wh, Reichweite bis 103 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Tenways AGO X ist ein Trekking-E-Bike für Alltag, Radreisen und lange Touren. Technische Eckdaten: Leistung 250 W; Drehmoment 80 Nm; Akku 504–560 Wh; Reichweite bis 103 km; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen City / Trekking. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Tenways AGO X mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Tenways",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "80 Nm",
+      "battery": "504–560 Wh",
+      "range": "bis 103 km",
+      "topSpeed": "25 km/h",
+      "frame": "City / Trekking"
+    },
+    "images": [
+      "/images/products/tenways-ago-x.webp",
+      "/images/products/tenways-ago-x-2.webp"
+    ]
+  },
+  {
+    "slug": "mondraker-crafty",
+    "name": "Mondraker Crafty",
+    "price": 5974.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Mondraker Crafty – E-Mountainbike (Leistung 250 W, Akku 750–800 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Mondraker Crafty ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line CX; Drehmoment 85 Nm; Akku 750–800 Wh; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen E-MTB Fully. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Mondraker Crafty mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Mondraker",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line CX",
+      "torque": "85 Nm",
+      "battery": "750–800 Wh",
+      "topSpeed": "25 km/h",
+      "frame": "E-MTB Fully"
+    },
+    "images": [
+      "/images/products/mondraker-crafty.webp",
+      "/images/products/mondraker-crafty-2.webp"
+    ]
+  },
+  {
+    "slug": "focus-jam",
+    "name": "Focus JAM²",
+    "price": 3499.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Focus JAM² – E-Mountainbike (Leistung 250 W, Akku 600–800 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Focus JAM² ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line CX; Drehmoment 85 Nm; Akku 600–800 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 24,4 kg; Typ / Rahmen E-MTB Fully. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Focus JAM² mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Focus",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line CX",
+      "torque": "85 Nm",
+      "battery": "600–800 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "24,4 kg",
+      "frame": "E-MTB Fully"
+    },
+    "images": [
+      "/images/products/focus-jam.webp",
+      "/images/products/focus-jam-2.webp"
+    ]
+  },
+  {
+    "slug": "trek-powerfly",
+    "name": "Trek Powerfly",
+    "price": 3295.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Trek Powerfly – E-Mountainbike (Leistung 250 W, Akku 500–800 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Trek Powerfly ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line CX; Drehmoment 85 Nm; Akku 500–800 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 24,7 kg; Typ / Rahmen E-MTB. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Trek Powerfly mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Trek",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line CX",
+      "torque": "85 Nm",
+      "battery": "500–800 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "24,7 kg",
+      "frame": "E-MTB"
+    },
+    "images": [
+      "/images/products/trek-powerfly.webp",
+      "/images/products/trek-powerfly-2.webp"
+    ]
+  },
+  {
+    "slug": "vanmoof-s5",
+    "name": "VanMoof S5",
+    "price": 2300.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "VanMoof S5 – City-E-Bike (Leistung 250 W, Akku 487 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "VanMoof S5 ist ein City-E-Bike für den täglichen Weg zur Arbeit und in der Stadt. Technische Eckdaten: Leistung 250 W; Drehmoment 68 Nm; Akku 487 Wh; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen City. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie VanMoof S5 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "VanMoof",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "68 Nm",
+      "battery": "487 Wh",
+      "topSpeed": "25 km/h",
+      "frame": "City"
+    },
+    "images": [
+      "/images/products/vanmoof-s5.webp",
+      "/images/products/vanmoof-s5-2.webp"
+    ]
+  },
+  {
+    "slug": "brompton-electric",
+    "name": "Brompton Electric",
+    "price": 4249.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Brompton Electric – Falt-E-Bike (Leistung 250 W, Akku 345 Wh, Reichweite 30–70 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Brompton Electric ist ein Falt-E-Bike für Pendler, Bahn, Auto und kleine Wohnungen. Technische Eckdaten: Leistung 250 W; Akku 345 Wh; Reichweite 30–70 km; Höchstgeschwindigkeit 25 km/h; Gewicht 17,6 kg; Typ / Rahmen Faltrad. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Brompton Electric mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Brompton",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "battery": "345 Wh",
+      "range": "30–70 km",
+      "topSpeed": "25 km/h",
+      "weight": "17,6 kg",
+      "frame": "Faltrad"
+    },
+    "images": [
+      "/images/products/brompton-electric.webp",
+      "/images/products/brompton-electric-2.webp"
+    ]
+  },
+  {
+    "slug": "urban-arrow-family",
+    "name": "Urban Arrow Family",
+    "price": 4974.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Urban Arrow Family – Lasten-E-Bike (Leistung 250 W, Akku 500–750 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Urban Arrow Family ist ein Lasten-E-Bike für Kinder, Einkäufe und schwere Transporte. Technische Eckdaten: Leistung 250 W; Motor Bosch Cargo Line; Drehmoment 85 Nm; Akku 500–750 Wh; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen Cargo. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Urban Arrow Family mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Urban Arrow",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Cargo Line",
+      "torque": "85 Nm",
+      "battery": "500–750 Wh",
+      "topSpeed": "25 km/h",
+      "frame": "Cargo"
+    },
+    "images": [
+      "/images/products/urban-arrow-family.webp",
+      "/images/products/urban-arrow-family-2.webp"
+    ]
+  },
+  {
+    "slug": "talaria-mx4",
+    "name": "Talaria MX4",
+    "price": 4784.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Talaria MX4 – E-Offroad-Motorrad (Akku 60 V / 38–45 Ah, Typ / Rahmen Aluminium 6061). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Talaria MX4 ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Akku 60 V / 38–45 Ah; Typ / Rahmen Aluminium 6061. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Talaria MX4 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Talaria",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "battery": "60 V / 38–45 Ah",
+      "frame": "Aluminium 6061"
+    },
+    "images": [
+      "/images/products/talaria-mx4.webp",
+      "/images/products/talaria-mx4-2.webp"
+    ]
+  },
+  {
+    "slug": "lapierre-overvolt",
+    "name": "Lapierre Overvolt",
+    "price": 3540.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Lapierre Overvolt – E-Mountainbike (Leistung 250 W, Akku 600–800 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Lapierre Overvolt ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line CX; Drehmoment 85 Nm; Akku 600–800 Wh; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen E-MTB. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Lapierre Overvolt mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Lapierre",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line CX",
+      "torque": "85 Nm",
+      "battery": "600–800 Wh",
+      "topSpeed": "25 km/h",
+      "frame": "E-MTB"
+    },
+    "images": [
+      "/images/products/lapierre-overvolt.webp",
+      "/images/products/lapierre-overvolt-2.webp"
+    ]
+  },
+  {
+    "slug": "cube-reaction-hybrid-pro",
+    "name": "Cube Reaction Hybrid Pro",
+    "price": 2379.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Cube Reaction Hybrid Pro – E-Mountainbike (Leistung 250 W, Akku 800 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Cube Reaction Hybrid Pro ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line CX; Drehmoment 85 Nm; Akku 800 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 26,9 kg; Typ / Rahmen E-MTB Hardtail. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Cube Reaction Hybrid Pro mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Cube",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line CX",
+      "torque": "85 Nm",
+      "battery": "800 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "26,9 kg",
+      "frame": "E-MTB Hardtail"
+    },
+    "images": [
+      "/images/products/cube-reaction-hybrid-pro.webp",
+      "/images/products/cube-reaction-hybrid-pro-2.webp"
+    ]
+  },
+  {
+    "slug": "gazelle-ultimate-c380",
+    "name": "Gazelle Ultimate C380",
+    "price": 3900.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Gazelle Ultimate C380 – City-E-Bike (Leistung 250 W, Akku 540–800 Wh, Reichweite bis 99 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Gazelle Ultimate C380 ist ein City-E-Bike für den täglichen Weg zur Arbeit und in der Stadt. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line; Drehmoment 85 Nm; Akku 540–800 Wh; Reichweite bis 99 km; Höchstgeschwindigkeit 25 km/h; Gewicht 27 kg; Typ / Rahmen Trekking. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Gazelle Ultimate C380 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Gazelle",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line",
+      "torque": "85 Nm",
+      "battery": "540–800 Wh",
+      "range": "bis 99 km",
+      "topSpeed": "25 km/h",
+      "weight": "27 kg",
+      "frame": "Trekking"
+    },
+    "images": [
+      "/images/products/gazelle-ultimate-c380.webp",
+      "/images/products/gazelle-ultimate-c380-2.webp"
+    ]
+  },
+  {
+    "slug": "specialized-turbo-vado",
+    "name": "Specialized Turbo Vado",
+    "price": 2745.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Specialized Turbo Vado – Trekking-E-Bike (Leistung 250 W, Akku 320–710 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Specialized Turbo Vado ist ein Trekking-E-Bike für Alltag, Radreisen und lange Touren. Technische Eckdaten: Leistung 250 W; Drehmoment 70 Nm; Akku 320–710 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 28,6 kg; Typ / Rahmen Trekking. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Specialized Turbo Vado mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Specialized",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "70 Nm",
+      "battery": "320–710 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "28,6 kg",
+      "frame": "Trekking"
+    },
+    "images": [
+      "/images/products/specialized-turbo-vado.webp",
+      "/images/products/specialized-turbo-vado-2.webp"
+    ]
+  },
+  {
+    "slug": "specialized-turbo-levo-sl",
+    "name": "Specialized Turbo Levo SL",
+    "price": 5919.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Specialized Turbo Levo SL – E-Mountainbike (Leistung 250 W, Akku 320–360 Wh). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Specialized Turbo Levo SL ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Specialized SL 1.2; Drehmoment 50 Nm; Akku 320–360 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 18,9 kg; Typ / Rahmen E-MTB Fully (Light). Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Specialized Turbo Levo SL mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Specialized",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Specialized SL 1.2",
+      "torque": "50 Nm",
+      "battery": "320–360 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "18,9 kg",
+      "frame": "E-MTB Fully (Light)"
+    },
+    "images": [
+      "/images/products/specialized-turbo-levo-sl.webp",
+      "/images/products/specialized-turbo-levo-sl-2.webp"
+    ]
+  },
+  {
+    "slug": "giant-talon-e",
+    "name": "Giant Talon E+",
+    "price": 2599.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Giant Talon E+ – E-Mountainbike (Leistung 250 W, Akku 430 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Giant Talon E+ ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Drehmoment 75 Nm; Akku 430 Wh; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen E-MTB Hardtail. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Giant Talon E+ mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Giant",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "75 Nm",
+      "battery": "430 Wh",
+      "topSpeed": "25 km/h",
+      "frame": "E-MTB Hardtail"
+    },
+    "images": [
+      "/images/products/giant-talon-e.webp",
+      "/images/products/giant-talon-e-2.webp"
+    ]
+  },
+  {
+    "slug": "scott-patron",
+    "name": "Scott Patron",
+    "price": 4121.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Scott Patron – E-Mountainbike (Leistung 250 W, Akku 800 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Scott Patron ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line CX; Drehmoment 85 Nm; Akku 800 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 25,3 kg; Typ / Rahmen E-MTB Fully. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Scott Patron mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Scott",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line CX",
+      "torque": "85 Nm",
+      "battery": "800 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "25,3 kg",
+      "frame": "E-MTB Fully"
+    },
+    "images": [
+      "/images/products/scott-patron.webp",
+      "/images/products/scott-patron-2.webp"
+    ]
+  },
+  {
+    "slug": "talaria-mx3",
+    "name": "Talaria MX3",
+    "price": 4508.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Talaria MX3 – E-Offroad-Motorrad (Akku 60 V / 38,4 Ah, Reichweite 80 km, Gewicht 63 kg). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Talaria MX3 ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Drehmoment 34 Nm (Motor); Akku 60 V / 38,4 Ah; Reichweite 80 km; Gewicht 63 kg; Typ / Rahmen Aluminium 6061. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Talaria MX3 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Talaria",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "torque": "34 Nm (Motor)",
+      "battery": "60 V / 38,4 Ah",
+      "range": "80 km",
+      "weight": "63 kg",
+      "frame": "Aluminium 6061"
+    },
+    "images": [
+      "/images/products/talaria-mx3.webp",
+      "/images/products/talaria-mx3-2.webp"
+    ]
+  },
+  {
+    "slug": "canyon-spectral-on",
+    "name": "Canyon Spectral:ON",
+    "price": 3449.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Canyon Spectral:ON – E-Mountainbike (Leistung 250 W, Akku 800 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Canyon Spectral:ON ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Shimano EP801; Drehmoment 85 Nm; Akku 800 Wh; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen E-MTB Fully. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Canyon Spectral:ON mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Canyon",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Shimano EP801",
+      "torque": "85 Nm",
+      "battery": "800 Wh",
+      "topSpeed": "25 km/h",
+      "frame": "E-MTB Fully"
+    },
+    "images": [
+      "/images/products/canyon-spectral-on.webp",
+      "/images/products/canyon-spectral-on-2.webp"
+    ]
+  },
+  {
+    "slug": "giant-explore-e",
+    "name": "Giant Explore E+",
+    "price": 4000.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Giant Explore E+ – Trekking-E-Bike (Leistung 250 W, Akku 625–800 Wh, Reichweite bis 200 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Giant Explore E+ ist ein Trekking-E-Bike für Alltag, Radreisen und lange Touren. Technische Eckdaten: Leistung 250 W; Drehmoment 85 Nm; Akku 625–800 Wh; Reichweite bis 200 km; Höchstgeschwindigkeit 25 km/h; Gewicht 29,1 kg; Typ / Rahmen Trekking. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Giant Explore E+ mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Giant",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "85 Nm",
+      "battery": "625–800 Wh",
+      "range": "bis 200 km",
+      "topSpeed": "25 km/h",
+      "weight": "29,1 kg",
+      "frame": "Trekking"
+    },
+    "images": [
+      "/images/products/giant-explore-e.webp",
+      "/images/products/giant-explore-e-2.webp"
+    ]
+  },
+  {
+    "slug": "tern-hsd",
+    "name": "Tern HSD",
+    "price": 3450.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Tern HSD – Lasten-E-Bike (Leistung 250 W, Akku 545 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Tern HSD ist ein Lasten-E-Bike für Kinder, Einkäufe und schwere Transporte. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line; Drehmoment 75 Nm; Akku 545 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 28,9 kg; Typ / Rahmen Cargo kompakt. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Tern HSD mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Tern",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line",
+      "torque": "75 Nm",
+      "battery": "545 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "28,9 kg",
+      "frame": "Cargo kompakt"
+    },
+    "images": [
+      "/images/products/tern-hsd.webp",
+      "/images/products/tern-hsd-2.webp"
+    ]
+  },
+  {
+    "slug": "babboe-curve",
+    "name": "Babboe Curve",
+    "price": 3700.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Babboe Curve – Lasten-E-Bike (Leistung 250 W, Akku 500 Wh, Reichweite 40–60 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Babboe Curve ist ein Lasten-E-Bike für Kinder, Einkäufe und schwere Transporte. Technische Eckdaten: Leistung 250 W; Motor Yamaha PW-ST; Drehmoment 70 Nm; Akku 500 Wh; Reichweite 40–60 km; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen Cargo. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Babboe Curve mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Babboe",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Yamaha PW-ST",
+      "torque": "70 Nm",
+      "battery": "500 Wh",
+      "range": "40–60 km",
+      "topSpeed": "25 km/h",
+      "frame": "Cargo"
+    },
+    "images": [
+      "/images/products/babboe-curve.webp",
+      "/images/products/babboe-curve-2.webp"
+    ]
+  },
+  {
+    "slug": "zero-fx",
+    "name": "Zero FX",
+    "price": 10115.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Zero FX – E-Offroad-Motorrad (Leistung 33 kW Peak / 15 kW, Akku 7,2 kWh, Reichweite 164 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Zero FX ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Leistung 33 kW Peak / 15 kW; Drehmoment 106 Nm; Akku 7,2 kWh; Reichweite 164 km; Höchstgeschwindigkeit 137 km/h; Gewicht 131 kg. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Zero FX mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Zero Motorcycles",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "33 kW Peak / 15 kW",
+      "torque": "106 Nm",
+      "battery": "7,2 kWh",
+      "range": "164 km",
+      "topSpeed": "137 km/h",
+      "weight": "131 kg"
+    },
+    "images": [
+      "/images/products/zero-fx.webp",
+      "/images/products/zero-fx-2.webp"
+    ]
+  },
+  {
+    "slug": "super73-rx",
+    "name": "Super73-RX",
+    "price": 4174.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Super73-RX – E-Bike im Moto-Style (Akku 960 Wh, Typ / Rahmen E-Moto Style). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Super73-RX ist ein E-Bike im Moto-Style für Style, Komfort und Spaß abseits befestigter Wege. Technische Eckdaten: Akku 960 Wh; Typ / Rahmen E-Moto Style. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Diese Leistungsklasse ist nicht als Pedelec eingestuft. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Super73-RX mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Super73",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "battery": "960 Wh",
+      "frame": "E-Moto Style"
+    },
+    "images": [
+      "/images/products/super73-rx.webp",
+      "/images/products/super73-rx-2.webp"
+    ]
+  },
+  {
+    "slug": "sur-ron-light-bee-l1e",
+    "name": "Sur-Ron Light Bee L1e",
+    "price": 4970.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Sur-Ron Light Bee L1e – E-Offroad-Motorrad (Akku 72 V / 35 Ah, Höchstgeschwindigkeit 45 km/h (L1e-B)). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Sur-Ron Light Bee L1e ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Akku 72 V / 35 Ah; Höchstgeschwindigkeit 45 km/h (L1e-B). Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Sur-Ron Light Bee L1e mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Sur-Ron",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "battery": "72 V / 35 Ah",
+      "topSpeed": "45 km/h (L1e-B)"
+    },
+    "images": [
+      "/images/products/sur-ron-light-bee-l1e.webp",
+      "/images/products/sur-ron-light-bee-l1e-2.webp"
+    ]
+  },
+  {
+    "slug": "cowboy-cruiser",
+    "name": "Cowboy Cruiser",
+    "price": 3299.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Cowboy Cruiser – City-E-Bike (Leistung 250 W, Akku 360 Wh, Reichweite 40–90 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Cowboy Cruiser ist ein City-E-Bike für den täglichen Weg zur Arbeit und in der Stadt. Technische Eckdaten: Leistung 250 W; Drehmoment 45 Nm; Akku 360 Wh; Reichweite 40–90 km; Höchstgeschwindigkeit 25 km/h; Gewicht 19,3 kg; Typ / Rahmen City. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Cowboy Cruiser mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Cowboy",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "45 Nm",
+      "battery": "360 Wh",
+      "range": "40–90 km",
+      "topSpeed": "25 km/h",
+      "weight": "19,3 kg",
+      "frame": "City"
+    },
+    "images": [
+      "/images/products/cowboy-cruiser.webp",
+      "/images/products/cowboy-cruiser-2.webp"
+    ]
+  },
+  {
+    "slug": "orbea-kemen",
+    "name": "Orbea Kemen",
+    "price": 3350.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Orbea Kemen – Trekking-E-Bike (Leistung 250 W, Akku 630 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Orbea Kemen ist ein Trekking-E-Bike für Alltag, Radreisen und lange Touren. Technische Eckdaten: Leistung 250 W; Motor Shimano EP600; Drehmoment 85 Nm; Akku 630 Wh; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen Trekking. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Orbea Kemen mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Orbea",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Shimano EP600",
+      "torque": "85 Nm",
+      "battery": "630 Wh",
+      "topSpeed": "25 km/h",
+      "frame": "Trekking"
+    },
+    "images": [
+      "/images/products/orbea-kemen.webp",
+      "/images/products/orbea-kemen-2.webp"
+    ]
+  },
+  {
+    "slug": "gazelle-arroyo",
+    "name": "Gazelle Arroyo",
+    "price": 2299.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Gazelle Arroyo – City-E-Bike (Leistung 250 W, Akku 500–600 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Gazelle Arroyo ist ein City-E-Bike für den täglichen Weg zur Arbeit und in der Stadt. Technische Eckdaten: Leistung 250 W; Motor Bosch Active Line Plus; Drehmoment 50 Nm; Akku 500–600 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 27,6 kg; Typ / Rahmen City. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Gazelle Arroyo mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Gazelle",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Active Line Plus",
+      "torque": "50 Nm",
+      "battery": "500–600 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "27,6 kg",
+      "frame": "City"
+    },
+    "images": [
+      "/images/products/gazelle-arroyo.webp",
+      "/images/products/gazelle-arroyo-2.webp"
+    ]
+  },
+  {
+    "slug": "79bike-falcon-pro",
+    "name": "79Bike Falcon Pro",
+    "price": 4416.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "79Bike Falcon Pro – E-Offroad-Motorrad (Leistung 10 kW Peak, Akku 72 V / 2,52 kWh). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "79Bike Falcon Pro ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Leistung 10 kW Peak; Akku 72 V / 2,52 kWh; Reichweite 120 km; Höchstgeschwindigkeit 90 km/h; Gewicht 59 kg; Typ / Rahmen Aluminium geschmiedet; Fahrwerk Fastace 2.0 USD, 200 mm Federweg; Bremsen Scheibenbremse 203 mm; Räder 19\" / 19\". Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie 79Bike Falcon Pro mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "79Bike",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "10 kW Peak",
+      "battery": "72 V / 2,52 kWh",
+      "range": "120 km",
+      "topSpeed": "90 km/h",
+      "weight": "59 kg",
+      "frame": "Aluminium geschmiedet",
+      "suspension": "Fastace 2.0 USD, 200 mm Federweg",
+      "brakes": "Scheibenbremse 203 mm",
+      "rim": "19\" / 19\""
+    },
+    "images": [
+      "/images/products/79bike-falcon-pro.webp",
+      "/images/products/79bike-falcon-pro-2.webp"
+    ]
+  },
+  {
+    "slug": "vanmoof-a5",
+    "name": "VanMoof A5",
+    "price": 2798.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "VanMoof A5 – City-E-Bike (Leistung 250 W, Akku 463–625 Wh, Reichweite bis 140 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "VanMoof A5 ist ein City-E-Bike für den täglichen Weg zur Arbeit und in der Stadt. Technische Eckdaten: Leistung 250 W; Akku 463–625 Wh; Reichweite bis 140 km; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen City. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie VanMoof A5 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "VanMoof",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "battery": "463–625 Wh",
+      "range": "bis 140 km",
+      "topSpeed": "25 km/h",
+      "frame": "City"
+    },
+    "images": [
+      "/images/products/vanmoof-a5.webp",
+      "/images/products/vanmoof-a5-2.webp"
+    ]
+  },
+  {
+    "slug": "merida-eone-sixty",
+    "name": "Merida eOne-Sixty",
+    "price": 3651.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Merida eOne-Sixty – E-Mountainbike (Leistung 250 W, Akku 630 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Merida eOne-Sixty ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Shimano EP801; Drehmoment 85 Nm; Akku 630 Wh; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen E-MTB Fully. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Merida eOne-Sixty mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Merida",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Shimano EP801",
+      "torque": "85 Nm",
+      "battery": "630 Wh",
+      "topSpeed": "25 km/h",
+      "frame": "E-MTB Fully"
+    },
+    "images": [
+      "/images/products/merida-eone-sixty.webp",
+      "/images/products/merida-eone-sixty-2.webp"
+    ]
+  },
+  {
+    "slug": "cube-kathmandu-hybrid-one",
+    "name": "Cube Kathmandu Hybrid One",
+    "price": 2729.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Cube Kathmandu Hybrid One – Trekking-E-Bike (Leistung 250 W, Akku 600–800 Wh). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Cube Kathmandu Hybrid One ist ein Trekking-E-Bike für Alltag, Radreisen und lange Touren. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line CX; Drehmoment 85 Nm; Akku 600–800 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 27,5 kg; Typ / Rahmen Trekking. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Cube Kathmandu Hybrid One mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Cube",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line CX",
+      "torque": "85 Nm",
+      "battery": "600–800 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "27,5 kg",
+      "frame": "Trekking"
+    },
+    "images": [
+      "/images/products/cube-kathmandu-hybrid-one.webp",
+      "/images/products/cube-kathmandu-hybrid-one-2.webp"
+    ]
+  },
+  {
+    "slug": "super73-s2",
+    "name": "Super73-S2",
+    "price": 3600.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Super73-S2 – E-Bike im Moto-Style (Akku 480–720 Wh, Typ / Rahmen E-Moto Style). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Super73-S2 ist ein E-Bike im Moto-Style für Style, Komfort und Spaß abseits befestigter Wege. Technische Eckdaten: Akku 480–720 Wh; Typ / Rahmen E-Moto Style. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Diese Leistungsklasse ist nicht als Pedelec eingestuft. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Super73-S2 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Super73",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "battery": "480–720 Wh",
+      "frame": "E-Moto Style"
+    },
+    "images": [
+      "/images/products/super73-s2.webp",
+      "/images/products/super73-s2-2.webp"
+    ]
+  },
+  {
+    "slug": "riese-m-ller-charger4",
+    "name": "Riese & Müller Charger4",
+    "price": 2899.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Riese & Müller Charger4 – Trekking-E-Bike (Leistung 250 W, Akku 750 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Riese & Müller Charger4 ist ein Trekking-E-Bike für Alltag, Radreisen und lange Touren. Technische Eckdaten: Leistung 250 W; Motor Bosch Performance Line CX; Drehmoment 85 Nm; Akku 750 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 30,1 kg. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Riese & Müller Charger4 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Riese & MÃ¼ller",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Bosch Performance Line CX",
+      "torque": "85 Nm",
+      "battery": "750 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "30,1 kg"
+    },
+    "images": [
+      "/images/products/riese-m-ller-charger4.webp",
+      "/images/products/riese-m-ller-charger4-2.webp"
+    ]
+  },
+  {
+    "slug": "rose-backroad",
+    "name": "Rose Backroad+",
+    "price": 1699.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Rose Backroad+ – Gravel-E-Bike (Leistung 250 W, Akku 360 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Rose Backroad+ ist ein Gravel-E-Bike für Schotter, Asphalt und Bikepacking. Technische Eckdaten: Leistung 250 W; Motor Shimano EP8; Drehmoment 85 Nm; Akku 360 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 15,7 kg; Typ / Rahmen Gravel. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Rose Backroad+ mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Rose",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Shimano EP8",
+      "torque": "85 Nm",
+      "battery": "360 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "15,7 kg",
+      "frame": "Gravel"
+    },
+    "images": [
+      "/images/products/rose-backroad.webp",
+      "/images/products/rose-backroad-2.webp"
+    ]
+  },
+  {
+    "slug": "canyon-neuron-on",
+    "name": "Canyon Neuron:ON",
+    "price": 3999.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Canyon Neuron:ON – E-Mountainbike (Leistung 250 W, Akku 600–800 Wh, Höchstgeschwindigkeit 25 km/h). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Canyon Neuron:ON ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Shimano EP600 / EP801; Drehmoment 60–85 Nm; Akku 600–800 Wh; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen E-MTB Fully. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Canyon Neuron:ON mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Canyon",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Shimano EP600 / EP801",
+      "torque": "60–85 Nm",
+      "battery": "600–800 Wh",
+      "topSpeed": "25 km/h",
+      "frame": "E-MTB Fully"
+    },
+    "images": [
+      "/images/products/canyon-neuron-on.webp",
+      "/images/products/canyon-neuron-on-2.webp"
+    ]
+  },
+  {
+    "slug": "gocycle-g4",
+    "name": "Gocycle G4",
+    "price": 3799.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Gocycle G4 – Falt-E-Bike (Leistung 250 W, Akku 292–502 Wh, Reichweite bis 65 km). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Gocycle G4 ist ein Falt-E-Bike für Pendler, Bahn, Auto und kleine Wohnungen. Technische Eckdaten: Leistung 250 W; Akku 292–502 Wh; Reichweite bis 65 km; Höchstgeschwindigkeit 25 km/h; Gewicht 23 kg; Typ / Rahmen Faltrad. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Gocycle G4 mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Gocycle",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "battery": "292–502 Wh",
+      "range": "bis 65 km",
+      "topSpeed": "25 km/h",
+      "weight": "23 kg",
+      "frame": "Faltrad"
+    },
+    "images": [
+      "/images/products/gocycle-g4.webp",
+      "/images/products/gocycle-g4-2.webp"
+    ]
+  },
+  {
+    "slug": "giant-trance-e",
+    "name": "Giant Trance E+",
+    "price": 3439.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Giant Trance E+ – E-Mountainbike (Leistung 250 W, Höchstgeschwindigkeit 25 km/h, Typ / Rahmen E-MTB Fully). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Giant Trance E+ ist ein E-Mountainbike für Trails, Anstiege und Bikepark-Touren. Technische Eckdaten: Leistung 250 W; Motor Yamaha SyncDrive Pro; Drehmoment 85 Nm; Höchstgeschwindigkeit 25 km/h; Typ / Rahmen E-MTB Fully. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Giant Trance E+ mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Giant",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "motor": "Yamaha SyncDrive Pro",
+      "torque": "85 Nm",
+      "topSpeed": "25 km/h",
+      "frame": "E-MTB Fully"
+    },
+    "images": [
+      "/images/products/giant-trance-e.webp",
+      "/images/products/giant-trance-e-2.webp"
+    ]
+  },
+  {
+    "slug": "sur-ron-ultra-bee-road-version",
+    "name": "Sur-Ron Ultra Bee (road version)",
+    "price": 7199.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Sur-Ron Ultra Bee (road version) – E-Offroad-Motorrad (Leistung 12,5 kW Peak / 6 kW, Akku 74 V / 4,07 kWh). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Sur-Ron Ultra Bee (road version) ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Technische Eckdaten: Leistung 12,5 kW Peak / 6 kW; Akku 74 V / 4,07 kWh; Reichweite 100 km; Höchstgeschwindigkeit 90 km/h; Gewicht 85 kg; Typ / Rahmen Aluminium geschmiedet; Fahrwerk USD-Gabel 37 mm, 239 mm Federweg; Bremsen Hydraulische Scheibenbremse 240 mm; Räder 19\" / 19\". Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Sur-Ron Ultra Bee (road version) mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Sur-Ron",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "12,5 kW Peak / 6 kW",
+      "battery": "74 V / 4,07 kWh",
+      "range": "100 km",
+      "topSpeed": "90 km/h",
+      "weight": "85 kg",
+      "frame": "Aluminium geschmiedet",
+      "suspension": "USD-Gabel 37 mm, 239 mm Federweg",
+      "brakes": "Hydraulische Scheibenbremse 240 mm",
+      "rim": "19\" / 19\""
+    },
+    "images": [
+      "/images/products/sur-ron-ultra-bee-road-version.webp",
+      "/images/products/sur-ron-ultra-bee-road-version-2.webp"
+    ]
+  },
+  {
+    "slug": "kuberg-freerider",
+    "name": "Kuberg Freerider",
+    "price": 5299.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Kuberg Freerider – E-Offroad-Motorrad. Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
+    "description": "Kuberg Freerider ist ein elektrisches Offroad-Motorrad für Trails, Enduro- und Motocross-Strecken auf Privatgelände – ohne Kupplung, ohne Benzin, mit sofort anliegendem Drehmoment. Detaillierte technische Daten und Ausstattungsvarianten senden wir Ihnen auf Anfrage zu. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Kuberg Freerider mit Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Kuberg",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {},
+    "images": [
+      "/images/products/kuberg-freerider.webp",
+      "/images/products/kuberg-freerider-2.webp"
+    ]
   }
 ];
 
@@ -495,7 +3845,7 @@ export const POSTS: Post[] = [
 export const FAQ: FAQItem[] = [
   {
     question: 'Sind Ihre E-Motos und Hochleistungs-Umbausätze für den öffentlichen Straßenverkehr (StVZO) zugelassen?',
-    answer: 'Nein, E-Motos und Umbausätze mit mehr als 250 Watt oder Geschwindigkeiten über 25 km/h sind reine Offroad-Sportgeräte ohne Straßenzulassung. Der Betrieb ist ausschließlich auf abgesperrtem Privatgelände oder speziellen Rennstrecken gestattet. Einzige Ausnahme ist unser 250W Pedelec-Kit nach EN 15194, das zu 100% StVZO-konform im Straßenverkehr gefahren werden darf.'
+    answer: 'Nein, E-Motos und Umbausätze mit mehr als 250 Watt oder Geschwindigkeiten über 25 km/h sind reine Offroad-Sportgeräte ohne Straßenzulassung. Der Betrieb ist ausschließlich auf abgesperrtem Privatgelände oder speziellen Rennstrecken gestattet. Einzige Ausnahme ist unser 250W Pedelec-Kit nach EN 15194, das zu Pedelec-konform nach EN 15194 im Straßenverkehr gefahren werden darf.'
   },
   {
     question: 'Warum bieten Sie weder PayPal noch direkte Kreditkarteneingabe an?',
@@ -518,6 +3868,258 @@ export const FAQ: FAQItem[] = [
     answer: 'Ja. Gewerbliche Zweiradwerkstätten, Fachhändler und Rennsport-Teams mit verifizierter USt-IdNr. können über unser B2B-Großhandelsportal gestaffelte Rabatte, Direktbelieferung per Spedition sowie Priority-Teileversorgung anfragen. Nach Prüfung der Gewerbeanmeldung schalten wir Ihren Händler-Zugang innerhalb von 24 Stunden frei.'
   }
 ];
+
+// SEO keyword map per locale (source: docs/research/10-product-keyword-map.md + keyword-map-all-pages.csv, Semrush Dec 2026, KD ≤28).
+// Locales without an entry fall back to the default metadata. Edit here, never in page files.
+export const SEO = {
+  home: {
+    'de': {
+      primary: 'e motorrad kaufen',
+      secondary: ['elektro motorrad kaufen', 'elektromotorrad kaufen', 'elektromotorrad preis', 'e motorrad preis', 'elektro motorrad preis'],
+      title: 'E-Motorrad kaufen – E-Motos & Umbausätze | E-MOTO EUROPE',
+      description: 'E-Motorrad kaufen bei E-MOTO EUROPE: Elektro-Motorräder für Privatgelände und Rennstrecke, Umbausätze und Akkus. Versand EU-weit, 5% Krypto-Rabatt.'
+    },
+    'de-CH': {
+      primary: 'e motorrad',
+      secondary: ['elektromotorrad kaufen', 'elektro motorrad kaufen', 'e motorrad kaufen'],
+      title: 'E-Motorrad – Elektro-Motorräder & Kits | E-MOTO EUROPE',
+      description: 'E-Motorrad und Elektro-Motorrad kaufen: Offroad E-Motos, Umbausätze und Akkus mit Versand in die Schweiz. Ausschließlich für Privatgelände und Rennstrecken.'
+    },
+    'en': {
+      primary: 'electric motorbike for sale',
+      secondary: ['electric motorbike price', 'buy electric motorbike', 'cheap electric motorbike'],
+      title: 'Electric Motorbike for Sale – E-Motos | E-MOTO EUROPE',
+      description: 'Electric motorbike for sale: off-road e-motos for private land and race tracks, conversion kits and batteries. Shipped across the EU and to Switzerland.'
+    },
+    'fr': {
+      primary: 'moto electrique',
+      secondary: ['moto electrique pas cher', 'acheter moto electrique', 'acheter moto electrique adulte'],
+      title: 'Moto électrique – E-motos tout-terrain | E-MOTO EUROPE',
+      description: 'Moto électrique pas cher à acheter : e-motos tout-terrain pour terrain privé et circuit, kits de conversion et batteries. Livraison UE et Suisse.'
+    },
+    'it': {
+      primary: 'moto elettrica prezzo',
+      secondary: ['moto elettrica vendita', 'moto elettrica', 'moto elettrica economica'],
+      title: 'Moto elettrica prezzo – E-moto off-road | E-MOTO EUROPE',
+      description: 'Moto elettrica: prezzi e vendita di e-moto off-road per terreni privati e piste, kit di conversione e batterie. Spedizione in tutta l\'UE e in Svizzera.'
+    },
+    'es': {
+      primary: 'moto electrica precio',
+      secondary: ['moto electrica venta', 'moto electrica oferta', 'moto electrica barata'],
+      title: 'Moto eléctrica precio – E-motos off-road | E-MOTO EUROPE',
+      description: 'Moto eléctrica: precio, venta y ofertas de e-motos off-road para terreno privado y circuito, kits de conversión y baterías. Envío a la UE y Suiza.'
+    },
+    'nl': {
+      primary: 'elektrische motor kopen',
+      secondary: ['elektrische motor prijs', 'elektrische motor te koop', 'elektrische motor'],
+      title: 'Elektrische motor kopen – E-moto\'s | E-MOTO EUROPE',
+      description: 'Elektrische motor kopen: prijs en aanbod van offroad e-moto\'s voor privéterrein en circuit, ombouwsets en accu\'s. Verzending in de EU en Zwitserland.'
+    },
+    'pl': {
+      primary: 'motor elektryczny cena',
+      secondary: ['kup motor elektryczny', 'motor elektryczny sklep', 'motor elektryczny sprzedaż'],
+      title: 'Motor elektryczny cena – e-moto offroad | E-MOTO EUROPE',
+      description: 'Motor elektryczny: cena i sprzedaż motocykli offroad na teren prywatny i tor, zestawy konwersyjne i akumulatory. Wysyłka do UE i Szwajcarii.'
+    },
+    'pt': {
+      primary: 'moto eletrica preço',
+      secondary: ['comprar moto eletrica', 'moto eletrica venda', 'moto eletrica', 'mota eletrica', 'mota eletrica barata'],
+      title: 'Moto elétrica preço – E-motos off-road | E-MOTO EUROPE',
+      description: 'Moto elétrica: preço e venda de e-motos off-road para terreno privado e pista, kits de conversão e baterias. Envio para toda a UE e para a Suíça.'
+    },
+    'cs': {
+      primary: 'elektromotorka',
+      secondary: ['elektromotorka cena', 'koupit elektromotorka', 'elektromotorka prodej'],
+      title: 'Elektromotorka – cena a prodej e-moto | E-MOTO EUROPE',
+      description: 'Elektromotorka: cena a prodej offroad e-moto pro soukromé pozemky a závodní tratě, přestavbové sady a baterie. Doprava do celé EU a Švýcarska.'
+    }
+  },
+  categories: {
+    'komplette-e-motos': {
+      'de': {
+        primary: 'e dirt bike',
+        secondary: ['e dirt bike kaufen', 'e motocross kaufen', 'e crossbike kaufen', 'elektro enduro kaufen', 'elektro motocross kaufen', 'elektro cross kaufen', 'e enduro', 'elektro crossmotorrad'],
+        title: 'E-Dirt-Bike kaufen – E-Motocross & Enduro | E-MOTO EUROPE',
+        description: 'E-Dirt-Bike und Elektro-Motocross kaufen: E-Enduros und Crossbikes ausschließlich für Privatgelände und Rennstrecken (Off-Road only). Nicht StVZO-zulässig.'
+      },
+      'de-CH': {
+        primary: 'elektro dirt bike',
+        secondary: ['elektro dirtbike', 'e motocross kaufen', 'elektro cross kaufen', 'elektro motocross kaufen', 'elektro dirt bike kaufen'],
+        title: 'Elektro Dirt Bike – E-Motocross | E-MOTO EUROPE',
+        description: 'Elektro Dirt Bike und E-Motocross kaufen: Offroad E-Motos ausschließlich für Privatgelände und Rennstrecken. Lieferung in die Schweiz per Spedition.'
+      },
+      'en': {
+        primary: 'electric dirt bike for sale',
+        secondary: ['e dirt bike for sale', 'electric motocross bike for sale', 'electric scrambler for sale', 'electric enduro bike for sale', 'cheap electric motocross bike', 'e dirt bike price', 'electric trail bike for sale', 'electric off road bike for sale'],
+        title: 'Electric Dirt Bike for Sale – E-Motocross | E-MOTO EUROPE',
+        description: 'Electric dirt bike for sale: e-motocross, enduro and trail bikes for private land and race tracks only (off-road only). Freight delivery across the EU.'
+      },
+      'fr': {
+        primary: 'enduro electrique prix',
+        secondary: ['moto cross electrique pas cher', 'acheter enduro electrique', 'enduro electrique pas cher', 'enduro electrique promo', 'enduro electrique en vente'],
+        title: 'Enduro électrique prix – Moto cross | E-MOTO EUROPE',
+        description: 'Enduro électrique : prix et achat de motos cross électriques pas cher, réservées au terrain privé et au circuit (off-road only). Livraison dans l\'UE.'
+      },
+      'it': {
+        primary: 'moto cross elettrica adulti prezzo',
+        secondary: ['moto cross elettrica prezzo', 'enduro elettrica prezzo', 'acquista moto cross elettrica adulti', 'moto cross elettrica adulti offerta', 'moto cross elettrica adulti in vendita'],
+        title: 'Moto cross elettrica adulti prezzo | E-MOTO EUROPE',
+        description: 'Moto cross elettrica per adulti: prezzi e offerte di enduro elettriche esclusivamente per terreni privati e piste (off-road only). Spedizione UE.'
+      },
+      'es': {
+        primary: 'moto enduro electrica precio',
+        secondary: ['moto electrica cross precio', 'moto cross electrica precio', 'comprar moto enduro electrica', 'moto enduro electrica oferta', 'moto enduro electrica en venta'],
+        title: 'Moto enduro eléctrica precio | E-MOTO EUROPE',
+        description: 'Moto enduro eléctrica: precio y ofertas de motos cross eléctricas solo para terreno privado y circuito (off-road only). Envío a la UE y Suiza.'
+      },
+      'nl': {
+        primary: 'elektrische dirtbike',
+        secondary: ['elektrische dirtbike kopen', 'elektrische crossmotor kopen', 'elektrische crossmotor prijs', 'elektrische enduro te koop', 'elektrische offroad motor', 'elektrische motorcross kopen', 'elektrische crossmotor te koop', 'elektrische crossmotor'],
+        title: 'Elektrische dirtbike kopen – Crossmotor | E-MOTO EUROPE',
+        description: 'Elektrische dirtbike en crossmotor kopen: offroad e-moto\'s uitsluitend voor privéterrein en circuit (off-road only). Levering in de hele EU.'
+      },
+      'pl': {
+        primary: 'elektryczny cross cena',
+        secondary: ['kup elektryczny cross', 'elektryczny cross sklep', 'elektryczny cross sprzedaż', 'elektryczny cross promocja', 'zamów elektryczny cross'],
+        title: 'Elektryczny cross cena – motocykle offroad | E-MOTO EUROPE',
+        description: 'Elektryczny cross: cena i sprzedaż motocykli crossowych wyłącznie na teren prywatny i tor (off-road only). Wysyłka spedycją do całej UE.'
+      },
+      'cs': {
+        primary: 'elektricke enduro',
+        secondary: ['elektricke enduro cena', 'koupit elektricke enduro', 'elektricke enduro prodej', 'elektricke enduro akce', 'elektricke enduro e-shop'],
+        title: 'Elektrické enduro – cena a prodej | E-MOTO EUROPE',
+        description: 'Elektrické enduro a motokros: cena a prodej offroad e-moto výhradně pro soukromé pozemky a tratě (off-road only). Doprava spedicí po celé EU.'
+      }
+    },
+    'e-bike-umbausaetze': {
+      'de': {
+        primary: 'e bike umbausatz mit akku',
+        secondary: ['e bike umbausatz kaufen', 'e bike umbausatz mit akku kaufen', 'e bike umbausatz mit akku preis', 'e bike umbausatz mit akku günstig', 'e bike umbausatz mit akku angebot'],
+        title: 'E-Bike Umbausatz mit Akku kaufen | E-MOTO EUROPE',
+        description: 'E-Bike Umbausatz mit Akku kaufen: 250W Pedelec-Kits nach EN 15194 und Offroad-Umbausätze 1000–5000W (nur Privatgelände). Versand EU-weit.'
+      },
+      'en': {
+        primary: 'ebike conversion kit for sale',
+        secondary: ['cheap ebike conversion kit', 'buy ebike conversion kit', 'ebike conversion kit deal', 'buy ebike conversion kit online', 'ebike conversion kit dealer'],
+        title: 'E-Bike Conversion Kit for Sale | E-MOTO EUROPE',
+        description: 'E-bike conversion kit for sale: 250W pedelec kits to EN 15194 and 1000–5000W off-road kits for private land only. Shipped across the EU and Switzerland.'
+      },
+      'it': {
+        primary: 'kit conversione bici elettrica prezzo',
+        secondary: ['acquista kit conversione bici elettrica', 'kit conversione bici elettrica offerta', 'kit conversione bici elettrica in vendita', 'kit conversione bici elettrica online', 'rivenditore kit conversione bici elettrica'],
+        title: 'Kit conversione bici elettrica prezzo | E-MOTO EUROPE',
+        description: 'Kit conversione bici elettrica: prezzi di kit pedelec 250W conformi EN 15194 e kit off-road 1000–5000W solo per terreni privati. Spedizione UE.'
+      },
+      'nl': {
+        primary: 'bafang ombouwset',
+        secondary: ['voorwielmotor ombouwset', 'bafang middenmotor kopen', 'ombouwset elektrische fiets', 'bafang ombouwset kopen', 'bafang ombouwset prijs'],
+        title: 'Bafang ombouwset – E-bike ombouwsets | E-MOTO EUROPE',
+        description: 'Bafang ombouwset en ombouwset voor je elektrische fiets: 250W pedelec-kits (EN 15194) en offroad-kits tot 5000W voor privéterrein. Levering in de EU.'
+      },
+      'pl': {
+        primary: 'bafang zestaw',
+        secondary: ['bafang zestaw cena', 'kup bafang zestaw', 'bafang zestaw sklep', 'bafang zestaw sprzedaż', 'bafang zestaw promocja'],
+        title: 'Bafang zestaw – zestawy konwersji e-bike | E-MOTO EUROPE',
+        description: 'Bafang zestaw: zestawy konwersji pedelec 250 W (EN 15194) i zestawy offroad do 5000 W wyłącznie na teren prywatny. Wysyłka do całej UE.'
+      }
+    },
+    'akkus-ladetechnik': {
+      'de': {
+        primary: 'e bike akku kaufen',
+        secondary: ['e bike akku 36v', 'e bike akku 52v', 'e bike akku preis', 'e bike akku günstig', 'e bike akku angebot'],
+        title: 'E-Bike Akku kaufen – 52V, 60V & 72V | E-MOTO EUROPE',
+        description: 'E-Bike Akku kaufen: 52V, 60V und 72V Lithium-Akkus mit Smart-BMS. Traktionsakkus über 100Wh als Gefahrgut ADR Klasse 9 (UN 3480) per Spedition.'
+      },
+      'de-CH': {
+        primary: 'e bike akku kaufen',
+        secondary: ['e bike akku preis', 'e bike akku günstig', 'e bike akku angebot', 'e bike akku online bestellen', 'e bike akku händler'],
+        title: 'E-Bike Akku kaufen – Akkus & Ladegeräte | E-MOTO EUROPE',
+        description: 'E-Bike Akku kaufen: Lithium-Akkus und Ladegeräte für E-Bikes und E-Motos. Versand in die Schweiz gemäß ADR Klasse 9 (UN 3480 / UN 3481).'
+      },
+      'en': {
+        primary: 'ebike battery for sale',
+        secondary: ['cheap ebike battery', '72v battery price', 'buy ebike battery', 'ebike battery price', 'ebike battery deal'],
+        title: 'E-Bike Battery for Sale – 52V to 72V | E-MOTO EUROPE',
+        description: 'E-bike battery for sale: 52V, 60V and 72V lithium packs with smart BMS and chargers. Packs over 100Wh ship as ADR Class 9 dangerous goods (UN 3480).'
+      },
+      'fr': {
+        primary: 'batterie velo electrique prix',
+        secondary: ['acheter batterie velo electrique', 'batterie velo electrique pas cher', 'batterie velo electrique promo', 'batterie velo electrique en vente', 'commander batterie velo electrique'],
+        title: 'Batterie vélo électrique prix – 52V à 72V | E-MOTO EUROPE',
+        description: 'Batterie vélo électrique : prix des batteries lithium 52V, 60V et 72V avec BMS. Expédition en marchandise dangereuse ADR classe 9 (UN 3480).'
+      },
+      'it': {
+        primary: 'batteria bici elettrica prezzo',
+        secondary: ['acquista batteria bici elettrica', 'batteria bici elettrica offerta', 'batteria bici elettrica in vendita', 'batteria bici elettrica online', 'rivenditore batteria bici elettrica'],
+        title: 'Batteria bici elettrica prezzo | E-MOTO EUROPE',
+        description: 'Batteria bici elettrica: prezzi di batterie al litio 52V, 60V e 72V con BMS smart. Spedizione come merce pericolosa ADR classe 9 (UN 3480).'
+      },
+      'es': {
+        primary: 'comprar bateria bicicleta electrica',
+        secondary: ['bateria bicicleta electrica precio', 'bateria bicicleta electrica oferta', 'bateria bicicleta electrica en venta', 'bateria bicicleta electrica online', 'distribuidor bateria bicicleta electrica'],
+        title: 'Comprar batería bicicleta eléctrica | E-MOTO EUROPE',
+        description: 'Comprar batería para bicicleta eléctrica: baterías de litio 52V, 60V y 72V con BMS inteligente. Envío como mercancía peligrosa ADR clase 9 (UN 3480).'
+      },
+      'nl': {
+        primary: 'accu elektrische fiets kopen',
+        secondary: ['accu elektrische fiets prijs', 'accu elektrische fiets aanbieding', 'accu elektrische fiets kosten', 'accu elektrische fiets bestellen', 'accu elektrische fiets dealer'],
+        title: 'Accu elektrische fiets kopen – 52V-72V | E-MOTO EUROPE',
+        description: 'Accu elektrische fiets kopen: lithium-accu\'s van 52V, 60V en 72V met smart BMS. Verzending als gevaarlijke stof ADR klasse 9 (UN 3480).'
+      },
+      'pl': {
+        primary: 'bateria do roweru elektrycznego cena',
+        secondary: ['kup bateria do roweru elektrycznego', 'bateria do roweru elektrycznego sklep', 'bateria do roweru elektrycznego sprzedaż', 'bateria do roweru elektrycznego promocja', 'zamów bateria do roweru elektrycznego'],
+        title: 'Bateria do roweru elektrycznego cena | E-MOTO EUROPE',
+        description: 'Bateria do roweru elektrycznego: ceny akumulatorów litowych 52V, 60V i 72V ze smart BMS. Wysyłka jako towar niebezpieczny ADR klasa 9 (UN 3480).'
+      }
+    },
+    'komponenten-drivetrain': {
+      'de': {
+        primary: 'sur ron ersatzteile',
+        secondary: ['sur ron ersatzteile kaufen', 'sur ron ersatzteile preis', 'sur ron ersatzteile günstig', 'sur ron ersatzteile angebot', 'sur ron ersatzteile online bestellen'],
+        title: 'Sur-Ron Ersatzteile – Controller & Gasgriffe | E-MOTO EUROPE',
+        description: 'Sur-Ron Ersatzteile kaufen: Controller, CNC-Gasgriffe, Drehmomentstützen und Kettenkits. Offroad- und Tuning-Teile, nicht zulässig im Geltungsbereich der StVZO.'
+      }
+    },
+    'sicherheitsausruestung': {
+      'fr': {
+        primary: 'equipement moto cross',
+        secondary: ['equipement moto cross prix', 'acheter equipement moto cross', 'equipement moto cross pas cher', 'equipement moto cross promo', 'equipement moto cross en vente'],
+        title: 'Équipement moto cross – Casques | E-MOTO EUROPE',
+        description: 'Équipement moto cross : casques ECE 22.06, protections et accessoires pour e-motos tout-terrain. Livraison dans toute l\'Union européenne et en Suisse.'
+      },
+      'it': {
+        primary: 'abbigliamento cross',
+        secondary: ['abbigliamento cross prezzo', 'acquista abbigliamento cross', 'abbigliamento cross offerta', 'abbigliamento cross in vendita', 'abbigliamento cross online'],
+        title: 'Abbigliamento cross – Caschi & protezioni | E-MOTO EUROPE',
+        description: 'Abbigliamento cross: caschi ECE 22.06, protezioni e accessori per e-moto off-road. Spedizione in tutta l\'Unione europea e in Svizzera, tracciata.'
+      },
+      'nl': {
+        primary: 'crosskleding',
+        secondary: ['crosskleding kopen', 'crosskleding prijs', 'crosskleding aanbieding', 'crosskleding kosten', 'crosskleding bestellen'],
+        title: 'Crosskleding – Helmen & bescherming | E-MOTO EUROPE',
+        description: 'Crosskleding kopen: ECE 22.06 helmen, bodyprotectors en accessoires voor offroad e-moto\'s. Levering in de hele Europese Unie en in Zwitserland.'
+      },
+      'pt': {
+        primary: 'equipamento motocross',
+        secondary: ['equipamento motocross preço', 'comprar equipamento motocross', 'equipamento motocross à venda', 'equipamento motocross promoção', 'loja equipamento motocross'],
+        title: 'Equipamento motocross – Capacetes | E-MOTO EUROPE',
+        description: 'Equipamento motocross: capacetes ECE 22.06, proteções e acessórios para e-motos todo o terreno. Envio para toda a União Europeia e para a Suíça.'
+      }
+    }
+  },
+  posts: {
+    'stvzo-recht-e-moto-pedelec-deutschland-2026': {
+      'de': {
+        primary: 'talaria straßenzulassung',
+        secondary: ['sur ron zulassung', 'e dirt bike straßenzulassung', 'talaria straßenzulassung ratgeber', 'talaria straßenzulassung erklärt', 'talaria straßenzulassung überblick'],
+        tags: ['e-moto regeln', 'e-moto gesetz', 'e-moto versicherung', 'e-moto kennzeichen', 'e-moto bußgeld', 'e-moto voraussetzungen', 'e-moto stvzo', 'e-moto l1e', 'e-moto privatgelände', 'e-moto coc papiere'],
+        title: 'Talaria Straßenzulassung? StVZO, L1e & Pedelec erklärt',
+        description: 'Talaria und Sur-Ron haben ohne L1e-B CoC keine Straßenzulassung. Was StVZO, EN 15194 und der Betrieb auf Privatgelände für E-Motos bedeuten.'
+      }
+    }
+  }
+}
 
 export const COMPLIANCE = {
   bannedTerms: [

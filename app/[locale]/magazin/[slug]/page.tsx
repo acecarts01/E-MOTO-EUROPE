@@ -1,6 +1,6 @@
 import React from 'react';
 import { notFound } from 'next/navigation';
-import { POSTS, SITE } from '@/src/config/site';
+import { POSTS, SITE, SEO } from '@/src/config/site';
 import { JsonLd } from '@/src/components/JsonLd';
 import { BlogPostClient } from '@/src/components/BlogPostClient';
 
@@ -21,10 +21,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug, locale } = await params;
   const post = POSTS.find(p => p.slug === slug);
   if (!post) return {};
+  const seo = (SEO.posts as Record<string, Record<string, { title: string; description: string }>>)[post.slug]?.[locale];
 
   return {
-    title: `${post.title} | ${SITE.name}`,
-    description: post.excerpt,
+    title: seo?.title ?? `${post.title} | ${SITE.name}`,
+    description: seo?.description ?? post.excerpt,
     alternates: {
       canonical: `https://${SITE.domain}/${locale}/magazin/${post.slug}/`,
     },

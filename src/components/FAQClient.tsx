@@ -13,7 +13,7 @@ export function FAQClient() {
   const faqItems = t.faqItems || [];
 
   return (
-    <div className="py-12 bg-[#09090c]">
+    <div className="py-12 bg-[#070910]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         
         {/* Breadcrumb */}
@@ -27,7 +27,7 @@ export function FAQClient() {
 
         {/* Title */}
         <div className="space-y-3">
-          <div className="inline-block px-2.5 py-1 bg-[#1a1a26] border border-[#2b2b3e] text-slate-300 text-xs font-mono rounded">
+          <div className="inline-block px-2.5 py-1 bg-[#191B22] border border-[#2B2D34] text-slate-300 text-xs font-mono rounded">
             {(t.faqPage as any)?.badge || 'WISSENSDATENBANK & SUPPORT'}
           </div>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-white font-mono tracking-tight">
@@ -44,10 +44,10 @@ export function FAQClient() {
             faqItems.map((item: any, idx: number) => (
               <div
                 key={idx}
-                className="bg-[#121218] border border-white/5 rounded-2xl p-5 sm:p-7 space-y-4 shadow-xl"
+                className="bg-[#11131A] border border-white/5 rounded-2xl p-5 sm:p-7 space-y-4 shadow-xl"
               >
                 <h2 className="text-sm sm:text-base font-bold text-white flex items-start gap-4 font-mono">
-                  <span className="text-[#FF3B30] shrink-0">{String(idx + 1).padStart(2, '0')}.</span>
+                  <span className="text-[#7FA8FF] shrink-0">{String(idx + 1).padStart(2, '0')}.</span>
                   <span>{item.question}</span>
                 </h2>
                 <div className="text-xs sm:text-sm text-slate-300 leading-relaxed pl-9 border-l border-white/5 font-sans">
@@ -63,8 +63,8 @@ export function FAQClient() {
         </div>
 
         {/* Direct Support Contact Box */}
-        <div className="bg-[#121218] border border-white/10 rounded-2xl p-6 sm:p-10 space-y-8 relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-64 h-64 bg-[#FF3B30]/5 rounded-full blur-3xl pointer-events-none" />
+        <div className="bg-[#11131A] border border-white/10 rounded-2xl p-6 sm:p-10 space-y-8 relative overflow-hidden">
+          <div className="absolute top-0 right-0 w-64 h-64 bg-[#2F6BFF]/5 rounded-full blur-3xl pointer-events-none" />
           
           <div className="relative z-10">
             <h2 className="text-base font-bold text-white font-mono uppercase tracking-wide">
@@ -91,7 +91,7 @@ export function FAQClient() {
               href={`tel:${CONTACT.phoneClean}`}
               className="p-4 bg-white/[0.03] hover:bg-white/[0.06] border border-white/10 rounded-xl transition-all flex items-center gap-4 group"
             >
-              <Phone className="w-6 h-6 text-[#FF3B30] shrink-0 group-hover:scale-110 transition-transform" />
+              <Phone className="w-6 h-6 text-[#7FA8FF] shrink-0 group-hover:scale-110 transition-transform" />
               <div>
                 <div className="font-bold text-white uppercase tracking-tight">{t.chat?.phoneDirect || 'Telefon'}</div>
                 <div className="text-[10px] text-slate-500 mt-0.5">{CONTACT.phone}</div>
@@ -102,7 +102,7 @@ export function FAQClient() {
               href="/contact"
               className="p-4 bg-white/[0.03] hover:bg-white/[0.06] border border-white/10 rounded-xl transition-all flex items-center gap-4 group"
             >
-              <Mail className="w-6 h-6 text-[#00F0FF] shrink-0 group-hover:scale-110 transition-transform" />
+              <Mail className="w-6 h-6 text-[#FFB020] shrink-0 group-hover:scale-110 transition-transform" />
               <div>
                 <div className="font-bold text-white uppercase tracking-tight">{t.faqPage?.askEmail || 'Kontakt'}</div>
                 <div className="text-[10px] text-slate-500 mt-0.5">{t.contactPage?.breadcrumb || 'Anfrage schreiben'}</div>

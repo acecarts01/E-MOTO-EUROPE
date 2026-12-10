@@ -59,7 +59,7 @@ export function WholesaleClient() {
   };
 
   return (
-    <div className="py-12 bg-[#09090c]">
+    <div className="py-12 bg-[#070910]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         
         {/* Breadcrumb */}
@@ -73,7 +73,7 @@ export function WholesaleClient() {
 
         {/* Header */}
         <div className="space-y-4">
-          <div className="inline-block px-2.5 py-1 bg-white/[0.03] border border-white/10 text-[#00F0FF] text-[10px] font-mono font-bold rounded uppercase tracking-widest">
+          <div className="inline-block px-2.5 py-1 bg-white/[0.03] border border-white/10 text-[#FFB020] text-[10px] font-mono font-bold rounded uppercase tracking-widest">
             {((t.b2b as any) as any)?.badge || 'B2B WHOLESALE & GEWERBLICHE KONDITIONEN'}
           </div>
           <h1 className="text-3xl sm:text-5xl font-black text-white font-mono tracking-tight leading-tight">
@@ -87,7 +87,7 @@ export function WholesaleClient() {
         {/* Pricing Tiers */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           
-          <div className="bg-[#121218] border border-white/10 rounded-2xl p-6 sm:p-8 space-y-5 shadow-xl relative overflow-hidden">
+          <div className="bg-[#11131A] border border-white/10 rounded-2xl p-6 sm:p-8 space-y-5 shadow-xl relative overflow-hidden">
             <div className="text-[10px] font-mono text-slate-500 uppercase tracking-widest">{(t.b2b as any)?.tier1Label || 'Stufe 1 · Werkstatt'}</div>
             <div className="text-4xl font-black text-white font-mono tracking-tighter">15% <span className="text-sm font-medium text-slate-500">OFF</span></div>
             <p className="text-xs text-slate-400 leading-relaxed font-sans">
@@ -105,9 +105,9 @@ export function WholesaleClient() {
             </div>
           </div>
 
-          <div className="bg-[#121218] border-2 border-[#FF3B30] rounded-2xl p-6 sm:p-8 space-y-5 shadow-2xl relative overflow-hidden">
-            <div className="absolute top-0 right-0 w-32 h-32 bg-[#FF3B30]/10 rounded-full blur-3xl pointer-events-none" />
-            <div className="text-[10px] font-mono text-[#FF3B30] uppercase tracking-widest font-bold">{(t.b2b as any)?.tier2Label || 'Stufe 2 · Pro Partner'}</div>
+          <div className="bg-[#11131A] border-2 border-[#2F6BFF] rounded-2xl p-6 sm:p-8 space-y-5 shadow-2xl relative overflow-hidden">
+            <div className="absolute top-0 right-0 w-32 h-32 bg-[#2F6BFF]/10 rounded-full blur-3xl pointer-events-none" />
+            <div className="text-[10px] font-mono text-[#7FA8FF] uppercase tracking-widest font-bold">{(t.b2b as any)?.tier2Label || 'Stufe 2 · Pro Partner'}</div>
             <div className="text-4xl font-black text-white font-mono tracking-tighter">25% <span className="text-sm font-medium text-slate-500">OFF</span></div>
             <p className="text-xs text-slate-300 leading-relaxed font-sans">
               {(t.b2b as any)?.tier2Text || 'Für spezialisierte Händler und gewerbliche E-MTB Flottenbetreiber.'}
@@ -128,7 +128,7 @@ export function WholesaleClient() {
             </div>
           </div>
 
-          <div className="bg-[#121218] border border-white/10 rounded-2xl p-6 sm:p-8 space-y-5 shadow-xl relative overflow-hidden">
+          <div className="bg-[#11131A] border border-white/10 rounded-2xl p-6 sm:p-8 space-y-5 shadow-xl relative overflow-hidden">
              <div className="text-[10px] font-mono text-slate-500 uppercase tracking-widest">{(t.b2b as any)?.tier3Label || 'Stufe 3 · Distributor'}</div>
              <div className="text-4xl font-black text-white font-mono tracking-tighter">35% <span className="text-sm font-medium text-slate-500">OFF</span></div>
              <p className="text-xs text-slate-400 leading-relaxed font-sans">
@@ -149,8 +149,8 @@ export function WholesaleClient() {
         </div>
 
         {/* B2B Application Form */}
-        <div className="bg-[#121218] border border-white/10 rounded-2xl p-6 sm:p-12 shadow-2xl relative overflow-hidden">
-          <div className="absolute bottom-0 right-0 w-96 h-96 bg-[#00F0FF]/5 rounded-full blur-3xl pointer-events-none" />
+        <div className="bg-[#11131A] border border-white/10 rounded-2xl p-6 sm:p-12 shadow-2xl relative overflow-hidden">
+          <div className="absolute bottom-0 right-0 w-96 h-96 bg-[#FFB020]/5 rounded-full blur-3xl pointer-events-none" />
           
           <div className="relative z-10 mb-8">
             <h2 className="text-xl font-bold text-white font-mono uppercase tracking-tight">
@@ -181,7 +181,7 @@ export function WholesaleClient() {
                   required
                   value={formData.company}
                   onChange={e => setFormData({ ...formData, company: e.target.value })}
-                  className="w-full bg-white/[0.02] border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-[#FF3B30] transition-colors"
+                  className="w-full bg-white/[0.02] border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-[#2F6BFF] transition-colors"
                 />
               </div>
 
@@ -194,7 +194,7 @@ export function WholesaleClient() {
                   required
                   value={formData.contactPerson}
                   onChange={e => setFormData({ ...formData, contactPerson: e.target.value })}
-                  className="w-full bg-white/[0.02] border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-[#FF3B30] transition-colors"
+                  className="w-full bg-white/[0.02] border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-[#2F6BFF] transition-colors"
                 />
               </div>
             </div>
@@ -209,7 +209,7 @@ export function WholesaleClient() {
                   required
                   value={formData.email}
                   onChange={e => setFormData({ ...formData, email: e.target.value })}
-                  className="w-full bg-white/[0.02] border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-[#FF3B30] transition-colors"
+                  className="w-full bg-white/[0.02] border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-[#2F6BFF] transition-colors"
                 />
               </div>
 
@@ -222,7 +222,7 @@ export function WholesaleClient() {
                   required
                   value={formData.phone}
                   onChange={e => setFormData({ ...formData, phone: e.target.value })}
-                  className="w-full bg-white/[0.02] border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-[#FF3B30] transition-colors"
+                  className="w-full bg-white/[0.02] border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-[#2F6BFF] transition-colors"
                 />
               </div>
 
@@ -235,7 +235,7 @@ export function WholesaleClient() {
                   required
                   value={formData.vatId}
                   onChange={e => setFormData({ ...formData, vatId: e.target.value })}
-                  className="w-full bg-white/[0.02] border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-[#FF3B30] transition-colors"
+                  className="w-full bg-white/[0.02] border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-[#2F6BFF] transition-colors"
                 />
               </div>
             </div>
@@ -248,7 +248,7 @@ export function WholesaleClient() {
                 <select
                   value={formData.country}
                   onChange={e => setFormData({ ...formData, country: e.target.value })}
-                  className="w-full bg-white/[0.02] border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#FF3B30] transition-colors"
+                  className="w-full bg-white/[0.02] border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#2F6BFF] transition-colors"
                 >
                   <option value="Deutschland">Deutschland</option>
                   <option value="Österreich">Österreich</option>
@@ -269,7 +269,7 @@ export function WholesaleClient() {
                 <select
                   value={formData.businessType}
                   onChange={e => setFormData({ ...formData, businessType: e.target.value })}
-                  className="w-full bg-white/[0.02] border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#FF3B30] transition-colors"
+                  className="w-full bg-white/[0.02] border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#2F6BFF] transition-colors"
                 >
                   <option value="E-Bike Fachwerkstatt">{locale === 'de' ? 'Fachwerkstatt' : 'Workshop'}</option>
                   <option value="Fahrradfachhandel">{locale === 'de' ? 'Fachhandel' : 'Retailer'}</option>
@@ -285,7 +285,7 @@ export function WholesaleClient() {
                 <select
                   value={formData.estimatedVolume}
                   onChange={e => setFormData({ ...formData, estimatedVolume: e.target.value })}
-                  className="w-full bg-white/[0.02] border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#FF3B30] transition-colors"
+                  className="w-full bg-white/[0.02] border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#2F6BFF] transition-colors"
                 >
                   <option value="< 5.000 €">{"< 5.000 €"}</option>
                   <option value="5.000 € - 15.000 €">{"5.000 € - 15.000 €"}</option>
@@ -303,14 +303,14 @@ export function WholesaleClient() {
                 rows={4}
                 value={formData.message}
                 onChange={e => setFormData({ ...formData, message: e.target.value })}
-                className="w-full bg-white/[0.02] border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-[#FF3B30] transition-colors"
+                className="w-full bg-white/[0.02] border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-[#2F6BFF] transition-colors"
               />
             </div>
 
             <button
               type="submit"
               disabled={isSubmitting}
-              className="w-full sm:w-auto px-10 py-4 bg-[#FF3B30] hover:bg-[#e03026] disabled:opacity-50 text-white font-mono font-bold text-xs uppercase tracking-widest rounded-xl transition-all flex items-center justify-center gap-3 shadow-xl shadow-[#FF3B30]/20"
+              className="w-full sm:w-auto px-10 py-4 bg-[#2F6BFF] hover:bg-[#2459E0] disabled:opacity-50 text-white font-mono font-bold text-xs uppercase tracking-widest rounded-xl transition-all flex items-center justify-center gap-3 shadow-xl shadow-[#2F6BFF]/20"
             >
               {isSubmitting ? (
                 <span>{t.checkout?.submitting || 'Sending...'}</span>

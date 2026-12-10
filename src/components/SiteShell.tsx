@@ -19,12 +19,12 @@ export function SiteShell({ children, locale }: { children: React.ReactNode, loc
 
   return (
     <CartProvider initialLocale={locale as any}>
-      <div className="min-h-screen flex flex-col bg-[#0e0e12] text-slate-100 antialiased selection:bg-[#E63946] selection:text-white">
+      <div className="min-h-screen flex flex-col bg-[#0C0E15] text-slate-100 antialiased selection:bg-[#2F6BFF] selection:text-white">
         
         {/* Skip to Main Link for WCAG 2.2 AA */}
         <a
           href="#main"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 z-50 bg-[#E63946] text-white px-4 py-2 rounded-md font-mono text-xs font-bold shadow-xl"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 z-50 bg-[#2F6BFF] text-white px-4 py-2 rounded-md font-mono text-xs font-bold shadow-xl"
         >
           {t('skipToMain') || 'Zum Hauptinhalt springen'}
         </a>

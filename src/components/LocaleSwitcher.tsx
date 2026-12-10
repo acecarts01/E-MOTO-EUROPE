@@ -30,7 +30,7 @@ export function LocaleSwitcher() {
       <button
         type="button"
         onClick={() => setIsOpen(!isOpen)}
-        className="flex items-center gap-1.5 px-2.5 py-1.5 text-xs text-slate-200 bg-[#16161e] border border-[#2d2d3a] hover:border-slate-500 rounded-md transition-colors"
+        className="flex items-center gap-1.5 px-2.5 py-1.5 text-xs text-slate-200 bg-[#15171E] border border-[#2C2E35] hover:border-slate-500 rounded-md transition-colors"
         aria-label="Sprache auswählen"
         aria-expanded={isOpen}
       >
@@ -40,8 +40,8 @@ export function LocaleSwitcher() {
       </button>
 
       {isOpen && (
-        <div className="absolute right-0 mt-2 w-56 bg-[#16161e] border border-[#2d2d3c] rounded-lg shadow-2xl py-1.5 z-50 max-h-80 overflow-y-auto">
-          <div className="px-3 py-1 text-[10px] font-mono text-slate-400 uppercase tracking-wider border-b border-[#242432]">
+        <div className="absolute right-0 mt-2 w-56 bg-[#15171E] border border-[#2D2F36] rounded-lg shadow-2xl py-1.5 z-50 max-h-80 overflow-y-auto">
+          <div className="px-3 py-1 text-[10px] font-mono text-slate-400 uppercase tracking-wider border-b border-[#24262D]">
             Europäische Sprachen
           </div>
           {SITE.supportedLanguages.map(l => (
@@ -51,7 +51,7 @@ export function LocaleSwitcher() {
               locale={l.code as Locale}
               onClick={() => setIsOpen(false)}
               className={`w-full text-left px-3 py-2 text-xs flex items-center justify-between transition-colors ${
-                locale === l.code ? 'bg-[#252535] text-white font-bold' : 'text-slate-300 hover:bg-[#1f1f2c] hover:text-white'
+                locale === l.code ? 'bg-[#25272E] text-white font-bold' : 'text-slate-300 hover:bg-[#1E2027] hover:text-white'
               }`}
             >
               <span className="flex items-center gap-2">

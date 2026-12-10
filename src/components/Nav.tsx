@@ -39,18 +39,18 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
   }, []);
 
   return (
-    <header className="sticky top-0 z-40 bg-[#101014]/95 backdrop-blur-md border-b border-[#22222a] text-white">
+    <header className="sticky top-0 z-40 bg-[#0E1017]/95 backdrop-blur-md border-b border-[#21232A] text-white">
       <nav aria-label="Hauptnavigation" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           
           {/* Logo & Brand Wordmark */}
-          <Link href="/" className="flex items-center gap-3 group focus-visible:ring-2 focus-visible:ring-[#E63946] focus:outline-none">
-            <div className="w-10 h-10 rounded bg-[#1c1c24] border border-[#2d2d3a] flex items-center justify-center text-[#E63946] group-hover:border-[#E63946] transition-colors shadow-inner">
+          <Link href="/" className="flex items-center gap-3 group focus-visible:ring-2 focus-visible:ring-[#2F6BFF] focus:outline-none">
+            <div className="w-10 h-10 rounded-full bg-[#2F6BFF] flex items-center justify-center text-[#FFB020] ring-2 ring-[#2F6BFF]/40 volt-glow transition-transform group-hover:scale-105">
               <Zap className="w-5 h-5 fill-current" />
             </div>
             <div className="flex flex-col">
-              <span className="font-extrabold tracking-wider text-lg sm:text-xl text-white group-hover:text-[#FF3B30] transition-colors font-mono">
-                E-MOTO <span className="text-[#FF3B30]">EUROPE</span>
+              <span className="font-extrabold uppercase tracking-wider text-xl sm:text-2xl text-white group-hover:text-[#7FA8FF] transition-colors font-display leading-none">
+                E-MOTO <span className="text-[#7FA8FF]">EUROPE</span>
               </span>
               <span className="text-[10px] text-slate-400 tracking-widest font-mono uppercase">
                 {locale.startsWith('de') ? 'GERMANY HQ · HIGH PERFORMANCE' : 'EUROPE HQ · HIGH PERFORMANCE'}
@@ -66,23 +66,23 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
               <button
                 type="button"
                 onClick={() => setShopMenuOpen(!shopMenuOpen)}
-                className="flex items-center gap-1.5 text-sm font-medium text-slate-200 hover:text-white transition-colors py-2 focus-visible:ring-1 focus-visible:ring-[#E63946]"
+                className="flex items-center gap-1.5 text-sm font-medium text-slate-200 hover:text-white transition-colors py-2 focus-visible:ring-1 focus-visible:ring-[#2F6BFF]"
                 aria-expanded={shopMenuOpen}
               >
                 <span>{t.nav.shop}</span>
-                <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${shopMenuOpen ? 'rotate-180 text-[#E63946]' : 'text-slate-400'}`} />
+                <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${shopMenuOpen ? 'rotate-180 text-[#7FA8FF]' : 'text-slate-400'}`} />
               </button>
 
               {shopMenuOpen && (
-                <div className="absolute top-full left-0 mt-2 w-80 bg-[#16161e] border border-[#2d2d3c] rounded-lg shadow-2xl p-3 z-50 animate-in fade-in slide-in-from-top-2">
-                  <div className="text-[11px] font-mono text-slate-400 uppercase tracking-wider px-2 py-1 mb-1 border-b border-[#242432]">
+                <div className="absolute top-full left-0 mt-2 w-80 bg-[#15171E] border border-[#2D2F36] rounded-lg shadow-2xl p-3 z-50 animate-in fade-in slide-in-from-top-2">
+                  <div className="text-[11px] font-mono text-slate-400 uppercase tracking-wider px-2 py-1 mb-1 border-b border-[#24262D]">
                     {t.nav.allCategories}
                   </div>
                   <div className="space-y-1">
                     <Link
                       href="/shop"
                       onClick={() => setShopMenuOpen(false)}
-                      className="block px-2.5 py-2 text-sm text-white hover:bg-[#20202c] rounded transition-colors font-medium"
+                      className="block px-2.5 py-2 text-sm text-white hover:bg-[#1F2128] rounded transition-colors font-medium"
                     >
                       {t.nav.allCategories}
                     </Link>
@@ -91,7 +91,7 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
                         key={cat.slug}
                         href={`/shop/${cat.slug}` as any}
                         onClick={() => setShopMenuOpen(false)}
-                        className="block px-2.5 py-2 text-xs text-slate-300 hover:text-white hover:bg-[#20202c] rounded transition-colors"
+                        className="block px-2.5 py-2 text-xs text-slate-300 hover:text-white hover:bg-[#1F2128] rounded transition-colors"
                       >
                         <div className="font-medium text-slate-100">{t.categories.find((c: any) => c.slug === cat.slug)?.name || cat.name}</div>
                         <div className="text-[11px] text-slate-400 truncate">{t.categories.find((c: any) => c.slug === cat.slug)?.legalStatus || cat.legalStatus}</div>
@@ -168,7 +168,7 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
             <button
               type="button"
               onClick={onOpenSearch}
-              className="p-2 text-slate-300 hover:text-white hover:bg-[#1a1a24] rounded-lg transition-colors focus-visible:ring-1 focus-visible:ring-[#E63946]"
+              className="p-2 text-slate-300 hover:text-white hover:bg-[#191B22] rounded-lg transition-colors focus-visible:ring-1 focus-visible:ring-[#2F6BFF]"
               aria-label="Produktsuche öffnen"
             >
               <Search className="w-5 h-5" />
@@ -180,13 +180,13 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
             <button
               type="button"
               onClick={openCart}
-              className="relative flex items-center gap-2 px-3 py-1.5 bg-[#E63946] hover:bg-[#d52b38] text-white rounded-md text-xs font-bold transition-all shadow-md focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#E63946]"
+              className="relative flex items-center gap-2 px-3 py-1.5 bg-[#2F6BFF] hover:bg-[#2459E0] text-white rounded-md text-xs font-bold transition-all shadow-md focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#2F6BFF]"
               aria-label={`Warenkorb öffnen mit ${mounted ? itemCount : 0} Artikeln`}
             >
               <ShoppingBag className="w-4 h-4" />
               <span className="hidden sm:inline font-mono">{t.nav.cart}</span>
               {mounted && itemCount > 0 && (
-                <span className="bg-white text-[#E63946] text-[11px] font-extrabold w-5 h-5 rounded-full flex items-center justify-center font-mono ml-0.5">
+                <span className="bg-white text-[#7FA8FF] text-[11px] font-extrabold w-5 h-5 rounded-full flex items-center justify-center font-mono ml-0.5">
                   {itemCount}
                 </span>
               )}
@@ -196,7 +196,7 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="lg:hidden p-2 text-slate-300 hover:text-white hover:bg-[#1a1a24] rounded-lg transition-colors"
+              className="lg:hidden p-2 text-slate-300 hover:text-white hover:bg-[#191B22] rounded-lg transition-colors"
               aria-label={mobileMenuOpen ? 'Menü schließen' : 'Menü öffnen'}
               aria-expanded={mobileMenuOpen}
             >
@@ -209,16 +209,16 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
 
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-[#101014] border-b border-[#22222a] px-4 pt-2 pb-6 space-y-3 animate-in fade-in">
-          <div className="border-b border-[#22222a] pb-3 mb-3">
+        <div className="lg:hidden bg-[#0E1017] border-b border-[#21232A] px-4 pt-2 pb-6 space-y-3 animate-in fade-in">
+          <div className="border-b border-[#21232A] pb-3 mb-3">
             <Link
               href="/shop"
               onClick={() => setMobileMenuOpen(false)}
-              className="block py-2 text-base font-semibold text-white hover:text-[#E63946]"
+              className="block py-2 text-base font-semibold text-white hover:text-[#7FA8FF]"
             >
               {t.nav.shop}
             </Link>
-            <div className="pl-3 space-y-1.5 mt-1 border-l border-[#242430]">
+            <div className="pl-3 space-y-1.5 mt-1 border-l border-[#23252C]">
               {CATEGORIES.map(c => (
                 <Link
                   key={c.slug}
@@ -298,7 +298,7 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
             <span>4.9 / 5.0 Trustpilot (487+ Reviews)</span>
           </Link>
 
-          <div className="pt-3 border-t border-[#22222a]">
+          <div className="pt-3 border-t border-[#21232A]">
             <div className="text-[11px] font-mono text-slate-400 mb-2">Sprachauswahl:</div>
             <LocaleSwitcher />
           </div>

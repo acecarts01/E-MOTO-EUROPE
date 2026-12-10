@@ -65,7 +65,7 @@ export function ShopIndexClient() {
   };
 
   return (
-    <div className="py-12 bg-[#0d0d12]">
+    <div className="py-12 bg-[#0C0E15]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header Breadcrumb & Title */}
@@ -80,12 +80,12 @@ export function ShopIndexClient() {
             {t.shopPage?.title || 'E-Motos, Umbausätze & 72V Komponenten'}
           </h1>
           <p className="text-xs sm:text-sm text-slate-400 max-w-3xl leading-relaxed">
-            {t.shopPage?.subtitle || 'Wählen Sie zwischen 100% StVZO-konformen Pedelec-Umbausätzen (250W, EN 15194) für den Straßenverkehr und kompromisslosen Offroad-Sportgeräten (1000W–5000W, 72V) für Privatgelände.'}
+            {t.shopPage?.subtitle || 'Wählen Sie zwischen EN-15194-konformen Pedelec-Umbausätzen (250W, EN 15194) für den Straßenverkehr und kompromisslosen Offroad-Sportgeräten (1000W–5000W, 72V) für Privatgelände.'}
           </p>
         </div>
 
         {/* Filter & Sort Bar */}
-        <div className="bg-[#14141c] border border-[#242434] rounded-xl p-4 mb-8 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 text-xs">
+        <div className="bg-[#13151C] border border-[#24262D] rounded-xl p-4 mb-8 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 text-xs">
           
           {/* Category Tabs (zero-pill style) */}
           <div className="flex flex-wrap items-center gap-1.5">
@@ -94,8 +94,8 @@ export function ShopIndexClient() {
               onClick={() => setSelectedCat('all')}
               className={`px-3 py-1.5 font-mono rounded transition-colors ${
                 selectedCat === 'all'
-                  ? 'bg-[#E63946] text-white font-bold'
-                  : 'bg-[#1b1b26] text-slate-300 hover:text-white'
+                  ? 'bg-[#2F6BFF] text-white font-bold'
+                  : 'bg-[#1A1C23] text-slate-300 hover:text-white'
               }`}
             >
               {t.shopPage?.filterAll || 'Alle'} ({displayProducts.length})
@@ -109,8 +109,8 @@ export function ShopIndexClient() {
                   onClick={() => setSelectedCat(c.slug)}
                   className={`px-3 py-1.5 font-mono rounded transition-colors ${
                     selectedCat === c.slug
-                      ? 'bg-[#E63946] text-white font-bold'
-                      : 'bg-[#1b1b26] text-slate-300 hover:text-white'
+                      ? 'bg-[#2F6BFF] text-white font-bold'
+                      : 'bg-[#1A1C23] text-slate-300 hover:text-white'
                   }`}
                 >
                   {c.name} ({count})
@@ -123,12 +123,12 @@ export function ShopIndexClient() {
           <div className="flex flex-wrap items-center gap-2.5">
             
             {/* StVZO Status Filter */}
-            <div className="flex items-center gap-1 bg-[#1b1b26] p-1 rounded border border-[#28283a]">
+            <div className="flex items-center gap-1 bg-[#1A1C23] p-1 rounded border border-[#282A31]">
               <button
                 type="button"
                 onClick={() => setFilterStVZO('all')}
                 className={`px-2.5 py-1 text-[11px] font-mono rounded ${
-                  filterStVZO === 'all' ? 'bg-[#29293e] text-white font-bold' : 'text-slate-400 hover:text-white'
+                  filterStVZO === 'all' ? 'bg-[#292B32] text-white font-bold' : 'text-slate-400 hover:text-white'
                 }`}
               >
                 {t.shopPage?.filterStVZOAll || 'Alle'}
@@ -156,7 +156,7 @@ export function ShopIndexClient() {
             </div>
 
             {/* Sort Select */}
-            <div className="flex items-center gap-2 bg-[#1b1b26] border border-[#28283a] rounded px-2">
+            <div className="flex items-center gap-2 bg-[#1A1C23] border border-[#282A31] rounded px-2">
               <span className="text-[10px] font-mono text-slate-500 uppercase">{t.shopPage?.sortBy || 'Sortierung'}:</span>
               <select
                 value={sortBy}
@@ -178,20 +178,20 @@ export function ShopIndexClient() {
           {filteredProducts.map(p => (
             <div
               key={p.slug}
-              className="bg-[#14141d] border border-[#252536] rounded-xl overflow-hidden hover:border-[#E63946] transition-all flex flex-col group shadow-lg"
+              className="bg-[#13151C] border border-[#25272E] rounded-xl overflow-hidden hover:border-[#2F6BFF] transition-all flex flex-col group shadow-lg"
             >
-              <div className="relative aspect-[4/3] bg-[#0c0c10] overflow-hidden">
+              <div className="relative aspect-[4/3] bg-[#0A0C13] overflow-hidden">
                 <SmartImage
                   src={p.images[0]}
                   alt={p.name}
                   aspectRatio="4/3"
                 />
-                <div className="absolute top-2.5 left-2.5 bg-[#E63946] text-white text-[10px] font-mono font-bold px-2 py-0.5 rounded">
+                <div className="absolute top-2.5 left-2.5 bg-[#2F6BFF] text-white text-[10px] font-mono font-bold px-2 py-0.5 rounded">
                   {p.badge}
                 </div>
                 <div className="absolute bottom-2.5 left-2.5 bg-black/80 backdrop-blur-sm px-2 py-0.5 rounded text-[10px] font-mono border border-white/10">
                   {p.isStVZO ? (
-                    <span className="text-emerald-400 font-bold">{t.shopPage?.filterStVZOOnly || '100% StVZO'}</span>
+                    <span className="text-emerald-400 font-bold">{t.shopPage?.filterStVZOOnly || 'EN 15194 Pedelec'}</span>
                   ) : (
                     <span className="text-amber-400 font-bold">{t.shopPage?.filterOffroadOnly || 'Offroad Sport'}</span>
                   )}
@@ -203,7 +203,7 @@ export function ShopIndexClient() {
                   <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider mb-1">
                     {p.categoryName}
                   </div>
-                  <h3 className="text-xs font-bold text-white group-hover:text-[#E63946] transition-colors line-clamp-2 leading-snug">
+                  <h3 className="text-xs font-bold text-white group-hover:text-[#7FA8FF] transition-colors line-clamp-2 leading-snug">
                     <Link href={`/shop/${p.category}/${p.slug}` as any}>
                       {p.name}
                     </Link>
@@ -213,7 +213,7 @@ export function ShopIndexClient() {
                   </p>
                 </div>
 
-                <div className="bg-[#181824] p-2 rounded text-[10px] font-mono text-slate-300 space-y-0.5">
+                <div className="bg-[#171920] p-2 rounded text-[10px] font-mono text-slate-300 space-y-0.5">
                   {p.specs.power && (
                     <div className="flex justify-between">
                       <span className="text-slate-500">Power:</span>
@@ -223,12 +223,12 @@ export function ShopIndexClient() {
                   {p.specs.torque && (
                     <div className="flex justify-between">
                       <span className="text-slate-500">{locale === 'de' || locale === 'de-CH' ? 'Drehmoment' : 'Torque'}:</span>
-                      <span className="text-[#FF3B30] font-medium">{p.specs.torque}</span>
+                      <span className="text-[#7FA8FF] font-medium">{p.specs.torque}</span>
                     </div>
                   )}
                 </div>
 
-                <div className="pt-2 border-t border-[#20202e] flex items-center justify-between">
+                <div className="pt-2 border-t border-[#202229] flex items-center justify-between">
                   <div>
                     <div className="text-sm font-extrabold text-white font-mono">
                       €{p.price.toFixed(2)}
@@ -245,7 +245,7 @@ export function ShopIndexClient() {
                       className={`p-2 rounded transition-colors ${
                         addedSlug === p.slug
                           ? 'bg-emerald-600 text-white'
-                          : 'bg-[#E63946] hover:bg-[#d52b38] text-white'
+                          : 'bg-[#2F6BFF] hover:bg-[#2459E0] text-white'
                       }`}
                       aria-label={addedSlug === p.slug ? t.shopPage?.addedToCart : t.shopPage?.addToCart}
                     >
@@ -257,7 +257,7 @@ export function ShopIndexClient() {
                     </button>
                     <Link
                       href={`/shop/${p.category}/${p.slug}` as any}
-                      className="p-2 bg-[#1f1f2e] hover:bg-[#28283a] text-slate-300 hover:text-white rounded transition-colors"
+                      className="p-2 bg-[#1F2128] hover:bg-[#282A31] text-slate-300 hover:text-white rounded transition-colors"
                       aria-label={t.shopPage?.viewProduct}
                     >
                       <ChevronRight className="w-4 h-4" />

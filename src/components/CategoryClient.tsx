@@ -37,7 +37,7 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
   });
 
   return (
-    <div className="py-12 bg-[#09090c]">
+    <div className="py-12 bg-[#070910]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Breadcrumbs */}
@@ -52,11 +52,11 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
         </nav>
 
         {/* Category Header */}
-        <div className="bg-[#121218] border border-white/10 rounded-2xl p-6 sm:p-10 mb-12 shadow-2xl relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-64 h-64 bg-[#FF3B30]/5 rounded-full blur-3xl pointer-events-none" />
+        <div className="bg-[#11131A] border border-white/10 rounded-2xl p-6 sm:p-10 mb-12 shadow-2xl relative overflow-hidden">
+          <div className="absolute top-0 right-0 w-64 h-64 bg-[#2F6BFF]/5 rounded-full blur-3xl pointer-events-none" />
           
           <div className="relative z-10">
-            <div className="inline-block px-2.5 py-1 bg-white/[0.03] border border-white/10 rounded text-[10px] font-mono text-[#00F0FF] mb-4 uppercase tracking-widest font-bold">
+            <div className="inline-block px-2.5 py-1 bg-white/[0.03] border border-white/10 rounded text-[10px] font-mono text-[#FFB020] mb-4 uppercase tracking-widest font-bold">
               {category.legalStatus}
             </div>
             <h1 className="text-3xl sm:text-5xl font-black text-white mb-3 font-mono tracking-tight">
@@ -84,7 +84,7 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
           {categoryProducts.map(p => (
             <div
               key={p.slug}
-              className="bg-[#121218] border border-white/5 rounded-2xl overflow-hidden hover:border-[#FF3B30] transition-all flex flex-col group shadow-xl"
+              className="bg-[#11131A] border border-white/5 rounded-2xl overflow-hidden hover:border-[#2F6BFF] transition-all flex flex-col group shadow-xl"
             >
               <div className="relative aspect-[4/3] bg-black overflow-hidden">
                 <SmartImage
@@ -92,12 +92,12 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
                   alt={p.name}
                   aspectRatio="4/3"
                 />
-                <div className="absolute top-3 left-3 bg-[#FF3B30] text-white text-[10px] font-mono font-bold px-2.5 py-0.5 rounded shadow-lg">
+                <div className="absolute top-3 left-3 bg-[#2F6BFF] text-white text-[10px] font-mono font-bold px-2.5 py-0.5 rounded shadow-lg">
                   {p.badge}
                 </div>
                 <div className="absolute bottom-3 left-3 bg-black/80 backdrop-blur-sm px-2.5 py-0.5 rounded text-[10px] font-mono border border-white/10">
                   {p.isStVZO ? (
-                    <span className="text-emerald-400 font-bold">{t.shopPage?.filterStVZOOnly || '100% StVZO'}</span>
+                    <span className="text-emerald-400 font-bold">{t.shopPage?.filterStVZOOnly || 'EN 15194 Pedelec'}</span>
                   ) : (
                     <span className="text-amber-400 font-bold">{t.shopPage?.filterOffroadOnly || 'Offroad Sport'}</span>
                   )}
@@ -106,7 +106,7 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
 
               <div className="p-5 flex-1 flex flex-col justify-between space-y-4">
                 <div>
-                  <h3 className="text-sm font-bold text-white group-hover:text-[#FF3B30] transition-colors line-clamp-2 leading-snug font-mono">
+                  <h3 className="text-sm font-bold text-white group-hover:text-[#7FA8FF] transition-colors line-clamp-2 leading-snug font-mono">
                     <Link href={`/shop/${p.category}/${p.slug}/` as any}>
                       {p.name}
                     </Link>
@@ -128,7 +128,7 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
 
                   <Link
                     href={`/shop/${p.category}/${p.slug}/` as any}
-                    className="px-3.5 py-2 bg-white/[0.03] hover:bg-[#FF3B30] text-slate-300 hover:text-white text-xs font-mono font-bold rounded-lg border border-white/10 transition-all flex items-center gap-1.5"
+                    className="px-3.5 py-2 bg-white/[0.03] hover:bg-[#2F6BFF] text-slate-300 hover:text-white text-xs font-mono font-bold rounded-lg border border-white/10 transition-all flex items-center gap-1.5"
                   >
                     <span>{t.shopPage?.details || 'Details'}</span>
                     <ChevronRight className="w-3.5 h-3.5" />

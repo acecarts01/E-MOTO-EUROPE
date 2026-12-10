@@ -55,7 +55,7 @@ export function ContactClient() {
   };
 
   return (
-    <div className="py-12 bg-[#0d0d12]">
+    <div className="py-12 bg-[#0C0E15]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         
         {/* Breadcrumb */}
@@ -67,7 +67,7 @@ export function ContactClient() {
 
         {/* Header */}
         <div className="space-y-3">
-          <div className="inline-block px-2.5 py-1 bg-[#1a1a26] border border-[#2b2b3e] text-slate-300 text-xs font-mono rounded">
+          <div className="inline-block px-2.5 py-1 bg-[#191B22] border border-[#2B2D34] text-slate-300 text-xs font-mono rounded">
             {t.contactPage?.badge || 'FACHBERATUNG & WERKSTATT MÜNCHEN'}
           </div>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-white">
@@ -81,7 +81,7 @@ export function ContactClient() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           
           {/* Left: Contact Form */}
-          <div className="lg:col-span-7 bg-[#14141c] border border-[#262638] rounded-xl p-6 sm:p-8 shadow-xl">
+          <div className="lg:col-span-7 bg-[#13151C] border border-[#26282F] rounded-xl p-6 sm:p-8 shadow-xl">
             <h2 className="text-base font-bold text-white font-mono uppercase tracking-wide mb-6">
               {t.contactPage?.formTitle || 'Nachricht an die technische Werkstatt senden'}
             </h2>
@@ -116,7 +116,7 @@ export function ContactClient() {
                   value={formData.name}
                   onChange={e => setFormData({ ...formData, name: e.target.value })}
                   placeholder="Max Mustermann"
-                  className="w-full bg-[#181824] border border-[#2c2c3c] rounded px-3.5 py-2.5 text-white placeholder-slate-500 focus:outline-none focus:border-[#E63946]"
+                  className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3.5 py-2.5 text-white placeholder-slate-500 focus:outline-none focus:border-[#2F6BFF]"
                 />
               </div>
 
@@ -131,7 +131,7 @@ export function ContactClient() {
                     value={formData.email}
                     onChange={e => setFormData({ ...formData, email: e.target.value })}
                     placeholder="name@beispiel.de"
-                    className="w-full bg-[#181824] border border-[#2c2c3c] rounded px-3.5 py-2.5 text-white placeholder-slate-500 focus:outline-none focus:border-[#E63946]"
+                    className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3.5 py-2.5 text-white placeholder-slate-500 focus:outline-none focus:border-[#2F6BFF]"
                   />
                 </div>
                 <div>
@@ -143,7 +143,7 @@ export function ContactClient() {
                     value={formData.phone}
                     onChange={e => setFormData({ ...formData, phone: e.target.value })}
                     placeholder="+49 89 ..."
-                    className="w-full bg-[#181824] border border-[#2c2c3c] rounded px-3.5 py-2.5 text-white placeholder-slate-500 focus:outline-none focus:border-[#E63946]"
+                    className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3.5 py-2.5 text-white placeholder-slate-500 focus:outline-none focus:border-[#2F6BFF]"
                   />
                 </div>
               </div>
@@ -155,7 +155,7 @@ export function ContactClient() {
                 <select
                   value={formData.subject}
                   onChange={e => setFormData({ ...formData, subject: e.target.value })}
-                  className="w-full bg-[#181824] border border-[#2c2c3c] rounded px-3.5 py-2.5 text-white focus:outline-none focus:border-[#E63946]"
+                  className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3.5 py-2.5 text-white focus:outline-none focus:border-[#2F6BFF]"
                 >
                   <option value={t.contactPage?.subjectGeneral}>{t.contactPage?.subjectGeneral}</option>
                   <option value={t.contactPage?.subjectTechnical}>{t.contactPage?.subjectTechnical}</option>
@@ -174,7 +174,7 @@ export function ContactClient() {
                   value={formData.message}
                   onChange={e => setFormData({ ...formData, message: e.target.value })}
                   placeholder="..."
-                  className="w-full bg-[#181824] border border-[#2c2c3c] rounded px-3.5 py-2.5 text-white placeholder-slate-500 focus:outline-none focus:border-[#E63946]"
+                  className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3.5 py-2.5 text-white placeholder-slate-500 focus:outline-none focus:border-[#2F6BFF]"
                 />
               </div>
 
@@ -185,7 +185,7 @@ export function ContactClient() {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full py-3 bg-[#E63946] hover:bg-[#d52b38] disabled:opacity-50 text-white font-mono font-bold text-xs uppercase tracking-wider rounded transition-colors flex items-center justify-center gap-2 shadow-lg"
+                className="w-full py-3 bg-[#2F6BFF] hover:bg-[#2459E0] disabled:opacity-50 text-white font-mono font-bold text-xs uppercase tracking-wider rounded transition-colors flex items-center justify-center gap-2 shadow-lg"
               >
                 {isSubmitting ? (
                   <span>{t.contactPage?.submitting}</span>
@@ -203,7 +203,7 @@ export function ContactClient() {
           {/* Right: Contact Information & Hours */}
           <div className="lg:col-span-5 space-y-6">
             
-            <div className="bg-[#14141c] border border-[#262638] rounded-xl p-6 sm:p-7 space-y-6 text-xs">
+            <div className="bg-[#13151C] border border-[#26282F] rounded-xl p-6 sm:p-7 space-y-6 text-xs">
               <h2 className="text-base font-bold text-white font-mono uppercase tracking-wide">
                 {t.footer?.contactCol || 'Standort & Kontaktdaten'}
               </h2>
@@ -211,7 +211,7 @@ export function ContactClient() {
               <div className="space-y-4">
                 
                 <div className="flex items-start gap-3">
-                  <div className="p-2 bg-[#1b1b26] text-[#E63946] rounded shrink-0">
+                  <div className="p-2 bg-[#1A1C23] text-[#7FA8FF] rounded shrink-0">
                     <MapPin className="w-5 h-5" />
                   </div>
                   <div>
@@ -221,7 +221,7 @@ export function ContactClient() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <div className="p-2 bg-[#1b1b26] text-emerald-400 rounded shrink-0">
+                  <div className="p-2 bg-[#1A1C23] text-emerald-400 rounded shrink-0">
                     <MessageCircle className="w-5 h-5" />
                   </div>
                   <div>
@@ -236,7 +236,7 @@ export function ContactClient() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <div className="p-2 bg-[#1b1b26] text-sky-400 rounded shrink-0">
+                  <div className="p-2 bg-[#1A1C23] text-sky-400 rounded shrink-0">
                     <Phone className="w-5 h-5" />
                   </div>
                   <div>
@@ -251,7 +251,7 @@ export function ContactClient() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <div className="p-2 bg-[#1b1b26] text-slate-400 rounded shrink-0">
+                  <div className="p-2 bg-[#1A1C23] text-slate-400 rounded shrink-0">
                     <Mail className="w-5 h-5" />
                   </div>
                   <div>
@@ -261,7 +261,7 @@ export function ContactClient() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <div className="p-2 bg-[#1b1b26] text-amber-400 rounded shrink-0">
+                  <div className="p-2 bg-[#1A1C23] text-amber-400 rounded shrink-0">
                     <Clock className="w-5 h-5" />
                   </div>
                   <div>
@@ -274,7 +274,7 @@ export function ContactClient() {
             </div>
 
             {/* Corporate Entity Notice */}
-            <div className="bg-[#121218] border border-[#22222e] rounded-xl p-5 text-xs text-slate-400 space-y-1 font-mono">
+            <div className="bg-[#11131A] border border-[#21232A] rounded-xl p-5 text-xs text-slate-400 space-y-1 font-mono">
               <div className="text-slate-200 font-bold">{SITE.legalName}</div>
               <div>HRB: {CONTACT.commercialRegistry}</div>
               <div>USt-IdNr.: {CONTACT.vatId}</div>

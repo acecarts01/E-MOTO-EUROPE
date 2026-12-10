@@ -23,7 +23,7 @@ async function InquiryConfirmationContent({
   const ticketId = (searchParams.ticket as string) || 'EMO-REQ-PENDING';
 
   return (
-    <div className="py-24 bg-[#09090c] text-slate-100 min-h-screen font-mono uppercase tracking-tight">
+    <div className="py-24 bg-[#070910] text-slate-100 min-h-screen font-mono uppercase tracking-tight">
       <div className="max-w-3xl mx-auto px-4 text-center space-y-12">
         <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 mb-4 shadow-2xl">
           <CheckCircle2 className="w-12 h-12" />
@@ -38,7 +38,7 @@ async function InquiryConfirmationContent({
           </p>
         </div>
 
-        <div className="bg-[#121218] border border-white/10 rounded-2xl p-8 space-y-6 text-left normal-case font-sans shadow-2xl relative overflow-hidden">
+        <div className="bg-[#11131A] border border-white/10 rounded-2xl p-8 space-y-6 text-left normal-case font-sans shadow-2xl relative overflow-hidden">
           <div className="absolute top-0 right-0 w-32 h-32 bg-emerald-500/5 blur-[80px] pointer-events-none" />
           
           <p className="text-slate-300 leading-relaxed text-lg">
@@ -76,7 +76,7 @@ async function InquiryConfirmationContent({
 
           <Link
             href="/shop"
-            className="w-full sm:w-auto px-10 py-4 bg-[#FF3B30] hover:bg-[#e03026] text-white font-bold text-xs uppercase tracking-widest rounded-xl transition-all shadow-xl shadow-[#FF3B30]/20 flex items-center justify-center gap-3"
+            className="w-full sm:w-auto px-10 py-4 bg-[#2F6BFF] hover:bg-[#2459E0] text-white font-bold text-xs uppercase tracking-widest rounded-xl transition-all shadow-xl shadow-[#2F6BFF]/20 flex items-center justify-center gap-3"
           >
             <span>{t('continueShopping')}</span>
             <ArrowRight className="w-5 h-5" />

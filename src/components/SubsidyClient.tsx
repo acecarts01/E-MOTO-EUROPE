@@ -36,7 +36,7 @@ export function SubsidyClient() {
   const netEffectiveCost = entityType === 'business' ? effectiveCost - vatDeduction : effectiveCost;
 
   return (
-    <div className="py-12 bg-[#0d0d12]">
+    <div className="py-12 bg-[#0C0E15]">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         
         {/* Breadcrumb */}
@@ -48,7 +48,7 @@ export function SubsidyClient() {
 
         {/* Title */}
         <div className="space-y-3">
-          <div className="inline-block px-2.5 py-1 bg-[#1a1a26] border border-[#2b2b3e] text-slate-300 text-xs font-mono rounded">
+          <div className="inline-block px-2.5 py-1 bg-[#191B22] border border-[#2B2D34] text-slate-300 text-xs font-mono rounded">
             {locale.startsWith('de') ? 'STAATLICHE & KOMMUNALE ZUSCHÜSSE 2026' : 'STATE & MUNICIPAL SUBSIDIES 2026'}
           </div>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-white">
@@ -56,18 +56,18 @@ export function SubsidyClient() {
           </h1>
           <p className="text-xs sm:text-sm text-slate-400 max-w-3xl leading-relaxed">
             {locale.startsWith('de') 
-              ? 'Berechnen Sie staatliche Förderzuschüsse von Kommunen, Bundesländern und BAFA für den gewerblichen Einsatz und 100% StVZO-konforme Pedelec-Systeme.'
-              : 'Calculate state subsidies from municipalities, states, and BAFA for commercial use and 100% street-legal pedelec systems.'}
+              ? 'Berechnen Sie staatliche Förderzuschüsse von Kommunen, Bundesländern und BAFA für den gewerblichen Einsatz und EN 15194 Pedelec-konforme Pedelec-Systeme.'
+              : 'Calculate state subsidies from municipalities, states, and BAFA for commercial use and EN 15194 pedelec systems.'}
           </p>
         </div>
 
         {/* Interactive Calculator Box */}
-        <div className="bg-[#14141c] border border-[#262638] rounded-xl p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start shadow-2xl">
+        <div className="bg-[#13151C] border border-[#26282F] rounded-xl p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start shadow-2xl">
           
           {/* Controls */}
           <div className="lg:col-span-7 space-y-5">
             <h2 className="text-sm font-bold text-white font-mono uppercase tracking-wide flex items-center gap-2">
-              <Calculator className="w-4 h-4 text-[#E63946]" />
+              <Calculator className="w-4 h-4 text-[#7FA8FF]" />
               <span>{locale.startsWith('de') ? 'Parameter konfigurieren' : 'Configure Parameters'}</span>
             </h2>
 
@@ -82,7 +82,7 @@ export function SubsidyClient() {
                 step="50"
                 value={purchasePrice}
                 onChange={e => setPurchasePrice(parseInt(e.target.value))}
-                className="w-full accent-[#E63946] bg-[#1f1f2e] h-2 rounded-lg cursor-pointer"
+                className="w-full accent-[#2F6BFF] bg-[#1F2128] h-2 rounded-lg cursor-pointer"
               />
               <div className="flex justify-between text-[10px] font-mono text-slate-500 mt-1">
                 <span>€500</span>
@@ -94,12 +94,12 @@ export function SubsidyClient() {
             <div className="grid grid-cols-2 gap-3 text-xs font-mono">
               <div>
                 <label className="block text-slate-400 mb-1">{locale.startsWith('de') ? 'Käufer-Typ:' : 'Buyer Type:'}</label>
-                <div className="flex rounded border border-[#2a2a3c] bg-[#181824] p-1">
+                <div className="flex rounded border border-[#2A2C33] bg-[#171920] p-1">
                   <button
                     type="button"
                     onClick={() => setEntityType('business')}
                     className={`flex-1 py-1.5 text-center rounded transition-colors ${
-                      entityType === 'business' ? 'bg-[#E63946] text-white font-bold' : 'text-slate-400 hover:text-white'
+                      entityType === 'business' ? 'bg-[#2F6BFF] text-white font-bold' : 'text-slate-400 hover:text-white'
                     }`}
                   >
                     {locale.startsWith('de') ? 'Gewerbe / B2B' : 'Business'}
@@ -108,7 +108,7 @@ export function SubsidyClient() {
                     type="button"
                     onClick={() => setEntityType('private')}
                     className={`flex-1 py-1.5 text-center rounded transition-colors ${
-                      entityType === 'private' ? 'bg-[#E63946] text-white font-bold' : 'text-slate-400 hover:text-white'
+                      entityType === 'private' ? 'bg-[#2F6BFF] text-white font-bold' : 'text-slate-400 hover:text-white'
                     }`}
                   >
                     {locale.startsWith('de') ? 'Privat' : 'Private'}
@@ -121,7 +121,7 @@ export function SubsidyClient() {
                 <select
                   value={bikeType}
                   onChange={e => setBikeType(e.target.value as 'pedelec' | 'cargo' | 'conversion')}
-                  className="w-full bg-[#181824] border border-[#2a2a3c] text-slate-200 rounded px-3 py-1.5 focus:outline-none"
+                  className="w-full bg-[#171920] border border-[#2A2C33] text-slate-200 rounded px-3 py-1.5 focus:outline-none"
                 >
                   <option value="pedelec">250W StVZO Pedelec</option>
                   <option value="conversion">{locale.startsWith('de') ? 'Umbausatz (StVZO-konform)' : 'Conversion Kit (Legal)'}</option>
@@ -137,7 +137,7 @@ export function SubsidyClient() {
               <select
                 value={region}
                 onChange={e => setRegion(e.target.value as 'bayern' | 'bawue' | 'nrw' | 'other_de' | 'austria')}
-                className="w-full bg-[#181824] border border-[#2a2a3c] text-slate-200 rounded px-3 py-2 text-xs font-mono focus:outline-none"
+                className="w-full bg-[#171920] border border-[#2A2C33] text-slate-200 rounded px-3 py-2 text-xs font-mono focus:outline-none"
               >
                 <option value="bayern">Bayern (DE)</option>
                 <option value="bawue">Baden-Württemberg (DE)</option>
@@ -147,18 +147,18 @@ export function SubsidyClient() {
               </select>
             </div>
 
-            <div className="p-3 bg-[#171724] border border-[#262638] rounded text-[11px] text-slate-400 leading-snug flex items-start gap-2">
+            <div className="p-3 bg-[#16181F] border border-[#26282F] rounded text-[11px] text-slate-400 leading-snug flex items-start gap-2">
               <Info className="w-4 h-4 text-sky-400 shrink-0 mt-0.5" />
               <span>
                 {locale.startsWith('de') 
                   ? 'Hinweis: Förderprogramme beziehen sich stets auf straßenzugelassene Pedelecs (EN 15194) oder gewerbliche Lastenräder. Reine Offroad-Sportgeräte sind nicht förderfähig.'
-                  : 'Note: Subsidy programs always refer to street-legal pedelecs (EN 15194) or commercial cargo bikes. Pure off-road sporting gear is not eligible.'}
+                  : 'Note: Subsidy programs always refer to EN 15194 pedelecs or commercial cargo bikes. Pure off-road sporting gear is not eligible.'}
               </span>
             </div>
           </div>
 
           {/* Results Summary Box */}
-          <div className="lg:col-span-5 bg-[#181826] border border-[#2e2e44] rounded-xl p-6 space-y-5">
+          <div className="lg:col-span-5 bg-[#181A21] border border-[#2F3138] rounded-xl p-6 space-y-5">
             <h3 className="text-xs font-mono font-bold text-slate-300 uppercase tracking-wider">
               {locale.startsWith('de') ? 'Ergebnis & Ersparnis' : 'Result & Savings'}
             </h3>
@@ -179,15 +179,15 @@ export function SubsidyClient() {
                 </div>
               )}
 
-              <div className="pt-3 border-t border-[#2a2a40] flex justify-between items-baseline">
+              <div className="pt-3 border-t border-[#2B2D34] flex justify-between items-baseline">
                 <span className="font-bold text-white text-sm">{locale.startsWith('de') ? 'Effektive Eigenkosten:' : 'Effective Net Cost:'}</span>
-                <span className="text-xl font-extrabold text-[#E63946]">
+                <span className="text-xl font-extrabold text-[#7FA8FF]">
                   €{netEffectiveCost.toFixed(2)}
                 </span>
               </div>
             </div>
 
-            <div className="p-3 bg-[#13131c] rounded border border-[#222232] text-[11px] text-slate-400 space-y-1 font-mono">
+            <div className="p-3 bg-[#12141B] rounded border border-[#22242B] text-[11px] text-slate-400 space-y-1 font-mono">
               <div className="text-emerald-400 font-bold flex items-center gap-1">
                 <CheckCircle2 className="w-3.5 h-3.5" />
                 <span>Bis zu {Math.round(((purchasePrice - netEffectiveCost) / purchasePrice) * 100)}% {locale.startsWith('de') ? 'Gesamtersparnis' : 'Total Savings'}</span>
@@ -200,8 +200,8 @@ export function SubsidyClient() {
             </div>
 
             <Link
-              href={"/shop/e-bike-umbausaetze/250w-street-legal-pedelec-umbaussatz-stvzo" as any}
-              className="w-full py-3 bg-[#E63946] hover:bg-[#d52b38] text-white font-mono font-bold text-xs uppercase tracking-wider rounded text-center block transition-colors"
+              href={"/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194" as any}
+              className="w-full py-3 bg-[#2F6BFF] hover:bg-[#2459E0] text-white font-mono font-bold text-xs uppercase tracking-wider rounded text-center block transition-colors"
             >
               {locale.startsWith('de') ? 'Förderfähiges 250W Kit ansehen' : 'View Eligible 250W Kit'}
             </Link>

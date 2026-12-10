@@ -11,15 +11,15 @@ export function AnnouncementBar() {
 
   const slides = [
     {
-      icon: <Zap className="w-3.5 h-3.5 text-[#E63946]" />,
+      icon: <Zap className="w-3.5 h-3.5 text-[#7FA8FF]" />,
       text: t.announcements?.cryptoDiscount || '5% Sofortrabatt bei Zahlung mit Krypto (Bitcoin & USDT)'
     },
     {
-      icon: <Truck className="w-3.5 h-3.5 text-[#E63946]" />,
+      icon: <Truck className="w-3.5 h-3.5 text-[#7FA8FF]" />,
       text: t.announcements?.freeShipping || `Versandkostenfrei ab ${SHOP.freeShippingThreshold} € für Zubehör & Komponenten`
     },
     {
-      icon: <ShieldCheck className="w-3.5 h-3.5 text-[#E63946]" />,
+      icon: <ShieldCheck className="w-3.5 h-3.5 text-[#7FA8FF]" />,
       text: t.announcements?.adrSafety || 'Gefahrgut-Zertifiziert: Gesetzeskonformer ADR Klasse 9 Versand für Traktionsakkus'
     },
     {
@@ -27,7 +27,7 @@ export function AnnouncementBar() {
       text: 'Trustpilot: 4.9 / 5.0 Hervorragend (487+ verifizierte Werkstatt- & Kundenbewertungen)'
     },
     {
-      icon: <MessageCircle className="w-3.5 h-3.5 text-[#E63946]" />,
+      icon: <MessageCircle className="w-3.5 h-3.5 text-[#7FA8FF]" />,
       text: t.announcements?.whatsappAdvice || `Technische Werkstattberatung per WhatsApp: ${CONTACT.whatsapp}`
     }
   ];
@@ -40,7 +40,7 @@ export function AnnouncementBar() {
   }, [slides.length]);
 
   return (
-    <div className="bg-[#0c0c0e] border-b border-[#22222a] text-slate-300 text-xs py-2 px-4 select-none relative z-40">
+    <div className="bg-[#0A0C13] border-b border-[#21232A] text-slate-300 text-xs py-2 px-4 select-none relative z-40">
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         <button
           onClick={() => setCurrentSlide(prev => (prev - 1 + slides.length) % slides.length)}

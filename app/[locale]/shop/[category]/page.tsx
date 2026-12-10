@@ -1,6 +1,6 @@
 import React from 'react';
 import { notFound } from 'next/navigation';
-import { CATEGORIES, SITE } from '@/src/config/site';
+import { CATEGORIES, SITE, SEO } from '@/src/config/site';
 import { JsonLd } from '@/src/components/JsonLd';
 import { CategoryClient } from '@/src/components/CategoryClient';
 
@@ -21,10 +21,11 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
   const { category: catSlug, locale } = await params;
   const category = CATEGORIES.find(c => c.slug === catSlug);
   if (!category) return {};
+  const seo = (SEO.categories as Record<string, Record<string, { title: string; description: string }>>)[category.slug]?.[locale];
 
   return {
-    title: `${category.name} | ${SITE.name}`,
-    description: `${category.description}`,
+    title: seo?.title ?? `${category.name} | ${SITE.name}`,
+    description: seo?.description ?? `${category.description}`,
     alternates: {
       canonical: `https://${SITE.domain}/${locale}/shop/${category.slug}/`,
     },

@@ -1,0 +1,93 @@
+PASS 90 FAIL 25
+talaria komodo|27300|7|PL 2900/11, FR 2900/17, UK 3600/16, IT 4400/29, ES 4400/14, DE 8100/10, NL 1000/6
+sur ron light bee x|25580|6|PL 22200/26, FR 590/5, IT 390/18, ES 170/5, DE 720/24, NL 210/4
+stark varg sm|13640|6|FR 2900/23, UK 390/16, IT 2900/24, ES 590/17, DE 6600/24, NL 260/14
+cube reaction hybrid|13270|7|PL 720/7, FR 480/13, UK 1000/19, IT 390/19, ES 390/9, DE 9900/28, NL 390/18
+stark varg ex|11870|7|PL 1000/28, FR 1900/24, UK 1300/14, IT 1000/18, ES 880/29, DE 5400/12, NL 390/14
+cube stereo hybrid|11420|7|PL 720/19, FR 390/19, UK 880/17, IT 480/17, ES 590/19, DE 8100/28, NL 260/18
+talaria x3|10950|6|PL 2900/13, FR 480/10, UK 4400/18, IT 390/13, ES 480/15, DE 1300/15
+engwe m20|9200|5|FR 4400/25, UK 1000/21, IT 1600/29, ES 720/22, NL 480/11
+fiido c21|8340|6|FR 1000/25, UK 720/23, IT 1000/24, ES 720/23, DE 3600/23, NL 1300/23
+sur ron ultra bee|6410|6|FR 1600/7, UK 1000/23, IT 480/12, ES 170/4, DE 2900/22, NL 260/7
+fiido c11|6200|6|FR 720/22, UK 590/19, IT 1000/25, ES 390/24, DE 1900/22, NL 1600/23
+alpinestars tech 7|6030|7|PL 1000/7, FR 590/24, UK 720/12, IT 1000/24, ES 1000/23, DE 1000/17, NL 720/11
+cube kathmandu hybrid|5870|5|FR 210/19, UK 320/15, IT 260/14, DE 4400/21, NL 590/20
+talaria mx5|5860|6|FR 260/9, UK 1600/16, IT 390/15, ES 390/13, DE 2900/10, NL 320/8
+talaria sting r|5720|6|FR 170/19, UK 4400/16, IT 110/14, ES 260/12, DE 390/6, NL 390/5
+fiido m1 pro|5680|6|FR 880/24, UK 1000/19, IT 1300/25, ES 720/23, DE 1300/25, NL 480/21
+engwe ep-2 pro|5670|6|FR 590/17, UK 720/18, IT 2900/23, ES 390/23, DE 590/28, NL 480/7
+engwe l20|4880|6|FR 1000/19, UK 880/21, IT 590/26, ES 390/24, DE 1300/27, NL 720/15
+haibike trekking|4650|7|PL 480/13, FR 320/21, UK 390/16, IT 210/0, ES 140/9, DE 2900/23, NL 210/20
+fox v1|4420|7|PL 720/9, FR 320/21, UK 260/13, IT 320/19, ES 260/22, DE 2400/27, NL 140/5
+e ride pro sr|4380|5|FR 390/5, UK 720/16, IT 110/11, DE 2900/14, NL 170/9
+sur ron storm bee|4310|7|PL 1900/12, FR 480/6, UK 480/16, IT 140/8, ES 170/4, DE 880/11, NL 260/8
+haibike allmtn|4310|6|PL 480/13, FR 260/19, UK 880/17, IT 480/14, ES 260/20, DE 1900/22
+talaria xxx|3980|6|FR 140/24, UK 1900/22, IT 170/12, ES 210/13, DE 1300/13, NL 260/23
+engwe e26|3960|6|FR 480/25, UK 720/28, IT 590/14, ES 480/30, DE 390/26, NL 1300/29
+cube stereo hybrid 160|3490|6|PL 320/11, FR 480/17, UK 720/17, IT 170/7, ES 170/10, DE 1600/13
+fiido titan|3440|6|FR 320/24, UK 880/22, IT 480/22, ES 320/23, DE 720/24, NL 720/24
+alpinestars tech 10|3350|7|PL 590/16, FR 260/22, UK 480/14, IT 720/24, ES 320/23, DE 720/11, NL 260/14
+fiido d11|3170|6|FR 260/24, UK 480/14, IT 720/23, ES 390/23, DE 1000/22, NL 320/22
+cube touring hybrid|2970|6|PL 140/10, FR 170/19, UK 320/15, IT 110/19, DE 1300/25, NL 880/15
+haibike sduro|2800|5|PL 210/9, FR 210/14, UK 170/9, IT 210/10, DE 1900/13
+ado air 20|2510|6|FR 140/11, UK 1300/21, IT 210/12, ES 170/23, DE 480/8, NL 210/8
+eleglide m1 plus|2450|6|PL 1300/15, FR 140/9, UK 390/13, IT 170/9, ES 170/9, DE 260/14
+ktm freeride e|2420|6|FR 210/11, UK 210/16, IT 140/20, ES 720/18, DE 1000/16, NL 140/13
+engwe t14|2180|6|FR 320/15, UK 320/28, IT 590/14, ES 260/24, DE 210/19, NL 480/10
+fox v3|2080|6|PL 260/7, FR 260/19, UK 110/15, IT 210/18, ES 170/17, DE 1000/14
+e ride pro ss|2000|3|FR 260/6, DE 720/6, NL 140/9
+e ride pro ss 3.0|1980|4|FR 170/5, UK 480/26, DE 1000/8, NL 170/9
+fiido x|1920|6|FR 210/21, UK 260/13, IT 260/22, ES 260/22, DE 720/24, NL 210/23
+alpinestars tech 3|1900|7|PL 320/21, FR 260/22, UK 210/21, IT 320/23, ES 390/13, DE 260/16, NL 140/15
+fiido air|1730|6|FR 260/21, UK 170/28, IT 210/25, ES 110/21, DE 720/27, NL 260/26
+segway xyber|1710|6|FR 480/17, UK 210/26, IT 140/19, ES 140/13, DE 480/24, NL 260/18
+eleglide m2|1710|5|FR 140/11, UK 480/16, IT 320/11, ES 260/25, DE 480/24
+engwe engine x|1560|6|FR 320/22, UK 390/24, IT 390/21, ES 140/20, DE 210/11, NL 110/16
+engwe le20|1360|6|FR 320/18, UK 260/21, IT 210/18, ES 140/13, DE 320/22, NL 110/15
+fox v3 rs|1250|4|FR 210/9, IT 170/15, ES 140/16, DE 590/16
+cube nuride hybrid|1250|1|DE 1000/24
+alpinestars bionic|1220|7|PL 170/22, FR 140/22, UK 170/22, IT 170/23, ES 140/23, DE 320/22, NL 110/8
+engwe ep-2 boost|1220|3|UK 260/15, IT 720/24, ES 140/13
+engwe x26|1200|6|FR 210/19, UK 140/28, IT 390/23, ES 210/15, DE 110/20, NL 140/13
+cube supreme hybrid|1200|3|UK 110/13, DE 390/19, NL 590/20
+haibike hardseven|1150|2|UK 320/10, DE 590/13
+fox instinct|1110|6|PL 210/9, FR 210/20, UK 110/8, IT 140/9, ES 110/11, DE 260/16
+segway x260|1030|4|PL 210/27, FR 110/30, UK 260/30, DE 260/25
+bafang bbs02|1010|4|PL 170/26, FR 320/9, UK 210/16, DE 170/7
+himiway zebra|960|1|DE 590/19
+sur ron x|950|4|PL 260/7, UK 140/12, DE 260/14, NL 140/8
+fox comp|920|1|UK 720/16
+engwe engine pro|910|6|FR 110/14, UK 210/23, IT 260/20, ES 110/17, DE 110/23, NL 110/8
+sur ron hyper bee|830|3|FR 140/4, UK 390/15, DE 170/13
+talaria sting r mx4|820|2|UK 480/13, DE 140/5
+bafang bbshd|790|4|PL 260/15, FR 110/7, UK 210/6, DE 140/7
+haibike nduro|730|3|PL 110/16, UK 110/19, DE 320/20
+eleglide t1|730|4|FR 170/10, IT 110/9, DE 260/20, NL 110/9
+stark varg mx|680|2|UK 140/8, DE 320/16
+haibike alltrack|670|2|UK 210/10, DE 320/21
+himiway cruiser|600|2|DE 320/20, NL 170/18
+ixs trigger|590|2|PL 110/7, DE 260/16
+eleglide c1|590|2|IT 320/11, ES 110/18
+bafang m620|560|3|PL 140/18, FR 110/12, DE 140/12
+bafang bbs01|540|2|FR 140/6, DE 260/10
+lankeleisi mg740 plus|490|1|FR 260/15
+ado air 28|480|2|DE 110/12, NL 170/14
+engwe p275|480|1|UK 170/9
+fox titan|460|2|PL 210/10, DE 110/12
+leatt neck brace|450|2|UK 170/9, DE 170/17
+lankeleisi rv800 plus|450|2|FR 170/15, DE 110/6
+segway x160|390|2|PL 110/25, UK 110/11
+leatt 3.5|380|1|PL 140/8
+himiway d5|370|1|DE 170/22
+bafang nabenmotor|360|1|DE 320/18
+bafang ultra|340|1|PL 210/19
+talaria dragon|340|1|UK 170/10
+lankeleisi x3000 plus|330|1|IT 110/10
+sur ron light bee s|320|1|UK 210/13
+ado a20|320|1|UK 140/7
+leatt body protector|280|1|NL 140/5
+troy lee designs se5|260|1|FR 110/12
+leatt 7.5|250|1|DE 110/7
+troy lee se5|240|1|DE 110/8
+--FAIL--
+fiido t1(290), ktm sx-e 5(230), bafang m510(210), leatt gpx 5.5(190), ixs flow(190), leatt 9.5(190), troy lee designs gp(150), fox airspace(150), leatt velocity(140), alpinestars supertech m10(140), himiway cobra pro(140), ado a26(130), alpinestars supertech m8(120), troy lee gp(120), lankeleisi x3000(120), lankeleisi xt750(120), ktm sx-e 3(110), himiway a7(110), stark varg 2(100), himiway c1(100), segway xafari(90), ixs hammer(40), haibike allroad(40), ixs carbon(20), eleglide tankroll(20)

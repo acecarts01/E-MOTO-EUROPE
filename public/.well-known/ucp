@@ -5,7 +5,7 @@
   "schema": "https://ucp.dev/schema/v1.json",
   "site": "https://emoto-europe.de",
   "name": "E-MOTO EUROPE",
-  "description": "Europas spezialisierter Fachbetrieb für High-Performance E-Motos, Hochvolt-Umbausätze (1000W–5000W), 72V Traktionsbatterien nach ADR Klasse 9 sowie 100% StVZO-konforme Pedelec-Systeme.",
+  "description": "Europas spezialisierter Fachbetrieb für High-Performance E-Motos, Hochvolt-Umbausätze (1000W–5000W), 72V Traktionsbatterien nach ADR Klasse 9 sowie EN-15194-konforme Pedelec-Systeme.",
   "services": [
     {
       "id": "product-catalog",

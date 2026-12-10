@@ -11,10 +11,10 @@ export function AgeGateModal() {
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/85 backdrop-blur-md" role="dialog" aria-modal="true">
-      <div className="w-full max-w-lg bg-[#14141c] border-2 border-[#E63946] rounded-xl p-6 text-white shadow-2xl space-y-4">
+      <div className="w-full max-w-lg bg-[#13151C] border-2 border-[#2F6BFF] rounded-xl p-6 text-white shadow-2xl space-y-4">
         
         <div className="flex items-center gap-3">
-          <div className="w-12 h-12 rounded-full bg-[#E63946]/20 border border-[#E63946] flex items-center justify-center text-[#E63946] shrink-0">
+          <div className="w-12 h-12 rounded-full bg-[#2F6BFF]/20 border border-[#2F6BFF] flex items-center justify-center text-[#7FA8FF] shrink-0">
             <ShieldAlert className="w-6 h-6" />
           </div>
           <div>
@@ -27,7 +27,7 @@ export function AgeGateModal() {
           </div>
         </div>
 
-        <div className="bg-[#1b1b26] border border-[#2c2c3c] rounded-lg p-3.5 text-xs text-slate-300 space-y-2 leading-relaxed">
+        <div className="bg-[#1A1C23] border border-[#2C2E35] rounded-lg p-3.5 text-xs text-slate-300 space-y-2 leading-relaxed">
           <p>
             Unser Sortiment umfasst <strong>leistungsstarke E-Motos, Hochvolt-Umbausätze (1000W–5000W) und 72V Traktionsbatterien</strong>.
           </p>
@@ -46,7 +46,7 @@ export function AgeGateModal() {
           <button
             type="button"
             onClick={verifyAge}
-            className="flex-1 py-3 px-4 bg-[#E63946] hover:bg-[#d52b38] text-white font-bold font-mono text-xs rounded-md transition-colors flex items-center justify-center gap-2 shadow-lg"
+            className="flex-1 py-3 px-4 bg-[#2F6BFF] hover:bg-[#2459E0] text-white font-bold font-mono text-xs rounded-md transition-colors flex items-center justify-center gap-2 shadow-lg"
           >
             <Check className="w-4 h-4" />
             <span>Ich bin mindestens 16 Jahre alt</span>
@@ -57,7 +57,7 @@ export function AgeGateModal() {
             onClick={() => {
               window.location.href = 'https://www.google.de';
             }}
-            className="py-3 px-4 bg-[#1e1e28] hover:bg-[#252534] text-slate-400 hover:text-white font-mono text-xs rounded-md transition-colors"
+            className="py-3 px-4 bg-[#1D1F26] hover:bg-[#25272E] text-slate-400 hover:text-white font-mono text-xs rounded-md transition-colors"
           >
             Abbrechen / Seite verlassen
           </button>

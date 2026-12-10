@@ -47,12 +47,12 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
   const whatsappMessage = `Hello ${SITE.name}, I just prepared order draft ${orderNumber} (Total: €${finalPayable}). Please verify availability. Thanks!`;
 
   return (
-    <div className="py-12 sm:py-20 bg-[#09090c] text-slate-100 min-h-screen font-mono uppercase tracking-tight text-xs sm:text-sm">
+    <div className="py-12 sm:py-20 bg-[#070910] text-slate-100 min-h-screen font-mono uppercase tracking-tight text-xs sm:text-sm">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 space-y-8">
         
         {/* Top Header Card */}
-        <div className="bg-[#121218] border border-white/10 rounded-2xl p-6 sm:p-10 shadow-2xl relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-80 h-80 bg-[#FF3B30]/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="bg-[#11131A] border border-white/10 rounded-2xl p-6 sm:p-10 shadow-2xl relative overflow-hidden">
+          <div className="absolute top-0 right-0 w-80 h-80 bg-[#2F6BFF]/10 rounded-full blur-3xl pointer-events-none" />
 
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pb-6 border-b border-white/10">
             <div className="flex items-center gap-6">
@@ -85,9 +85,9 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
         </div>
 
         {/* Itemized Calculation & Line Breakdown */}
-        <div className="bg-[#121218] border border-white/10 rounded-2xl p-6 sm:p-8 space-y-6 shadow-xl">
+        <div className="bg-[#11131A] border border-white/10 rounded-2xl p-6 sm:p-8 space-y-6 shadow-xl">
           <h2 className="text-sm font-bold text-white uppercase tracking-[0.2em] flex items-center gap-3">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#00F0FF]" />
+            <span className="w-1.5 h-1.5 rounded-full bg-[#FFB020]" />
             <span>{t.confirmation?.orderTitle || 'Kostenaufstellung'}</span>
             <span className="text-[10px] font-normal text-slate-500 tracking-normal">({SITE.currency} EUR)</span>
           </h2>
@@ -133,7 +133,7 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
 
                 <tr className="border-t-2 border-white/20">
                   <td className="py-6 font-black text-white text-sm uppercase">{locale === 'de' ? 'ENDGÜLTIGER ZAHLBETRAG' : 'TOTAL PAYABLE AMOUNT'}</td>
-                  <td className="py-6 text-right font-black text-[#00F0FF] text-xl">€{finalPayable}</td>
+                  <td className="py-6 text-right font-black text-[#FFB020] text-xl">€{finalPayable}</td>
                 </tr>
               </tbody>
             </table>
@@ -141,9 +141,9 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
         </div>
 
         {/* Step-by-Step Payment Instructions */}
-        <div className="bg-[#121218] border border-white/10 rounded-2xl p-6 sm:p-8 space-y-6 shadow-xl">
+        <div className="bg-[#11131A] border border-white/10 rounded-2xl p-6 sm:p-8 space-y-6 shadow-xl">
           <h2 className="text-sm font-bold text-white uppercase tracking-[0.2em] flex items-center gap-3">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#FF3B30]" />
+            <span className="w-1.5 h-1.5 rounded-full bg-[#2F6BFF]" />
             <span>{locale === 'de' ? '2. Zahlungsanweisung' : '2. Payment Instructions'}</span>
           </h2>
 
@@ -239,11 +239,11 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
                 </div>
               </div>
 
-              <div className="p-5 bg-[#121218] border border-[#00F0FF]/30 rounded-xl space-y-2">
-                <div className="text-[#00F0FF] font-bold tracking-widest uppercase">{locale === 'de' ? 'VERWENDUNGSZWECK (WICHTIG):' : 'PAYMENT REFERENCE (REQUIRED):'}</div>
+              <div className="p-5 bg-[#11131A] border border-[#FFB020]/30 rounded-xl space-y-2">
+                <div className="text-[#FFB020] font-bold tracking-widest uppercase">{locale === 'de' ? 'VERWENDUNGSZWECK (WICHTIG):' : 'PAYMENT REFERENCE (REQUIRED):'}</div>
                 <div className="flex items-center justify-between gap-4">
                   <span className="font-black text-white text-base tracking-widest uppercase break-all">{orderNumber} - {customerName}</span>
-                  <button onClick={() => copyToClipboard(`${orderNumber} - ${customerName}`, 'ref')} className="p-2 bg-white/10 rounded-lg text-[#00F0FF] shrink-0">
+                  <button onClick={() => copyToClipboard(`${orderNumber} - ${customerName}`, 'ref')} className="p-2 bg-white/10 rounded-lg text-[#FFB020] shrink-0">
                     {copiedField === 'ref' ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
                   </button>
                 </div>
@@ -253,7 +253,7 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
         </div>
 
         {/* VIP WhatsApp Concierge Jump Button */}
-        <div className="bg-[#121218] border border-emerald-500/30 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-2xl font-sans uppercase">
+        <div className="bg-[#11131A] border border-emerald-500/30 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-2xl font-sans uppercase">
           <div className="space-y-2 text-center sm:text-left">
             <div className="text-[10px] font-bold text-emerald-400 uppercase tracking-[0.2em] flex items-center justify-center sm:justify-start gap-3">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
@@ -291,7 +291,7 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
 
           <Link
             href="/shop"
-            className="px-8 py-3.5 bg-[#FF3B30] hover:bg-[#e03026] text-white rounded-xl text-xs font-bold transition-all flex items-center gap-3 shadow-xl shadow-[#FF3B30]/20 uppercase tracking-widest"
+            className="px-8 py-3.5 bg-[#2F6BFF] hover:bg-[#2459E0] text-white rounded-xl text-xs font-bold transition-all flex items-center gap-3 shadow-xl shadow-[#2F6BFF]/20 uppercase tracking-widest"
           >
             <span>{t.confirmation?.continueShopping || 'Back to Store'}</span>
             <ArrowRight className="w-5 h-5" />
@@ -299,7 +299,7 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
         </div>
 
         {/* Legal Disclaimer */}
-        <div className="p-4 bg-[#101014] border border-white/5 rounded-xl text-[11px] text-slate-400 font-mono leading-relaxed text-center uppercase tracking-tight">
+        <div className="p-4 bg-[#0E1017] border border-white/5 rounded-xl text-[11px] text-slate-400 font-mono leading-relaxed text-center uppercase tracking-tight">
           <ShieldAlert className="w-4 h-4 inline mr-1 text-amber-400" />
           {locale === 'de' 
             ? 'Gefahrgut-Transportzertifizierung gemäß ADR Klasse 9 (UN 3480/3481) für Traktionsbatterien. Gewährleistung 2 Jahre nach BGB.'

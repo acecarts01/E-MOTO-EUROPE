@@ -1,0 +1,1 @@
+elektricka motorka:5400/11/I|elektromotorka:3600/20/IT|elektricky pitbike:210/5/I|elektricka motorka bazar:170/18/IT|elektricke enduro:170/5/IT|elektromotorka bazar:170/18/I|elektricka motorka cross:110/8/I|elektromotorka cena:20/6/I

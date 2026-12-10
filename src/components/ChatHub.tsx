@@ -25,7 +25,7 @@ export function ChatHub() {
         <button
           type="button"
           onClick={() => setIsOpen(!isOpen)}
-          className="flex items-center gap-2.5 px-4 py-3 bg-[#FF3B30] hover:bg-[#e03026] text-white rounded-full shadow-2xl transition-all transform hover:scale-105 font-mono text-xs font-bold border border-white/20 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#FF3B30]"
+          className="flex items-center gap-2.5 px-4 py-3 bg-[#2F6BFF] hover:bg-[#2459E0] text-white rounded-full shadow-2xl transition-all transform hover:scale-105 font-mono text-xs font-bold border border-white/20 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#2F6BFF]"
           aria-label={isOpen ? (t.chat?.close || 'Chat-Hub schließen') : (t.chat?.open || 'Werkstatt-Chat öffnen')}
           aria-expanded={isOpen}
         >
@@ -45,12 +45,12 @@ export function ChatHub() {
         <div
           role="dialog"
           aria-label={`${SITE.name} Technischer Kundendienst`}
-          className="fixed bottom-20 right-4 sm:right-6 w-80 sm:w-96 bg-[#121218] border border-white/10 rounded-2xl shadow-2xl z-40 overflow-hidden text-white animate-in fade-in slide-in-from-bottom-4 backdrop-blur-xl"
+          className="fixed bottom-20 right-4 sm:right-6 w-80 sm:w-96 bg-[#11131A] border border-white/10 rounded-2xl shadow-2xl z-40 overflow-hidden text-white animate-in fade-in slide-in-from-bottom-4 backdrop-blur-xl"
         >
           {/* Header */}
-          <div className="bg-[#181822] p-4 border-b border-white/10 flex items-center justify-between">
+          <div className="bg-[#171920] p-4 border-b border-white/10 flex items-center justify-between">
             <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-full bg-[#FF3B30]/20 border border-[#FF3B30] flex items-center justify-center text-[#FF3B30]">
+              <div className="w-8 h-8 rounded-full bg-[#2F6BFF]/20 border border-[#2F6BFF] flex items-center justify-center text-[#7FA8FF]">
                 <Zap className="w-4 h-4 fill-current" />
               </div>
               <div>
@@ -72,7 +72,7 @@ export function ChatHub() {
           </div>
 
           {/* Intro Box */}
-          <div className="p-4 bg-[#0d0d12] border-b border-white/5 text-xs text-slate-300 space-y-2">
+          <div className="p-4 bg-[#0C0E15] border-b border-white/5 text-xs text-slate-300 space-y-2">
             <p className="leading-snug">
               {t.chat?.subtitle || `Willkommen bei ${SITE.name}. Haben Sie Fragen zu E-Motos, Hochvolt-Umbausätzen oder StVZO-Zulassungen?`}
             </p>
@@ -89,7 +89,7 @@ export function ChatHub() {
               href={`https://wa.me/${CONTACT.whatsappClean}?text=${encodeURIComponent(`Hallo ${SITE.name} Werkstatt, ich benötige Beratung.`)}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-between p-3 bg-[#181822] hover:bg-[#20202e] border border-white/5 rounded-xl transition-colors group"
+              className="flex items-center justify-between p-3 bg-[#171920] hover:bg-[#202229] border border-white/5 rounded-xl transition-colors group"
             >
               <div className="flex items-center gap-3">
                 <div className="w-7 h-7 rounded-full bg-emerald-600/20 text-emerald-400 flex items-center justify-center">
@@ -108,14 +108,14 @@ export function ChatHub() {
             {/* Phone */}
             <a
               href={`tel:${CONTACT.phoneClean}`}
-              className="flex items-center justify-between p-3 bg-[#181822] hover:bg-[#20202e] border border-white/5 rounded-xl transition-colors group"
+              className="flex items-center justify-between p-3 bg-[#171920] hover:bg-[#202229] border border-white/5 rounded-xl transition-colors group"
             >
               <div className="flex items-center gap-3">
-                <div className="w-7 h-7 rounded-full bg-[#FF3B30]/20 text-[#FF3B30] flex items-center justify-center">
+                <div className="w-7 h-7 rounded-full bg-[#2F6BFF]/20 text-[#7FA8FF] flex items-center justify-center">
                   <Phone className="w-4 h-4" />
                 </div>
                 <div>
-                  <div className="text-xs font-bold text-white group-hover:text-[#FF3B30] transition-colors">
+                  <div className="text-xs font-bold text-white group-hover:text-[#7FA8FF] transition-colors">
                     {t.chat?.phoneDirect || 'Telefonische Fachberatung'}
                   </div>
                   <div className="text-[11px] text-slate-400 font-mono">{CONTACT.phone}</div>
@@ -127,7 +127,7 @@ export function ChatHub() {
             {/* Email */}
             <a
               href={`mailto:${CONTACT.email}`}
-              className="flex items-center justify-between p-3 bg-[#181822] hover:bg-[#20202e] border border-white/5 rounded-xl transition-colors group"
+              className="flex items-center justify-between p-3 bg-[#171920] hover:bg-[#202229] border border-white/5 rounded-xl transition-colors group"
             >
               <div className="flex items-center gap-3">
                 <div className="w-7 h-7 rounded-full bg-slate-600/20 text-slate-300 flex items-center justify-center">
@@ -145,7 +145,7 @@ export function ChatHub() {
           </div>
 
           {/* Privacy Footnote */}
-          <div className="p-3 bg-[#0d0d12] border-t border-white/5 text-[10px] text-slate-500 text-center font-mono flex items-center justify-center gap-1">
+          <div className="p-3 bg-[#0C0E15] border-t border-white/5 text-[10px] text-slate-500 text-center font-mono flex items-center justify-center gap-1">
             <ShieldCheck className="w-3.5 h-3.5 text-emerald-500" />
             <span>100% DSGVO-konform ohne Third-Party Tracking</span>
           </div>

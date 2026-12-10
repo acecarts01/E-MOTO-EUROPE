@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   
   return {
     title: `${SITE.name} | High-Performance E-Motos & Umbausätze`,
-    description: 'Europas Spezialist für High-Performance E-Motos, E-MTB Umbausätze 1000W–5000W, 72V Lithium-Akkus (ADR 9) und 100% StVZO-konforme Pedelec-Systeme.',
+    description: 'Europas Spezialist für High-Performance E-Motos, E-MTB Umbausätze 1000W–5000W, 72V Lithium-Akkus (ADR 9) und EN-15194-konforme Pedelec-Systeme.',
     openGraph: {
       type: 'website',
       siteName: SITE.name,

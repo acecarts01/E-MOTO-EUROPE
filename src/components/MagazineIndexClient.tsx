@@ -25,7 +25,7 @@ export function MagazineIndexClient() {
   });
 
   return (
-    <div className="py-12 bg-[#09090c]">
+    <div className="py-12 bg-[#070910]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
@@ -51,7 +51,7 @@ export function MagazineIndexClient() {
           {displayPosts.map(post => (
             <article
               key={post.slug}
-              className="bg-[#121218] border border-white/5 rounded-2xl overflow-hidden hover:border-[#FF3B30] transition-all flex flex-col group shadow-xl"
+              className="bg-[#11131A] border border-white/5 rounded-2xl overflow-hidden hover:border-[#2F6BFF] transition-all flex flex-col group shadow-xl"
             >
               <div className="relative aspect-[16/9] bg-black overflow-hidden">
                 <SmartImage
@@ -59,7 +59,7 @@ export function MagazineIndexClient() {
                   alt={post.title}
                   aspectRatio="16/9"
                 />
-                <div className="absolute top-3 left-3 bg-[#111118]/90 backdrop-blur-sm border border-white/10 text-white text-[10px] font-mono font-bold px-3 py-1 rounded shadow-md">
+                <div className="absolute top-3 left-3 bg-[#101219]/90 backdrop-blur-sm border border-white/10 text-white text-[10px] font-mono font-bold px-3 py-1 rounded shadow-md">
                   {post.category}
                 </div>
               </div>
@@ -78,7 +78,7 @@ export function MagazineIndexClient() {
                     </span>
                   </div>
 
-                  <h2 className="text-lg font-bold text-white group-hover:text-[#FF3B30] transition-colors leading-snug font-mono">
+                  <h2 className="text-lg font-bold text-white group-hover:text-[#7FA8FF] transition-colors leading-snug font-mono">
                     <Link href={`/magazin/${post.slug}` as any}>
                       {post.title}
                     </Link>
@@ -89,7 +89,7 @@ export function MagazineIndexClient() {
                   </p>
                 </div>
 
-                <div className="pt-4 border-t border-white/5 flex items-center justify-between text-xs font-mono font-bold text-[#FF3B30]">
+                <div className="pt-4 border-t border-white/5 flex items-center justify-between text-xs font-mono font-bold text-[#7FA8FF]">
                   <span>{t.magazine?.readGuide || 'Leitfaden lesen'}</span>
                   <ArrowRight className="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" />
                 </div>

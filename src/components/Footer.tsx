@@ -20,10 +20,10 @@ export function Footer() {
   const { t } = useCart();
 
   return (
-    <footer className="bg-[#0a0a0d] border-t border-[#1e1e26] text-slate-400 text-xs mt-20">
+    <footer className="bg-[#080A11] border-t border-[#1D1F26] text-slate-400 text-xs mt-20">
       
       {/* Dangerous Goods & ADR Legal Bar */}
-      <div className="bg-[#121217] border-b border-[#20202a] py-6 px-4 sm:px-6 lg:px-8">
+      <div className="bg-[#11131A] border-b border-[#1F2128] py-6 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-start gap-3 max-w-3xl">
             <AlertTriangle className="w-5 h-5 text-amber-500 shrink-0 mt-0.5" />
@@ -37,9 +37,9 @@ export function Footer() {
             </div>
           </div>
           <div className="flex flex-wrap gap-2 text-[10px] font-mono text-slate-300">
-            <span className="bg-[#1a1a24] border border-[#2a2a38] px-2.5 py-1 rounded">ADR SV 188</span>
-            <span className="bg-[#1a1a24] border border-[#2a2a38] px-2.5 py-1 rounded">UN 3480 / 3481</span>
-            <span className="bg-[#1a1a24] border border-[#2a2a38] px-2.5 py-1 rounded">EN 15194 Pedelec</span>
+            <span className="bg-[#191B22] border border-[#2A2C33] px-2.5 py-1 rounded">ADR SV 188</span>
+            <span className="bg-[#191B22] border border-[#2A2C33] px-2.5 py-1 rounded">UN 3480 / 3481</span>
+            <span className="bg-[#191B22] border border-[#2A2C33] px-2.5 py-1 rounded">EN 15194 Pedelec</span>
           </div>
         </div>
       </div>
@@ -51,11 +51,11 @@ export function Footer() {
           {/* Brand & Corporate Entity */}
           <div className="lg:col-span-2 space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-8 h-8 rounded bg-[#1c1c24] border border-[#2d2d3a] flex items-center justify-center text-[#E63946]">
+              <div className="w-8 h-8 rounded bg-[#1B1D24] border border-[#2C2E35] flex items-center justify-center text-[#7FA8FF]">
                 <Zap className="w-4 h-4 fill-current" />
               </div>
               <span className="font-extrabold text-base tracking-wider text-white font-mono">
-                E-MOTO <span className="text-[#FF3B30]">EUROPE</span>
+                E-MOTO <span className="text-[#7FA8FF]">EUROPE</span>
               </span>
             </div>
             
@@ -108,7 +108,7 @@ export function Footer() {
               ))}
               <li>
                 <Link href="/shop/e-bike-umbausaetze/" className="hover:text-white transition-colors text-emerald-400">
-                  {t.nav?.kits || '250W Pedelec (100% StVZO)'}
+                  {t.nav?.kits || '250W Pedelec (EN 15194)'}
                 </Link>
               </li>
             </ul>
@@ -200,25 +200,25 @@ export function Footer() {
         </div>
 
         {/* Payment Methods & Shipping Partners */}
-        <div className="border-t border-[#181820] pt-8 pb-4 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div className="border-t border-[#171920] pt-8 pb-4 flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="flex flex-wrap items-center gap-2">
             <span className="text-[11px] text-slate-400 font-mono mr-2">Zahlungsarten:</span>
-            <span className="bg-[#14141c] border border-[#262634] px-2.5 py-1 rounded text-[11px] text-slate-300">
+            <span className="bg-[#13151C] border border-[#26282F] px-2.5 py-1 rounded text-[11px] text-slate-300">
               SEPA Vorkasse / Überweisung
             </span>
-            <span className="bg-[#14141c] border border-[#262634] px-2.5 py-1 rounded text-[11px] text-slate-300">
+            <span className="bg-[#13151C] border border-[#26282F] px-2.5 py-1 rounded text-[11px] text-slate-300">
               Bitcoin (BTC) -5% Rabatt
             </span>
-            <span className="bg-[#14141c] border border-[#262634] px-2.5 py-1 rounded text-[11px] text-slate-300">
+            <span className="bg-[#13151C] border border-[#26282F] px-2.5 py-1 rounded text-[11px] text-slate-300">
               USDT (TRC20/ERC20) -5% Rabatt
             </span>
-            <span className="bg-[#14141c] border border-[#262634] px-2.5 py-1 rounded text-[11px] text-slate-300">
+            <span className="bg-[#13151C] border border-[#26282F] px-2.5 py-1 rounded text-[11px] text-slate-300">
               Klarna Rechnungskauf / Sofort
             </span>
-            <span className="bg-[#14141c] border border-[#262634] px-2.5 py-1 rounded text-[11px] text-slate-300">
+            <span className="bg-[#13151C] border border-[#26282F] px-2.5 py-1 rounded text-[11px] text-slate-300">
               iDEAL (NL)
             </span>
-            <span className="bg-[#14141c] border border-[#262634] px-2.5 py-1 rounded text-[11px] text-slate-300">
+            <span className="bg-[#13151C] border border-[#26282F] px-2.5 py-1 rounded text-[11px] text-slate-300">
               BLIK (PL)
             </span>
           </div>
@@ -230,7 +230,7 @@ export function Footer() {
         </div>
 
         {/* Legal Registry Notice & Copyright */}
-        <div className="border-t border-[#14141a] pt-6 flex flex-col md:flex-row items-center justify-between text-[11px] text-slate-400 gap-2 font-mono">
+        <div className="border-t border-[#13151C] pt-6 flex flex-col md:flex-row items-center justify-between text-[11px] text-slate-400 gap-2 font-mono">
           <div>
             © {new Date().getFullYear()} {SITE.legalName}. Alle Rechte vorbehalten.
           </div>

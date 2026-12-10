@@ -62,11 +62,11 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
 
   return (
     <div className="fixed inset-0 z-50 overflow-y-auto p-4 sm:p-6 lg:p-20 bg-black/80 backdrop-blur-sm flex items-start justify-center" role="dialog" aria-modal="true">
-      <div className="w-full max-w-2xl bg-[#14141c] border border-[#2b2b3a] rounded-xl shadow-2xl overflow-hidden text-white animate-in fade-in zoom-in-95">
+      <div className="w-full max-w-2xl bg-[#13151C] border border-[#2B2D34] rounded-xl shadow-2xl overflow-hidden text-white animate-in fade-in zoom-in-95">
         
         {/* Search Input Bar */}
-        <form onSubmit={handleSearchSubmit} className="p-4 border-b border-[#242432] flex items-center gap-3 bg-[#181824]">
-          <Search className="w-5 h-5 text-[#E63946] shrink-0" />
+        <form onSubmit={handleSearchSubmit} className="p-4 border-b border-[#24262D] flex items-center gap-3 bg-[#171920]">
+          <Search className="w-5 h-5 text-[#7FA8FF] shrink-0" />
           <input
             type="search"
             autoFocus
@@ -96,13 +96,13 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
         </form>
 
         {/* Filter Controls (Segmented Tabs - compliant with zero-pill rule) */}
-        <div className="p-3 bg-[#111116] border-b border-[#242432] flex flex-wrap items-center justify-between gap-2 text-xs">
-          <div className="flex items-center gap-1 bg-[#1a1a24] p-1 rounded-md border border-[#262634]">
+        <div className="p-3 bg-[#101219] border-b border-[#24262D] flex flex-wrap items-center justify-between gap-2 text-xs">
+          <div className="flex items-center gap-1 bg-[#191B22] p-1 rounded-md border border-[#26282F]">
             <button
               type="button"
               onClick={() => setFilterStVZO('all')}
               className={`px-2.5 py-1 rounded transition-colors text-[11px] font-medium ${
-                filterStVZO === 'all' ? 'bg-[#E63946] text-white font-bold' : 'text-slate-400 hover:text-white'
+                filterStVZO === 'all' ? 'bg-[#2F6BFF] text-white font-bold' : 'text-slate-400 hover:text-white'
               }`}
             >
               Alle Systeme
@@ -115,7 +115,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
               }`}
             >
               <ShieldCheck className="w-3 h-3" />
-              <span>100% StVZO</span>
+              <span>EN 15194 Pedelec</span>
             </button>
             <button
               type="button"
@@ -132,7 +132,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
           <select
             value={selectedCategory}
             onChange={e => setSelectedCategory(e.target.value)}
-            className="bg-[#1a1a24] border border-[#262634] text-slate-300 text-[11px] rounded px-2.5 py-1 focus:outline-none"
+            className="bg-[#191B22] border border-[#26282F] text-slate-300 text-[11px] rounded px-2.5 py-1 focus:outline-none"
           >
             <option value="all">Alle Kategorien</option>
             {CATEGORIES.map(c => (
@@ -159,10 +159,10 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
                       key={p.slug}
                       href={`/shop/${p.category}/${p.slug}/`}
                       onClick={onClose}
-                      className="flex items-center justify-between p-3 bg-[#191924] hover:bg-[#202030] border border-[#28283a] rounded-lg transition-colors group"
+                      className="flex items-center justify-between p-3 bg-[#181A21] hover:bg-[#202229] border border-[#282A31] rounded-lg transition-colors group"
                     >
                       <div className="min-w-0 pr-4">
-                        <div className="text-xs font-bold text-white group-hover:text-[#E63946] transition-colors truncate">
+                        <div className="text-xs font-bold text-white group-hover:text-[#7FA8FF] transition-colors truncate">
                           {p.name}
                         </div>
                         <div className="text-[11px] text-slate-400 truncate mt-0.5">
@@ -170,7 +170,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
                         </div>
                       </div>
                       <div className="text-right shrink-0">
-                        <div className="text-xs font-extrabold text-[#E63946] font-mono">
+                        <div className="text-xs font-extrabold text-[#7FA8FF] font-mono">
                           €{p.price.toFixed(2)}
                         </div>
                         <div className="text-[10px] text-slate-500 font-mono">inkl. 19% MwSt.</div>
@@ -181,7 +181,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
               )}
 
               {filteredPosts.length > 0 && (
-                <div className="space-y-2 pt-2 border-t border-[#222230]">
+                <div className="space-y-2 pt-2 border-t border-[#22242B]">
                   <div className="text-[10px] font-mono text-slate-500 uppercase tracking-wider px-1">
                     Passende Rechts- & Technikartikel ({filteredPosts.length})
                   </div>
@@ -190,9 +190,9 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
                       key={post.slug}
                       href={`/magazin/${post.slug}/`}
                       onClick={onClose}
-                      className="block p-3 bg-[#191924] hover:bg-[#202030] border border-[#28283a] rounded-lg transition-colors"
+                      className="block p-3 bg-[#181A21] hover:bg-[#202229] border border-[#282A31] rounded-lg transition-colors"
                     >
-                      <div className="text-xs font-bold text-white hover:text-[#E63946] transition-colors">
+                      <div className="text-xs font-bold text-white hover:text-[#7FA8FF] transition-colors">
                         {post.title}
                       </div>
                       <div className="text-[11px] text-slate-400 line-clamp-1 mt-0.5">
@@ -207,7 +207,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
         </div>
 
         {/* Footer */}
-        <div className="p-3 bg-[#101016] border-t border-[#242432] text-center">
+        <div className="p-3 bg-[#0F1118] border-t border-[#24262D] text-center">
           <Link
             href={`/search/?q=${encodeURIComponent(query)}`}
             onClick={onClose}

@@ -41,7 +41,7 @@ export function LegalClient({ type, content }: LegalClientProps) {
       </h1>
 
       <div className="prose prose-invert prose-slate max-w-none prose-headings:text-white prose-strong:text-white prose-a:text-red-500 hover:prose-a:text-red-400 prose-hr:border-slate-800">
-        <div className="bg-[#141417] border border-slate-800 rounded-2xl p-8 md:p-12 shadow-2xl overflow-hidden relative">
+        <div className="bg-[#12141B] border border-slate-800 rounded-2xl p-8 md:p-12 shadow-2xl overflow-hidden relative">
           <div className="absolute top-0 right-0 w-32 h-32 bg-red-500/5 blur-[80px] pointer-events-none" />
           <div className="absolute bottom-0 left-0 w-32 h-32 bg-cyan-500/5 blur-[80px] pointer-events-none" />
           

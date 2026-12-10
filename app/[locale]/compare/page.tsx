@@ -32,7 +32,7 @@ export default async function ComparePage({ params }: { params: Promise<{ locale
   const compareItems = [
     {
       name: '250W Pedelec Umbausatz',
-      slug: '250w-street-legal-pedelec-umbaussatz-stvzo',
+      slug: '250w-pedelec-umbausatz-en-15194',
       category: 'e-bike-umbausaetze',
       price: '€689,00',
       cryptoPrice: '€654,55',
@@ -41,7 +41,7 @@ export default async function ComparePage({ params }: { params: Promise<{ locale
       battery: '36V 14Ah (504Wh)',
       speed: '25 km/h (Cutoff)',
       stvzo: true,
-      license: 'Keine (Führerscheinfrei)',
+      license: 'Keine bei Pedelec-Einstufung nach EN 15194',
       helmet: 'Keine Helmpflicht (empfohlen)',
       insurance: 'Kein Kennzeichen nötig',
       adr: 'Standard Paketversand',
@@ -118,7 +118,7 @@ export default async function ComparePage({ params }: { params: Promise<{ locale
   ];
 
   return (
-    <div className="py-12 bg-[#0d0d12]">
+    <div className="py-12 bg-[#0C0E15]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         
         {/* Breadcrumb */}
@@ -130,7 +130,7 @@ export default async function ComparePage({ params }: { params: Promise<{ locale
 
         {/* Header */}
         <div className="space-y-3">
-          <div className="inline-block px-2.5 py-1 bg-[#1a1a26] border border-[#2b2b3e] text-slate-300 text-xs font-mono rounded">
+          <div className="inline-block px-2.5 py-1 bg-[#191B22] border border-[#2B2D34] text-slate-300 text-xs font-mono rounded">
             {locale === 'de' || locale === 'de-CH' ? 'TECHNISCHE VERGLEICHSMATRIX' : 'TECHNICAL COMPARISON MATRIX'}
           </div>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-white">
@@ -144,31 +144,31 @@ export default async function ComparePage({ params }: { params: Promise<{ locale
         </div>
 
         {/* Comparison Table */}
-        <div className="bg-[#14141c] border border-[#262638] rounded-xl overflow-hidden shadow-2xl">
+        <div className="bg-[#13151C] border border-[#26282F] rounded-xl overflow-hidden shadow-2xl">
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse text-xs">
               <thead>
-                <tr className="bg-[#181824] border-b border-[#28283a] text-white font-mono">
+                <tr className="bg-[#171920] border-b border-[#282A31] text-white font-mono">
                   <th className="p-4 font-bold text-slate-300 min-w-[180px]">Merkmal</th>
                   {compareItems.map((item, i) => (
                     <th key={i} className="p-4 font-bold min-w-[200px]">
                       <div>{item.name}</div>
-                      <div className="text-[11px] text-[#E63946] mt-0.5">{item.price}</div>
+                      <div className="text-[11px] text-[#7FA8FF] mt-0.5">{item.price}</div>
                     </th>
                   ))}
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#20202e] font-sans text-slate-300">
+              <tbody className="divide-y divide-[#202229] font-sans text-slate-300">
                 
                 {/* StVZO Zulassung Row */}
-                <tr className="bg-[#161622]">
+                <tr className="bg-[#15171E]">
                   <td className="p-4 font-bold font-mono text-white">StVZO Straßenzulassung</td>
                   {compareItems.map((item, i) => (
                     <td key={i} className="p-4">
                       {item.stvzo ? (
                         <div className="flex items-center gap-1.5 text-emerald-400 font-bold font-mono">
                           <ShieldCheck className="w-4 h-4" />
-                          <span>100% StVZO (Pedelec)</span>
+                          <span>EN 15194 Pedelec (Pedelec)</span>
                         </div>
                       ) : (
                         <div className="flex items-center gap-1.5 text-amber-400 font-bold font-mono text-[11px]">
@@ -190,7 +190,7 @@ export default async function ComparePage({ params }: { params: Promise<{ locale
                 <tr>
                   <td className="p-4 font-bold font-mono text-slate-400">Drehmoment</td>
                   {compareItems.map((item, i) => (
-                    <td key={i} className="p-4 font-mono text-[#E63946] font-bold">{item.torque}</td>
+                    <td key={i} className="p-4 font-mono text-[#7FA8FF] font-bold">{item.torque}</td>
                   ))}
                 </tr>
 
@@ -243,13 +243,13 @@ export default async function ComparePage({ params }: { params: Promise<{ locale
                   ))}
                 </tr>
 
-                <tr className="bg-[#161622]">
+                <tr className="bg-[#15171E]">
                   <td className="p-4 font-bold font-mono text-white">Produktseite</td>
                   {compareItems.map((item, i) => (
                     <td key={i} className="p-4">
                       <Link
                         href={`/shop/${item.category}/${item.slug}/` as any}
-                        className="inline-flex items-center gap-1 text-[#E63946] hover:text-white font-mono font-bold text-xs"
+                        className="inline-flex items-center gap-1 text-[#7FA8FF] hover:text-white font-mono font-bold text-xs"
                       >
                         <span>{locale === 'de' || locale === 'de-CH' ? 'Konfigurieren' : 'Configure'}</span>
                         <ArrowRight className="w-3.5 h-3.5" />

@@ -43,11 +43,11 @@ export function ProductAddToCart({ product }: { product: Product }) {
       {/* Quantity Selector */}
       <div className="flex items-center gap-3">
         <span className="text-xs text-slate-400 font-mono">Menge:</span>
-        <div className="flex items-center border border-[#2e2e42] bg-[#181824] rounded">
+        <div className="flex items-center border border-[#2E3037] bg-[#171920] rounded">
           <button
             type="button"
             onClick={() => setQty(Math.max(1, qty - 1))}
-            className="p-2 hover:text-[#E63946] transition-colors"
+            className="p-2 hover:text-[#7FA8FF] transition-colors"
             aria-label="Menge verringern"
           >
             <Minus className="w-3.5 h-3.5" />
@@ -56,7 +56,7 @@ export function ProductAddToCart({ product }: { product: Product }) {
           <button
             type="button"
             onClick={() => setQty(qty + 1)}
-            className="p-2 hover:text-[#E63946] transition-colors"
+            className="p-2 hover:text-[#7FA8FF] transition-colors"
             aria-label="Menge erhöhen"
           >
             <Plus className="w-3.5 h-3.5" />
@@ -72,7 +72,7 @@ export function ProductAddToCart({ product }: { product: Product }) {
           className={`flex-1 py-3 px-4 font-bold font-mono text-xs uppercase tracking-wider rounded transition-colors flex items-center justify-center gap-2 ${
             justAdded
               ? 'bg-emerald-600 text-white'
-              : 'bg-[#E63946] hover:bg-[#d52b38] text-white shadow-lg'
+              : 'bg-[#2F6BFF] hover:bg-[#2459E0] text-white shadow-lg'
           }`}
         >
           {justAdded ? (
@@ -91,7 +91,7 @@ export function ProductAddToCart({ product }: { product: Product }) {
         <button
           type="button"
           onClick={handleBuyNow}
-          className="py-3 px-4 bg-[#1e1e2c] hover:bg-[#28283a] text-slate-200 hover:text-white font-mono text-xs font-bold uppercase tracking-wider rounded border border-[#343448] transition-colors"
+          className="py-3 px-4 bg-[#1E2027] hover:bg-[#282A31] text-slate-200 hover:text-white font-mono text-xs font-bold uppercase tracking-wider rounded border border-[#34363D] transition-colors"
         >
           Direkt zur Kasse
         </button>

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Metadata } from 'next';
-import { SITE, BRAND, CONTACT, PRODUCTS, FAQ } from '@/src/config/site';
+import { SITE, BRAND, CONTACT, PRODUCTS, FAQ, SEO } from '@/src/config/site';
 import { getHrefLangAlternates } from '@/src/lib/i18n';
 import { JsonLd } from '@/src/components/JsonLd';
 import { HomeClient } from '@/src/components/HomeClient';
@@ -8,9 +8,9 @@ import { setRequestLocale } from 'next-intl/server';
 
 const alternates = getHrefLangAlternates('/');
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: `${SITE.name} | High-Performance E-Motos & Umbausätze kaufen`,
-  description: 'Europas Fachbetrieb für High-Performance E-Motos, E-MTB Umbausätze (1000W–5000W), 72V Lithium-Akkus nach ADR Klasse 9 und 100% StVZO-konforme Pedelecs.',
+  description: 'Europas Fachbetrieb für High-Performance E-Motos, E-MTB Umbausätze (1000W–5000W), 72V Lithium-Akkus nach ADR Klasse 9 und EN-15194-konforme Pedelecs.',
   openGraph: {
     type: 'website',
     siteName: SITE.name,
@@ -33,6 +33,19 @@ export const metadata: Metadata = {
     'og:updated_time': new Date().toISOString(),
   }
 };
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  const seo = (SEO.home as Record<string, { title: string; description: string }>)[locale];
+  if (!seo) return baseMetadata;
+  return {
+    ...baseMetadata,
+    title: seo.title,
+    description: seo.description,
+    openGraph: { ...baseMetadata.openGraph, title: seo.title, description: seo.description },
+    twitter: { ...baseMetadata.twitter, title: seo.title, description: seo.description },
+  };
+}
 
 export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;

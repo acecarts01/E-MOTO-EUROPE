@@ -1,0 +1,456 @@
+﻿market,language,keyword,role,page,volume,kd,intent
+DE,de,"talaria straßenzulassung",primary,g-legal,20,1,T
+DE,de,"sur ron zulassung",secondary,g-legal,20,4,T
+DE,de,"e dirt bike straßenzulassung",secondary,g-legal,110,8,C
+IT,it,"sur ron omologata",primary,g-legal,20,6,T
+UK,en,"ebike range",primary,g-range,320,22,C
+CH,de,"e bike test",primary,g-best,390,27,C
+CH,de,"e mtb test",secondary,g-best,110,21,C
+UK,en,"best ebike",primary,g-best,1600,28,C
+UK,en,"best electric mountain bike",secondary,g-best,1000,26,C
+UK,en,"best electric dirt bike",secondary,g-best,260,9,C
+FR,fr,"meilleur vtt electrique",primary,g-best,590,14,C
+IT,it,"migliore mtb elettrica",primary,g-best,70,8,C
+ES,es,"mejor bicicleta electrica",primary,g-best,320,13,C
+NL,nl,"beste elektrische fiets",primary,g-best,5400,24,C
+PL,pl,"najlepszy rower elektryczny",primary,g-best,480,12,C
+DE,de,"e bike klarna",primary,finance,30,10,T
+IT,it,"bici elettrica a rate",primary,finance,1000,11,C
+ES,es,"bicicleta electrica a plazos",primary,finance,50,12,C
+DE,de,"sur ron light bee kaufen",primary,m-lightbee,110,6,T
+UK,en,"sur ron light bee for sale",primary,m-lightbee,110,16,T
+FR,fr,"sur ron light bee prix",primary,m-lightbee,70,4,T
+IT,it,"sur ron light bee prezzo",primary,m-lightbee,50,8,T
+IT,it,"sur ron light bee",secondary,m-lightbee,480,11,N
+ES,es,"sur ron light bee precio",primary,m-lightbee,90,4,T
+PL,pl,"sur ron light bee cena",primary,m-lightbee,20,5,T
+DE,de,"talaria sting kaufen",primary,m-sting,20,6,T
+UK,en,"talaria sting price",primary,m-sting,20,11,T
+IT,it,"talaria sting",primary,m-sting,880,13,N
+ES,es,"talaria sting",primary,m-sting,390,15,N
+UK,en,"talaria xxx",primary,m-xxx,1900,14,C
+IT,it,"talaria xxx",primary,m-xxx,170,15,C
+DE,de,"sur ron ersatzteile",primary,parts,30,0,T
+AT,de,"sur ron tuning",primary,parts,20,2,T
+DE,de,"sur ron kaufen",primary,h-surron,260,3,T
+DE,de,"sur ron preis",secondary,h-surron,170,7,T
+DE,de,"sur ron günstig",secondary,h-surron,30,12,T
+AT,de,"sur ron kaufen",primary,h-surron,140,10,T
+AT,de,"sur ron preis",secondary,h-surron,110,11,T
+CH,de,"sur ron kaufen",primary,h-surron,110,10,T
+CH,de,"sur ron preis",secondary,h-surron,20,19,T
+UK,en,"sur ron for sale",primary,h-surron,320,16,T
+UK,en,"sur ron price",secondary,h-surron,210,20,T
+UK,en,"buy sur ron",secondary,h-surron,50,20,T
+FR,fr,"sur ron pas cher",primary,h-surron,210,10,C
+IT,it,"sur ron prezzo",primary,h-surron,170,15,T
+ES,es,"sur ron precio",primary,h-surron,170,6,T
+ES,es,"comprar sur ron",secondary,h-surron,20,3,T
+NL,nl,"sur ron kopen",primary,h-surron,720,9,T
+NL,nl,"sur ron prijs",secondary,h-surron,260,9,T
+PL,pl,"sur ron cena",primary,h-surron,1000,15,T
+CZ,cs,"sur ron cena",primary,h-surron,20,3,T
+DE,de,"talaria kaufen",primary,h-talaria,20,4,T
+DE,de,"talaria preis",secondary,h-talaria,20,10,T
+UK,en,"buy talaria",primary,h-talaria,20,4,T
+IT,it,"talaria prezzo",primary,h-talaria,480,12,T
+ES,es,"talaria precio",primary,h-talaria,50,11,T
+NL,nl,"talaria kopen",primary,h-talaria,20,6,T
+DE,de,"stark varg preis",primary,h-stark,1300,17,T
+DE,de,"stark varg kaufen",secondary,h-stark,390,12,T
+UK,en,"stark varg for sale",primary,h-stark,260,9,T
+UK,en,"buy stark varg",secondary,h-stark,20,8,T
+FR,fr,"stark varg prix",primary,h-stark,880,19,T
+FR,fr,"stark varg",secondary,h-stark,18100,23,N
+IT,it,"stark varg prezzo",primary,h-stark,1900,15,T
+IT,it,"stark varg",secondary,h-stark,14800,27,N
+ES,es,"stark varg precio",primary,h-stark,2400,15,T
+ES,es,"stark varg",secondary,h-stark,12100,22,N
+PT,pt,"stark varg",primary,h-stark,2900,22,T
+NL,nl,"stark varg prijs",primary,h-stark,720,14,T
+NL,nl,"stark varg kopen",secondary,h-stark,90,12,T
+DE,de,"e ride pro",primary,h-eridepro,2900,15,N
+CH,de,"e ride pro",primary,h-eridepro,590,9,N
+UK,en,"e ride pro",primary,h-eridepro,2900,13,N
+IT,it,"e ride pro",primary,h-eridepro,320,8,N
+ES,es,"e ride pro",primary,h-eridepro,320,7,T
+DE,de,"segway dirt ebike",primary,h-segway,30,18,T
+UK,en,"segway dirt ebike",primary,h-segway,20,22,T
+FR,fr,"segway x260 prix",primary,h-segway,20,18,T
+DE,de,"bafang",primary,h-bafang,1900,15,T
+UK,en,"bafang",primary,h-bafang,1000,16,N
+IT,it,"bafang",primary,h-bafang,720,13,N
+PL,pl,"bafang",primary,h-bafang,1300,20,N
+DE,de,"mittelmotor umbausatz",primary,motor,20,4,T
+DE,de,"nabenmotor umbausatz",secondary,motor,20,10,T
+DE,de,"bafang mittelmotor kaufen",secondary,motor,20,13,T
+AT,de,"mittelmotor umbausatz",primary,motor,30,4,T
+CH,de,"mittelmotor umbausatz",primary,motor,30,11,T
+IT,it,"motore centrale bici",primary,motor,40,9,T
+ES,es,"motor central bicicleta",primary,motor,20,7,T
+PT,pt,"motor bicicleta eletrica",primary,motor,110,10,T
+DE,de,"e bike umbausatz mit akku",primary,kits,390,23,T
+DE,de,"e bike umbausatz kaufen",secondary,kits,20,17,T
+UK,en,"ebike conversion kit for sale",primary,kits,20,3,T
+UK,en,"cheap ebike conversion kit",secondary,kits,320,28,C
+IT,it,"kit conversione bici elettrica prezzo",primary,kits,20,8,T
+NL,nl,"bafang ombouwset",primary,kits,30,5,T
+NL,nl,"voorwielmotor ombouwset",secondary,kits,20,5,T
+NL,nl,"bafang middenmotor kopen",secondary,kits,20,10,T
+NL,nl,"ombouwset elektrische fiets",secondary,kits,880,28,C
+PL,pl,"bafang zestaw",primary,kits,20,2,T
+DE,de,"e bike ladegerät 48v",primary,charger,20,9,T
+UK,en,"ebike charger price",primary,charger,20,7,T
+IT,it,"caricabatterie bici elettrica",primary,charger,260,10,T
+ES,es,"cargador bicicleta electrica",primary,charger,210,12,T
+NL,nl,"oplader elektrische fiets",primary,charger,720,11,C
+DE,de,"e bike akku kaufen",primary,battery,260,20,T
+DE,de,"e bike akku 36v",secondary,battery,210,18,T
+DE,de,"e bike akku 52v",secondary,battery,20,6,T
+DE,de,"e bike akku preis",secondary,battery,20,14,T
+DE,de,"e bike akku günstig",secondary,battery,20,19,T
+AT,de,"e bike akku preis",primary,battery,30,12,T
+AT,de,"e bike akku kaufen",secondary,battery,20,19,T
+CH,de,"e bike akku kaufen",primary,battery,20,10,T
+UK,en,"ebike battery for sale",primary,battery,70,16,T
+UK,en,"cheap ebike battery",secondary,battery,50,17,T
+UK,en,"72v battery price",secondary,battery,20,16,T
+UK,en,"buy ebike battery",secondary,battery,20,20,T
+IT,it,"batteria bici elettrica prezzo",primary,battery,140,8,T
+ES,es,"comprar bateria bicicleta electrica",primary,battery,20,9,T
+NL,nl,"accu elektrische fiets kopen",primary,battery,170,22,T
+NL,nl,"accu elektrische fiets prijs",secondary,battery,40,18,T
+PL,pl,"bateria do roweru elektrycznego cena",primary,battery,20,7,T
+DE,de,"e bike display",primary,throttle,880,16,T
+FR,fr,"afficheur velo electrique",primary,throttle,40,10,T
+PL,pl,"manetka do roweru elektrycznego",primary,throttle,390,18,T
+DE,de,"motocross helm kaufen",primary,helmet,70,18,T
+AT,de,"motocross helm kaufen",primary,helmet,30,12,T
+UK,en,"cheap motocross helmet",primary,helmet,30,9,T
+UK,en,"motocross helmet price",secondary,helmet,20,9,T
+FR,fr,"acheter casque moto cross",primary,helmet,20,28,T
+IT,it,"casco cross prezzo",primary,helmet,20,9,T
+ES,es,"casco motocross precio",primary,helmet,20,9,T
+ES,es,"comprar casco motocross",secondary,helmet,20,12,T
+NL,nl,"crosshelm kopen",primary,helmet,50,9,T
+NL,nl,"goedkope crosshelm",secondary,helmet,20,11,T
+NL,nl,"crosshelm aanbieding",secondary,helmet,20,18,T
+NL,nl,"crosshelm kind",secondary,helmet,210,9,C
+DE,de,"motocross brille kaufen",primary,goggles,20,10,T
+UK,en,"motocross goggles for sale",primary,goggles,20,8,T
+IT,it,"occhiali cross",primary,goggles,170,13,C
+NL,nl,"crossbril",primary,goggles,590,9,T
+NL,nl,"crossbril kopen",secondary,goggles,40,9,T
+NL,nl,"goedkope crossbril",secondary,goggles,20,7,T
+DE,de,"motocross stiefel günstig",primary,boots,20,11,T
+DE,de,"motocross stiefel kaufen",secondary,boots,20,11,T
+UK,en,"buy alpinestars boots",primary,boots,20,9,T
+UK,en,"buy motocross boots",secondary,boots,20,11,T
+UK,en,"cheap alpinestars boots",secondary,boots,20,16,T
+UK,en,"cheap motocross boots",secondary,boots,110,9,C
+ES,es,"botas motocross oferta",primary,boots,20,3,T
+ES,es,"botas motocross",secondary,boots,1000,16,C
+NL,nl,"crosslaarzen kopen",primary,boots,20,9,T
+AT,de,"motocross handschuhe",primary,gloves,170,9,T
+UK,en,"buy motocross gloves",primary,gloves,20,6,T
+IT,it,"guanti cross",primary,gloves,260,14,C
+NL,nl,"crosshandschoenen",primary,gloves,260,5,T
+AT,de,"motocross brustpanzer",primary,armour,110,11,T
+CH,de,"motocross protektoren",primary,armour,30,9,T
+FR,fr,"pare pierre moto cross",primary,armour,720,13,C
+PT,pt,"colete motocross",primary,armour,390,8,T
+AT,de,"alpinestars",primary,h-alpinestars,6600,26,N
+CH,de,"alpinestars",primary,h-alpinestars,5400,15,N
+ES,es,"alpinestars",primary,h-alpinestars,14800,25,C
+PT,pt,"alpinestars",primary,h-alpinestars,6600,26,N
+PL,pl,"alpinestars",primary,h-alpinestars,9900,20,N
+CZ,cs,"alpinestars",primary,h-alpinestars,3600,14,T
+DE,de,"fox racing",primary,h-fox,5400,21,N
+AT,de,"fox racing",primary,h-fox,1300,17,N
+CH,de,"fox racing",primary,h-fox,720,18,N
+FR,fr,"fox racing",primary,h-fox,4400,26,N
+IT,it,"fox racing",primary,h-fox,2400,25,N
+ES,es,"fox racing",primary,h-fox,2900,20,N
+NL,nl,"fox racing",primary,h-fox,1300,25,N
+CZ,cs,"fox racing",primary,h-fox,720,12,T
+DE,de,"leatt",primary,h-leatt,4400,17,N
+AT,de,"leatt",primary,h-leatt,880,19,N
+CH,de,"leatt",primary,h-leatt,880,15,N
+FR,fr,"leatt",primary,h-leatt,1600,16,T
+IT,it,"leatt",primary,h-leatt,1900,19,C
+PL,pl,"leatt",primary,h-leatt,2900,12,N
+CZ,cs,"leatt",primary,h-leatt,720,14,N
+FR,fr,"equipement moto cross",primary,gear,1600,18,C
+IT,it,"abbigliamento cross",primary,gear,260,16,C
+PT,pt,"equipamento motocross",primary,gear,480,15,C
+NL,nl,"crosskleding",primary,gear,260,17,C
+CH,de,"kinder elektro motorrad",primary,kids,140,16,T
+CH,de,"elektro motocross kinder",secondary,kids,20,7,T
+UK,en,"electric pit bike for sale",primary,kids,20,13,T
+IT,it,"pit bike elettrica prezzo",primary,kids,20,7,T
+NL,nl,"elektrische crossmotor kind",primary,kids,480,11,C
+NL,nl,"elektrische pitbike",secondary,kids,260,14,C
+PL,pl,"cross elektryczny dla dzieci",primary,kids,1900,11,T
+PL,pl,"pit bike elektryczny",secondary,kids,480,8,T
+DE,de,"e motorrad kaufen",primary,home,390,11,T
+DE,de,"elektro motorrad kaufen",secondary,home,260,19,T
+DE,de,"elektromotorrad kaufen",secondary,home,170,24,T
+DE,de,"elektromotorrad preis",secondary,home,20,10,T
+DE,de,"e motorrad preis",secondary,home,20,12,T
+DE,de,"elektro motorrad preis",secondary,home,20,12,T
+AT,de,"elektro motorrad",primary,home,1900,19,T
+AT,de,"e motorrad kaufen",secondary,home,90,19,T
+AT,de,"elektromotorrad kaufen",secondary,home,20,14,T
+AT,de,"elektro motorrad kaufen",secondary,home,20,19,T
+CH,de,"e motorrad",primary,home,1300,21,T
+CH,de,"elektromotorrad kaufen",secondary,home,20,8,T
+CH,de,"elektro motorrad kaufen",secondary,home,20,13,T
+UK,en,"electric motorbike for sale",primary,home,320,20,T
+UK,en,"electric motorbike price",secondary,home,210,19,T
+UK,en,"buy electric motorbike",secondary,home,90,16,T
+UK,en,"cheap electric motorbike",secondary,home,90,19,C
+FR,fr,"moto electrique",primary,home,49500,25,T
+FR,fr,"moto electrique pas cher",secondary,home,590,19,T
+FR,fr,"acheter moto electrique",secondary,home,30,8,T
+FR,fr,"acheter moto electrique adulte",secondary,home,20,20,T
+IT,it,"moto elettrica prezzo",primary,home,480,13,T
+IT,it,"moto elettrica vendita",secondary,home,50,12,T
+IT,it,"moto elettrica",secondary,home,18100,19,C
+IT,it,"moto elettrica economica",secondary,home,140,10,C
+ES,es,"moto electrica precio",primary,home,720,11,T
+ES,es,"moto electrica venta",secondary,home,40,24,T
+ES,es,"moto electrica oferta",secondary,home,20,24,T
+ES,es,"moto electrica barata",secondary,home,390,12,C
+PT,pt,"moto eletrica preço",primary,home,480,7,T
+PT,pt,"comprar moto eletrica",secondary,home,70,10,T
+PT,pt,"moto eletrica venda",secondary,home,30,18,T
+PT,pt,"moto eletrica",secondary,home,18100,16,C
+PT,pt,"mota eletrica",secondary,home,14800,16,C
+PT,pt,"mota eletrica barata",secondary,home,110,13,C
+NL,nl,"elektrische motor kopen",primary,home,140,12,T
+NL,nl,"elektrische motor prijs",secondary,home,20,7,T
+NL,nl,"elektrische motor te koop",secondary,home,20,9,T
+NL,nl,"elektrische motor",secondary,home,2900,15,C
+PL,pl,"motor elektryczny cena",primary,home,40,6,T
+CZ,cs,"elektromotorka",primary,home,3600,20,T
+CZ,cs,"elektromotorka cena",secondary,home,20,6,T
+DE,de,"e dirt bike",primary,emotos,1000,14,T
+DE,de,"e dirt bike kaufen",secondary,emotos,20,9,T
+DE,de,"e motocross kaufen",secondary,emotos,20,9,T
+DE,de,"e crossbike kaufen",secondary,emotos,20,12,T
+DE,de,"elektro enduro kaufen",secondary,emotos,20,17,T
+DE,de,"elektro motocross kaufen",secondary,emotos,20,25,T
+DE,de,"elektro cross kaufen",secondary,emotos,20,25,T
+DE,de,"e enduro",secondary,emotos,880,10,C
+DE,de,"elektro crossmotorrad",secondary,emotos,590,14,C
+AT,de,"elektro motocross kaufen",primary,emotos,30,15,T
+AT,de,"elektro enduro kaufen",secondary,emotos,20,13,T
+AT,de,"elektro cross kaufen",secondary,emotos,20,15,T
+CH,de,"elektro dirt bike",primary,emotos,170,6,T
+CH,de,"elektro dirtbike",secondary,emotos,170,6,T
+CH,de,"e motocross kaufen",secondary,emotos,20,9,T
+CH,de,"elektro cross kaufen",secondary,emotos,20,9,T
+CH,de,"elektro motocross kaufen",secondary,emotos,20,17,T
+UK,en,"electric dirt bike for sale",primary,emotos,260,9,T
+UK,en,"e dirt bike for sale",secondary,emotos,70,12,T
+UK,en,"electric motocross bike for sale",secondary,emotos,40,18,T
+UK,en,"electric scrambler for sale",secondary,emotos,20,5,T
+UK,en,"electric enduro bike for sale",secondary,emotos,20,7,T
+UK,en,"cheap electric motocross bike",secondary,emotos,20,11,T
+UK,en,"e dirt bike price",secondary,emotos,20,11,T
+UK,en,"electric trail bike for sale",secondary,emotos,20,11,T
+UK,en,"electric off road bike for sale",secondary,emotos,20,13,T
+FR,fr,"enduro electrique prix",primary,emotos,20,14,T
+FR,fr,"moto cross electrique pas cher",secondary,emotos,110,10,C
+IT,it,"moto cross elettrica adulti prezzo",primary,emotos,90,7,T
+IT,it,"moto cross elettrica prezzo",secondary,emotos,20,6,T
+IT,it,"enduro elettrica prezzo",secondary,emotos,20,8,T
+ES,es,"moto enduro electrica precio",primary,emotos,50,7,T
+ES,es,"moto electrica cross precio",secondary,emotos,20,5,T
+ES,es,"moto cross electrica precio",secondary,emotos,20,7,T
+NL,nl,"elektrische dirtbike",primary,emotos,720,13,T
+NL,nl,"elektrische dirtbike kopen",secondary,emotos,70,6,T
+NL,nl,"elektrische crossmotor kopen",secondary,emotos,30,9,T
+NL,nl,"elektrische crossmotor prijs",secondary,emotos,20,3,T
+NL,nl,"elektrische enduro te koop",secondary,emotos,20,6,T
+NL,nl,"elektrische offroad motor",secondary,emotos,20,7,T
+NL,nl,"elektrische motorcross kopen",secondary,emotos,20,9,T
+NL,nl,"elektrische crossmotor te koop",secondary,emotos,20,14,T
+NL,nl,"elektrische crossmotor",secondary,emotos,2900,12,C
+PL,pl,"elektryczny cross cena",primary,emotos,20,14,T
+CZ,cs,"elektricke enduro",primary,emotos,170,5,T
+DE,de,"e mtb kaufen",primary,emtb,260,24,T
+DE,de,"e mtb angebot",secondary,emtb,40,10,T
+DE,de,"e mtb preis",secondary,emtb,20,26,T
+DE,de,"e bike fully",secondary,emtb,8100,25,C
+DE,de,"e mtb günstig",secondary,emtb,90,14,C
+AT,de,"e mtb kaufen",primary,emtb,30,12,T
+AT,de,"e mtb angebot",secondary,emtb,20,9,T
+AT,de,"e mtb günstig",secondary,emtb,20,13,T
+AT,de,"e mountainbike",secondary,emtb,1600,22,C
+CH,de,"e mtb kaufen",primary,emtb,90,9,T
+CH,de,"e mountainbike",secondary,emtb,1900,18,C
+UK,en,"electric mountain bike for sale",primary,emtb,720,13,T
+UK,en,"buy electric mountain bike",secondary,emtb,110,24,T
+UK,en,"electric mountain bike price",secondary,emtb,20,20,T
+UK,en,"electric mountain bike",secondary,emtb,12100,28,C
+UK,en,"full suspension electric mountain bike",secondary,emtb,1900,16,C
+IT,it,"mtb elettrica economica",primary,emtb,110,14,T
+IT,it,"mtb elettrica prezzo",secondary,emtb,20,14,T
+IT,it,"mtb elettrica",secondary,emtb,3600,23,C
+IT,it,"mtb elettrica biammortizzata",secondary,emtb,320,7,C
+IT,it,"mtb elettrica offerta",secondary,emtb,90,11,C
+ES,es,"comprar bicicleta electrica montaña",primary,emtb,20,12,T
+ES,es,"bicicleta electrica montaña barata",secondary,emtb,90,14,C
+NL,nl,"elektrische mountainbike kopen",primary,emtb,260,23,T
+NL,nl,"elektrische mountainbike prijs",secondary,emtb,20,17,T
+NL,nl,"elektrische mountainbike",secondary,emtb,6600,24,C
+NL,nl,"e mtb",secondary,emtb,1300,21,C
+NL,nl,"elektrische mountainbike aanbieding",secondary,emtb,210,25,C
+NL,nl,"goedkope elektrische mountainbike",secondary,emtb,90,26,C
+CZ,cs,"celoodpruzene elektrokolo",primary,emtb,90,9,T
+DE,de,"e klapprad kaufen",primary,folding,140,22,T
+DE,de,"e klapprad günstig",secondary,folding,20,20,T
+AT,de,"e klapprad",primary,folding,320,25,C
+UK,en,"folding electric bike for sale",primary,folding,140,17,T
+UK,en,"folding electric bike price",secondary,folding,20,21,T
+FR,fr,"acheter velo electrique pliant",primary,folding,20,25,T
+FR,fr,"velo electrique pliant pas cher",secondary,folding,480,23,C
+IT,it,"bici elettrica pieghevole prezzo",primary,folding,20,14,T
+IT,it,"bici elettrica pieghevole",secondary,folding,6600,20,C
+IT,it,"bici elettrica pieghevole economica",secondary,folding,110,14,C
+IT,it,"bici elettrica pieghevole offerta",secondary,folding,90,13,C
+ES,es,"bicicleta electrica plegable precio",primary,folding,40,12,T
+ES,es,"comprar bicicleta electrica plegable",secondary,folding,20,20,T
+ES,es,"bicicleta electrica plegable",secondary,folding,3600,20,C
+ES,es,"bicicleta electrica plegable barata",secondary,folding,260,21,C
+PT,pt,"bicicleta eletrica dobravel preço",primary,folding,20,8,T
+NL,nl,"elektrische vouwfiets kopen",primary,folding,1000,27,T
+NL,nl,"elektrische vouwfiets prijs",secondary,folding,20,20,T
+NL,nl,"goedkope elektrische vouwfiets",secondary,folding,140,20,C
+PL,pl,"rower elektryczny skladany",primary,folding,3600,15,T
+CZ,cs,"skladaci elektrokolo",primary,folding,1600,11,T
+DE,de,"e lastenrad kaufen",primary,cargo,110,12,T
+DE,de,"e lastenrad preis",secondary,cargo,20,26,T
+DE,de,"e lastenrad günstig",secondary,cargo,50,28,C
+AT,de,"e lastenrad",primary,cargo,260,23,C
+CH,de,"e lastenrad",primary,cargo,20,15,T
+UK,en,"electric cargo bike for sale",primary,cargo,40,8,T
+UK,en,"buy electric cargo bike",secondary,cargo,20,8,T
+UK,en,"electric cargo bike price",secondary,cargo,20,10,T
+UK,en,"electric cargo bike",secondary,cargo,1900,21,C
+IT,it,"cargo bike elettrica prezzo",primary,cargo,20,6,T
+ES,es,"bicicleta electrica de carga",primary,cargo,210,17,T
+NL,nl,"elektrische bakfiets prijs",primary,cargo,20,6,T
+PL,pl,"rower elektryczny cargo",primary,cargo,480,17,T
+DE,de,"fatbike e bike kaufen",primary,fat,20,10,T
+CH,de,"fatbike e bike",primary,fat,30,10,T
+UK,en,"fat tyre electric bike",primary,fat,2400,11,C
+FR,fr,"fat bike electrique pas cher",primary,fat,210,19,C
+IT,it,"fat bike elettrica prezzo",primary,fat,20,5,T
+IT,it,"fat bike elettrica offerta",secondary,fat,70,20,C
+ES,es,"fat bike electrica precio",primary,fat,20,8,T
+ES,es,"comprar fat bike electrica",secondary,fat,20,14,T
+CZ,cs,"fatbike elektrokolo",primary,fat,110,8,T
+DE,de,"s pedelec kaufen",primary,speed,720,26,T
+DE,de,"s pedelec preis",secondary,speed,20,19,T
+DE,de,"s pedelec günstig",secondary,speed,70,9,C
+AT,de,"s pedelec kaufen",primary,speed,30,11,T
+CH,de,"s pedelec",primary,speed,1000,17,C
+NL,nl,"speed pedelec kopen",primary,speed,880,18,T
+NL,nl,"speed pedelec aanbieding",secondary,speed,390,19,T
+NL,nl,"speed pedelec prijs",secondary,speed,50,19,T
+NL,nl,"goedkope speed pedelec",secondary,speed,50,7,C
+CH,de,"e citybike",primary,city,90,10,C
+UK,en,"electric hybrid bike",primary,city,1600,16,C
+UK,en,"electric city bike",secondary,city,480,28,C
+ES,es,"bicicleta electrica urbana",primary,city,720,22,C
+PL,pl,"rower elektryczny miejski",primary,city,1000,27,T
+DE,de,"e bike herren",primary,women,22200,25,C
+AT,de,"e bike damen",primary,women,1600,13,C
+CH,de,"e bike damen",primary,women,1300,13,C
+CH,de,"e bike herren",secondary,women,390,12,C
+UK,en,"electric bike for women",primary,women,260,10,C
+FR,fr,"velo electrique femme",primary,women,9900,19,C
+NL,nl,"elektrische fiets dames kopen",primary,women,90,13,T
+NL,nl,"goedkope elektrische fiets dames",secondary,women,260,15,C
+DE,de,"ktm e bike",primary,h-ebike,18100,17,T
+DE,de,"specialized e bike",secondary,h-ebike,6600,19,T
+DE,de,"orbea e bike",secondary,h-ebike,1900,21,T
+DE,de,"haibike",secondary,h-ebike,22200,20,C
+DE,de,"gazelle e bike",secondary,h-ebike,9900,19,C
+DE,de,"engwe",secondary,h-ebike,4400,24,N
+DE,de,"super73",secondary,h-ebike,880,17,N
+AT,de,"cube e bike",primary,h-ebike,6600,18,T
+AT,de,"ktm e bike",secondary,h-ebike,4400,14,T
+AT,de,"haibike",secondary,h-ebike,1900,18,C
+AT,de,"gazelle e bike",secondary,h-ebike,110,15,C
+AT,de,"vanmoof",secondary,h-ebike,590,28,N
+AT,de,"orbea e bike",secondary,h-ebike,480,14,N
+CH,de,"haibike",primary,h-ebike,1300,15,T
+CH,de,"ktm e bike",secondary,h-ebike,1000,11,T
+CH,de,"specialized e bike",secondary,h-ebike,1000,21,T
+CH,de,"gazelle e bike",secondary,h-ebike,110,15,C
+CH,de,"cube e bike",secondary,h-ebike,5400,23,N
+CH,de,"orbea e bike",secondary,h-ebike,480,11,N
+CH,de,"super73",secondary,h-ebike,260,15,N
+UK,en,"haibike",primary,h-ebike,5400,16,T
+UK,en,"specialized ebike",secondary,h-ebike,1900,25,T
+UK,en,"tenways",secondary,h-ebike,1600,16,N
+UK,en,"orbea ebike",secondary,h-ebike,1300,11,N
+UK,en,"gazelle ebike",secondary,h-ebike,480,27,N
+FR,fr,"cube velo electrique",primary,h-ebike,2900,22,T
+FR,fr,"specialized velo electrique",secondary,h-ebike,140,20,N
+IT,it,"engwe",primary,h-ebike,12100,22,T
+IT,it,"specialized bici elettrica",secondary,h-ebike,480,20,T
+IT,it,"haibike",secondary,h-ebike,3600,23,C
+IT,it,"orbea bici elettrica",secondary,h-ebike,110,18,N
+ES,es,"engwe",primary,h-ebike,3600,20,N
+ES,es,"fiido",secondary,h-ebike,3600,25,N
+ES,es,"haibike",secondary,h-ebike,1900,22,N
+ES,es,"cube bicicleta electrica",secondary,h-ebike,170,10,N
+ES,es,"orbea bicicleta electrica",secondary,h-ebike,170,15,N
+NL,nl,"tenways",primary,h-ebike,22200,23,C
+NL,nl,"haibike",secondary,h-ebike,1000,17,C
+NL,nl,"vanmoof",secondary,h-ebike,12100,27,N
+NL,nl,"fiido",secondary,h-ebike,5400,28,N
+NL,nl,"engwe",secondary,h-ebike,2900,21,N
+NL,nl,"super73",secondary,h-ebike,1600,20,N
+PL,pl,"engwe",primary,h-ebike,5400,24,T
+PL,pl,"fiido",secondary,h-ebike,4400,26,N
+CZ,cs,"cube elektrokolo",primary,h-ebike,2400,15,C
+CZ,cs,"fiido",secondary,h-ebike,210,25,N
+DE,de,"e bike kaufen",primary,ebikes,18100,50,T
+DE,de,"e bike angebot",secondary,ebikes,480,20,T
+DE,de,"e bike online shop",secondary,ebikes,320,15,T
+DE,de,"e bike günstig",secondary,ebikes,3600,19,C
+AT,de,"e bike kaufen",primary,ebikes,5400,42,T
+AT,de,"e bike angebot",secondary,ebikes,210,16,T
+AT,de,"e bike online shop",secondary,ebikes,30,2,T
+AT,de,"e bike günstig",secondary,ebikes,590,12,C
+CH,de,"e bike kaufen",primary,ebikes,4400,33,T
+CH,de,"e bike online shop",secondary,ebikes,30,10,T
+CH,de,"e bike angebot",secondary,ebikes,20,15,T
+CH,de,"e bike händler",secondary,ebikes,20,23,T
+UK,en,"electric bike for sale",primary,ebikes,1900,22,T
+UK,en,"cheap electric bike",secondary,ebikes,3600,26,C
+FR,fr,"velo electrique pas cher",primary,ebikes,4400,25,T
+FR,fr,"velo electrique prix",secondary,ebikes,2400,28,T
+FR,fr,"acheter velo electrique",secondary,ebikes,480,28,T
+FR,fr,"velo electrique promo",secondary,ebikes,1000,19,C
+IT,it,"bici elettrica prezzo",primary,ebikes,880,28,T
+IT,it,"bici elettrica vendita",secondary,ebikes,390,12,T
+IT,it,"bici elettrica economica",secondary,ebikes,1600,28,C
+ES,es,"comprar bicicleta electrica",primary,ebikes,720,25,T
+ES,es,"bicicleta electrica barata",secondary,ebikes,1600,13,C
+ES,es,"bicicleta electrica oferta",secondary,ebikes,260,12,C
+PT,pt,"bicicleta eletrica preço",primary,ebikes,480,11,T
+PT,pt,"bicicleta eletrica promoção",secondary,ebikes,20,6,T
+PT,pt,"ebike",secondary,ebikes,5400,19,C
+PT,pt,"bicicleta eletrica",secondary,ebikes,4400,17,C
+PL,pl,"sklep rowery elektryczne",primary,ebikes,170,9,T
+PL,pl,"rower elektryczny promocja",secondary,ebikes,390,17,C
+PL,pl,"rowery elektryczne promocja",secondary,ebikes,260,11,C
+CZ,cs,"elektrokolo akce",primary,ebikes,390,10,C
+IT,it,"negozio bici elettriche",primary,shop,1600,27,T
+PT,pt,"loja bicicletas eletricas",primary,shop,20,20,T

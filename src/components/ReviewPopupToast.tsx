@@ -101,7 +101,7 @@ export function ReviewPopupToast() {
       onClick={handleScrollToReviews}
       className="fixed bottom-5 left-4 sm:left-6 z-40 max-w-[calc(100vw-2rem)] sm:max-w-md cursor-pointer transition-all duration-300 animate-in fade-in slide-in-from-bottom-5"
     >
-      <div className="bg-[#121218]/95 backdrop-blur-xl border border-white/10 hover:border-[#00b67a]/60 rounded-2xl p-4 sm:p-5 shadow-2xl relative overflow-hidden group">
+      <div className="bg-[#11131A]/95 backdrop-blur-xl border border-white/10 hover:border-[#00b67a]/60 rounded-2xl p-4 sm:p-5 shadow-2xl relative overflow-hidden group">
         
         {/* Subtle green ambient accent glow */}
         <div className="absolute top-0 right-0 w-28 h-28 bg-[#00b67a]/10 rounded-full blur-2xl pointer-events-none" />
@@ -137,7 +137,7 @@ export function ReviewPopupToast() {
         {/* Customer & Rating line */}
         <div className="flex items-center justify-between gap-2 mb-2">
           <div className="flex items-center gap-2">
-            <div className="w-7 h-7 rounded-full bg-[#1e1e28] border border-white/10 flex items-center justify-center text-xs font-mono font-bold text-white shadow-inner">
+            <div className="w-7 h-7 rounded-full bg-[#1D1F26] border border-white/10 flex items-center justify-center text-xs font-mono font-bold text-white shadow-inner">
               {activeReview.author.slice(0, 1)}
             </div>
             <div>
@@ -169,7 +169,7 @@ export function ReviewPopupToast() {
 
         {/* Product tag & Verified badge */}
         <div className="flex items-center justify-between gap-2 pt-2 border-t border-white/5 text-[10px] font-mono">
-          <div className="flex items-center gap-1 text-[#00F0FF] font-semibold truncate">
+          <div className="flex items-center gap-1 text-[#FFB020] font-semibold truncate">
             <Sparkles className="w-3 h-3 shrink-0" />
             <span className="truncate">{activeReview.productName}</span>
           </div>

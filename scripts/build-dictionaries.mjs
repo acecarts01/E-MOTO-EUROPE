@@ -472,11 +472,11 @@ const de = {
       legalNotice: 'Tuning- und Rennsport-Komponente für E-Motos und Offroad-Bikes.'
     },
     {
-      slug: '250w-street-legal-pedelec-umbaussatz-stvzo',
-      name: '250W Street-Legal Pedelec Umbausatz (StVZO & EN 15194 Konform)',
-      shortDescription: '100% legaler 250W Pedelec-Umbausatz für den Straßenverkehr nach StVZO mit Tretsensor und automatischer 25 km/h Abschaltung.',
-      description: 'Rüsten Sie Ihr Fahrrad vollkommen gesetzeskonform zum Pedelec um. Entspricht der europäischen Norm EN 15194:2017+A1:2024 und den Vorgaben des § 63a StVZO. Nenndauerleistung 250W, Motorunterstützung nur beim Treten bis max. 25 km/h. Führerschein-, helm- und versicherungsfrei in ganz Deutschland und der EU fahrbar. Inklusive 36V Rahmenakku, Drehmoment-Sensor-Tretlager und StVZO-Prüfbescheinigung.',
-      legalNotice: 'Pedelec-konform nach EN 15194:2017+A1:2024 (250W, 25 km/h). Legal im Geltungsbereich der StVZO auf allen öffentlichen Straßen und Radwegen fahrbar.'
+      slug: '250w-pedelec-umbausatz-en-15194',
+      name: '250W Pedelec Umbausatz (EN 15194 konform)',
+      shortDescription: '250W Pedelec-Umbausatz nach EN 15194 mit Tretsensor und automatischer Abschaltung bei 25 km/h.',
+      description: 'Rüsten Sie Ihr Fahrrad zum Pedelec um. Der Satz entspricht EN 15194:2017+A1:2024: 250W Nenndauerleistung, Motorunterstützung nur beim Treten bis max. 25 km/h. Inklusive 36V Rahmenakku, Drehmoment-Sensor-Tretlager und Display mit Schiebehilfe.',
+      legalNotice: 'Pedelec-konform nach EN 15194:2017+A1:2024 (250W, 25 km/h). Die Zulässigkeit im Straßenverkehr hängt vom fertig umgebauten Fahrrad und der korrekten Montage ab und liegt in der Verantwortung des Betreibers. Akku: Gefahrguttransport gemäß ADR Klasse 9 (UN 3480).'
     },
     {
       slug: '72v-42ah-traktionsakku-smart-bms-adr9',
@@ -1012,11 +1012,11 @@ const en = {
       legalNotice: 'Tuning and racing component for e-motos and off-road builds.'
     },
     {
-      slug: '250w-street-legal-pedelec-umbaussatz-stvzo',
-      name: '250W Street-Legal Pedelec Kit (EN 15194 & Road Compliant)',
-      shortDescription: '100% legal 250W pedelec conversion kit for public roads with pedal-assist sensor and automatic 25 km/h cutoff.',
-      description: 'Convert your bicycle into a fully compliant pedelec. Meets European standard EN 15194:2017+A1:2024 and German road regulations. 250W nominal power, assist only while pedaling up to 25 km/h. No license, helmet, or insurance required in the EU. Includes 36V downtube battery, torque sensor, and certificate.',
-      legalNotice: 'Compliant with EN 15194:2017+A1:2024 (250W, 25 km/h). Legal for use on all public roads and cycle paths.'
+      slug: '250w-pedelec-umbausatz-en-15194',
+      name: '250W Pedelec Conversion Kit (EN 15194 Compliant)',
+      shortDescription: '250W pedelec conversion kit to EN 15194 with pedal-assist sensor and automatic 25 km/h cutoff.',
+      description: 'Convert your bicycle into a pedelec. The kit meets EN 15194:2017+A1:2024: 250W nominal power, assist only while pedalling up to 25 km/h. Includes 36V downtube battery, torque-sensor bottom bracket and display with walk assist.',
+      legalNotice: 'Pedelec-compliant to EN 15194:2017+A1:2024 (250W, 25 km/h). Road use depends on the finished, correctly installed bicycle and is the operator\'s responsibility. Battery: dangerous goods shipping per ADR Class 9 (UN 3480).'
     },
     {
       slug: '72v-42ah-traktionsakku-smart-bms-adr9',
@@ -1332,11 +1332,11 @@ const fr = createDictionary({
       legalNotice: 'Composant de tuning et de course pour e-motos et off-road.'
     },
     {
-      slug: '250w-street-legal-pedelec-umbaussatz-stvzo',
-      name: 'Kit Pedelec 250W Homologué Route (Conforme EN 15194)',
-      shortDescription: 'Kit de conversion 250W 100% légal pour voie publique avec capteur de pédalage et coupure automatique à 25 km/h.',
-      description: 'Convertissez votre vélo en un VAE conforme. Répond à la norme EN 15194. Puissance 250W, assistance jusqu\'à 25 km/h. Sans permis ni casque obligatoire dans l\'UE. Inclut batterie 36V et certificat.',
-      legalNotice: 'Conforme EN 15194:2017+A1:2024 (250W, 25 km/h). Légal sur toutes les routes publiques et pistes cyclables.'
+      slug: '250w-pedelec-umbausatz-en-15194',
+      name: 'Kit Pedelec 250W (Conforme EN 15194)',
+      shortDescription: 'Kit de conversion pedelec 250W conforme EN 15194, capteur de pédalage et coupure automatique à 25 km/h.',
+      description: 'Transformez votre vélo en VAE. Le kit répond à EN 15194:2017+A1:2024 : 250W de puissance nominale, assistance uniquement en pédalant jusqu\'à 25 km/h. Inclut batterie 36V, pédalier à capteur de couple et écran avec aide à la marche.',
+      legalNotice: 'Conforme pedelec selon EN 15194:2017+A1:2024 (250W, 25 km/h). L\'usage sur route dépend du vélo fini et correctement monté et relève de la responsabilité de l\'utilisateur. Batterie : transport de marchandises dangereuses ADR Classe 9 (UN 3480).'
     },
     {
       slug: '72v-42ah-traktionsakku-smart-bms-adr9',
@@ -1625,11 +1625,11 @@ const it = createDictionary({
       legalNotice: 'Componente tuning e racing per e-motos e off-road.'
     },
     {
-      slug: '202w-street-legal-pedelec-umbaussatz-stvzo',
-      name: 'Kit Pedelec 250W Legale Stradale (Conforme EN 15194)',
-      shortDescription: 'Kit conversione 250W 100% legale per strade pubbliche con sensore di pedalata e distacco a 25 km/h.',
-      description: 'Converti la tua bici in una Pedelec conforme. Risponde alla norma EN 15194. Potenza 250W, assistenza fino a 25 km/h. Senza patente né casco obbligatorio in UE. Include batteria 36V.',
-      legalNotice: 'Conforme EN 15194:2017+A1:2024 (250W, 25 km/h). Legale su tutte le strade pubbliche e piste ciclabili.'
+      slug: '250w-pedelec-umbausatz-en-15194',
+      name: 'Kit Pedelec 250W (Conforme EN 15194)',
+      shortDescription: 'Kit di conversione pedelec 250W conforme EN 15194, con sensore di pedalata e distacco automatico a 25 km/h.',
+      description: 'Trasforma la tua bici in una pedelec. Il kit risponde a EN 15194:2017+A1:2024: 250W di potenza nominale, assistenza solo pedalando fino a 25 km/h. Include batteria 36V, movimento centrale con sensore di coppia e display con assistenza alla spinta.',
+      legalNotice: 'Conforme pedelec secondo EN 15194:2017+A1:2024 (250W, 25 km/h). L\'uso su strada dipende dalla bici finita e montata correttamente ed è responsabilità dell\'utilizzatore. Batteria: trasporto merci pericolose ADR Classe 9 (UN 3480).'
     },
     {
       slug: '72v-42ah-traktionsakku-smart-bms-adr9',
@@ -1918,11 +1918,11 @@ const es = createDictionary({
       legalNotice: 'Componente de tuning y competición para e-motos y off-road.'
     },
     {
-      slug: '250w-street-legal-pedelec-umbaussatz-stvzo',
-      name: 'Kit Pedelec 250W Legal Vial (Conforme EN 15194)',
-      shortDescription: 'Kit de conversión 250W 100% legal para vías públicas con sensor de pedaleo y corte automático a 25 km/h.',
-      description: 'Convierta su bici en una Pedelec conforme. Responde a la norma EN 15194. Potencia 250W, asistencia hasta 25 km/h. Sin carné ni casco obligatorio en la UE. Incluye batería 36V.',
-      legalNotice: 'Conforme EN 15194:2017+A1:2024 (250W, 25 km/h). Legal en todas las vías públicas y carriles bici.'
+      slug: '250w-pedelec-umbausatz-en-15194',
+      name: 'Kit Pedelec 250W (Conforme EN 15194)',
+      shortDescription: 'Kit de conversión pedelec 250W conforme a EN 15194, con sensor de pedaleo y corte automático a 25 km/h.',
+      description: 'Convierta su bici en una pedelec. El kit cumple EN 15194:2017+A1:2024: 250W de potencia nominal, asistencia solo al pedalear hasta 25 km/h. Incluye batería 36V, pedalier con sensor de par y pantalla con ayuda al caminar.',
+      legalNotice: 'Conforme a pedelec según EN 15194:2017+A1:2024 (250W, 25 km/h). El uso en vía pública depende de la bici terminada y bien montada y es responsabilidad del usuario. Batería: transporte de mercancías peligrosas ADR Clase 9 (UN 3480).'
     },
     {
       slug: '72v-42ah-traktionsakku-smart-bms-adr9',
@@ -2211,11 +2211,11 @@ const pt = createDictionary({
       legalNotice: 'Componente de tuning e competição para e-motos e off-road.'
     },
     {
-      slug: '250w-street-legal-pedelec-umbaussatz-stvzo',
-      name: 'Kit Pedelec 250W Legal Rodoviário (Conforme EN 15194)',
-      shortDescription: 'Kit de conversão 250W 100% legal para vias públicas com sensor de pedalagem e corte automático a 25 km/h.',
-      description: 'Converta a sua bicicleta numa Pedelec conforme. Responde à norma EN 15194. Potência 250W, assistência até 25 km/h. Sem carta nem capacete obrigatório na UE. Inclui bateria 36V.',
-      legalNotice: 'Conforme EN 15194:2017+A1:2024 (250W, 25 km/h). Legal em todas as vias públicas e ciclovias.'
+      slug: '250w-pedelec-umbausatz-en-15194',
+      name: 'Kit Pedelec 250W (Conforme EN 15194)',
+      shortDescription: 'Kit de conversão pedelec 250W conforme EN 15194, com sensor de pedalagem e corte automático a 25 km/h.',
+      description: 'Converta a sua bicicleta numa pedelec. O kit cumpre EN 15194:2017+A1:2024: 250W de potência nominal, assistência só ao pedalar até 25 km/h. Inclui bateria 36V, pedaleiro com sensor de binário e ecrã com ajuda ao caminhar.',
+      legalNotice: 'Conforme pedelec segundo EN 15194:2017+A1:2024 (250W, 25 km/h). A utilização na via pública depende da bicicleta final corretamente montada e é da responsabilidade do utilizador. Bateria: transporte de mercadorias perigosas ADR Classe 9 (UN 3480).'
     },
     {
       slug: '72v-42ah-traktionsakku-smart-bms-adr9',
@@ -2504,11 +2504,11 @@ const nl = createDictionary({
       legalNotice: 'Tuning- en race-onderdeel voor e-motto\'s en offroad.'
     },
     {
-      slug: '250w-street-legal-pedelec-umbaussatz-stvzo',
-      name: '250W Weglegale Pedelec Ombouwset (Conform EN 15194)',
-      shortDescription: '100% legale 250W set voor de weg met trapsensor en automatische uitschakeling bij 25 km/u.',
-      description: 'Bouw uw fiets om tot een legale Pedelec. Voldoet aan EN 15194. 250W vermogen, ondersteuning tot 25 km/u. Geen rijbewijs of helmplicht in de EU. Incl. accu.',
-      legalNotice: 'Conform EN 15194:2017+A1:2024 (250W, 25 km/h). Legaal op alle openbare wegen en fietspaden.'
+      slug: '250w-pedelec-umbausatz-en-15194',
+      name: '250W Pedelec Ombouwset (Conform EN 15194)',
+      shortDescription: '250W pedelec ombouwset conform EN 15194 met trapsensor en automatische uitschakeling bij 25 km/u.',
+      description: 'Bouw uw fiets om tot een pedelec. De set voldoet aan EN 15194:2017+A1:2024: 250W nominaal vermogen, ondersteuning alleen tijdens het trappen tot 25 km/u. Incl. 36V accu, koppelsensor-trapas en display met loophulp.',
+      legalNotice: 'Pedelec-conform volgens EN 15194:2017+A1:2024 (250W, 25 km/u). Gebruik op de openbare weg hangt af van de afgebouwde, correct gemonteerde fiets en is de verantwoordelijkheid van de gebruiker. Accu: gevaarlijke stoffen vervoer volgens ADR Klasse 9 (UN 3480).'
     },
     {
       slug: '72v-42ah-traktionsakku-smart-bms-adr9',
@@ -2797,11 +2797,11 @@ const pl = createDictionary({
       legalNotice: 'Komponent tuningowy i wyścigowy do e-moto i offroad.'
     },
     {
-      slug: '250w-street-legal-pedelec-umbaussatz-stvzo',
-      name: 'Zestaw Pedelec 250W Legalny na Ulicę (Zgodny z EN 15194)',
-      shortDescription: 'W 100% legalny zestaw 250W na drogi publiczne z czujnikiem pedałowania i automatycznym odcięciem przy 25 km/h.',
-      description: 'Zmień swój rower w legalnego Pedeleca. Spełnia normę EN 15194. Moc 250W, wspomaganie do 25 km/h. Bez prawa jazdy i kasku w UE. Zawiera baterię.',
-      legalNotice: 'Zgodny z EN 15194:2017+A1:2024 (250W, 25 km/h). Legalny na wszystkich drogach publicznych i ścieżkach rowerowych.'
+      slug: '250w-pedelec-umbausatz-en-15194',
+      name: 'Zestaw Pedelec 250W (Zgodny z EN 15194)',
+      shortDescription: 'Zestaw do przebudowy na pedelec 250W zgodny z EN 15194, z czujnikiem pedałowania i odcięciem przy 25 km/h.',
+      description: 'Zmień swój rower w pedelec. Zestaw spełnia EN 15194:2017+A1:2024: moc znamionowa 250W, wspomaganie tylko podczas pedałowania do 25 km/h. Zawiera baterię 36V, suport z czujnikiem momentu i wyświetlacz z asystą chodzenia.',
+      legalNotice: 'Zgodny z pedelec wg EN 15194:2017+A1:2024 (250W, 25 km/h). Użytkowanie na drogach zależy od gotowego, poprawnie zmontowanego roweru i leży w odpowiedzialności użytkownika. Bateria: transport towarów niebezpiecznych ADR Klasa 9 (UN 3480).'
     },
     {
       slug: '72v-42ah-traktionsakku-smart-bms-adr9',
@@ -3090,11 +3090,11 @@ const cs = createDictionary({
       legalNotice: 'Tuningový a závodní díl pro e-mota a offroad.'
     },
     {
-      slug: '250w-street-legal-pedelec-umbaussatz-stvzo',
-      name: 'Sada Pedelec 250W Legální na Silnici (Dle EN 15194)',
-      shortDescription: '100% legální 250W sada pro veřejné cesty se snímačem šlapání a automatickým vypnutím při 25 km/h.',
-      description: 'Proměňte své kolo v legální Pedelec. Splňuje normu EN 15194. Výkon 250W, podpora do 25 km/h. Bez řidičského průkazu a helmy v EU. Včetně baterie.',
-      legalNotice: 'Dle EN 15194:2017+A1:2024 (250W, 25 km/h). Legální na všech veřejných cestách a cyklostezkách.'
+      slug: '250w-pedelec-umbausatz-en-15194',
+      name: 'Sada Pedelec 250W (Dle EN 15194)',
+      shortDescription: 'Sada pro přestavbu na pedelec 250W dle EN 15194 se snímačem šlapání a vypnutím při 25 km/h.',
+      description: 'Proměňte své kolo v pedelec. Sada splňuje EN 15194:2017+A1:2024: jmenovitý výkon 250W, podpora jen při šlapání do 25 km/h. Včetně baterie 36V, středového složení se snímačem točivého momentu a displeje s asistencí při vedení.',
+      legalNotice: 'Pedelec dle EN 15194:2017+A1:2024 (250W, 25 km/h). Provoz na veřejných komunikacích závisí na hotovém, správně smontovaném kole a je odpovědností provozovatele. Baterie: přeprava nebezpečného zboží ADR třída 9 (UN 3480).'
     },
     {
       slug: '72v-42ah-traktionsakku-smart-bms-adr9',

@@ -14,12 +14,12 @@ export function CookieBanner() {
     <div
       role="region"
       aria-label="Datenschutzeinstellungen"
-      className="fixed bottom-0 inset-x-0 z-50 p-4 bg-[#101016]/98 border-t border-[#2a2a3a] text-white shadow-2xl backdrop-blur-md"
+      className="fixed bottom-0 inset-x-0 z-50 p-4 bg-[#0F1118]/98 border-t border-[#2A2C33] text-white shadow-2xl backdrop-blur-md"
     >
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
         
         <div className="flex items-start gap-3 max-w-4xl text-xs text-slate-300">
-          <div className="p-2 bg-[#1c1c28] rounded border border-[#2e2e40] text-[#E63946] shrink-0">
+          <div className="p-2 bg-[#1B1D24] rounded border border-[#2E3037] text-[#7FA8FF] shrink-0">
             <Cookie className="w-5 h-5" />
           </div>
           <div className="space-y-1">
@@ -31,11 +31,11 @@ export function CookieBanner() {
             </div>
             <p className="text-[11px] text-slate-400 leading-relaxed">
               Wir verwenden ausschließlich technisch notwendige Cookies (z. B. für den Warenkorb und Ihre Spracheinstellungen). Es werden standardmäßig keinerlei Werbe- oder Tracking-Cookies an Dritte übermittelt. Weitere Informationen finden Sie in unserer{' '}
-              <Link href="/datenschutz/" className="text-white underline hover:text-[#E63946]">
+              <Link href="/datenschutz/" className="text-white underline hover:text-[#7FA8FF]">
                 Datenschutzerklärung
               </Link>{' '}
               und im{' '}
-              <Link href="/impressum/" className="text-white underline hover:text-[#E63946]">
+              <Link href="/impressum/" className="text-white underline hover:text-[#7FA8FF]">
                 Impressum
               </Link>.
             </p>
@@ -46,14 +46,14 @@ export function CookieBanner() {
           <button
             type="button"
             onClick={acceptCookies}
-            className="flex-1 md:flex-none py-2 px-4 bg-[#E63946] hover:bg-[#d52b38] text-white font-mono text-xs font-bold rounded transition-colors"
+            className="flex-1 md:flex-none py-2 px-4 bg-[#2F6BFF] hover:bg-[#2459E0] text-white font-mono text-xs font-bold rounded transition-colors"
           >
             Alle akzeptieren
           </button>
           <button
             type="button"
             onClick={declineCookies}
-            className="flex-1 md:flex-none py-2 px-4 bg-[#1e1e28] hover:bg-[#282838] text-slate-300 hover:text-white font-mono text-xs rounded transition-colors border border-[#303042]"
+            className="flex-1 md:flex-none py-2 px-4 bg-[#1D1F26] hover:bg-[#282A31] text-slate-300 hover:text-white font-mono text-xs rounded transition-colors border border-[#303239]"
           >
             Nur notwendige Cookies
           </button>
