@@ -16,7 +16,7 @@ export async function notifyOrder(o: StoredOrder) {
   const body = p(esc(rt(o.locale, 'orderHello', v))) + p(esc(rt(o.locale, 'orderBody', v))) +
     table(row(rt(o.locale, 'orderRef'), o.id) + row(rt(o.locale, 'orderTotal'), eur(o.finalTotal))) +
     (o.paymentMethod.startsWith('crypto') ? p(esc(rt(o.locale, 'payExtra'))) : '');
-  await sendMail({ to: o.email, subject: rt(o.locale, 'orderSubject', v), html: shell(rt(o.locale, 'orderSubject', v), body, rt(o.locale, 'footer', v)) });
+  await sendMail({ to: o.email, bcc: shopInbox('order'), subject: rt(o.locale, 'orderSubject', v), html: shell(rt(o.locale, 'orderSubject', v), body, rt(o.locale, 'footer', v)) });
 }
 
 export async function notifyEnquiry(e: StoredEnquiry) {
@@ -27,5 +27,5 @@ export async function notifyEnquiry(e: StoredEnquiry) {
   await sendMail({ to: shopInbox(e.type), subject: `${e.type === 'wholesale' ? 'B2B' : 'Inquiry'} ${e.id}: ${e.subject}`.slice(0, 150), html: admin, replyTo: e.email });
   const v = { name: e.name, ticket: e.id, shop: SITE.name };
   const body = p(esc(rt(e.locale, 'enqHello', v))) + p(esc(rt(e.locale, 'enqBody', v)));
-  await sendMail({ to: e.email, subject: rt(e.locale, 'enqSubject', v), html: shell(rt(e.locale, 'enqSubject', v), body, rt(e.locale, 'footer', v)) });
+  await sendMail({ to: e.email, bcc: shopInbox(e.type), subject: rt(e.locale, 'enqSubject', v), html: shell(rt(e.locale, 'enqSubject', v), body, rt(e.locale, 'footer', v)) });
 }

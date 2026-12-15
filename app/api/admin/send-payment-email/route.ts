@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { SITE } from '@/src/config/site';
 import { requireAdmin } from '@/src/lib/reply/auth';
 import { getOrder, saveOrder } from '@/src/lib/reply/store';
-import { sendMail, mailConfigured } from '@/src/lib/reply/mailer';
+import { sendMail, mailConfigured, shopInbox } from '@/src/lib/reply/mailer';
 import { shell, p, row, table, button, esc, siteUrl, parsePaymentDetail } from '@/src/lib/reply/email';
 import { rt } from '@/src/lib/reply/text';
 
@@ -31,7 +31,7 @@ export async function POST(req: NextRequest) {
     const body = p(esc(rt(order.locale, 'orderHello', v))) + p(esc(rt(order.locale, 'payIntro', v))) +
       table(row(rt(order.locale, 'payAmount'), `€${order.finalTotal.toFixed(2)}`) + row(rt(order.locale, 'payReference'), order.id) + fields) +
       button(link, rt(order.locale, 'payButton'));
-    const r = await sendMail({ to: order.email, subject: rt(order.locale, 'paySubject', v), html: shell(rt(order.locale, 'paySubject', v), body, rt(order.locale, 'footer', v)) });
+    const r = await sendMail({ to: order.email, bcc: shopInbox('order'), subject: rt(order.locale, 'paySubject', v), html: shell(rt(order.locale, 'paySubject', v), body, rt(order.locale, 'footer', v)) });
     sent = r.sent;
   }
   return NextResponse.json({ ok: true, sent, link });

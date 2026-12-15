@@ -14,7 +14,7 @@ function getTransport(): Transporter | null {
 export const mailConfigured = () => !!getTransport();
 
 /** Sends one email. Never throws: returns { sent:false } when SMTP is not configured or fails. */
-export async function sendMail(opts: { to: string; subject: string; html: string; text?: string; replyTo?: string }): Promise<{ sent: boolean; error?: string }> {
+export async function sendMail(opts: { to: string; subject: string; html: string; text?: string; replyTo?: string; bcc?: string }): Promise<{ sent: boolean; error?: string }> {
   const t = getTransport();
   if (!t) return { sent: false, error: 'SMTP not configured' };
   try {
@@ -25,6 +25,7 @@ export async function sendMail(opts: { to: string; subject: string; html: string
       html: opts.html,
       text: opts.text,
       replyTo: opts.replyTo,
+      bcc: opts.bcc,
     });
     return { sent: true };
   } catch (e) {
@@ -34,4 +35,4 @@ export async function sendMail(opts: { to: string; subject: string; html: string
 }
 
 export const shopInbox = (kind: 'order' | 'contact' | 'wholesale') =>
-  (kind === 'order' && process.env.ORDER_EMAIL) || (kind === 'wholesale' && process.env.WHOLESALE_EMAIL) || process.env.CONTACT_EMAIL || 'support@emoto-europe.com';
+  (kind === 'order' && process.env.ORDER_EMAIL) || (kind === 'wholesale' && process.env.WHOLESALE_EMAIL) || process.env.CONTACT_EMAIL || 'sales@emoto-europe.com';
