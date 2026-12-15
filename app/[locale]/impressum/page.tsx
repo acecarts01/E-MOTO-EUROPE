@@ -3,15 +3,14 @@ import { Metadata } from 'next';
 import { LegalClient } from '@/src/components/LegalClient';
 import { SITE, CONTACT } from '@/src/config/site';
 import { setRequestLocale } from 'next-intl/server';
-import { getHrefLangAlternates } from '@/src/lib/i18n';
+import { getHrefLangAlternates, pageMeta } from '@/src/lib/i18n';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const alternates = getHrefLangAlternates('/impressum', locale);
   
   return {
-    title: `Impressum | ${SITE.name}`,
-    description: 'Gesetzliche Anbieterkennzeichnung.',
+    ...pageMeta(locale, 'impressum'),
     alternates: {
       canonical: alternates.canonical,
       languages: alternates.languages,

@@ -4109,6 +4109,90 @@ export const SEO = {
     }
   },
   posts: {
+    'vergleich-pedelec-s-pedelec-e-moto-offroad': {
+      'de': {
+        title: 'Pedelec, S-Pedelec oder E-Moto? Vergleich 2026',
+        description: 'Pedelec (250 W, 25 km/h), S-Pedelec und Off-Road-E-Moto im Vergleich: Leistung, Einsatzbereich und rechtliche Einordnung nach StVZO und EN 15194.'
+      },
+      'de-CH': {
+        title: 'Pedelec, S-Pedelec oder E-Moto? Vergleich 2026',
+        description: 'Pedelec (250 W, 25 km/h), S-Pedelec und Off-Road-E-Moto im Vergleich: Leistung, Einsatzbereich und rechtliche Einordnung nach StVZO und EN 15194.'
+      },
+      'en': {
+        title: 'Pedelec vs S-Pedelec vs E-Moto: 2026 Comparison',
+        description: 'Pedelec (250 W, 25 km/h), S-Pedelec and off-road e-moto compared: power, use and legal classification under StVZO and EN 15194.'
+      },
+      'fr': {
+        title: 'Pedelec, S-Pedelec ou e-moto ? Comparatif 2026',
+        description: 'Pedelec (250 W, 25 km/h), S-Pedelec et e-moto tout-terrain comparés : puissance, usage et classification juridique selon StVZO et EN 15194.'
+      },
+      'it': {
+        title: 'Pedelec, S-Pedelec o e-moto? Confronto 2026',
+        description: 'Pedelec (250 W, 25 km/h), S-Pedelec ed e-moto off-road a confronto: potenza, uso e classificazione giuridica secondo StVZO ed EN 15194.'
+      },
+      'es': {
+        title: 'Pedelec, S-Pedelec o e-moto: comparativa 2026',
+        description: 'Pedelec (250 W, 25 km/h), S-Pedelec y e-moto off-road comparadas: potencia, uso y clasificación legal según StVZO y EN 15194.'
+      },
+      'pt': {
+        title: 'Pedelec, S-Pedelec ou e-moto: comparação 2026',
+        description: 'Pedelec (250 W, 25 km/h), S-Pedelec e e-moto off-road comparadas: potência, uso e enquadramento legal segundo StVZO e EN 15194.'
+      },
+      'nl': {
+        title: 'Pedelec, S-Pedelec of e-motor? Vergelijking 2026',
+        description: 'Pedelec (250 W, 25 km/u), S-Pedelec en off-road e-motor vergeleken: vermogen, gebruik en juridische indeling volgens StVZO en EN 15194.'
+      },
+      'pl': {
+        title: 'Pedelec, S-Pedelec czy e-motor? Porównanie 2026',
+        description: 'Pedelec (250 W, 25 km/h), S-Pedelec i e-motocykl terenowy w porównaniu: moc, zastosowanie i klasyfikacja prawna wg StVZO i EN 15194.'
+      },
+      'cs': {
+        title: 'Pedelec, S-Pedelec nebo e-moto? Srovnání 2026',
+        description: 'Pedelec (250 W, 25 km/h), S-Pedelec a terénní e-moto v porovnání: výkon, použití a právní zařazení podle StVZO a EN 15194.'
+      }
+    },
+    'adr-klasse-9-gefahrgutversand-lithium-batterien': {
+      'de': {
+        title: 'ADR Klasse 9: Lithium-Akkus sicher versenden (UN 3480)',
+        description: 'So werden Traktionsakkus über 100 Wh nach ADR Klasse 9 (UN 3480 / UN 3481) verpackt, gekennzeichnet und per Spedition mit Hebebühne geliefert.'
+      },
+      'de-CH': {
+        title: 'ADR Klasse 9: Lithium-Akkus sicher versenden (UN 3480)',
+        description: 'So werden Traktionsakkus über 100 Wh nach ADR Klasse 9 (UN 3480 / UN 3481) verpackt, gekennzeichnet und per Spedition mit Hebebühne geliefert.'
+      },
+      'en': {
+        title: 'ADR Class 9: Shipping Lithium Batteries (UN 3480)',
+        description: 'How traction batteries above 100 Wh are packed, labelled and delivered under ADR Class 9 (UN 3480 / UN 3481), by freight carrier with tail-lift.'
+      },
+      'fr': {
+        title: 'ADR classe 9 : expédier des batteries lithium',
+        description: 'Comment les batteries de traction de plus de 100 Wh sont emballées, étiquetées et livrées selon l\'ADR classe 9 (UN 3480 / UN 3481), par transporteur avec hayon.'
+      },
+      'it': {
+        title: 'ADR classe 9: spedizione batterie al litio',
+        description: 'Come le batterie di trazione oltre 100 Wh vengono imballate, etichettate e consegnate secondo ADR classe 9 (UN 3480 / UN 3481), con spedizioniere e sponda.'
+      },
+      'es': {
+        title: 'ADR clase 9: envío de baterías de litio',
+        description: 'Cómo se embalan, etiquetan y entregan las baterías de tracción de más de 100 Wh según ADR clase 9 (UN 3480 / UN 3481), con transportista y plataforma elevadora.'
+      },
+      'pt': {
+        title: 'ADR classe 9: envio de baterias de lítio',
+        description: 'Como as baterias de tração acima de 100 Wh são embaladas, etiquetadas e entregues segundo ADR classe 9 (UN 3480 / UN 3481), com transportadora e plataforma.'
+      },
+      'nl': {
+        title: 'ADR klasse 9: lithiumaccu\'s veilig verzenden',
+        description: 'Hoe tractieaccu\'s boven 100 Wh volgens ADR klasse 9 (UN 3480 / UN 3481) worden verpakt, gelabeld en met een vrachtwagen met laadklep geleverd.'
+      },
+      'pl': {
+        title: 'ADR klasa 9: wysyłka akumulatorów litowych',
+        description: 'Jak akumulatory trakcyjne powyżej 100 Wh są pakowane, oznaczane i dostarczane zgodnie z ADR klasa 9 (UN 3480 / UN 3481) przez spedycję z windą załadowczą.'
+      },
+      'cs': {
+        title: 'ADR třída 9: přeprava lithiových baterií',
+        description: 'Jak se trakční baterie nad 100 Wh balí, označují a dodávají podle ADR třídy 9 (UN 3480 / UN 3481) spedicí s hydraulickým čelem.'
+      }
+    },
     'stvzo-recht-e-moto-pedelec-deutschland-2026': {
       'de': {
         primary: 'talaria straßenzulassung',
@@ -4116,6 +4200,42 @@ export const SEO = {
         tags: ['e-moto regeln', 'e-moto gesetz', 'e-moto versicherung', 'e-moto kennzeichen', 'e-moto bußgeld', 'e-moto voraussetzungen', 'e-moto stvzo', 'e-moto l1e', 'e-moto privatgelände', 'e-moto coc papiere'],
         title: 'Talaria Straßenzulassung? StVZO, L1e & Pedelec erklärt',
         description: 'Talaria und Sur-Ron haben ohne L1e-B CoC keine Straßenzulassung. Was StVZO, EN 15194 und der Betrieb auf Privatgelände für E-Motos bedeuten.'
+      },
+      'de-CH': {
+        title: 'Talaria Strassenzulassung? StVZO, L1e & Pedelec erklärt',
+        description: 'Talaria und Sur-Ron haben ohne L1e-B CoC keine Strassenzulassung. Was StVZO, EN 15194 und der Betrieb auf Privatgelände für E-Motos bedeuten.'
+      },
+      'en': {
+        title: 'Talaria Road Approval? StVZO, L1e & Pedelec Explained',
+        description: 'Without an L1e-B CoC, Talaria and Sur-Ron have no road approval. What StVZO, EN 15194 and private-land use mean for e-motos in Germany and the EU.'
+      },
+      'fr': {
+        title: 'Talaria homologation route ? StVZO, L1e & pedelec',
+        description: 'Sans CoC L1e-B, Talaria et Sur-Ron n\'ont pas d\'homologation routière. Ce que StVZO, EN 15194 et l\'usage sur terrain privé impliquent pour les e-motos.'
+      },
+      'it': {
+        title: 'Talaria omologazione stradale? StVZO, L1e e pedelec',
+        description: 'Senza CoC L1e-B, Talaria e Sur-Ron non hanno omologazione stradale. Cosa significano StVZO, EN 15194 e uso su terreno privato per le e-moto.'
+      },
+      'es': {
+        title: '¿Talaria homologada? StVZO, L1e y pedelec explicados',
+        description: 'Sin CoC L1e-B, Talaria y Sur-Ron no tienen homologación para la vía pública. Qué implican StVZO, EN 15194 y el uso en terreno privado para las e-motos.'
+      },
+      'pt': {
+        title: 'Talaria homologada? StVZO, L1e e pedelec explicados',
+        description: 'Sem CoC L1e-B, Talaria e Sur-Ron não têm homologação para via pública. O que StVZO, EN 15194 e o uso em terreno privado significam para as e-motos.'
+      },
+      'nl': {
+        title: 'Talaria wegtoelating? StVZO, L1e & pedelec uitgelegd',
+        description: 'Zonder L1e-B CoC hebben Talaria en Sur-Ron geen wegtoelating. Wat StVZO, EN 15194 en gebruik op privéterrein betekenen voor e-motoren.'
+      },
+      'pl': {
+        title: 'Talaria homologacja drogowa? StVZO, L1e i pedelec',
+        description: 'Bez L1e-B CoC Talaria i Sur-Ron nie mają homologacji drogowej. Co oznaczają StVZO, EN 15194 i jazda na terenie prywatnym dla e-motocykli.'
+      },
+      'cs': {
+        title: 'Talaria silniční homologace? StVZO, L1e a pedelec',
+        description: 'Bez L1e-B CoC nemají Talaria a Sur-Ron silniční homologaci. Co znamenají StVZO, EN 15194 a provoz na soukromém pozemku pro e-motorky.'
       }
     }
   }

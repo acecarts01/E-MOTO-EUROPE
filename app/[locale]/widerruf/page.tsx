@@ -3,15 +3,14 @@ import { Metadata } from 'next';
 import { LegalClient } from '@/src/components/LegalClient';
 import { SITE } from '@/src/config/site';
 import { setRequestLocale } from 'next-intl/server';
-import { getHrefLangAlternates } from '@/src/lib/i18n';
+import { getHrefLangAlternates, pageMeta } from '@/src/lib/i18n';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const alternates = getHrefLangAlternates('/widerruf', locale);
   
   return {
-    title: `Widerrufsbelehrung | ${SITE.name}`,
-    description: 'Informationen zum Widerrufsrecht für Verbraucher.',
+    ...pageMeta(locale, 'widerruf'),
     alternates: {
       canonical: alternates.canonical,
       languages: alternates.languages,
