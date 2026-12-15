@@ -3719,6 +3719,159 @@ export const PRODUCTS = [
 
 export const POSTS = [
   {
+    slug: 'damen-e-bike-kaufen',
+    title: 'Damen E-Bike kaufen: Modelle, Preise & Größe im Check',
+    excerpt: 'Damen E-Bike kaufen: Katalogmodelle nach Gewicht, Akku und Preis, Tipps zu Rahmengröße und Probefahrt nach ADFC sowie 5 % Krypto-Rabatt.',
+    category: 'Kaufberatung',
+    date: '2026-12-15',
+    updated: '2026-12-15',
+    readTime: '10 Min. Lesezeit',
+    image: '/images/blog/blog-damen-e-bike-kaufen.webp',
+    imageAlt: 'Grafik zum Damen E-Bike kaufen: Gewicht, Preis, E-MTB, Akku, Rahmengröße und 5 % Krypto-Rabatt',
+    author: 'E-MOTO Europe Redaktion',
+    related: ['fiido-air', 'orbea-rise', 'cube-reaction-hybrid', 'cube-kathmandu-hybrid'],
+    content: `Wer ein **Damen E-Bike kaufen** möchte, steht vor drei Fragen: Welche Rahmengröße passt, wie viel Gewicht ist alltagstauglich und was darf es kosten? Wir führen im Katalog keine Modelle, die ausdrücklich als Damenrad geführt sind, und der Katalog enthält keine Angabe zur Rahmenform (Tiefeinstieg, Trapez oder Diamant). Deshalb zeigt dieser Ratgeber, wie Sie nach Gewicht, Akku, Einsatzzweck und Preis auswählen, und nennt dazu reale Katalogmodelle mit Herstellerangaben.
+
+> **Hinweis:** Alle Modelle in diesem Beitrag sind Pedelecs. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Versionen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Die Preise sind Shop-Preise inklusive 19 % MwSt., die Technikdaten stammen vom Hersteller und können je nach Ausführung abweichen.
+
+## Damen E-Bike kaufen: Tiefeinstieg, Diamant oder Mountainbike? {#rahmen}
+
+Welche Rahmenform zu Ihnen passt, entscheidet vor allem Ihr Einsatzzweck und Ihr Komfort beim Auf- und Absteigen, nicht ein „Damen“-Etikett. Der ADFC empfiehlt, zuerst den Haupteinsatzzweck zu klären, denn er bestimmt Streckenlänge, Gelände und damit die nötige Kraft von Motor und Akku.
+
+Wichtig für Ihre Planung: In unserem Katalog ist die Rahmenform nicht als eigene Angabe hinterlegt. Ob ein Modell als Tiefeinsteiger, mit Trapezrahmen oder als Diamantrahmen erhältlich ist, richtet sich nach der Ausführung des Herstellers. Prüfen Sie das auf der jeweiligen Produktseite und fragen Sie uns bei Unsicherheit per WhatsApp, bevor Sie bestellen.
+
+## Damen E-Bike günstig kaufen: Was bekommt man für welchen Preis? {#preise}
+
+Günstige Damen E-Bikes beginnen im Katalog bei rund 580 € (ENGWE T14, Faltrad); Modelle mit Bosch Mittelmotor und Akkus bis 800 Wh starten bei etwa 2.300 €. Wer ein E-Bike kaufen Damen günstig sucht, sollte neben dem Preis Gewicht, Akku und Passform vergleichen. Die Tabelle zeigt Beispiele je Preisklasse aus dem Katalog.
+
+| Preisklasse | Modell | Preis | Typ | Gewicht | Akku |
+|---|---|---|---|---|---|
+| bis 1.000 € | [Fiido C21](/shop/e-bikes-pedelecs/fiido-c21/) | 864 € | City | 17,5 kg | 360 Wh |
+| bis 1.000 € | [ENGWE P275](/shop/e-bikes-pedelecs/engwe-p275/) | 999 € | Trekking | 25,3 kg | 468–691 Wh |
+| 1.000–2.000 € | [Rose Backroad+](/shop/e-bikes-pedelecs/rose-backroad/) | 1.699 € | Gravel | 15,7 kg | 360 Wh |
+| 1.000–2.000 € | [Fiido Air](/shop/e-bikes-pedelecs/fiido-air/) | 1.799 € | City (Leichtbau) | 13,75 kg | 370 Wh |
+| 2.000–3.000 € | [Gazelle Paris C7](/shop/e-bikes-pedelecs/gazelle-paris-c7/) | 2.349 € | City | 24,7 kg | 400–500 Wh |
+| 2.000–3.000 € | [Cube Reaction Hybrid Pro](/shop/e-bikes-pedelecs/cube-reaction-hybrid-pro/) | 2.379 € | E-MTB Hardtail | 26,9 kg | 800 Wh |
+| ab 3.000 € | [Orbea Rise](/shop/e-bikes-pedelecs/orbea-rise/) | 3.520 € | E-MTB Fully (Light) | 16,3 kg | 420 Wh |
+| ab 3.000 € | [Cube Kathmandu Hybrid](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/) | 3.599 € | Trekking | 27,5 kg | 800 Wh |
+
+![Balkendiagramm: Damen E-Bikes günstig bis hochwertig – Preise von sechs Katalogmodellen von 864 € bis 4.599 €](/images/blog/blog-damen-e-bike-preisklassen.webp "Sechs Katalogmodelle nach Preis geordnet")
+
+Die Tabelle ist eine Auswahl und keine Wertung. Ein niedriger Preis sagt nichts über Rahmenform oder Passform aus; beides müssen Sie am konkreten Modell prüfen.
+
+## Welches Damen E-Bike ist leicht genug? Gewicht richtig einschätzen {#gewicht}
+
+Leicht ist ein E-Bike mit rund 14 bis 17 kg, ein typisches Trekking- oder Mountainbike-Pedelec wiegt eher 25 bis 28 kg. Das Gewicht entscheidet, ob Sie das Rad die Kellertreppe hinauftragen oder in die Bahn heben können. Der ADFC rät, das Anheben und Tragen vor dem Kauf auszuprobieren, weil ein 30-Kilo-Rad sich nicht mal eben trägt.
+
+Aus unserem Katalog sind die leichtesten Modelle laut Herstellerangabe:
+
+- [Fiido Air](/shop/e-bikes-pedelecs/fiido-air/) mit 13,75 kg bei 370 Wh Akku und 35 Nm.
+- [Rose Backroad+](/shop/e-bikes-pedelecs/rose-backroad/) mit 15,7 kg, Shimano EP8 mit 85 Nm und 360 Wh.
+- [Tenways CGO600](/shop/e-bikes-pedelecs/tenways-cgo600/) mit 16 kg bei 252 bis 360 Wh.
+- [Orbea Rise](/shop/e-bikes-pedelecs/orbea-rise/) mit 16,3 kg, Shimano EP8 RS mit 60 Nm und 420 Wh.
+- [Fiido C21](/shop/e-bikes-pedelecs/fiido-c21/) mit 17,5 kg bei 360 Wh und 40 Nm.
+
+Der Preis für das geringe Gewicht ist ein kleinerer Akku. Der ADFC nennt als Faustregel: Je leistungsfähiger der Akku, desto schwerer wird das Fahrrad. Mehr dazu, wie Sie Kapazität und Reichweite einschätzen, lesen Sie in unserem Beitrag [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/).
+
+![Balkendiagramm: Gewicht in Kilogramm von sieben Katalogmodellen, vom Fiido Air mit 13,75 kg bis zum Cube Reaction Hybrid mit 26,9 kg](/images/blog/blog-damen-e-bike-gewicht-vergleich.webp "Gewicht laut Herstellerangabe im Vergleich")
+
+## E-Mountainbike für Damen: Wann lohnt ein E-MTB? {#emtb}
+
+Ein E-Mountainbike lohnt, wenn Sie überwiegend Trails, Waldwege und Steigungen fahren; für Stadt und Einkauf ist es oft überdimensioniert. Der ADFC beschreibt, dass Mountainbikes deutlich mehr Drehmoment haben können, dies aber im Alltag überdimensioniert ist. Wer ein E-MTB Damen sucht, vergleicht deshalb Gewicht und Akku genauso wie den Motor.
+
+Ein Beispiel aus dem Katalog:
+
+- [Cube Reaction Hybrid kaufen](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) für 3.300 €: Hardtail mit Bosch Performance Line CX, 85 Nm, 600 bis 800 Wh und 26,9 kg.
+- [Cube Stereo Hybrid kaufen](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) für 3.099 €: vollgefedertes E-MTB mit Bosch Performance Line CX, 85 Nm und 625 bis 750 Wh. Das Gewicht ist im Katalog nicht angegeben.
+- [Orbea Rise](/shop/e-bikes-pedelecs/orbea-rise/) für 3.520 €: Light-E-MTB mit 16,3 kg und 420 Wh. Einen Vergleich weiterer Orbea Modelle finden Sie im Beitrag [E-Bike Orbea kaufen](/magazin/e-bike-orbea-kaufen/).
+
+Alle E-MTB und City-Modelle sehen Sie in der Kategorie [E-Bikes und Pedelecs kaufen](/shop/e-bikes-pedelecs/).
+
+## Mittelmotor oder Hinterradmotor: Was passt im Alltag? {#motor}
+
+Für Stadt, kurze Touren und Arbeitswege reicht ein gemäßigt starker Mittel- oder Hinterradmotor mit 350 bis 500 Wh Akku. Das empfiehlt der ADFC und nennt solche Räder oft günstiger, sparsamer im Verbrauch und leichter als Modelle mit großem Drehmoment. In hügeligen Regionen helfen stärkere Antriebe mit größerem Akku.
+
+Der ADFC beschreibt die Unterschiede so: Mittelmotoren sind am weitesten verbreitet, bieten einen tiefen Schwerpunkt und starke Unterstützung beim Anfahren, haben aber höheren Verschleiß am Antrieb und sind tendenziell schwerer und teurer. Hinterradmotoren sind meist leiser, oft günstiger und erlauben leichtere Räder, unterstützen aber beim Antritt prinzipbedingt weniger stark.
+
+Ob ein Modell eine Rücktrittbremse hat, ist im Katalog nicht als Angabe geführt. Wenn Sie darauf Wert legen, fragen Sie vor der Bestellung nach der genauen Ausstattung der gewünschten Ausführung.
+
+## Welche Rahmengröße passt? Größe richtig bestimmen {#groesse}
+
+Die passende Rahmengröße hängt von Körpergröße, Schrittlänge und dem Modell ab; es gibt keine Tabelle, die für alle Hersteller gilt. Deshalb nennen wir bewusst keine einheitliche Größentabelle. Die Hersteller veröffentlichen eigene Geometrietabellen, und die Werte unterscheiden sich von Modell zu Modell.
+
+So gehen Sie vor:
+
+1. **Schrittlänge messen:** Sie ist meist genauer als die Körpergröße allein.
+2. **Herstellertabelle prüfen:** Vergleichen Sie Ihre Maße mit der Größentabelle der gewünschten Ausführung.
+3. **Sitzposition klären:** Wollen Sie aufrecht oder gestreckt sitzen? Der ADFC empfiehlt, auf Knie, Schultern und Rücken zu achten.
+4. **Im Zweifel fragen:** Schreiben Sie uns Körpergröße und Schrittlänge per WhatsApp, bevor Sie bestellen.
+
+Einen Überblick, wie man die Rahmengröße ermittelt, zeigt das Video [„So ermittelst du die richtige Rahmengröße“](https://www.youtube.com/watch?v=lyTyeyi94cg) vom Kanal „Diamant – Bewegt seit 1885“. Wir beschreiben es nur nach Titel und Kanal.
+
+## Probefahrt und Rückgabe: Was gilt beim Kauf im Internet? {#probefahrt}
+
+Der ADFC rät dringend zur Probefahrt vor dem Kauf: Mindestens eine Viertelstunde sei nötig, um zu spüren, wie gut ein Rad passt. Bei einem Versandkauf ist eine Probefahrt vor dem Kauf in der Regel nicht möglich. Dafür gilt bei Online-Käufen in der Regel ein Widerrufsrecht.
+
+Unsere eigene Regelung finden Sie auf der Seite [Widerruf](/widerruf/); dort steht die Frist von vierzehn Tagen ab Besitz der Ware. Testen Sie das Rad nach Erhalt anhand der ADFC-Checkliste: Sattelhöhe, Lenkerbreite (etwa schulterbreit), Griffe, Bremsen, Schaltung und Unterstützungsstufen. Die Details stehen in den [ADFC-Tipps zur Probefahrt](https://www.adfc.de/artikel/kein-fahrradkauf-ohne-probefahrt) und im ADFC-Beitrag [Elektrorad kaufen: So geht’s](https://www.adfc.de/artikel/elektrorad-kaufberatung).
+
+## Damen E-Bikes günstig kaufen: 5 % Krypto-Rabatt nutzen {#krypto}
+
+Wer mit Bitcoin oder USDT bezahlt, erhält 5 % Rabatt direkt im Warenkorb. Das senkt auch den Preis eines günstigen Damen E-Bikes spürbar. Die Tabelle zeigt die Ersparnis auf den Produktpreis ohne Versand.
+
+| Modell | Preis | Ersparnis bei 5 % | Preis mit Krypto-Rabatt |
+|---|---|---|---|
+| Fiido Air | 1.799 € | 89,95 € | 1.709,05 € |
+| Cube Reaction Hybrid Pro | 2.379 € | 118,95 € | 2.260,05 € |
+| Orbea Rise | 3.520 € | 176,00 € | 3.344,00 € |
+| Cube Kathmandu Hybrid | 3.599 € | 179,95 € | 3.419,05 € |
+
+Alternativ finden Sie in unserem Beitrag [E-Bike auf Raten kaufen](/magazin/e-bike-auf-raten-kaufen/) die Zahlarten im Überblick. Wir bieten keinen eigenen Ratenkauf an.
+
+## Lieferung und Akku-Versand {#versand}
+
+Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder Dachser Spedition mit Hebebühne. Die Gratis-Versand-Grenze von 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes.
+
+Der Akku ist Gefahrgut: Lithium-Ionen-Akkus werden gemäß ADR Klasse 9 (UN 3480 / UN 3481) transportiert. Was das für Verpackung und Spedition bedeutet, erklärt unser Beitrag zum [Gefahrgutversand von Lithium-Batterien nach ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/).
+
+## Checkliste: Das prüfen Sie vor dem Kauf eines Damen E-Bikes {#checkliste}
+
+Vor dem Kauf prüfen Sie Einsatzzweck, Gewicht, Akku, Rahmengröße und Rahmenform. Diese Liste hilft, Fehlkäufe zu vermeiden:
+
+1. **Einsatzzweck festlegen:** Stadt, Trekking oder Gelände, denn er bestimmt Motor und Akku.
+2. **Gewicht prüfen:** Können Sie das Rad bei Bedarf tragen oder anheben?
+3. **Akku passend wählen:** 350 bis 500 Wh genügen laut ADFC oft für Stadt und Arbeitsweg.
+4. **Rahmengröße bestimmen:** Schrittlänge messen und mit der Herstellertabelle vergleichen.
+5. **Rahmenform klären:** Tiefeinstieg oder anderer Rahmen? Auf der Produktseite prüfen oder bei uns nachfragen.
+6. **Ausstattung klären:** Rücktrittbremse, Gangschaltung und Zubehör vor der Bestellung abfragen.
+7. **Ersatzteile bedenken:** Der Akku ist laut ADFC das teuerste Verschleißteil; für ab Februar 2027 in Verkehr gebrachte E-Bikes muss er fünf Jahre lang verfügbar sein.
+
+## Fazit: Welches Damen E-Bike passt zu Ihnen?
+
+Wenn Sie Damen E-Bikes kaufen, entscheiden Einsatzzweck, Gewicht und Passform mehr als das Etikett. Für leichte Stadträder stehen im Katalog Fiido Air und Fiido C21, für Trails Orbea Rise und Cube Reaction Hybrid, für Alltag und Touren Cube Kathmandu Hybrid. Alle Modelle finden Sie in der Kategorie [E-Bikes und Pedelecs kaufen](/shop/e-bikes-pedelecs/). Bei Fragen zu Größe oder Ausstattung antworten wir gern per WhatsApp.
+
+## Häufige Fragen zum Damen E-Bike kaufen {#faq}
+
+### Welches Damen E-Bike ist am leichtesten?
+
+Im Katalog ist das Fiido Air mit 13,75 kg laut Herstellerangabe das leichteste Modell. Es hat einen 370-Wh-Akku und 35 Nm. Danach folgen Rose Backroad+ mit 15,7 kg, Tenways CGO600 mit 16 kg und Orbea Rise mit 16,3 kg.
+
+### Was kostet ein gutes Damen E-Bike?
+
+Im Katalog beginnen günstige Modelle bei rund 580 €. Modelle mit Bosch Mittelmotor und Akkus bis 800 Wh starten bei etwa 2.300 €, etwa das Cube Reaction Hybrid Pro für 2.379 €. Wer mit Bitcoin oder USDT zahlt, spart zusätzlich 5 %.
+
+### Tiefeinstieg oder Diamantrahmen?
+
+Das hängt von Ihrem Komfort beim Aufsteigen und dem Einsatzzweck ab. Die Rahmenform ist im Katalog nicht als Angabe geführt. Prüfen Sie sie auf der Produktseite oder fragen Sie uns vor der Bestellung per WhatsApp.
+
+### Wie groß muss der Rahmen sein?
+
+Das hängt von Körpergröße, Schrittlänge und Modell ab. Wir nennen keine einheitliche Tabelle, weil die Maße je Hersteller abweichen. Vergleichen Sie Ihre Schrittlänge mit der Geometrietabelle der gewünschten Ausführung und fragen Sie uns im Zweifel.
+
+### Kann ich ein Damen E-Bike günstig und gut kaufen?
+
+Ja, wenn Sie Gewicht, Akku und Passform prüfen statt nur den Preis. Ein niedriger Preis sagt nichts über Rahmenform oder Ausstattung. Der ADFC empfiehlt, die Eignung für den Einsatzzweck zu beachten und das Rad bei Erhalt gründlich zu testen.`,
+  },
+  {
     slug: 'e-bike-auf-raten-kaufen',
     title: 'E-Bike auf Raten kaufen: Klarna, Rechte & Alternativen',
     excerpt: 'E-Bike auf Raten kaufen: Zahlarten im Shop, Klarna, Widerrufsrecht, Rechenbeispiele ohne Zinsen und 5 % Krypto-Rabatt auf reale Katalogpreise.',
@@ -4551,6 +4704,48 @@ export const SEO = {
     }
   },
   posts: {
+    'damen-e-bike-kaufen': {
+      'de': {
+        title: 'Damen E-Bike kaufen: Modelle, Preise & Größe im Check',
+        description: 'Damen E-Bike kaufen: leichte City-Modelle, E-MTB und Preisklassen im Katalog. Mit Tipps zu Rahmengröße, Probefahrt und 5 % Krypto-Rabatt.'
+      },
+      'de-CH': {
+        title: 'Damen E-Bike kaufen: Modelle, Preise & Grösse im Check',
+        description: 'Damen E-Bike kaufen: leichte City-Modelle, E-MTB und Preisklassen im Katalog. Mit Tipps zu Rahmengrösse, Probefahrt und 5 % Krypto-Rabatt.'
+      },
+      'en': {
+        title: 'Buy a Women\'s E-Bike: Models, Prices & Size Guide',
+        description: 'Buy a women\'s e-bike: light city models, e-MTB and price classes in the catalogue, with tips on frame size, test rides and 5% crypto discount.'
+      },
+      'fr': {
+        title: 'Acheter un vélo électrique femme : modèles et prix',
+        description: 'Acheter un vélo électrique femme : modèles de ville légers, VTTAE et gammes de prix, avec conseils sur la taille de cadre et remise crypto de 5 %.'
+      },
+      'it': {
+        title: 'Comprare e-bike da donna: modelli, prezzi e taglia',
+        description: 'Comprare una e-bike da donna: city bike leggere, e-MTB e fasce di prezzo del catalogo, con consigli su taglia del telaio e sconto cripto del 5 %.'
+      },
+      'es': {
+        title: 'Comprar e-bike de mujer: modelos, precios y talla',
+        description: 'Comprar una e-bike de mujer: modelos de ciudad ligeros, e-MTB y clases de precio del catálogo, con consejos de talla de cuadro y 5 % de descuento cripto.'
+      },
+      'pt': {
+        title: 'Comprar e-bike de senhora: modelos, preços e tamanho',
+        description: 'Comprar uma e-bike de senhora: modelos de cidade leves, e-MTB e classes de preço do catálogo, com dicas de tamanho de quadro e desconto cripto de 5 %.'
+      },
+      'nl': {
+        title: 'Dames e-bike kopen: modellen, prijzen en framemaat',
+        description: 'Dames e-bike kopen: lichte stadsmodellen, e-MTB en prijsklassen uit de catalogus, met tips over framemaat en proefrit en 5% cryptokorting.'
+      },
+      'pl': {
+        title: 'Kup damski rower elektryczny: modele, ceny, rozmiar',
+        description: 'Kup damski rower elektryczny: lekkie modele miejskie, e-MTB i klasy cenowe z katalogu, z poradami o rozmiarze ramy i 5% rabatem krypto.'
+      },
+      'cs': {
+        title: 'Koupit dámské elektrokolo: modely, ceny a velikost',
+        description: 'Koupit dámské elektrokolo: lehká městská kola, e-MTB a cenové třídy z katalogu, s tipy k velikosti rámu, zkušební jízdě a 5% slevou za krypto.'
+      }
+    },
     'e-bike-auf-raten-kaufen': {
       'de': {
         title: 'E-Bike auf Raten kaufen: Klarna, Rechte & Alternativen',
