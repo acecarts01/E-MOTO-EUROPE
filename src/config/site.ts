@@ -3814,6 +3814,139 @@ export const PRODUCTS: Product[] = [
 
 export const POSTS: Post[] = [
   {
+    slug: 'e-bike-orbea-kaufen',
+    title: 'E-Bike Orbea kaufen: Rise, Wild & Kemen im Überblick',
+    excerpt: 'E-Bike Orbea kaufen: Rise, Wild und Kemen im Vergleich mit Preisen, Motor, Akku und Pedelec-Einstufung. Dazu Alternativen von Cube und KTM.',
+    category: 'Kaufberatung',
+    date: '2026-12-15',
+    updated: '2026-12-15',
+    readTime: '9 Min. Lesezeit',
+    image: '/images/blog/blog-e-bike-orbea-kaufen.webp',
+    imageAlt: 'Grafik zum E-Bike Orbea kaufen: Rise 3.520 €, Wild 5.999 €, Kemen 3.350 € mit Akkukapazität in Wattstunden',
+    author: 'E-MOTO Europe Redaktion',
+    related: ['orbea-rise', 'orbea-wild', 'orbea-kemen', 'cube-stereo-hybrid'],
+    content: `Wer ein **E-Bike Orbea kaufen** möchte, hat bei uns drei Baureihen zur Wahl: das leichte E-MTB Orbea Rise, das Enduro-E-MTB Orbea Wild und das Trekking-E-Bike Orbea Kemen. Dieser Guide vergleicht die drei mit den Daten aus unserem Katalog, zeigt Alternativen von Cube und KTM und erklärt, worauf Sie bei Modelljahr, Pedelec-Einstufung und Lieferung achten sollten.
+
+> **Hinweis:** Die hier beschriebenen Orbea Modelle sind Pedelecs: Pedelec-konform nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).
+
+## E-Bike Orbea kaufen: Welche Baureihe passt zu Ihnen? {#baureihe}
+
+Die Rise ist ein leichtes Trail-E-MTB mit 420 Wh Akku, die Wild ein kräftiges Enduro-E-MTB mit Bosch-CX-Motor und 625 bis 800 Wh, die Kemen ein Trekking-E-Bike für Alltag und Touren mit 630 Wh. Wer vor allem bergauf und bergab Spaß am Fahrrad sucht, wählt Rise oder Wild; wer täglich pendelt oder reist, die Kemen.
+
+Unsere Auswahl im Überblick (Katalogdaten nach Herstellerangabe, je nach Ausführung und Baujahr können Werte abweichen):
+
+- **Orbea Rise:** 3.520 €, Shimano EP8 RS, 60 Nm, 420 Wh.
+- **Orbea Wild:** 5.999 €, Bosch Performance Line CX, 85 Nm, 625 bis 800 Wh.
+- **Orbea Kemen:** 3.350 €, Shimano EP600, 85 Nm, 630 Wh.
+
+Orbea Gravelbikes und das Rennrad Orbea Denna führen wir derzeit nicht im Shop. Auch das Orbea Elektro-Rennrad lässt sich also bei uns nicht bestellen; fragen Sie bei Interesse an einem anderen Orbea Modell kurz per WhatsApp an.
+
+![Balkendiagramm: Preise der Orbea E-Bikes im Shop – Kemen 3.350 €, Rise 3.520 €, Wild 5.999 €](/images/blog/blog-orbea-preis-vergleich.webp "Die drei Orbea E-Bikes im Shop: Preise")
+
+## Orbea Rise: Wie leicht ist das Light-E-MTB? {#rise}
+
+Die Orbea Rise ist ein leichtes E-Mountainbike mit Shimano-Antrieb: 60 Nm Drehmoment, 420 Wh Akku und in unseren Katalogdaten 16,3 kg. Sie fährt sich dadurch näher an einem normalen Mountainbike als ein Vollwert-E-MTB. Dafür ist die Unterstützung schwächer als bei der Wild.
+
+Beachten Sie das Modelljahr: Orbea selbst nennt auf der [Rise-Seite](https://www.orbea.com/en-pl/m/rise) für die aktuelle Baureihe den neuen Shimano EP810 RS Motor, Akkus mit 420 Wh, 630 Wh oder 840 Wh und Gewichte ab rund 17 kg. Unsere Katalogwerte (EP8 RS, 420 Wh, 16,3 kg) beschreiben die in unserem Shop gelistete Ausführung. Bezeichnungen wie die Orbea Rise H10 stehen für eine konkrete Ausstattungsvariante; wir führen die Rise ohne Variantenangabe. Welche Ausführung genau lieferbar ist, klären wir vor der Bestellung gerne per WhatsApp.
+
+Wer sich für das [Orbea Rise E-Bike](/shop/e-bikes-pedelecs/orbea-rise/) interessiert, findet Preis, Motor und Akku auf der Produktseite. Als Orbea MTB für lange Touren mit vielen Höhenmetern ist die Rise vor allem für Fahrer gedacht, die ein agiles, leichtes Rad wollen.
+
+## Orbea Wild oder Rise: Wann lohnt der stärkere Motor? {#wild}
+
+Die Wild lohnt sich, wenn Sie steile Trails, Bikepark-Abfahrten oder lange Tage mit viel Zuladung planen. Sie bringt den Bosch Performance Line CX mit 85 Nm und einen Akku zwischen 625 und 800 Wh mit, kostet bei uns aber mit 5.999 € deutlich mehr als die Rise. Wer eher moderates Gelände fährt, spart mit der Rise Geld und Gewicht.
+
+Die Wild-Seite von Orbea führt inzwischen zur Wild LT; auf der [Orbea-Seite zur Wild LT](https://www.orbea.com/en-pl/m/wild-lt) werden Akkus mit 600 Wh oder 800 Wh genannt. Das passt nicht exakt zur Spanne in unseren Katalogdaten. Auch hier gilt: Prüfen Sie Modelljahr und Ausstattung vor dem Kauf. Ein Video des Kanals BikeRadar mit dem Titel [„Orbea Wild 1st Look“](https://www.youtube.com/watch?v=K9AcJt02Xgc) zeigt die Wild in einer Erstvorstellung. Welches Modelljahr es betrifft, entnehmen Sie dem Video selbst.
+
+Das [Orbea Wild E-Bike](/shop/e-bikes-pedelecs/orbea-wild/) finden Sie mit allen Katalogdaten in unserem Shop.
+
+## Orbea Kemen: Das Trekking-E-Bike im Check {#kemen}
+
+Die Orbea Kemen ist das Alltags- und Reiserad der drei: Shimano EP600 mit 85 Nm und ein 630-Wh-Akku für lange Strecken. Mit 3.350 € ist sie das günstigste der drei Orbea Modelle bei uns und der logische Einstieg, wenn Sie auf Asphalt und Schotterwegen unterwegs sind.
+
+Orbea unterscheidet bei der Kemen mehrere Ausstattungslinien. Wir führen das [Orbea Kemen Trekking-E-Bike](/shop/e-bikes-pedelecs/orbea-kemen/) in einer Ausführung; fragen Sie vor der Bestellung nach Ausstattung und Rahmengröße.
+
+## Orbea Electric Mountain Bikes im Vergleich: Rise, Wild und Kemen {#vergleich}
+
+Die Orbea Electric Mountain Bikes unterscheiden sich vor allem in Motor, Akku und Einsatzzweck. Die Tabelle zeigt unsere Katalogdaten nebeneinander. Preise sind die aktuellen Shop-Preise inklusive 19 % MwSt., zuzüglich Versand.
+
+| Modell | Preis | Typ | Motor | Drehmoment | Akku | Gewicht |
+|---|---|---|---|---|---|---|
+| Orbea Rise | 3.520 € | E-MTB Fully (Light) | Shimano EP8 RS | 60 Nm | 420 Wh | 16,3 kg |
+| Orbea Wild | 5.999 € | E-MTB Enduro Fully | Bosch Performance Line CX | 85 Nm | 625–800 Wh | – |
+| Orbea Kemen | 3.350 € | Trekking | Shimano EP600 | 85 Nm | 630 Wh | – |
+
+Alle drei sind mit 250 W und 25 km/h Höchstgeschwindigkeit angegeben. Das Gewicht nennt unser Katalog nur für die Rise; Gewichtsvergleiche zwischen den Modellen sind deshalb nicht möglich, ohne Werte zu erfinden.
+
+![Balkendiagramm: Akkukapazität der Orbea E-Bikes in Wattstunden – Rise 420 Wh, Kemen 630 Wh, Wild bis 800 Wh](/images/blog/blog-orbea-akku-vergleich.webp "Akkukapazität der Orbea E-Bikes laut Katalogdaten")
+
+## Welche Alternativen gibt es zu Orbea? {#alternativen}
+
+Wer ein Electric Bike Orbea sucht, aber einen anderen Preis oder Antrieb möchte, findet Alternativen bei Cube und KTM, die alle mit dem Bosch Performance Line CX und 250 W ausgestattet sind. Die folgende Liste zeigt, welches Modell zu welchem Orbea passt:
+
+- **Statt Wild:** [Cube Stereo Hybrid kaufen](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) für 3.099 € – ein E-MTB Fully mit 85 Nm und 625 bis 750 Wh. Das größere Stereo Hybrid 160 kostet 4.200 € und bringt 750 Wh und 160 mm Federweg.
+- **Statt Rise:** [Cube Reaction Hybrid kaufen](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) für 3.300 € – ein E-MTB Hardtail mit 85 Nm und 600 bis 800 Wh bei 26,9 kg. Es ist deutlich schwerer als die Rise, dafür ein Hardtail.
+- **Statt Kemen:** [Cube Kathmandu Hybrid kaufen](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/) für 3.599 € – ein Trekking-E-Bike mit 800 Wh und 27,5 kg.
+- **Als Allrounder:** Den [KTM Macina Preis](/shop/e-bikes-pedelecs/ktm-macina/) nennt unser Katalog mit 4.599 €, bei 500 bis 800 Wh und 23,4 kg.
+
+Alle weiteren Modelle sehen Sie in der Kategorie [E-Bikes und Pedelecs kaufen](/shop/e-bikes-pedelecs/). Einen Überblick über rechtliche Unterschiede zwischen Pedelec, S-Pedelec und Offroad-E-Moto bietet unser [Vergleich von Pedelec, S-Pedelec und E-Moto](/magazin/vergleich-pedelec-s-pedelec-e-moto-offroad/).
+
+## Ist ein Orbea E-Bike ein Pedelec nach EN 15194? {#pedelec}
+
+Ja, in der EU-Ausführung mit 250 W Nenndauerleistung und Abregelung bei 25 km/h gilt ein E-Bike als Pedelec nach EN 15194:2017+A1:2024. Maßgeblich ist die jeweilige Ausführung, nicht der Modellname. Leistungsstärkere Varianten sind keine Pedelecs mehr und für den Straßenverkehr nicht zulässig, sofern kein L1e-B CoC vorliegt.
+
+Rechtlich nimmt die [Verordnung (EU) Nr. 168/2013](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32013R0168) Fahrräder mit Trethilfe bis 250 W Nenndauerleistung vom Anwendungsbereich der Fahrzeugklassen aus; sie sind damit keine Krafträder der Klasse L. Alle drei Orbea Modelle sind in unseren Katalogdaten mit 250 W und 25 km/h angegeben.
+
+## Rahmengröße, Ausstattung und Modelljahr richtig wählen {#groesse}
+
+Prüfen Sie vor dem Kauf Rahmengröße, Ausstattungsvariante und Modelljahr. Orbea bietet jede Baureihe in mehreren Ausstattungen an, und die Werte für Motor, Akku und Gewicht ändern sich zwischen den Jahren. Fahren Sie wenn möglich Probe oder messen Sie Schrittlänge und Reichweite genau aus.
+
+Praktisch heißt das: Ihre Körpergröße bestimmt die Rahmengröße, die Einsatzart (Trail, Enduro, Tour) die Baureihe und Ihr Budget die Ausstattung. Wenn Sie unsicher sind, fragen Sie uns per WhatsApp: Wir klären, welche Größe und Ausführung lieferbar ist.
+
+## Was kostet ein Orbea E-Bike und wie wird es geliefert? {#preis-versand}
+
+Unsere drei Orbea Modelle kosten zwischen 3.350 € und 5.999 €. Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz, in Deutschland per Express oder Dachser Spedition mit Hebebühne. Bezahlen können Sie per SEPA-Vorkasse, Krypto (BTC oder USDT mit 5 % Rabatt), Klarna, iDEAL, BLIK oder WhatsApp.
+
+Der Akku ist Gefahrgut: Lithium-Ionen-Akkus werden gemäß ADR Klasse 9 (UN 3480 / UN 3481) transportiert. Das erklärt unser Artikel zum [Gefahrgutversand von Lithium-Akkus nach ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Die Frei-Haus-Grenze von 199 € gilt für Kleinteile und Zubehör, nicht für komplette E-Bikes. Die Transportkosten hängen vom Zielland ab; fragen Sie uns vor der Bestellung per WhatsApp.
+
+## Checkliste: Das sollten Sie vor dem Kauf prüfen {#checkliste}
+
+Prüfen Sie vor dem Kauf eines Orbea E-Bikes Einsatzzweck, Ausstattung, Akku, Rahmengröße und Lieferweg. Diese Liste verhindert die häufigsten Fehlkäufe:
+
+1. **Einsatzzweck klären:** Trail (Rise), Enduro (Wild) oder Alltag und Reise (Kemen)?
+2. **Akku realistisch wählen:** Wattstunden und Gelände bestimmen die Reichweite; Herstellerangaben gelten unter Idealbedingungen.
+3. **Modelljahr prüfen:** Motor, Akku und Gewicht ändern sich; vergleichen Sie mit der Orbea-Seite.
+4. **Rahmengröße festlegen:** Messen Sie Ihre Schrittlänge und fragen Sie nach der lieferbaren Größe.
+5. **Pedelec-Einstufung beachten:** Nur die EU-Ausführung mit 250 W und 25 km/h ist ein Pedelec.
+6. **Lieferung planen:** E-Bikes kommen per Spedition mit Hebebühne; planen Sie die Annahme.
+7. **Alternativen ansehen:** Cube und KTM bieten Bosch-CX-Modelle zu anderen Preisen.
+
+## Fazit: Welches Orbea E-Bike passt zu mir?
+
+Für lange Touren mit leichtem Rad ist die Rise die erste Wahl, für steile Trails und Bikepark die Wild, für Alltag und Reise die Kemen. Wer ein E-Bike Orbea kaufen will, prüft zuerst Einsatzzweck, Modelljahr und Rahmengröße. Alle Modelle finden Sie in der Kategorie [E-Bikes und Pedelecs kaufen](/shop/e-bikes-pedelecs/). Bei Fragen antworten wir gerne per WhatsApp.
+
+## Häufige Fragen zum E-Bike Orbea kaufen {#faq}
+
+### Welches Orbea E-Bike ist das leichteste?
+
+Von unseren drei Modellen die Orbea Rise: Unser Katalog nennt 16,3 kg, Orbea selbst nennt für die aktuelle Baureihe Gewichte ab rund 17 kg. Für Wild und Kemen nennt unser Katalog kein Gewicht.
+
+### Was kostet ein Orbea Rise?
+
+Die Orbea Rise kostet in unserem Shop 3.520 € inklusive 19 % MwSt., zuzüglich Versand. Welche Ausstattungsvariante und welches Modelljahr lieferbar sind, klären wir vor der Bestellung per WhatsApp.
+
+### Ist ein Orbea E-Bike pedelec-konform nach EN 15194?
+
+Ja, in der EU-Ausführung mit 250 W und Abregelung bei 25 km/h: Pedelec-konform nach EN 15194:2017+A1:2024 (250W, 25 km/h). Das gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Varianten sind nicht für den Straßenverkehr zulässig.
+
+### Wie groß sollte der Rahmen sein?
+
+Die Rahmengröße richtet sich nach Körpergröße und Schrittlänge. Jede Baureihe fällt etwas anders aus, deshalb nennen wir vor der Bestellung gerne die lieferbaren Größen. Fragen Sie uns per WhatsApp.
+
+### Führen Sie Orbea Gravelbikes oder das Orbea Denna?
+
+Nein, derzeit nicht. Unser Orbea Sortiment umfasst die Rise, die Wild und die Kemen. Wenn Sie ein anderes Orbea Modell suchen, schreiben Sie uns kurz per WhatsApp.`,
+  },
+  {
     slug: 'e-bike-akkus-kaufen',
     title: 'E-Bike Akkus kaufen: 52V & 72V Akkus im Vergleich',
     excerpt: 'E-Bike Akkus kaufen: Spannung, Kapazität (Wh), Controller und Ladegerät richtig wählen. 52V- und 72V-Akkus mit Preisen, ADR-Versand und Sicherheit.',
@@ -4374,6 +4507,48 @@ export const SEO = {
     }
   },
   posts: {
+    'e-bike-orbea-kaufen': {
+      'de': {
+        title: 'E-Bike Orbea kaufen: Rise, Wild & Kemen im Überblick',
+        description: 'E-Bike Orbea kaufen: Rise, Wild und Kemen im Datenvergleich. Preise, Motor, Akku, Pedelec-Einstufung nach EN 15194 und Alternativen von Cube und KTM.'
+      },
+      'de-CH': {
+        title: 'E-Bike Orbea kaufen: Rise, Wild & Kemen im Überblick',
+        description: 'E-Bike Orbea kaufen: Rise, Wild und Kemen im Datenvergleich. Preise, Motor, Akku, Pedelec-Einstufung nach EN 15194 und Alternativen von Cube und KTM.'
+      },
+      'en': {
+        title: 'Buy Orbea E-Bikes: Rise, Wild & Kemen Compared',
+        description: 'Buy an Orbea e-bike: Rise, Wild and Kemen compared by price, motor, battery and EN 15194 pedelec status, plus Cube and KTM alternatives.'
+      },
+      'fr': {
+        title: 'Acheter un vélo électrique Orbea : Rise, Wild, Kemen',
+        description: 'Acheter un vélo électrique Orbea : Rise, Wild et Kemen comparés par prix, moteur, batterie et statut pedelec EN 15194, avec alternatives Cube et KTM.'
+      },
+      'it': {
+        title: 'Comprare e-bike Orbea: Rise, Wild e Kemen a confronto',
+        description: 'Comprare una e-bike Orbea: Rise, Wild e Kemen a confronto per prezzo, motore, batteria e status pedelec EN 15194, con alternative Cube e KTM.'
+      },
+      'es': {
+        title: 'Comprar e-bike Orbea: Rise, Wild y Kemen comparadas',
+        description: 'Comprar una e-bike Orbea: Rise, Wild y Kemen comparadas por precio, motor, batería y estatus pedelec EN 15194, con alternativas de Cube y KTM.'
+      },
+      'pt': {
+        title: 'Comprar e-bike Orbea: Rise, Wild e Kemen comparadas',
+        description: 'Comprar uma e-bike Orbea: Rise, Wild e Kemen comparadas por preço, motor, bateria e estatuto pedelec EN 15194, com alternativas Cube e KTM.'
+      },
+      'nl': {
+        title: 'Orbea e-bike kopen: Rise, Wild en Kemen vergeleken',
+        description: 'Orbea e-bike kopen: Rise, Wild en Kemen vergeleken op prijs, motor, accu en pedelec-status volgens EN 15194, met alternatieven van Cube en KTM.'
+      },
+      'pl': {
+        title: 'Kup rower elektryczny Orbea: Rise, Wild i Kemen',
+        description: 'Kup rower elektryczny Orbea: Rise, Wild i Kemen w porównaniu cen, silnika, baterii i statusu pedelec wg EN 15194, z alternatywami Cube i KTM.'
+      },
+      'cs': {
+        title: 'Koupit elektrokolo Orbea: Rise, Wild a Kemen',
+        description: 'Koupit elektrokolo Orbea: Rise, Wild a Kemen v porovnání ceny, motoru, baterie a statusu pedelec podle EN 15194, s alternativami Cube a KTM.'
+      }
+    },
     'e-bike-akkus-kaufen': {
       'de': {
         title: 'E-Bike Akkus kaufen: 52V & 72V Akkus im Vergleich',
