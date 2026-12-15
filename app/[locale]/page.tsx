@@ -5,6 +5,8 @@ import { getHrefLangAlternates } from '@/src/lib/i18n';
 import { JsonLd } from '@/src/components/JsonLd';
 import { HomeClient } from '@/src/components/HomeClient';
 import { setRequestLocale } from 'next-intl/server';
+import { notFound } from 'next/navigation';
+import { routing } from '@/src/i18n/routing';
 
 const alternates = getHrefLangAlternates('/');
 const PRICES = PRODUCTS.map(p => p.price);
@@ -52,6 +54,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
+  if (!routing.locales.includes(locale as any)) notFound();
   
   // Enable static rendering
   setRequestLocale(locale);

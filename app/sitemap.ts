@@ -1,140 +1,83 @@
 import { MetadataRoute } from 'next';
 import { SITE, PRODUCTS, CATEGORIES, POSTS } from '@/src/config/site';
+import { routing } from '@/src/i18n/routing';
 
-export async function generateSitemaps() {
-  return [
-    { id: 'pages' },
-    { id: 'products' },
-    { id: 'categories' },
-    { id: 'blog' },
-  ];
+// Single sitemap served at /sitemap.xml (referenced by robots.txt).
+// Index-style pages use the translated paths from routing.pathnames; categories, products
+// and magazine posts use the shared /shop/... and /magazin/... paths in every language.
+// Confirmation, thank-you and tracking pages are intentionally left out (noindex/utility).
+
+const BASE = `https://${SITE.domain}`;
+const locales = routing.locales as readonly string[];
+const defaultLocale = routing.defaultLocale as string;
+
+const INDEXED = ['/', '/shop', '/about', '/contact', '/faq', '/magazin', '/wholesale', '/agb', '/datenschutz', '/impressum', '/widerruf', '/batteriehinweise', '/compare', '/subsidies'] as const;
+
+const prefix = (l: string) => (l === defaultLocale ? '' : `/${l}`);
+const withSlash = (p: string) => (p.endsWith('/') ? p : `${p}/`);
+
+function localizedPath(key: string, locale: string): string {
+  if (key === '/') return '/';
+  const entry = (routing.pathnames as Record<string, string | Record<string, string>>)[key];
+  if (!entry) return key;
+  return typeof entry === 'string' ? entry : entry[locale] || entry[defaultLocale] || key;
 }
 
-export default async function sitemap({
-  id,
-}: {
-  id: string;
-}): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = `https://${SITE.domain}`;
-  const now = new Date();
+type Entry = MetadataRoute.Sitemap[number];
 
-  if (id === 'pages') {
-    return [
-      {
-        url: `${baseUrl}/`,
+function entriesFor(
+  pathFor: (locale: string) => string,
+  base: Omit<Entry, 'url' | 'alternates'>,
+): Entry[] {
+  const languages: Record<string, string> = {};
+  for (const l of locales) languages[l] = `${BASE}${withSlash(`${prefix(l)}${pathFor(l)}`).replace('//', '/')}`;
+  languages['x-default'] = languages[defaultLocale];
+  return locales.map((l) => ({
+    ...base,
+    url: languages[l],
+    alternates: { languages },
+  }));
+}
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const now = new Date();
+  const out: Entry[] = [];
+
+  for (const key of INDEXED) {
+    out.push(
+      ...entriesFor((l) => localizedPath(key, l), {
         lastModified: now,
-        changeFrequency: 'daily',
-        priority: 1.0,
-      },
-      {
-        url: `${baseUrl}/shop/`,
-        lastModified: now,
-        changeFrequency: 'daily',
-        priority: 0.9,
-      },
-      {
-        url: `${baseUrl}/ueber-uns/`,
-        lastModified: now,
-        changeFrequency: 'monthly',
-        priority: 0.8,
-      },
-      {
-        url: `${baseUrl}/magazin/`,
+        changeFrequency: key === '/' || key === '/shop' ? 'daily' : 'monthly',
+        priority: key === '/' ? 1 : key === '/shop' ? 0.9 : key === '/magazin' ? 0.8 : 0.6,
+      }),
+    );
+  }
+
+  for (const c of CATEGORIES) {
+    out.push(...entriesFor(() => `/shop/${c.slug}`, { lastModified: now, changeFrequency: 'weekly', priority: 0.8 }));
+  }
+
+  for (const p of PRODUCTS) {
+    out.push(
+      ...entriesFor(() => `/shop/${p.category}/${p.slug}`, {
         lastModified: now,
         changeFrequency: 'weekly',
-        priority: 0.8,
-      },
-      {
-        url: `${baseUrl}/vergleich/`,
-        lastModified: now,
-        changeFrequency: 'monthly',
-        priority: 0.7,
-      },
-      {
-        url: `${baseUrl}/foerderung/`,
-        lastModified: now,
-        changeFrequency: 'monthly',
-        priority: 0.7,
-      },
-      {
-        url: `${baseUrl}/wholesale/`,
-        lastModified: now,
-        changeFrequency: 'monthly',
-        priority: 0.7,
-      },
-      {
-        url: `${baseUrl}/faq/`,
-        lastModified: now,
-        changeFrequency: 'monthly',
-        priority: 0.7,
-      },
-      {
-        url: `${baseUrl}/kontakt/`,
-        lastModified: now,
-        changeFrequency: 'monthly',
-        priority: 0.6,
-      },
-      {
-        url: `${baseUrl}/impressum/`,
-        lastModified: now,
-        changeFrequency: 'yearly',
-        priority: 0.3,
-      },
-      {
-        url: `${baseUrl}/datenschutz/`,
-        lastModified: now,
-        changeFrequency: 'yearly',
-        priority: 0.3,
-      },
-      {
-        url: `${baseUrl}/agb/`,
-        lastModified: now,
-        changeFrequency: 'yearly',
-        priority: 0.3,
-      },
-      {
-        url: `${baseUrl}/widerruf/`,
-        lastModified: now,
-        changeFrequency: 'yearly',
-        priority: 0.3,
-      },
-      {
-        url: `${baseUrl}/batteriehinweise/`,
-        lastModified: now,
-        changeFrequency: 'yearly',
-        priority: 0.3,
-      },
-    ];
+        priority: 0.9,
+        images: (p.images || []).slice(0, 3).map((img) => `${BASE}${img}`),
+      }),
+    );
   }
 
-  if (id === 'products') {
-    return PRODUCTS.map(p => ({
-      url: `${baseUrl}/shop/${p.category}/${p.slug}/`,
-      lastModified: now,
-      changeFrequency: 'weekly',
-      priority: 0.9,
-      images: p.images.map(img => `${baseUrl}${img}`),
-    }));
+  for (const post of POSTS) {
+    out.push(
+      ...entriesFor(() => `/magazin/${post.slug}`, {
+        lastModified: new Date(post.date),
+        changeFrequency: 'monthly',
+        priority: 0.7,
+        images: post.image ? [`${BASE}${post.image}`] : undefined,
+      }),
+    );
   }
 
-  if (id === 'categories') {
-    return CATEGORIES.map(c => ({
-      url: `${baseUrl}/shop/${c.slug}/`,
-      lastModified: now,
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    }));
-  }
-
-  if (id === 'blog') {
-    return POSTS.map(post => ({
-      url: `${baseUrl}/magazin/${post.slug}/`,
-      lastModified: new Date(post.date),
-      changeFrequency: 'monthly',
-      priority: 0.7,
-      images: [`${baseUrl}${post.image}`],
-    }));
-  }
-
-  return [];
+  return out;
 }

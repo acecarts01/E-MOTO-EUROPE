@@ -43,7 +43,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       follow: true,
     },
     icons: {
-      icon: '/favicon.svg',
+      icon: [
+        { url: '/favicon.svg', type: 'image/svg+xml' },
+        { url: '/favicon.ico', sizes: '32x32 48x48' },
+        { url: '/favicon.png', type: 'image/png', sizes: '192x192' },
+      ],
+      apple: '/apple-touch-icon.png',
     },
     other: {
       'og:updated_time': new Date().toISOString(),
