@@ -16,13 +16,23 @@
     "search": "Buscar modelo, motor, voltios...",
     "lang": "Idioma",
     "allCategories": "Todos los Productos & Kits",
-    "skipToMain": "Zum Hauptinhalt springen"
+    "skipToMain": "Saltar al contenido principal",
+    "home": "Inicio",
+    "blog": "Blog",
+    "viewAll": "Ver los {n} productos",
+    "shopShort": "Tienda",
+    "aboutShort": "Nosotros",
+    "more": "Más",
+    "contactShort": "Contáctanos"
   },
   "announcements": {
     "cryptoDiscount": "Descuento inmediato del 5% en Criptomoneda (Bitcoin & USDT)",
     "freeShipping": "Envío gratuito a partir de 199 € en accesorios y recambios",
     "adrSafety": "Certificado ADR Clase 9: Transporte seguro de mercancías peligrosas para baterías",
-    "whatsappAdvice": "Asesoramiento técnico directo vía WhatsApp: +49 176 8923 4510"
+    "whatsappAdvice": "Asesoramiento técnico directo vía WhatsApp: +49 176 8923 4510",
+    "shipEU": "Envío a Alemania, la UE-27 y Suiza",
+    "payments": "Pago por SEPA, Klarna, iDEAL, BLIK o cripto: 5 % de descuento con BTC y USDT",
+    "offroad": "E-motos exclusivamente para terreno privado y circuito (off-road only)"
   },
   "chat": {
     "title": "E-MOTO EUROPE Conserje de Taller",
@@ -38,14 +48,14 @@
   },
   "hero": {
     "badge": "INGENIERÍA ALEMANA & LOGÍSTICA CERTIFICADA ADR 9",
-    "h1": "ALTO RENDIMIENTO",
-    "h1Highlight": "E-MOTOS & TRENES MOTRICES",
-    "subtitle": "La plataforma europea líder en sistemas de alto voltaje, baterías de tracción 72V certificadas ADR Clase 9 y kits Pedelec conformes con EN 15194.",
+    "h1": "Moto eléctrica precio:",
+    "h1Highlight": "e-motos, bicicletas eléctricas y kits",
+    "subtitle": "E-motos off-road Sur-Ron, Talaria, Stark Varg y KTM, pedelec Cube, Haibike y Specialized, kits de conversión, baterías y equipamiento de protección. E-motos exclusivamente para terreno privado y circuito (off-road only); pedelec conformes con EN 15194:2017+A1:2024 (250 W, 25 km/h). Envío a Alemania, a toda la UE-27 y a Suiza.",
     "ctaShop": "Explorar Catálogo Completo",
     "ctaKits": "Kits Motor 250W–5kW",
-    "entityStatement": "E-MOTO EUROPE: Taller central y centro de desarrollo en Freising cerca de Múnich. Pruebas reales en banco y envíos seguros a toda Europa.",
-    "fastDispatch": "Stocked in Germany — Express & Freight Dispatch",
-    "adrSafety": "ADR Class 9 Certified for Safe Battery Delivery",
+    "entityStatement": "E-MOTO Europe Mobility Systems GmbH i.Gr., fundada en 2021 en Freising, cerca de Múnich. Envío por transporte con plataforma elevadora a Alemania, la UE-27 y Suiza.",
+    "fastDispatch": "En stock en Alemania: envío exprés y por agencia de transporte",
+    "adrSafety": "Certificado ADR clase 9 para una entrega segura de baterías",
     "telemetry": {
       "voltageLabel": "VOLTAJE",
       "voltageValue": "72V DC",
@@ -59,80 +69,116 @@
       "speedLabel": "VELOCIDAD",
       "speedValue": "85 km/h",
       "speedSub": "Solo Off-Road"
-    }
+    },
+    "ctaMotos": "Ver e-motos",
+    "stats": {
+      "products": "PRODUCTOS",
+      "productsSub": "desde",
+      "categories": "CATEGORÍAS",
+      "categoriesSub": "E-motos · E-bikes · Kits",
+      "shipping": "ENVÍO",
+      "shippingValue": "UE-27 + CH",
+      "shippingSub": "Exprés y transporte",
+      "crypto": "DESCUENTO CRIPTO",
+      "cryptoSub": "BTC y USDT"
+    },
+    "slides": [
+      {
+        "title": "Moto eléctrica precio: e-motos off-road",
+        "text": "Sur-Ron, Talaria, Stark Varg, KTM y más. Exclusivamente para terreno privado y circuito (off-road only).",
+        "cta": "Ver e-motos",
+        "alt": "Moto eléctrica de cross rodando por un sendero rocoso"
+      },
+      {
+        "title": "E-bikes y pedelec",
+        "text": "Del trekking a la e-MTB: precio y datos técnicos de cada modelo, envío a la UE y Suiza.",
+        "cta": "Ver e-bikes",
+        "alt": "Bicicleta eléctrica en un sendero sobre un lago de montaña"
+      },
+      {
+        "title": "Protección para off-road",
+        "text": "Cascos, botas y protecciones de Alpinestars, Fox, Leatt y otras marcas.",
+        "cta": "Ver protección",
+        "alt": "Piloto de motocross con casco integral, gafas y jersey protector"
+      }
+    ]
   },
   "trust": {
-    "engineering": "Ingeniería Alemana",
-    "engineeringSub": "Datos reales de banco, conectores HiGo y brazos de torsión CNC",
+    "engineering": "Con sede en Freising, cerca de Múnich",
+    "engineeringSub": "Fundada en 2021 · envíos a la UE-27 y Suiza",
     "adrLogistics": "Logística ADR Clase 9",
-    "adrLogisticsSub": "Transporte certificado en palé para baterías de tracción 52V y 72V",
+    "adrLogisticsSub": "Envío de baterías según ADR clase 9 (UN 3480 / UN 3481)",
     "plugAndPlay": "Claridad Legal",
     "plugAndPlaySub": "Distinción estricta entre Pedelec 250W de calle y máquinas de circuito",
     "payment": "Pagos Seguros",
     "paymentSub": "Transferencia SEPA, Klarna, iDEAL, BLIK y 5% descuento Cripto (Sin PayPal)"
   },
   "bento": {
-    "badge": "ENGINEERING EXCELLENCE & SAFETY",
-    "title": "Certified High-Voltage Engineering Matrix",
-    "subtitle": "Why Europe's top riders and custom builders choose E-MOTO EUROPE powertrains.",
-    "card1Badge": "DYNO-VALIDATED",
-    "card1Title": "Real Continuous & Peak Power",
-    "card1Text": "Every powertrain is dynamically verified on our stationary dyno near Munich. 12kW peak output corresponds to real, thermally managed phase currents up to 500A.",
-    "card2Badge": "SAFETY STANDARD",
-    "card2Title": "Strict Segregation: StVZO vs. Off-Road",
-    "card2Text": "No false claims: Our 250W pedelec kit complies strictly with EN 15194 (pedelec-compliant, 250W, 25 km/h). Off-road kits up to 5000W are clearly classified as race gear.",
-    "card3Badge": "HAZMAT ADR 9",
-    "card3Title": "Certified ADR 9 Dangerous Goods Transport",
-    "card3Text": "Traction packs above 100Wh are Class 9 dangerous goods (UN 3480/3481). We ship exclusively in 4G-certified packaging with hydraulic tail-lift freight carriers.",
-    "card4Badge": "PAN-EUROPE SUPPORT",
-    "card4Title": "Munich Depot & Rapid Parts Availability",
-    "card4Text": "All wear parts, HiGo harnesses, Smart-BMS and FOC controllers are stocked in Munich for rapid 24–48h shipment across all European Union member states."
+    "badge": "POR QUÉ E-MOTO EUROPE",
+    "title": "Gama, normas y envío, con claridad",
+    "subtitle": "Lo que conviene saber antes de comprar una moto eléctrica, una e-bike o un kit de conversión.",
+    "card1Badge": "GAMA",
+    "card1Title": "Un catálogo en lugar de muchas tiendas",
+    "card1Text": "E-motos, e-bikes, kits de conversión, baterías, componentes y protección de marcas conocidas, con precios en euros y datos técnicos según el fabricante.",
+    "card2Badge": "NORMA DE SEGURIDAD",
+    "card2Title": "Separación estricta: StVZO frente a todoterreno",
+    "card2Text": "Sin promesas falsas: nuestro kit pedelec de 250 W cumple estrictamente la norma EN 15194 (conforme a pedelec, 250 W, 25 km/h). Los kits todoterreno de hasta 5000 W se clasifican claramente como equipamiento de competición.",
+    "card3Badge": "MERCANCÍA PELIGROSA ADR 9",
+    "card3Title": "Transporte de mercancías peligrosas ADR clase 9",
+    "card3Text": "Las baterías de tracción de más de 100 Wh son mercancía peligrosa de clase 9 (UN 3480 / UN 3481). Se envían por transporte con plataforma elevadora.",
+    "card4Badge": "ENVÍO UE",
+    "card4Title": "Envío a la UE-27 y Suiza",
+    "card4Text": "Exprés o transporte a Alemania, todos los países de la UE-27 y Suiza. Envío gratis en piezas pequeñas y accesorios desde 199 €. Pago por transferencia SEPA, Klarna, iDEAL, BLIK o cripto (5 % de descuento)."
   },
   "categoriesSection": {
-    "badge": "PRODUCT SPECTRUM",
-    "title": "Performance Categories & Model Lines",
-    "subtitle": "From 250W EN 15194 pedelec conversions to uncompromising 72V competition dirt bikes.",
-    "viewCategory": "View Category",
-    "productsCount": "items available"
+    "badge": "NUESTRA GAMA",
+    "title": "Compra por categoría",
+    "subtitle": "De las e-motos off-road y pedelec a los kits de conversión, baterías y protección.",
+    "viewCategory": "Ver categoría",
+    "productsCount": "artículos disponibles"
   },
   "bestsellersSection": {
-    "badge": "WORKSHOP PICKS",
-    "title": "Top Bestsellers from our Munich Depot",
-    "subtitle": "Pre-configured, dyno-tested high-performance drivetrains ready for immediate European dispatch.",
-    "viewDetails": "View Details & Specs",
-    "addToCart": "Add to Cart",
-    "cryptoPrice": "Crypto Price (-5%)",
-    "viewAll": "View Entire Catalog",
-    "stvzoBadge": "EN 15194 Pedelec",
-    "offroadBadge": "Offroad Sport"
+    "badge": "MODELOS SELECCIONADOS",
+    "title": "E-motos, e-bikes y kits de conversión de un vistazo",
+    "subtitle": "Una selección de cada categoría, con precio, datos técnicos y envío a la UE y Suiza.",
+    "viewDetails": "Detalles y características",
+    "addToCart": "Añadir al carrito",
+    "cryptoPrice": "Precio en cripto (-5 %)",
+    "viewAll": "Ver todo el catálogo",
+    "stvzoBadge": "Pedelec EN 15194",
+    "offroadBadge": "Deporte todoterreno"
   },
   "aboutSection": {
-    "badge": "GERMAN WORKSHOP SITE",
-    "title": "About E-MOTO EUROPE",
-    "subtitle": "Europe's specialist provider for high-performance e-motos, race conversion kits (1000W–5000W), 72V lithium traction batteries, and 250W EN 15194 systems.",
-    "p1": "Interest in electric two-wheelers is booming. Yet the influx of unverified imports poses severe safety hazards: thermal instability in battery packs, inadequate dropout reinforcements on bicycle frames, and misleading road-legality claims.",
-    "p2": "E-MOTO EUROPE was founded in Freising near Munich to combine high-power electric propulsion with uncompromising safety, honest regulatory guidance, and certified dangerous goods logistics.",
-    "v1Title": "Dyno-Verified Data",
-    "v1Text": "Real continuous and peak output, active thermal monitoring, and tuned FOC sine-wave curves.",
-    "v2Title": "ADR Class 9 Logistics",
-    "v2Text": "Certified palletized freight for batteries >100Wh with phone delivery avis.",
-    "v3Title": "Pedelec (EN 15194) vs. Off-Road",
-    "v3Text": "Total regulatory certainty through clear separation of EN 15194 pedelecs and race bikes.",
-    "v4Title": "Spare Parts Guarantee",
-    "v4Text": "Controllers, BMS units, displays and HiGo harnesses stocked in Germany.",
-    "learnMoreBtn": "Learn more about our Workshop"
+    "badge": "TALLER EN ALEMANIA",
+    "title": "Sobre E-MOTO EUROPE",
+    "subtitle": "Especialista europeo en e-motos de alto rendimiento, kits de conversión de competición (1000 W–5000 W), baterías de tracción de litio de 72 V y sistemas pedelec de 250 W conformes a la norma EN 15194.",
+    "p1": "El interés por las bicicletas y motos eléctricas crece sin parar. Pero la llegada de importaciones sin verificar plantea graves riesgos de seguridad: baterías térmicamente inestables, punteras de cuadro de bicicleta infradimensionadas y afirmaciones engañosas sobre la homologación para circular por vía pública.",
+    "p2": "E-MOTO EUROPE se fundó en Freising, cerca de Múnich, para combinar una propulsión eléctrica potente con una seguridad sin concesiones, información normativa honesta y una logística certificada de mercancías peligrosas.",
+    "v1Title": "Datos técnicos",
+    "v1Text": "Potencia, batería, autonomía y peso de cada modelo, según el fabricante.",
+    "v2Title": "Envío ADR clase 9",
+    "v2Text": "Las baterías de más de 100 Wh viajan como mercancía peligrosa con plataforma elevadora.",
+    "v3Title": "Pedelec (EN 15194) y todoterreno",
+    "v3Text": "Plena seguridad jurídica gracias a la separación clara entre pedelecs EN 15194 y máquinas de competición.",
+    "v4Title": "Pagos justos",
+    "v4Text": "Transferencia SEPA, Klarna, iDEAL, BLIK o cripto con 5 % de descuento. Sin PayPal.",
+    "learnMoreBtn": "Más información sobre nuestro taller",
+    "stat1Label": "Fundada en Freising, cerca de Múnich",
+    "stat2Label": "de descuento al pagar con BTC y USDT",
+    "stat3Label": "Envío ADR clase 9",
+    "stat4Label": "Estados de la UE-27 y Suiza"
   },
   "legalSection": {
-    "title": "Legal Certainty & Regulatory Transparency",
-    "text": "We stand for absolute compliance: 250W Pedelecs complying with EN 15194 are legal on all public roads and cycle paths in Europe without driver's license or insurance. High-voltage systems (1000W–5000W, 72V) are dedicated off-road sporting equipment intended strictly for private property and closed circuits.",
-    "readGuideBtn": "Read Complete Legal Guide"
+    "title": "Seguridad jurídica y transparencia normativa",
+    "text": "Apostamos por una información clara: los pedelecs conformes a la norma EN 15194:2017+A1:2024 (250 W, 25 km/h) son una categoría distinta de nuestras e-motos. Los sistemas de alto voltaje (1000 W–5000 W, 72 V) son equipamiento deportivo todoterreno, reservado a terrenos privados cerrados y circuitos (off-road only).",
+    "readGuideBtn": "Leer la guía jurídica completa"
   },
   "legalBanner": {
-    "title": "Important Legal Notice regarding Germany & EU Regulations",
-    "text": "Vehicles and conversion kits exceeding 250W or 25 km/h are dedicated off-road sporting gear without public road authorization. Our 250W Pedelec kit complies with EN 15194:2017+A1:2024 (250W, 25 km/h).",
-    "learnMore": "Read Legal Guide",
-    "offroadWarning": "Off-Road Sporting Equipment (Not permitted on public roads without CoC)",
-    "pedelecCertified": "Pedelec-compliant to EN 15194:2017+A1:2024"
+    "title": "Aviso legal importante sobre Alemania y la normativa de la UE",
+    "text": "Los vehículos y kits de conversión de más de 250 W o 25 km/h son equipamiento deportivo todoterreno, sin autorización para circular por vía pública. Nuestro kit pedelec de 250 W cumple la norma EN 15194:2017+A1:2024 (250 W, 25 km/h).",
+    "learnMore": "Leer la guía jurídica",
+    "offroadWarning": "Equipamiento deportivo todoterreno (no autorizado en vía pública sin CoC)",
+    "pedelecCertified": "Conforme a pedelec según EN 15194:2017+A1:2024"
   },
   "shopPage": {
     "breadcrumb": "Tienda",
@@ -155,17 +201,17 @@
     "cryptoPrice": "Precio Crypto"
   },
   "product": {
-    "specs": "Technical Specifications",
-    "addToCart": "Add to Cart",
-    "buyNow": "Proceed to Checkout",
-    "inStock": "In Stock — Ready to ship in 24–48h",
-    "dispatchNotice": "Dispatched from central depot (Munich / Freising, Germany)",
-    "warranty": "2-Year EU Statutory Warranty",
-    "legalNotice": "Legal Status & Regulatory Classification",
-    "cryptoDiscountBadge": "5% Discount on Crypto Payments",
-    "relatedProducts": "Matching Components & Gear",
-    "quantity": "Quantity",
-    "vatNotice": "incl. 19% VAT, shipping calculated at checkout",
+    "specs": "Especificaciones técnicas",
+    "addToCart": "Añadir al carrito",
+    "buyNow": "Ir a la caja",
+    "inStock": "En stock: envío en 24–48 h",
+    "dispatchNotice": "Enviado desde el almacén central (Múnich / Freising, Alemania)",
+    "warranty": "Garantía legal de 2 años en la UE",
+    "legalNotice": "Estatus jurídico y clasificación normativa",
+    "cryptoDiscountBadge": "5 % de descuento al pagar con cripto",
+    "relatedProducts": "Componentes y equipamiento compatibles",
+    "quantity": "Cantidad",
+    "vatNotice": "19 % de IVA incluido; gastos de envío calculados en la caja",
     "specLabels": {
       "power": "Potencia",
       "motor": "Motor",
@@ -187,119 +233,119 @@
     }
   },
   "aboutPage": {
-    "breadcrumb": "About Us",
-    "badge": "GERMAN ENGINEERING SITE",
-    "title": "About E-MOTO EUROPE",
-    "subtitle": "Specialist engineering provider for high-performance e-motos, race conversion kits (1000W–5000W), 72V high-rate lithium packs, and 250W EN 15194 pedelec systems.",
-    "storyTitle": "1. Founding Story & Engineering Philosophy",
-    "storyP1": "Interest in electric two-wheelers is booming. Yet the influx of unverified imports poses severe safety hazards: thermal instability in battery packs, inadequate dropout reinforcements on bicycle frames, and misleading road-legality claims.",
-    "storyP2": "E-MOTO EUROPE was founded in Freising near Munich to combine high-power electric propulsion with uncompromising safety, honest regulatory guidance, and certified dangerous goods logistics.",
-    "legalTitle": "2. German Legal Compliance: StVZO vs. Off-Road",
-    "legalP1": "We believe in total regulatory transparency. In the industry, high-powered bikes are often mislabeled as regular bicycles. We reject such deception:",
-    "legalPedelecTitle": "EN 15194 Pedelecs",
-    "legalPedelecText": "Our 250W conversion kit complies with the European standard EN 15194:2017+A1:2024. Assist works only while pedalling, up to 25 km/h. Road use depends on the finished, correctly installed bicycle and is the operator's responsibility.",
-    "legalOffroadTitle": "High-Power E-Motos & 1000W–5000W Kits",
-    "legalOffroadText": "These systems are dedicated off-road sporting gear for private property, closed tracks, and hard enduro parks. They are not permitted on public roads unless licensed with a CoC.",
-    "adrTitle": "3. Certified ADR Class 9 Dangerous Goods Logistics",
-    "adrText": "Traction batteries above 100Wh are Class 9 dangerous goods (UN 3480/3481). We ship exclusively in UN-certified 4G packaging with non-flammable vermiculite cushioning and specialized freight carriers (Dachser, Schenker).",
-    "diffTitle": "4. Our 4 Key Competitive Differentiators",
-    "milestonesTitle": "5. Historical Milestones"
+    "breadcrumb": "Sobre nosotros",
+    "badge": "INGENIERÍA ALEMANA",
+    "title": "Sobre E-MOTO EUROPE",
+    "subtitle": "Especialista en ingeniería de e-motos de alto rendimiento, kits de conversión de competición (1000 W–5000 W), baterías de litio de alta descarga de 72 V y sistemas pedelec de 250 W conformes a la norma EN 15194.",
+    "storyTitle": "1. Nuestra historia y filosofía de ingeniería",
+    "storyP1": "El interés por las bicicletas y motos eléctricas crece sin parar. Pero la llegada de importaciones sin verificar plantea graves riesgos de seguridad: baterías térmicamente inestables, punteras de cuadro de bicicleta infradimensionadas y afirmaciones engañosas sobre la homologación para circular por vía pública.",
+    "storyP2": "E-MOTO EUROPE se fundó en Freising, cerca de Múnich, para combinar una propulsión eléctrica potente con una seguridad sin concesiones, información normativa honesta y una logística certificada de mercancías peligrosas.",
+    "legalTitle": "2. Cumplimiento de la normativa alemana: StVZO frente a todoterreno",
+    "legalP1": "Creemos en la transparencia normativa total. En el sector, las bicicletas de gran potencia suelen presentarse como bicicletas normales. Rechazamos ese engaño:",
+    "legalPedelecTitle": "Pedelecs EN 15194",
+    "legalPedelecText": "Nuestro kit de conversión de 250 W cumple la norma europea EN 15194:2017+A1:2024. La asistencia solo actúa al pedalear, hasta 25 km/h. El uso en vía pública depende de la bicicleta terminada y montada correctamente, y es responsabilidad del usuario.",
+    "legalOffroadTitle": "E-motos de alta potencia y kits de 1000 W–5000 W",
+    "legalOffroadText": "Estos sistemas son equipamiento deportivo todoterreno para propiedades privadas, circuitos cerrados y parques de enduro duro. No están autorizados en vía pública salvo homologación con CoC.",
+    "adrTitle": "3. Logística certificada de mercancías peligrosas ADR clase 9",
+    "adrText": "Las baterías de tracción de más de 100 Wh son mercancías peligrosas de clase 9 (UN 3480/3481). Enviamos exclusivamente en embalajes 4G certificados UN, con relleno de vermiculita ignífuga y transportistas especializados (Dachser, Schenker).",
+    "diffTitle": "4. Nuestras 4 principales ventajas",
+    "milestonesTitle": "5. Hitos"
   },
   "contactPage": {
-    "breadcrumb": "Contact",
-    "badge": "WORKSHOP ADVISORY & MUNICH SITE",
-    "title": "Contact & Workshop Advisory",
-    "subtitle": "Have technical questions about motor sizing, battery compatibility, European road-legality, or custom assembly? Our certified engineers in Freising near Munich are here to help.",
-    "formTitle": "Send message to the technical workshop",
-    "nameLabel": "Full Name",
-    "emailLabel": "Email Address",
-    "phoneLabel": "Phone Number (for callback)",
-    "subjectLabel": "Topic / Inquiry Subject",
-    "subjectGeneral": "General Technical Advisory",
-    "subjectTechnical": "Conversion Kit & Motor Compatibility",
-    "subjectOrder": "Order Inquiry & Payment Verification",
-    "subjectB2B": "B2B Dealer & Workshop Inquiry",
-    "messageLabel": "Your Message to our Workshop",
-    "submitBtn": "Submit Technical Inquiry",
-    "submitting": "Submitting...",
-    "guaranteeTitle": "Guaranteed Response < 2 Hours",
-    "guaranteeText": "On European business days (Mon–Fri 09:00–18:00 CET), our engineers respond to your technical inquiries within two hours.",
-    "directPhone": "Workshop Direct Line",
-    "directWhatsapp": "WhatsApp Concierge",
-    "directEmail": "Email Ticket Desk",
-    "directAddress": "Workshop & Testing Site Munich"
+    "breadcrumb": "Contacto",
+    "badge": "ASESORAMIENTO DE TALLER Y SEDE DE MÚNICH",
+    "title": "Contacto y asesoramiento de taller",
+    "subtitle": "¿Tiene dudas técnicas sobre el dimensionado del motor, la compatibilidad de baterías, la normativa de circulación europea o un montaje a medida? Nuestros ingenieros certificados de Freising, cerca de Múnich, le ayudan.",
+    "formTitle": "Enviar un mensaje al taller técnico",
+    "nameLabel": "Nombre completo",
+    "emailLabel": "Correo electrónico",
+    "phoneLabel": "Número de teléfono (para que le llamemos)",
+    "subjectLabel": "Asunto de la consulta",
+    "subjectGeneral": "Asesoramiento técnico general",
+    "subjectTechnical": "Compatibilidad de kit de conversión y motor",
+    "subjectOrder": "Consulta sobre un pedido y verificación del pago",
+    "subjectB2B": "Consulta de distribuidores y talleres B2B",
+    "messageLabel": "Su mensaje para nuestro taller",
+    "submitBtn": "Enviar consulta técnica",
+    "submitting": "Enviando…",
+    "guaranteeTitle": "Respuesta garantizada en menos de 2 horas",
+    "guaranteeText": "En días laborables europeos (lun.–vie., 9:00–18:00 CET), nuestros ingenieros responden a sus consultas técnicas en un plazo de dos horas.",
+    "directPhone": "Línea directa del taller",
+    "directWhatsapp": "Conserjería por WhatsApp",
+    "directEmail": "Gestión de tickets por correo",
+    "directAddress": "Taller y centro de pruebas, Múnich"
   },
   "faqPage": {
     "breadcrumb": "FAQ",
-    "title": "Frequently Asked Questions & Support",
-    "subtitle": "Clear, authoritative answers from our engineering workshop regarding StVZO road legality, ADR Class 9 dangerous goods logistics, payment methods, and warranties.",
-    "moreQuestions": "Have a specific custom inquiry?",
-    "askWhatsapp": "Ask via WhatsApp",
-    "askEmail": "Open Email Ticket"
+    "title": "Preguntas frecuentes y asistencia",
+    "subtitle": "Respuestas claras de nuestro taller de ingeniería sobre la homologación StVZO, la logística ADR clase 9, los medios de pago y las garantías.",
+    "moreQuestions": "¿Tiene una consulta específica?",
+    "askWhatsapp": "Preguntar por WhatsApp",
+    "askEmail": "Abrir un ticket por correo"
   },
   "comparePage": {
-    "breadcrumb": "Comparison",
-    "title": "Powertrain & E-Moto Technical Comparison",
-    "subtitle": "Direct technical comparison of peak power, torque, road-legality, and battery architecture across all models.",
-    "colModel": "Model / System",
-    "colCategory": "Category",
-    "colPower": "Peak Power",
-    "colTorque": "Torque",
-    "colBattery": "Traction Battery",
-    "colSpeed": "Top Speed",
-    "colStVZO": "Road Legal",
-    "colPrice": "Price (incl. VAT)",
-    "colAction": "Action",
-    "yesStVZO": "EN 15194 Pedelec",
-    "noStVZO": "Off-Road Sport"
+    "breadcrumb": "Comparativa",
+    "title": "Comparativa técnica de motorizaciones y e-motos",
+    "subtitle": "Comparación técnica directa de potencia máxima, par, homologación para vía pública y arquitectura de baterías de todos los modelos.",
+    "colModel": "Modelo / sistema",
+    "colCategory": "Categoría",
+    "colPower": "Potencia máxima",
+    "colTorque": "Par motor",
+    "colBattery": "Batería de tracción",
+    "colSpeed": "Velocidad máxima",
+    "colStVZO": "Estatus en vía pública",
+    "colPrice": "Precio (IVA incluido)",
+    "colAction": "Acción",
+    "yesStVZO": "Pedelec EN 15194",
+    "noStVZO": "Deporte todoterreno"
   },
   "subsidiesPage": {
-    "breadcrumb": "Subsidies",
-    "title": "European E-Mobility Subsidy Calculator",
-    "subtitle": "Determine potential climate bonus programs and regional subsidies for commercial and commuter electric vehicles across Europe.",
-    "selectCountry": "Select Your Country",
-    "userType": "Application Type",
-    "commercialUser": "Commercial Fleet / B2B Operator",
-    "privateUser": "Private Commuter / Individual",
-    "potentialSubsidy": "Estimated Maximum Subsidy:",
-    "subsidyNote": "Subsidies vary by region, canton, and municipal policy. Official confirmation from your local agency is recommended prior to ordering."
+    "breadcrumb": "Ayudas",
+    "title": "Calculadora de ayudas a la movilidad eléctrica en Europa",
+    "subtitle": "Descubra los posibles bonos climáticos y ayudas regionales para vehículos eléctricos profesionales y de uso diario en Europa.",
+    "selectCountry": "Seleccione su país",
+    "userType": "Tipo de uso",
+    "commercialUser": "Flota comercial / operador B2B",
+    "privateUser": "Particular / desplazamientos diarios",
+    "potentialSubsidy": "Ayuda máxima estimada:",
+    "subsidyNote": "Las ayudas varían según la región, el cantón y el municipio. Recomendamos solicitar confirmación oficial al organismo local antes de realizar el pedido."
   },
   "trackingPage": {
-    "breadcrumb": "Order Tracking",
-    "title": "Track Palletized Freight & Parcel Shipments",
-    "subtitle": "Track your ADR Class 9 certified traction battery freight or express component parcels in real time.",
-    "trackingInputPlaceholder": "Order reference or carrier tracking code (e.g. EMO-849201-EU)...",
-    "trackBtn": "Check Shipment Status",
-    "carrierNotice": "High-voltage traction batteries and complete bikes are dispatched via freight carrier (Dachser / DB Schenker) with hydraulic tail-lift delivery."
+    "breadcrumb": "Seguimiento del pedido",
+    "title": "Seguimiento de envíos en palé y paquetes",
+    "subtitle": "Siga en tiempo real sus baterías de tracción enviadas según ADR clase 9 o sus paquetes exprés de componentes.",
+    "trackingInputPlaceholder": "Referencia del pedido o código de seguimiento del transportista (p. ej., EMO-849201-EU)…",
+    "trackBtn": "Consultar el estado del envío",
+    "carrierNotice": "Las baterías de tracción de alto voltaje y las bicicletas completas se envían con transportista (Dachser / DB Schenker) y entrega con plataforma elevadora hidráulica."
   },
   "magazine": {
-    "breadcrumb": "Magazine & Guides",
-    "title": "Technical, Legal & Hazmat Guides",
-    "subtitle": "In-depth guides from our Munich workshop covering StVZO road legality, ADR Class 9 dangerous goods logistics, and performance tuning.",
-    "readGuide": "Read Guide",
-    "publishedOn": "Published on",
-    "readTime": "Read time:",
-    "workshopEditorial": "Workshop Editorial Desk",
-    "summary": "Executive Summary:",
-    "disclaimerTitle": "Statutory Notice from E-MOTO EUROPE",
-    "disclaimerText": "All information is provided to the best of our knowledge based on StVZO, European norm EN 15194, and international ADR transport regulations.",
-    "relatedProducts": "Matching Systems & Components from our Workshop",
-    "backToOverview": "Back to Magazine Overview"
+    "breadcrumb": "Revista y guías",
+    "title": "Guías técnicas, jurídicas y de mercancías peligrosas",
+    "subtitle": "Guías detalladas de nuestro taller de Múnich sobre la homologación StVZO, la logística ADR clase 9 y la puesta a punto del rendimiento.",
+    "readGuide": "Leer la guía",
+    "publishedOn": "Publicado el",
+    "readTime": "Tiempo de lectura:",
+    "workshopEditorial": "Redacción del taller",
+    "summary": "En resumen:",
+    "disclaimerTitle": "Aviso legal de E-MOTO EUROPE",
+    "disclaimerText": "Toda la información se facilita según nuestro leal saber y entender, con base en la StVZO, la norma europea EN 15194 y la normativa internacional ADR.",
+    "relatedProducts": "Sistemas y componentes compatibles de nuestro taller",
+    "backToOverview": "Volver al resumen de la revista"
   },
   "b2b": {
-    "title": "B2B Dealer & Workshop Portal",
-    "subtitle": "Exclusive tiered pricing for motorcycle shops, bike builders, and race teams in the European Single Market.",
-    "tier1": "Tier 1 (from 3 units): 15% dealer discount",
-    "tier2": "Tier 2 (from 10 units): 25% dealer discount + freight priority",
-    "tier3": "Tier 3 (OEM / Framework): Up to 35% discount + white-label engineering options",
-    "formTitle": "Request Dealer Access",
-    "companyLabel": "Company Name / Workshop",
-    "vatLabel": "EU VAT Identification Number (USt-IdNr.)",
-    "contactLabel": "Contact Person",
-    "emailLabel": "Business Email",
-    "phoneLabel": "Phone Number",
-    "volumeLabel": "Estimated Annual Volume of Powertrains/Packs",
-    "submitBtn": "Apply for Dealer Terms"
+    "title": "Portal B2B para distribuidores y talleres",
+    "subtitle": "Precios escalonados exclusivos para tiendas de motos, constructores de bicicletas y equipos de competición del mercado único europeo.",
+    "tier1": "Nivel 1 (desde 3 unidades): 15 % de descuento para distribuidores",
+    "tier2": "Nivel 2 (desde 10 unidades): 25 % de descuento para distribuidores + prioridad de envío",
+    "tier3": "Nivel 3 (OEM / contrato marco): hasta un 35 % de descuento + opciones de ingeniería de marca blanca",
+    "formTitle": "Solicitar acceso de distribuidor",
+    "companyLabel": "Nombre de la empresa / del taller",
+    "vatLabel": "N.º de identificación de IVA de la UE (USt-IdNr.)",
+    "contactLabel": "Persona de contacto",
+    "emailLabel": "Correo profesional",
+    "phoneLabel": "Número de teléfono",
+    "volumeLabel": "Volumen anual estimado de motorizaciones / packs",
+    "submitBtn": "Solicitar condiciones de distribuidor"
   },
   "cart": {
     "title": "Tu Cesta de Compra",
@@ -315,23 +361,39 @@
     "vatNotice": "Precios con 19% IVA incluido, envío calculado en el siguiente paso",
     "paymentMethodsTitle": "Métodos de Pago (Sin PayPal, sin pasarelas de tarjeta no verificadas):",
     "ageNotice": "Al confirmar declaras tener al menos 16 años de edad.",
-    "orderSuccessTitle": "¡Gracias por tu pedido!"
+    "orderSuccessTitle": "¡Gracias por tu pedido!",
+    "errFields": "Rellene todos los datos de entrega obligatorios.",
+    "errAge": "Debe confirmar que tiene al menos 16 años.",
+    "waGreeting": "Hola, taller de {shop}:\nme gustaría consultar sobre los siguientes componentes:\n\n{items}\n\nTotal: {total} €\nNombre: {name}\nEntrega en: {place}",
+    "prepareOrder": "Preparar su pedido",
+    "backToCart": "← Volver al carrito",
+    "cryptoTitle": "5 % de descuento en cripto (Bitcoin y USDT)",
+    "cryptoText": "Ahorre {amount} € al pagar con BTC o USDT. El descuento se aplica automáticamente en el siguiente paso.",
+    "qtyDec": "Reducir la cantidad de {name}",
+    "qtyInc": "Aumentar la cantidad de {name}",
+    "phStreet": "Calle Mayor 12",
+    "phCity": "Múnich",
+    "choosePayment": "Seleccione el método de pago:",
+    "ageFull": "Confirmo que tengo al menos 16 años y reconozco que los vehículos y kits de conversión de más de 250 W solo pueden utilizarse en terrenos privados o circuitos (off-road only).",
+    "free": "Gratis",
+    "cryptoLine": "Descuento cripto (al pagar con cripto):",
+    "regularTotal": "Total habitual:"
   },
   "checkout": {
-    "step1": "Contact Details",
-    "step2": "Shipping Address (EU / DE / CH)",
-    "step3": "Payment Method & Review",
-    "name": "Full Name",
-    "email": "Email Address",
-    "phone": "Phone Number (for freight scheduling)",
-    "address": "Street Address and Number",
-    "city": "City",
-    "zip": "Postal Code",
-    "country": "Country",
-    "notes": "Notes regarding bike frame or assembly",
-    "confirmAge": "I confirm that I am at least 16 years old and have read the StVZO compliance notice.",
-    "placeOrder": "Submit Binding Order Draft",
-    "submitting": "Submitting..."
+    "step1": "Datos de contacto",
+    "step2": "Dirección de envío (UE / DE / CH)",
+    "step3": "Método de pago y revisión",
+    "name": "Nombre completo",
+    "email": "Correo electrónico",
+    "phone": "Número de teléfono (para planificar la entrega)",
+    "address": "Calle y número",
+    "city": "Ciudad",
+    "zip": "Código postal",
+    "country": "País",
+    "notes": "Observaciones sobre el cuadro de la bicicleta o el montaje",
+    "confirmAge": "Confirmo que tengo al menos 16 años y que he leído el aviso de conformidad StVZO.",
+    "placeOrder": "Enviar pedido en firme",
+    "submitting": "Enviando…"
   },
   "confirmation": {
     "orderTitle": "Recibo del Pedido e Instrucciones de Pago",
@@ -370,115 +432,116 @@
     "compare": "Comparar Modelos"
   },
   "compliance": {
-    "ageGateTitle": "Age Verification & Safety Notice (16+)",
-    "ageGateSubtitle": "European Law & Off-Road Motor Vehicle Safety Standard",
-    "ageGateText": "Our catalog features powerful e-motos, high-voltage conversion kits (1000W–5000W), and 72V traction batteries. Please confirm that you are at least 16 years of age.",
-    "ageGateConfirm": "I am at least 16 years old",
-    "ageGateLeave": "Cancel / Leave Website",
-    "cookieTitle": "Privacy & Cookie Preferences (GDPR / ePrivacy)",
-    "cookieText": "We use only strictly necessary technical cookies (for your cart and language settings). No third-party marketing or tracking cookies are set by default.",
-    "cookieAccept": "Accept Necessary & Functional",
-    "cookieNecessary": "Strictly Necessary Only"
+    "ageGateTitle": "Verificación de edad y aviso de seguridad (16+)",
+    "ageGateSubtitle": "Derecho europeo y norma de seguridad de vehículos de motor todoterreno",
+    "ageGateText": "Nuestro catálogo incluye potentes e-motos, kits de conversión de alto voltaje (1000 W–5000 W) y baterías de tracción de 72 V. Confirme que tiene al menos 16 años.",
+    "ageGateConfirm": "Tengo al menos 16 años",
+    "ageGateLeave": "Cancelar / salir del sitio",
+    "cookieTitle": "Privacidad y preferencias de cookies (RGPD / ePrivacy)",
+    "cookieText": "Solo utilizamos cookies técnicas estrictamente necesarias (para su carrito y el idioma). No se instalan por defecto cookies de marketing ni de seguimiento de terceros.",
+    "cookieAccept": "Aceptar las necesarias y funcionales",
+    "cookieNecessary": "Solo las estrictamente necesarias",
+    "noTrackers": "Sin rastreadores publicitarios"
   },
   "faqItems": [
     {
-      "question": "Sind Ihre E-Motos und Hochleistungs-Umbausätze für den öffentlichen Straßenverkehr (StVZO) zugelassen?",
-      "answer": "Nein, E-Motos und Umbausätze mit mehr als 250 Watt oder Geschwindigkeiten über 25 km/h sind reine Offroad-Sportgeräte ohne Straßenzulassung. Der Betrieb ist ausschließlich auf abgesperrtem Privatgelände oder speziellen Rennstrecken gestattet. Einzige Ausnahme ist unser 250W Pedelec-Kit nach EN 15194, das zu EN 15194 Pedelec-konform im Straßenverkehr gefahren werden darf."
+      "question": "¿Sus e-motos están homologadas para circular por carretera (StVZO)?",
+      "answer": "No. Nuestras e-motos son exclusivamente para terreno privado y circuito (off-road only) y no están permitidas en el ámbito de la StVZO (salvo que exista CoC L1e-B). Los pedelec según EN 15194:2017+A1:2024 (250 W, 25 km/h) son aparte y se indican en las descripciones."
     },
     {
-      "question": "Warum bieten Sie weder PayPal noch direkte Kreditkarteneingabe an?",
-      "answer": "High-Power E-Motos, Lithium-Traktionsbatterien nach ADR Klasse 9 und Motorsportkomponenten werden von Standard-US-Konsumenten-Gateways häufig wegen regulatorischer Pauschalklauseln blockiert. Wir setzen daher auf hochgradig sichere europäische Banküberweisung (SEPA Vorkasse / Instant), verifizierte Zahlarten wie Klarna, iDEAL, BLIK sowie Kryptowährungen mit 5% Direktrabatt."
+      "question": "¿Dónde puedo comprar una moto eléctrica y cuánto cuesta?",
+      "answer": "Puedes comprar una moto eléctrica directamente en E-MOTO EUROPE. Cada ficha muestra el precio en euros, los datos técnicos según el fabricante y la información de envío. Los precios de las e-motos van de cuatro cifras a cinco cifras bajas en euros, según potencia y batería."
     },
     {
-      "question": "Wie funktioniert der 5% Krypto-Rabatt (Bitcoin & USDT)?",
-      "answer": "Wählen Sie im Bestellformular Krypto als Zahlungsmethode. Der Rabatt von 5% wird im Warenkorb und in der Proforma-Rechnung automatisch in Abzug gebracht. Nach Auftragserfassung erhalten Sie unsere offizielle Wallet-Adresse sowie den tagesaktuellen Wechselkurs zur unkomplizierten Überweisung."
+      "question": "¿Qué métodos de pago aceptan y por qué no PayPal?",
+      "answer": "Puedes pagar por transferencia SEPA, Klarna, iDEAL, BLIK o cripto (BTC y USDT con 5 % de descuento). No ofrecemos PayPal ni pago directo con tarjeta. El descuento cripto se deduce automáticamente en el carrito."
     },
     {
-      "question": "Wie erfolgt der Versand von 72V Traktionsbatterien und Komplettfahrzeugen?",
-      "answer": "Traktionsakkus über 100Wh werden gemäß internationalem Gefahrgutrecht ADR Klasse 9 (UN 3480/3481) in UN-geprüften Spezialverpackungen per Spedition versendet. Bei Komplettfahrzeugen erfolgt die Lieferung auf Palette mit Ladebordwand und vorheriger telefonischer Avisierung durch die Spedition."
+      "question": "¿Cómo se envían las baterías y los vehículos completos?",
+      "answer": "Las baterías de tracción de más de 100 Wh son mercancía peligrosa de clase 9 y se envían según ADR clase 9 (UN 3480 / UN 3481). Los vehículos completos y la carga pesada van por transporte con plataforma elevadora; las piezas pequeñas y accesorios, por exprés."
     },
     {
-      "question": "Gibt es eine Garantie und wie sieht die Ersatzteilversorgung aus?",
-      "answer": "Alle Artikel unterliegen der gesetzlichen zweijährigen Gewährleistung nach deutschem BGB. In unserem Werkstattstützpunkt in Freising bei München lagern wir alle wesentlichen Verschleißteile wie Sinus-Controller, Smart-BMS, HiGo-Kabelbäume, Hall-Sensoren und Display-Einheiten für rasche Reparaturen."
+      "question": "¿A qué países envían y desde cuándo el envío es gratis?",
+      "answer": "Enviamos a Alemania, a todos los países de la UE-27 y a Suiza. El envío es gratis en piezas pequeñas y accesorios desde 199 €; los costes de transporte de vehículos completos se muestran antes del pedido."
     },
     {
-      "question": "Kann ich als Händler oder Werkstatt zu Großhandelskonditionen (B2B) bestellen?",
-      "answer": "Ja. Gewerbliche Zweiradwerkstätten, Fachhändler und Rennsport-Teams mit verifizierter USt-IdNr. können über unser B2B-Großhandelsportal gestaffelte Rabatte, Direktbelieferung per Spedition sowie Priority-Teileversorgung anfragen. Nach Prüfung der Gewerbeanmeldung schalten wir Ihren Händler-Zugang innerhalb von 24 Stunden frei."
+      "question": "¿Los productos tienen garantía?",
+      "answer": "Se aplican los derechos legales de garantía de la UE. Los detalles sobre desistimiento, devoluciones y garantía están en nuestra información legal; para dudas sobre un modelo, el soporte responde por correo o WhatsApp."
     }
   ],
   "categories": [
     {
       "slug": "komplette-e-motos",
-      "name": "Komplette E-Motos & Dirt Bikes",
-      "description": "Leistungsstarke elektrische Offroad-Motorräder, Trail-Bikes und Enduros für abgesperrte Strecken und Privatgelände.",
-      "legalStatus": "Reine Offroad-Sportgeräte (Nicht zulässig im Geltungsbereich der StVZO)"
+      "name": "E-motos y dirt bikes completas",
+      "description": "Motos eléctricas off-road Sur-Ron, Talaria, Stark Varg, KTM y más, exclusivamente para terreno privado y circuito.",
+      "legalStatus": "Equipamiento deportivo exclusivamente todoterreno (no admitido en el ámbito de aplicación de la StVZO)"
     },
     {
       "slug": "e-bike-umbausaetze",
-      "name": "E-Bike Umbausätze & Motoren",
-      "description": "Umrüstsätze für Fahrräder und Mountainbikes – von 250W StVZO-Pedelec-Kits bis zu 5000W Offroad-Kraftpaketen.",
-      "legalStatus": "Differenziert: 250W StVZO-konform / 1000W–5000W Offroad-Sportgeräte"
+      "name": "Kits de conversión y motores",
+      "description": "Kits de motor central y de buje, pantallas y packs, del kit pedelec de 250 W a la transmisión off-road.",
+      "legalStatus": "Diferenciado: 250 W conforme a StVZO / 1000 W–5000 W equipamiento deportivo todoterreno"
     },
     {
       "slug": "akkus-ladetechnik",
-      "name": "Akkus & Ladetechnik (ADR 9)",
-      "description": "Gefahrgut-zertifizierte 52V, 60V und 72V Lithium-Traktionsbatterien mit Smart-BMS und Schnellladegeräte.",
-      "legalStatus": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) Speditionsversand"
+      "name": "Baterías y cargadores (ADR 9)",
+      "description": "Baterías de tracción de litio con BMS inteligente, enviadas como mercancía peligrosa ADR clase 9 (UN 3480 / UN 3481).",
+      "legalStatus": "Mercancías peligrosas ADR clase 9 (UN 3480 / UN 3481), envío por transportista"
     },
     {
       "slug": "komponenten-drivetrain",
-      "name": "Komponenten, Drivetrain & Cockpit",
-      "description": "Verstärkte Drehmomentstützen, CNC Gasgriffe, FOC Sinuswellen-Controller, Kettenkits und Bremsen.",
-      "legalStatus": "Offroad- und Tuning-Ersatzteile"
+      "name": "Componentes, transmisión y cockpit",
+      "description": "Controladores, aceleradores y piezas de transmisión para Sur-Ron, Talaria y montajes a medida.",
+      "legalStatus": "Recambios todoterreno y de puesta a punto"
     },
     {
       "slug": "sicherheitsausruestung",
-      "name": "Sicherheitsausrüstung & Zubehör",
-      "description": "ECE 22.06 zertifizierte Helme, Downhill-Protektoren, E-Prüfzeichen LED-Scheinwerfer und Schwerlast-Heckträger.",
-      "legalStatus": "ECE & TÜV-geprüfte Sicherheitsausrüstung"
+      "name": "Protección y accesorios",
+      "description": "Cascos, botas, protecciones y collarines de Fox, Alpinestars, Leatt y otras marcas.",
+      "legalStatus": "Equipamiento de protección homologado ECE y verificado por TÜV"
     },
     {
       "slug": "e-bikes-pedelecs",
-      "name": "Bicicletas eléctricas y pedelecs",
-      "description": "Bicicletas eléctricas, e-MTB, bicicletas de carga y plegables de marcas europeas e internacionales, con entrega en la UE y Suiza.",
+      "name": "E-bikes y pedelec",
+      "description": "Bicicletas eléctricas de montaña, trekking, carga y ciudad. Pedelec conformes con EN 15194:2017+A1:2024 (250 W, 25 km/h).",
       "legalStatus": "Clasificación pedelec según EN 15194:2017+A1:2024 (250 W, 25 km/h) solo para la versión UE correspondiente"
     }
   ],
   "products": [
     {
       "slug": "hyper-drive-2000w-motor-52v-akku-bundle",
-      "name": "HYPER-DRIVE 2000W Motor & 52V Akku Bundle (inkl. CNC Gasgriff)",
-      "shortDescription": "Kraftvoller 2000W bürstenloser Hecknabenmotor gepaart mit einem kapazitätsstarken 52V Lithium-Ionen-Akkupack und direktem CNC-Gasgriff.",
-      "description": "Verwandeln Sie Ihr Mountainbike in ein kompromissloses Offroad-Fahrzeug. Das Set beinhaltet einen extrem drehmomentstarken 2000W Hecknabenmotor, eingespeicht in eine verstärkte Aluminium-Hohlkammerfelge, einen 52V High-Discharge-Akku mit Smart-BMS, Sinuswellen-Controller, Farb-LCD-Display sowie verstärkte CNC Drehmomentstützen. Plug-and-Play Anschluss. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO.",
-      "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO."
+      "name": "Kit HYPER-DRIVE motor 2000 W y batería 52 V (puño de acelerador CNC incluido)",
+      "shortDescription": "Potente motor brushless de buje trasero de 2000 W combinado con una batería de iones de litio de 52 V de gran capacidad y un puño de acelerador CNC.",
+      "description": "Convierta su bicicleta de montaña en una máquina off-road sin concesiones. El kit incluye un motor de buje trasero de 2000 W con un par extremo, radiado en una llanta de aluminio de cámara hueca reforzada, una batería de 52 V de alta descarga con BMS inteligente, un controlador sinusoidal, una pantalla LCD en color y brazos de reacción CNC reforzados. Conexión plug-and-play. Exclusivamente para uso en terrenos privados y circuitos (solo off-road). No autorizado en el ámbito de aplicación de la StVZO alemana.",
+      "legalNotice": "Exclusivamente para uso en terrenos privados y circuitos (solo off-road). No autorizado en el ámbito de aplicación de la StVZO alemana."
     },
     {
       "slug": "2026-etm-rtr-sport-elektro-dirt-bike",
-      "name": "2026 ETM™ RTR SPORT Elektro Dirt Bike",
-      "shortDescription": "Das 2026 ETM RTR Sport bietet maximale Beschleunigung, sofortige Gasannahme und eine verstärkte Offroad-Fahrwerksgeometrie.",
-      "description": "Gebaut für anspruchsvolle Singletrails und Motocross-Strecken. Ausgestattet mit einem hocheffizienten bürstenlosen Motor, einstellbarem Upside-Down-Fahrwerk, hydraulischen 4-Kolben-Bremsen und bissiger Bereifung. Keine Kupplung, kein Benzin, sofortiges Drehmoment. Reines Offroad-Sportgerät ohne StVZO-Zulassung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition mit Hebebühne.",
-      "legalNotice": "Reines Offroad-Sportgerät ohne StVZO-Zulassung. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only)."
+      "name": "Dirt bike eléctrica 2026 ETM™ RTR SPORT",
+      "shortDescription": "La 2026 ETM RTR Sport ofrece aceleración máxima, respuesta instantánea del acelerador y una geometría de chasis off-road reforzada.",
+      "description": "Construida para single tracks exigentes y circuitos de motocross. Equipada con un motor brushless muy eficiente, suspensión invertida regulable, frenos hidráulicos de 4 pistones y neumáticos agresivos. Sin embrague, sin gasolina, con par instantáneo. Transporte de mercancías peligrosas según ADR clase 9 (UN 3480 / UN 3481) mediante transportista con plataforma elevadora.",
+      "legalNotice": "Equipo deportivo puramente off-road, sin homologación StVZO. Exclusivamente para uso en terrenos privados y circuitos (solo off-road)."
     },
     {
       "slug": "strike-cycles-shadow-72v-7kw-dirt-bike",
-      "name": "Strike Cycles SHADOW 72V / 7kW Elektro Dirt Bike",
-      "shortDescription": "7000W Peak Motocross-Power mit kompromissloser 72V-Architektur für höchste Endgeschwindigkeiten und extreme Steigungen.",
-      "description": "Die Strike Cycles SHADOW liefert brachiale 72V-Performance. Entwickelt mit einem ultraleichten Aluminium-Brückenrahmen, 7kW Spitzenleistung, voll einstellbarer Dämpfung und Motocross-Standardrädern. Unbändige Offroad-Performance für Trails und private Tracks. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Gefahrguttransport gemäß ADR Klasse 9.",
-      "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO."
+      "name": "Dirt bike eléctrica Strike Cycles SHADOW 72 V / 7 kW",
+      "shortDescription": "Potencia de motocross de 7000 W de pico con una arquitectura de 72 V sin concesiones para velocidades máximas altas y pendientes extremas.",
+      "description": "La Strike Cycles SHADOW ofrece un rendimiento brutal de 72 V. Está construida con un chasis puente de aluminio ultraligero, 7 kW de potencia máxima, amortiguación totalmente regulable y ruedas de motocross estándar. Rendimiento off-road indomable para senderos y circuitos privados. Exclusivamente para uso en terrenos privados y circuitos (solo off-road). Transporte de mercancías peligrosas según ADR clase 9.",
+      "legalNotice": "Exclusivamente para uso en terrenos privados y circuitos (solo off-road). No autorizado en el ámbito de aplicación de la StVZO alemana."
     },
     {
       "slug": "ultra-drive-3000w-motor-72v-batterie-bundle",
-      "name": "ULTRA-DRIVE 3000W Motor & 72V Batterie Bundle",
-      "shortDescription": "3000W Hecknabenmotor kombiniert mit einem thermisch stabilen 72V High-Amp Akkupack, programmierbarem Controller und Zubehör.",
-      "description": "Das ultimative Performance-Paket für eigene Umbauten. Beinhaltet einen robusten 3000W Hochleistungsmotor mit Temperaturüberwachung, massiven 72V Traktionsakku mit Hochstromzellen, programmierbaren 80A Sinus-Controller mit Rekuperation, Vollfarb-Display und lasergeschnittenen Drehmomentstützen. Reines Offroad-Setup. Gefahrguttransport gemäß ADR Klasse 9.",
-      "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO."
+      "name": "Kit ULTRA-DRIVE motor 3000 W y batería 72 V",
+      "shortDescription": "Motor de buje trasero de 3000 W combinado con una batería de 72 V de alta corriente térmicamente estable, controlador programable y accesorios.",
+      "description": "El paquete de rendimiento definitivo para sus propias conversiones. Incluye un robusto motor de alta potencia de 3000 W con control de temperatura, una potente batería de tracción de 72 V con celdas de alta corriente, un controlador sinusoidal programable de 80 A con recuperación, una pantalla a todo color y brazos de reacción cortados por láser. Configuración puramente off-road. Transporte de mercancías peligrosas según ADR clase 9.",
+      "legalNotice": "Exclusivamente para uso en terrenos privados y circuitos (solo off-road). No autorizado en el ámbito de aplicación de la StVZO alemana."
     },
     {
       "slug": "genuine-fx-cnc-praezisions-gasgriff",
-      "name": "Genuine FX CNC Präzisions-Gasgriff (Passend für Sur-Ron / Talaria / DIY)",
-      "shortDescription": "Hochpräziser CNC-Aluminium Gasdrehgriff mit kugelgelagertem Lauf für lineare, ruckfreie Gasannahme ohne Totbereich.",
-      "description": "Verhindert ruckartiges Anfahren und Schläge im Antriebsstrang. Aus dem Vollen gefrästes 6061-T6 Flugzeug-Aluminium, kontaktlose Hall-Sensoren und langlebige Doppelkugellager machen diesen Griff zum Maßstab für Sur-Ron, Talaria und leistungsstarke Umbauten. Plug-and-Play mit wasserdichtem HiGo-Steckverbinder.",
-      "legalNotice": "Tuning- und Rennsport-Komponente für E-Motos und Offroad-Bikes."
+      "name": "Puño de acelerador CNC de precisión Genuine FX (para Sur-Ron / Talaria / bricolaje)",
+      "shortDescription": "Puño giratorio de aluminio CNC de alta precisión con tubo sobre rodamientos de bolas para una respuesta lineal y sin tirones, sin zona muerta.",
+      "description": "Evita arranques bruscos y golpes en la transmisión. Mecanizado de aluminio aeronáutico macizo 6061-T6, con sensores Hall sin contacto y dobles rodamientos de bolas duraderos, este puño es la referencia para Sur-Ron, Talaria y conversiones de alta potencia. Plug-and-play con conector HiGo estanco.",
+      "legalNotice": "Componente de tuning y competición para e-motos y motos off-road."
     },
     {
       "slug": "250w-pedelec-umbausatz-en-15194",
@@ -489,17 +552,17 @@
     },
     {
       "slug": "72v-42ah-traktionsakku-smart-bms-adr9",
-      "name": "APEX High-Rate 72V 42Ah Traktionsakku (Smart Bluetooth BMS, 3024Wh)",
-      "shortDescription": "Hochstromfeste 72V Traktionsbatterie mit Molicel P42A Zellen und 150A Smart BMS für maximale Dauerbelastung.",
-      "description": "Speziell konzipiert für anspruchsvolle 72V E-Motos und Renneinsätze. Ausgestattet mit Molicel INR-21700-P42A Hochstromzellen, reinem Nickelblech-Laserschweißverfahren und integriertem Bluetooth Smart BMS zur Überwachung jeder Einzelzelle per iOS/Android App. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480) im geprüften Stahl-Verbundgehäuse.",
-      "legalNotice": "Gefahrguttransport gemäß ADR Klasse 9 (UN 3480). Nur für den Offroad- und Renneinsatz."
+      "name": "Batería de tracción APEX High-Rate 72 V 42 Ah (BMS Bluetooth inteligente, 3024 Wh)",
+      "shortDescription": "Batería de tracción de 72 V de alta corriente con celdas Molicel P42A y BMS inteligente de 150 A para la máxima carga continua.",
+      "description": "Diseñada para e-motos de 72 V exigentes y uso en competición. Equipada con celdas de alta corriente Molicel INR-21700-P42A, soldadura láser de níquel puro y un BMS Bluetooth integrado para supervisar cada celda mediante la app iOS/Android. Transporte de mercancías peligrosas según ADR clase 9 (UN 3480) en una carcasa compuesta de acero homologada.",
+      "legalNotice": "Transporte de mercancías peligrosas según ADR clase 9 (UN 3480). Solo para uso off-road y en competición."
     },
     {
       "slug": "torp-tc500-controller-sur-ron-talaria",
-      "name": "Torp TC500 Plug-and-Play Controller (bis 25kW Peak)",
-      "shortDescription": "Der führende FOC Sinuswellen-Controller für Sur-Ron Light Bee und Talaria Sting mit original Display-Unterstützung.",
-      "description": "Modernste Field-Oriented Control (FOC) Technologie. Ermöglicht extreme Leistungssteigerungen bei niedriger Motortemperatur und samtweicher Gasannahme. Erkennt automatisch Akkutyp und Motortemperatur. Smartphone-App zur Live-Abstimmung von Motorbremse, Leistungskurven und Rekuperation.",
-      "legalNotice": "Tuning-Komponente für Rennstrecken- und Offroad-Nutzung."
+      "name": "Controlador plug-and-play Torp TC500 (hasta 25 kW de pico)",
+      "shortDescription": "El controlador sinusoidal FOC líder para Sur-Ron Light Bee y Talaria Sting, compatible con la pantalla original.",
+      "description": "Tecnología FOC (Field-Oriented Control) de última generación. Permite grandes aumentos de potencia con baja temperatura del motor y una respuesta del acelerador aterciopelada. Detecta automáticamente el tipo de batería y la temperatura del motor. App para smartphone para ajustar en directo el freno motor, las curvas de potencia y la recuperación.",
+      "legalNotice": "Componente de tuning para uso en circuito y off-road."
     },
     {
       "slug": "sur-ron-light-bee-x",
@@ -5209,21 +5272,27 @@
   "posts": [
     {
       "slug": "stvzo-recht-e-moto-pedelec-deutschland-2026",
-      "title": "StVZO, Pedelec & E-Moto: Rechtliche Fakten für Deutschland & EU 2026",
-      "excerpt": "Wann ist ein E-Bike legal? Alles zu EN 15194, 250W Begrenzung, Daumengas-Verbot, L1e-B Typgenehmigungen und Fahren auf Privatgelände.",
-      "category": "Rechtsleitfaden"
+      "title": "StVZO, pedelec y e-moto: hechos jurídicos para Alemania y la UE en 2026",
+      "excerpt": "¿Cuándo es legal una bicicleta eléctrica? Todo sobre la EN 15194, el límite de 250 W, la prohibición del acelerador de puño, las homologaciones L1e-B y la conducción en terreno privado.",
+      "category": "Guía jurídica",
+      "readTime": "6 min de lectura",
+      "content": "Los vehículos eléctricos de dos ruedas crecen a un ritmo sin precedentes. Al mismo tiempo, el mercado vive una notable incertidumbre sobre el marco jurídico del reglamento alemán de matriculación vial (StVZO), la ley de tráfico (StVG) y el reglamento europeo de clasificación de vehículos (UE) n.º 168/2013.\n\n### Las tres categorías jurídicas de un vistazo\n\n1. **Pedelec según el § 63a, apdo. 2 StVZO y la EN 15194**:\n   una bicicleta con pedaleo asistido cuyo motor entrega como máximo 250 vatios de potencia nominal continua y corta la asistencia a 25 km/h o al dejar de pedalear. En derecho de tráfico se considera una bicicleta: sin obligación de casco (muy recomendable), sin matrícula, sin obligación de seguro, uso libre de los carriles bici.\n\n2. **S-pedelecs y e-motos con homologación para la vía pública (L1e-B)**:\n   vehículos de hasta 45 km/h o de más de 250 W con homologación de tipo de la UE (CoC). El distintivo de seguro, el permiso de conducir (como mínimo categoría AM) y el casco son obligatorios. No se pueden utilizar los carriles bici en zonas urbanas.\n\n3. **Equipamiento deportivo exclusivamente todoterreno (Sur-Ron, Talaria, ETM, kits DIY de alta potencia)**:\n   potencias de 1000 W a 15 kW sin documentación CoC. En el ámbito de aplicación de la StVZO, estos vehículos NO deben circular por la vía pública, por carriles bici ni por bosques públicos. Su uso solo está permitido en terrenos privados cerrados o en circuitos de motor designados."
     },
     {
       "slug": "adr-klasse-9-gefahrgutversand-lithium-batterien",
-      "title": "Lithium-Akkus & Gefahrgutlogistik nach ADR Klasse 9 (UN 3480)",
-      "excerpt": "Warum Traktionsbatterien über 100Wh strengen Gefahrgut-Vorschriften unterliegen und wie wir zertifizierten Speditionsversand sicherstellen.",
-      "category": "Gefahrgut & Technik"
+      "title": "Baterías de litio y logística de mercancías peligrosas ADR clase 9 (UN 3480)",
+      "excerpt": "Por qué las baterías de tracción de más de 100 Wh están sujetas a normas estrictas de mercancías peligrosas y cómo garantizamos un envío certificado por transportista.",
+      "category": "Mercancías peligrosas y técnica",
+      "readTime": "5 min de lectura",
+      "content": "Las baterías de tracción de las e-motos modernas almacenan entre 1.000 y más de 3.000 vatios hora de energía química. Por ley, las celdas de iones de litio a partir de 100 Wh de energía nominal son, sin excepción, mercancías peligrosas de clase 9 según el Acuerdo Europeo sobre Transporte Internacional de Mercancías Peligrosas por Carretera (ADR): UN 3480 para baterías solas y UN 3481 para baterías contenidas en equipos o embaladas con ellos.\n\n### Embalaje y etiquetado\n\nCada uno de nuestros envíos de baterías se realiza en cajas 4G certificadas UN con un forro interior amortiguador e ignífugo (vermiculita / espuma especial). Todos los envíos llevan la etiqueta normalizada de mercancías peligrosas de clase 9A con el número UN, además de una declaración oficial de acompañamiento del transportista."
     },
     {
       "slug": "vergleich-pedelec-s-pedelec-e-moto-offroad",
-      "title": "Vergleich 2026: Pedelec vs. S-Pedelec vs. High-Torque E-Moto",
-      "excerpt": "Leistung, Rechtslage, Kosten und Einsatzzwecke: Der neutrale Leitfaden zur Wahl des richtigen Antriebssystems für Alltag oder Rennstrecke.",
-      "category": "Kaufberatung"
+      "title": "Comparativa 2026: pedelec, S-pedelec y e-moto de alto par",
+      "excerpt": "Rendimiento, situación jurídica, costes y usos: la guía neutral para elegir el sistema de propulsión adecuado para el día a día o el circuito.",
+      "category": "Guía de compra",
+      "readTime": "8 min de lectura",
+      "content": "La dos ruedas adecuada depende sobre todo de dónde piensas usarla. Quien quiere ir a trabajar a diario necesita un pedelec conforme a la EN 15194. Quien busca máxima aceleración, picos de par a 72 V y una auténtica sensación de motocross en terreno cerrado elige una e-moto de alto par."
     }
   ],
   "searchPage": {
@@ -5242,5 +5311,287 @@
     "impressumTitle": "Notas Legales",
     "widerrufTitle": "Derecho de Desistimiento",
     "batteryTitle": "Nota Baterías & Reciclaje"
+  },
+  "seoBlock": {
+    "h2a": "Moto eléctrica venta en E-MOTO EUROPE",
+    "pa": "¿Buscas una moto eléctrica en venta? E-MOTO EUROPE ofrece e-motos off-road Sur-Ron, Talaria, Stark Varg y KTM, exclusivamente para terreno privado y circuito (off-road only). Cada modelo indica precio, potencia, batería y autonomía según el fabricante, con envío a Alemania, la UE-27 y Suiza.",
+    "h2b": "Moto eléctrica oferta y precio: ¿cuánto cuesta?",
+    "pb": "El precio de una moto eléctrica depende de la potencia y la batería. Nuestras e-motos cuestan entre {min} y {max}; si buscas una moto eléctrica barata, los modelos de entrada parten de {entry}. Cada ficha muestra el precio en euros y la información de envío, y encuentras cada moto eléctrica oferta con su precio. Pago por transferencia SEPA, Klarna, iDEAL, BLIK o cripto con 5 % de descuento."
+  },
+  "a11y": {
+    "mainNav": "Navegación principal",
+    "openSearch": "Abrir la búsqueda de productos",
+    "openCart": "Abrir el carrito ({n} artículos)",
+    "openMenu": "Abrir el menú",
+    "closeMenu": "Cerrar el menú",
+    "selectLanguage": "Seleccionar idioma",
+    "prevAnnouncement": "Anuncio anterior",
+    "nextAnnouncement": "Anuncio siguiente",
+    "closeCart": "Cerrar el carrito",
+    "close": "Cerrar",
+    "privacySettings": "Ajustes de privacidad",
+    "recentReview": "Reseña reciente de un cliente en Trustpilot",
+    "closeNotification": "Cerrar la notificación de reseña",
+    "clearSearch": "Borrar el texto de búsqueda",
+    "closeSearch": "Cerrar la búsqueda",
+    "reviewsRegion": "Reseñas de clientes y testimonios de Trustpilot",
+    "prevReviews": "Reseñas anteriores",
+    "nextReviews": "Reseñas siguientes",
+    "breadcrumb": "Ruta de navegación"
+  },
+  "payMethods": {
+    "sepa-vorkasse": {
+      "name": "Transferencia bancaria SEPA (pago anticipado)",
+      "note": "Factura inmediata con IBAN/BIC"
+    },
+    "crypto-btc": {
+      "name": "Criptomoneda (Bitcoin BTC)",
+      "note": "5 % de descuento inmediato en la caja"
+    },
+    "crypto-usdt": {
+      "name": "Criptomoneda (USDT TRC20/ERC20)",
+      "note": "5 % de descuento inmediato en la caja"
+    },
+    "klarna-rechnung": {
+      "name": "Klarna (factura / pago inmediato)",
+      "note": "Cómodo con Klarna Pay Later"
+    },
+    "ideal": {
+      "name": "iDEAL (Países Bajos)",
+      "note": "Banca online directa para los Países Bajos"
+    },
+    "blik": {
+      "name": "BLIK (Polonia)",
+      "note": "Banca móvil instantánea para Polonia"
+    },
+    "whatsapp-concierge": {
+      "name": "Conserjería VIP por WhatsApp",
+      "note": "Revisión personal de nuestro taller"
+    }
+  },
+  "ui": {
+    "u0": "Subcategorías:",
+    "u1": "Al enviar el formulario, acepta el tratamiento de sus datos conforme a nuestra política de privacidad.",
+    "u3": "SEDE ALEMANIA · ALTO RENDIMIENTO",
+    "u4": "estimado cliente",
+    "u5": "Emitido por:",
+    "u6": "Depósito central: Múnich / Freising",
+    "u7": "Componentes E-MOTO / sistema de tracción",
+    "u8": "Preparación y embalaje específicos del pedido",
+    "u9": "Subtotal (neto)",
+    "u10": "IVA legal (19 %)",
+    "u11": "IMPORTE TOTAL A PAGAR",
+    "u12": "2. Instrucciones de pago",
+    "u13": "Envíe el importe con descuento a una de las direcciones siguientes. Indique su número de pedido en el memo.",
+    "u14": "Transfiera el importe total a nuestra cuenta empresarial alemana. Los pagos SEPA Instant se procesan el mismo día.",
+    "u15": "CONCEPTO DE PAGO (OBLIGATORIO):",
+    "u16": "Conserjería técnica directa",
+    "u17": "Verificar el pedido por WhatsApp",
+    "u18": "Envíe su número de pedido para una validación inmediata.",
+    "u19": "Transporte de mercancías peligrosas conforme al ADR clase 9 (UN 3480/3481) para baterías de tracción. Se aplica la garantía legal de 2 años.",
+    "u20": "Garantía",
+    "u21": "Todos",
+    "u22": "Par motor",
+    "u23": "SUBVENCIONES ESTATALES Y MUNICIPALES 2026",
+    "u24": "Calculadora de ayudas a la e-movilidad",
+    "u25": "Calcule las ayudas de municipios, estados federados y BAFA para uso comercial y sistemas pedelec EN 15194.",
+    "u26": "Configurar parámetros",
+    "u27": "Precio de compra (IVA 19 % incluido)",
+    "u28": "Tipo de comprador:",
+    "u29": "Empresa / B2B",
+    "u30": "Particular",
+    "u31": "Categoría de vehículo:",
+    "u32": "Kit de conversión (pedelec EN 15194)",
+    "u33": "Bicicleta de carga eléctrica",
+    "u34": "Región / zona de ayudas:",
+    "u35": "Nota: los programas de ayudas se refieren siempre a pedelecs EN 15194 o bicicletas de carga comerciales. Los equipos deportivos exclusivamente off-road no son subvencionables.",
+    "u36": "Resultado y ahorro",
+    "u37": "Precio bruto:",
+    "u38": "Ayuda estimada:",
+    "u39": "Deducción de IVA (19 %):",
+    "u40": "Coste neto efectivo:",
+    "u41": "Hasta un {n} % de ahorro total",
+    "u42": "Además, los clientes comerciales pueden beneficiarse de ventajas fiscales específicas para bicicletas eléctricas.",
+    "u43": "Ver el kit de 250 W subvencionable",
+    "u44": "Dachser (transporte, mercancías peligrosas ADR clase 9)",
+    "u45": "En reparto — se llamará al destinatario",
+    "u46": "Batería de tracción de mercancía peligrosa UN 3480 en contenedor especial. Entrega con firma obligatoria.",
+    "u47": "Envío procesado en el centro de paquetería",
+    "u48": "Envío por paquete para accesorios y componentes pequeños.",
+    "u49": "LOGÍSTICA Y SEGUIMIENTO DE TRANSPORTE",
+    "u50": "Seguimiento de envío",
+    "u51": "Siga su pedido de piezas pequeñas (DHL) o de e-motos y baterías de tracción pesadas (Dachser / DB Schenker).",
+    "u52": "Introduzca el número de seguimiento o de pedido:",
+    "u53": "Consultar el estado",
+    "u54": "Transportista",
+    "u55": "Estado",
+    "u56": "Salida de almacén",
+    "u57": "En reparto",
+    "u58": "Entrega",
+    "u59": "Notas sobre la entrega por transportista",
+    "u60": "Las entregas por transportista (p. ej., motos completas o baterías) se realizan en camión con plataforma elevadora. El transportista le llamará para acordar la entrega.",
+    "u62": "Error al enviar.",
+    "u63": "Error de conexión.",
+    "u64": "Sin pedido mínimo",
+    "u65": "Compra con factura",
+    "u66": "Envío exprés de mercancías peligrosas (24 h)",
+    "u67": "Acceso a datos de banco de pruebas",
+    "u68": "Soporte técnico prioritario",
+    "u69": "Logotipos CNC personalizados",
+    "u70": "Logística en palés",
+    "u71": "Tras verificar su NIF-IVA, activamos su cuenta de distribuidor en un plazo de 24 horas.",
+    "u72": "Tipo de negocio",
+    "u73": "Taller especializado",
+    "u74": "Distribuidor especializado",
+    "u75": "Concesionario de motos",
+    "u76": "Equipo de competición",
+    "u78": "Su empresa",
+    "u82": "MATRIZ DE COMPARACIÓN TÉCNICA",
+    "u83": "Comparativa de modelos, potencia y normativa",
+    "u84": "Resumen transparente de rendimiento, pares, requisitos legales y clasificaciones de mercancías peligrosas.",
+    "u85": "Configurar",
+    "u88": "cliente",
+    "u89": "Próximos pasos:",
+    "u90": "Respuesta en un máximo de 2 horas (en horario laboral)",
+    "u91": "Comprobación técnica de la compatibilidad de su motor o batería",
+    "u92": "Envío de un presupuesto personalizado si lo solicita",
+    "u94": "Revista y normativa",
+    "ordGreeting": "Hola {name}, gracias por su borrador de pedido en {shop}. Su solicitud ha sido registrada y enviada para su verificación técnica.",
+    "inqGreeting": "Hola {name}, hemos recibido su consulta técnica. Se le ha asignado un ingeniero de nuestro taller de Múnich.",
+    "b2bStatus": "Estado: en revisión",
+    "b2bThanks": "Gracias por su interés en una colaboración con {shop}. La solicitud de {company} está siendo verificada por nuestro equipo de distribuidores.",
+    "b2bVat": "Estamos verificando su NIF-IVA y el alta de su actividad. La activación suele producirse en 24 horas.",
+    "b2bBenefits": "Sus ventajas B2B",
+    "b2bB1t": "Márgenes de distribuidor",
+    "b2bB1d": "Condiciones atractivas para distribuidores en kits y baterías",
+    "b2bB2t": "Prioridad",
+    "b2bB2d": "Envío prioritario por transportista",
+    "b2bB3d": "Conexión directa con su sistema de gestión",
+    "b2bB4t": "Soporte",
+    "b2bB4d": "Soporte técnico exclusivo del taller",
+    "b2bCatalog": "Catálogo público",
+    "b2bDocs": "Enviar documentos más tarde",
+    "footSepa": "SEPA – transferencia / pago anticipado",
+    "footCarriers": "DHL Paket · Dachser transporte (plataforma elevadora) · DB Schenker",
+    "searchNone": "No se han encontrado productos ni artículos para «{q}».",
+    "statusPedelec": "Pedelec EN 15194",
+    "statusOffroad": "Equipo deportivo off-road",
+    "tpVerifiedPct": "{n} % verificados",
+    "tpVerifiedPurchases": "100 % compras verificadas",
+    "tpKits": "Kits de conversión e-bike",
+    "tpVerified": "Verificado",
+    "langEurope": "Idiomas europeos",
+    "waChat": "Hola, taller de {shop}, necesito asesoramiento.",
+    "restDE": "Resto de Alemania",
+    "waInquiry": "Hola {shop}, acabo de enviar la consulta {ticket}.",
+    "payMethodsLabel": "Métodos de pago:",
+    "viewReviews": "Ver más de {n} reseñas",
+    "tpOn": "en Trustpilot",
+    "tpNav": "4,9 / 5,0 Trustpilot ({n}+ reseñas)",
+    "tpAnnounce": "Trustpilot: 4,9 / 5,0 Excelente (más de {n} reseñas verificadas de talleres y clientes)",
+    "sepaBankTitle": "TRANSFERENCIA SEPA / TRANSFERENCIA INSTANTÁNEA",
+    "searchPlaceholder": "Buscar producto, kit 2000 W, batería 72 V, StVZO o modelo …",
+    "allSystems": "Todos los sistemas",
+    "allCategories": "Todas las categorías",
+    "tpTitle": "Resumen de reseñas",
+    "tpOrderLinked": "Cada reseña está vinculada a un número de pedido real.",
+    "tpAll": "Todas ({n}+)",
+    "tpMotos": "E-motos y dirt bikes",
+    "tpAkkus": "Baterías 72 V y ADR 9",
+    "tpParts": "Componentes y transmisión",
+    "tpShare": "Comparta su experiencia o lea las {n}+ reseñas:",
+    "tpAllOn": "Las {n}+ en Trustpilot",
+    "inqNext": "Próximos pasos:",
+    "inqN1": "Respuesta en un máximo de 2 horas (en horario laboral)",
+    "inqN2": "Comprobación técnica de la compatibilidad de su motor o batería",
+    "inqN3": "Envío de un presupuesto personalizado, si lo solicita",
+    "ticketId": "ID del ticket:",
+    "waFast": "Contacto directo por WhatsApp",
+    "defCompany": "Su empresa",
+    "defName": "Solicitante"
+  },
+  "metaPages": {
+    "about": {
+      "title": "Sobre nosotros y taller de Múnich",
+      "description": "Conozca {shop}: fundada en 2021 en Freising, cerca de Múnich, especialista en e-motos, kits de conversión y envío de baterías ADR clase 9 a toda la UE."
+    },
+    "contact": {
+      "title": "Contacto y taller de Múnich",
+      "description": "¿Dudas técnicas? Nuestro taller en Freising, cerca de Múnich, le asesora sobre e-motos, compatibilidad de baterías y normativa, por formulario o WhatsApp."
+    },
+    "faq": {
+      "title": "FAQ y asesoramiento técnico",
+      "description": "Respuestas claras sobre normas pedelec EN 15194, StVZO, envío de baterías ADR clase 9, descuento cripto del 5 % y ayuda con el montaje."
+    },
+    "magazin": {
+      "title": "Revista y guías legales",
+      "description": "Artículos especializados sobre la StVZO, la logística ADR clase 9 de baterías de tracción y las diferencias entre pedelec EN 15194 y e-moto."
+    },
+    "search": {
+      "title": "Búsqueda y catálogo",
+      "description": "Encuentre e-motos, kits de conversión, baterías de 72 V, componentes CNC y guías sobre normas pedelec y uso off-road en toda la gama."
+    },
+    "shop": {
+      "title": "Comprar e-motos, kits y piezas 72 V",
+      "description": "Kits pedelec EN 15194 o equipos deportivos off-road para terreno privado: e-motos, baterías y componentes con envío rápido desde Alemania."
+    },
+    "subsidies": {
+      "title": "Calculadora de ayudas y subvenciones",
+      "description": "Calcule las posibles ayudas de municipios, estados federados y BAFA para uso comercial y sistemas pedelec EN 15194. Estimación sin compromiso."
+    },
+    "tracking": {
+      "title": "Seguimiento de envío",
+      "description": "Siga su pedido: piezas pequeñas con DHL, e-motos y baterías de tracción con Dachser o DB Schenker con plataforma elevadora."
+    },
+    "wholesale": {
+      "title": "Portal B2B para distribuidores",
+      "description": "Condiciones profesionales para talleres e-bike, distribuidores y equipos de competición: solicite su cuenta y envíe mercancías peligrosas por la UE."
+    },
+    "compare": {
+      "title": "Comparativa de modelos y potencias",
+      "description": "Comparativa técnica directa entre pedelecs de 250 W EN 15194, kits de 2000 y 3000 W y e-motos de 72 V para uso off-road."
+    },
+    "inquiry": {
+      "title": "Consulta confirmada",
+      "description": ""
+    },
+    "b2bconf": {
+      "title": "Registro B2B",
+      "description": ""
+    }
+  },
+  "compareMatrix": {
+    "rows": {
+      "feature": "Característica",
+      "status": "Estado (StVZO)",
+      "power": "Potencia máxima / nominal",
+      "torque": "Par motor",
+      "battery": "Sistema de batería",
+      "speed": "Velocidad",
+      "license": "Permiso de conducir",
+      "gear": "Equipo de protección",
+      "hazmat": "Envío de mercancías peligrosas",
+      "crypto": "Precio en cripto (−5 %)",
+      "use": "Uso recomendado",
+      "page": "Página del producto"
+    },
+    "cells": {
+      "stPedelec": "Conforme a pedelec según EN 15194:2017+A1:2024 (250 W, 25 km/h)",
+      "stOff": "Solo para terrenos privados y circuitos (off-road only)",
+      "licPedelec": "Ninguno si se clasifica como pedelec según EN 15194",
+      "licOff": "No permitido en el ámbito de la StVZO (salvo CoC L1e-B)",
+      "hlmRec": "Casco recomendado",
+      "hlmFull": "Casco integral muy recomendable",
+      "hlmEce": "Casco de motocross ECE 22.06 obligatorio",
+      "hlmMx": "Equipo de protección MX obligatorio",
+      "adr": "ADR clase 9 (UN 3480 / UN 3481)",
+      "speedCut": "25 km/h (corte)",
+      "speedApprox": "aprox. {v} km/h (off-road)",
+      "use1": "Ciudad, desplazamientos, caminos forestales, uso diario",
+      "use2": "Senderos, terrenos privados, rutas de montaña",
+      "use3": "Pendientes extremas, montajes drag / trail",
+      "use4": "Circuitos de motocross, hard enduro",
+      "use5": "Freeride, senderos, terreno privado"
+    }
   }
 }

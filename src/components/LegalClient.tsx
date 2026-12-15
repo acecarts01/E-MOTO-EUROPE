@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/src/i18n/routing';
 import { useI18n } from '@/src/lib/cart-context';
 import { SITE } from '@/src/config/site';
 

@@ -1,5 +1,5 @@
 {
-  "issuer": "https://emoto-europe.de",
+  "issuer": "https://emoto-europe.com",
   "note": "E-MOTO EUROPE does not operate an OpenID Connect provider. All resources publicly accessible.",
   "public_site": true,
   "authorization_endpoint": null,

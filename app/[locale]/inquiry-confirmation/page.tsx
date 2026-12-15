@@ -4,11 +4,12 @@ import { SITE, CONTACT } from '@/src/config/site';
 import { CheckCircle2, MessageCircle, ArrowRight } from 'lucide-react';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { Link } from '@/src/i18n/routing';
+import { getTranslation, pageMeta, type Locale } from '@/src/lib/i18n';
 
-export const metadata: Metadata = {
-  title: `Anfrage bestätigt | ${SITE.name}`,
-  robots: { index: false, follow: true },
-};
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  return { ...pageMeta(locale, 'inquiry'), robots: { index: false, follow: true } };
+}
 
 async function InquiryConfirmationContent({ 
   params, 
@@ -19,7 +20,9 @@ async function InquiryConfirmationContent({
 }) {
   const t = await getTranslations('confirmation');
   const locale = params.locale;
-  const name = (searchParams.name as string) || (locale === 'de' ? 'Interessent' : 'Inquirer');
+  const dict: any = getTranslation(locale as Locale);
+  const u = dict?.ui || {};
+  const name = (searchParams.name as string) || u.defName;
   const ticketId = (searchParams.ticket as string) || 'EMO-REQ-PENDING';
 
   return (
@@ -42,36 +45,33 @@ async function InquiryConfirmationContent({
           <div className="absolute top-0 right-0 w-32 h-32 bg-emerald-500/5 blur-[80px] pointer-events-none" />
           
           <p className="text-slate-300 leading-relaxed text-lg">
-            {locale === 'de' 
-              ? <>Hallo <strong>{name}</strong>, wir haben Ihre technische Anfrage erhalten. Ein Prüfingenieur unserer Münchener Werkstatt wurde zugewiesen.</>
-              : <>Hello <strong>{name}</strong>, we have received your technical inquiry. An engineer from our Munich workshop has been assigned.</>
-            }
+            {(u.inqGreeting || '').split('{name}').flatMap((p: string, i: number, a: string[]) => i < a.length - 1 ? [p, <strong key={i}>{name}</strong>] : [p])}
           </p>
 
           <div className="p-4 bg-white/5 border border-white/10 rounded-xl space-y-1">
-            <div className="text-[10px] text-slate-500 font-bold uppercase tracking-widest">Ticket-ID:</div>
+            <div className="text-[10px] text-slate-500 font-bold uppercase tracking-widest">{u.ticketId}</div>
             <div className="text-xl font-black text-white font-mono uppercase">{ticketId}</div>
           </div>
 
           <div className="space-y-2">
-            <h3 className="font-bold text-white uppercase text-sm tracking-widest">{locale === 'de' ? 'Nächste Schritte:' : 'Next Steps:'}</h3>
+            <h3 className="font-bold text-white uppercase text-sm tracking-widest">{u.inqNext}</h3>
             <ul className="list-disc list-inside text-slate-400 space-y-2 text-sm">
-              <li>{locale === 'de' ? 'Antwort innerhalb von max. 2 Stunden (während der Geschäftszeiten)' : 'Response within max. 2 hours (during business hours)'}</li>
-              <li>{locale === 'de' ? 'Technische Prüfung Ihrer Motoren- oder Akku-Kompatibilität' : 'Technical verification of your motor or battery compatibility'}</li>
-              <li>{locale === 'de' ? 'Zusendung eines individuellen Angebots falls angefragt' : 'Delivery of a custom quote if requested'}</li>
+              <li>{u.inqN1}</li>
+              <li>{u.inqN2}</li>
+              <li>{u.inqN3}</li>
             </ul>
           </div>
         </div>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <a
-            href={`https://wa.me/${CONTACT.whatsappClean}?text=Hallo%20E-MOTO%20Europe%2C%20ich%20habe%20gerade%20Anfrage%20${ticketId}%20gesendet.`}
+            href={`https://wa.me/${CONTACT.whatsappClean}?text=${encodeURIComponent((u.waInquiry || '').replace('{shop}', SITE.name).replace('{ticket}', ticketId))}`}
             target="_blank"
             rel="noopener noreferrer"
             className="w-full sm:w-auto px-10 py-4 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs uppercase tracking-widest rounded-xl transition-all shadow-xl shadow-emerald-600/20 flex items-center justify-center gap-3"
           >
             <MessageCircle className="w-5 h-5 fill-current" />
-            <span>WhatsApp Fast-Lane</span>
+            <span>{u.waFast}</span>
           </a>
 
           <Link
@@ -99,7 +99,7 @@ export default async function InquiryConfirmationPage({
   setRequestLocale(resolvedParams.locale);
 
   return (
-    <Suspense fallback={<div className="p-16 text-center text-slate-400 font-mono uppercase tracking-widest">TRANSACTIONAL PORTAL LOADING...</div>}>
+    <Suspense fallback={<div className="p-16 text-center text-slate-400 font-mono uppercase tracking-widest">…</div>}>
       <InquiryConfirmationContent params={resolvedParams} searchParams={resolvedSearchParams} />
     </Suspense>
   );

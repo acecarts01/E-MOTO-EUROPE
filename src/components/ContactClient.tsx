@@ -59,8 +59,8 @@ export function ContactClient() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         
         {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="text-xs font-mono text-slate-500 flex items-center gap-1.5">
-          <Link href="/" className="hover:text-white transition-colors">{locale === 'de' || locale === 'de-CH' ? 'Startseite' : 'Home'}</Link>
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-500 flex items-center gap-1.5">
+          <Link href="/" className="hover:text-white transition-colors">{t.nav?.home || 'Home'}</Link>
           <span>/</span>
           <span className="text-slate-300">{t.contactPage?.breadcrumb || 'Kontakt'}</span>
         </nav>
@@ -179,7 +179,7 @@ export function ContactClient() {
               </div>
 
               <div className="text-[11px] text-slate-500 font-mono">
-                {locale === 'de' || locale === 'de-CH' ? 'Mit dem Absenden erklären Sie sich mit der Verarbeitung Ihrer Angaben gemäß unserer Datenschutzerklärung einverstanden.' : 'By submitting, you agree to the processing of your data in accordance with our privacy policy.'}
+                {((t as any).ui?.u1 ?? 'By submitting, you agree to the processing of your data in accordance with our privacy policy.')}
               </div>
 
               <button

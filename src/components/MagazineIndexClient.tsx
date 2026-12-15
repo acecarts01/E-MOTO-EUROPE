@@ -21,6 +21,7 @@ export function MagazineIndexClient() {
       title: loc.title || p.title,
       excerpt: loc.excerpt || p.excerpt,
       category: loc.category || p.category,
+      readTime: loc.readTime || p.readTime,
     };
   });
 
@@ -32,7 +33,7 @@ export function MagazineIndexClient() {
         <div className="space-y-3 mb-12">
           <div className="text-xs font-mono text-slate-500 flex items-center gap-1.5">
             <Link href="/" className="hover:text-white transition-colors">
-              {locale === 'de' || locale === 'de-CH' ? 'Startseite' : 'Home'}
+              {t.nav?.home || 'Home'}
             </Link>
             <span>/</span>
             <span className="text-slate-300">{t.magazine?.breadcrumb || 'Magazine'}</span>
@@ -69,7 +70,7 @@ export function MagazineIndexClient() {
                   <div className="flex items-center gap-3 text-[10px] font-mono text-slate-500">
                     <span className="flex items-center gap-1.5">
                       <Calendar className="w-3.5 h-3.5" />
-                      <span>{post.date}</span>
+                      <span>{new Date(post.date).toLocaleDateString(locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}</span>
                     </span>
                     <span>·</span>
                     <span className="flex items-center gap-1.5">

@@ -23,23 +23,19 @@ export function TrackingClient() {
     const tn = trackingNumber.toUpperCase();
     if (tn.startsWith('DAC') || tn.startsWith('SCH') || tn.startsWith('TQE') || tn.startsWith('EMO')) {
       setResult({
-        carrier: locale.startsWith('de') ? 'Dachser Spedition (Gefahrgut ADR Klasse 9)' : 'Dachser Logistics (ADR Class 9 Hazmat)',
-        status: locale.startsWith('de') ? 'In Zustellung — Lieferavisierung erfolgt telefonisch' : 'Out for delivery — Recipient will be called',
+        carrier: ((t as any).ui?.u44 ?? 'Dachser Logistics (ADR Class 9 Hazmat)'),
+        status: ((t as any).ui?.u45 ?? 'Out for delivery — Recipient will be called'),
         step: 3,
         destination: 'EU / Central Depot',
-        details: locale.startsWith('de') 
-          ? 'Gefahrgut-Traktionsakku UN 3480 im Spezialbehälter, Übergabe nur gegen Unterschrift.'
-          : 'Hazmat traction battery UN 3480 in specialized container. Signature required.'
+        details: ((t as any).ui?.u46 ?? 'Hazmat traction battery UN 3480 in specialized container. Signature required.')
       });
     } else {
       setResult({
         carrier: 'DHL Paket Express',
-        status: locale.startsWith('de') ? 'Sendung im Paketzentrum bearbeitet' : 'Processed at parcel center',
+        status: ((t as any).ui?.u47 ?? 'Processed at parcel center'),
         step: 2,
         destination: 'Europe',
-        details: locale.startsWith('de') 
-          ? 'Paketversand für Zubehörteile und Komponenten.'
-          : 'Parcel shipping for accessories and small components.'
+        details: ((t as any).ui?.u48 ?? 'Parcel shipping for accessories and small components.')
       });
     }
   };
@@ -49,8 +45,8 @@ export function TrackingClient() {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         
         {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="text-xs font-mono text-slate-500 flex items-center gap-1.5">
-          <Link href="/" className="hover:text-white transition-colors">{locale === 'de' || locale === 'de-CH' ? 'Startseite' : 'Home'}</Link>
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-500 flex items-center gap-1.5">
+          <Link href="/" className="hover:text-white transition-colors">{t.nav?.home || 'Home'}</Link>
           <span>/</span>
           <span className="text-slate-300">{t.nav.tracking}</span>
         </nav>
@@ -58,15 +54,13 @@ export function TrackingClient() {
         {/* Title */}
         <div className="space-y-3">
           <div className="inline-block px-2.5 py-1 bg-[#191B22] border border-[#2B2D34] text-slate-300 text-xs font-mono rounded">
-            {locale.startsWith('de') ? 'LOGISTIK & SPEDITIONS-TRACKING' : 'LOGISTICS & FREIGHT TRACKING'}
+            {((t as any).ui?.u49 ?? 'LOGISTICS & FREIGHT TRACKING')}
           </div>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-white">
-            {locale.startsWith('de') ? 'Sendungsverfolgung' : 'Shipment Tracking'}
+            {((t as any).ui?.u50 ?? 'Shipment Tracking')}
           </h1>
           <p className="text-xs sm:text-sm text-slate-400 max-w-2xl leading-relaxed">
-            {locale.startsWith('de') 
-              ? 'Verfolgen Sie Ihre Bestellung von Kleinteilen (DHL) oder schweren E-Motos und Traktionsbatterien (Spedition Dachser / DB Schenker).'
-              : 'Track your order for small parts (DHL) or heavy e-motos and traction batteries (Dachser / DB Schenker).'}
+            {((t as any).ui?.u51 ?? 'Track your order for small parts (DHL) or heavy e-motos and traction batteries (Dachser / DB Schenker).')}
           </p>
         </div>
 
@@ -74,7 +68,7 @@ export function TrackingClient() {
         <div className="bg-[#13151C] border border-[#26282F] rounded-xl p-6 sm:p-8 shadow-xl space-y-6">
           <form onSubmit={handleLookup} className="space-y-4">
             <label className="block text-xs font-mono text-slate-300">
-              {locale.startsWith('de') ? 'Sendungsnummer / Auftragsnummer eingeben:' : 'Enter tracking or order number:'}
+              {((t as any).ui?.u52 ?? 'Enter tracking or order number:')}
             </label>
             <div className="flex flex-col sm:flex-row gap-3">
               <input
@@ -90,7 +84,7 @@ export function TrackingClient() {
                 className="px-6 py-3 bg-[#2F6BFF] hover:bg-[#2459E0] text-white font-mono font-bold text-xs uppercase tracking-wider rounded transition-colors flex items-center justify-center gap-2"
               >
                 <Search className="w-4 h-4" />
-                <span>{locale.startsWith('de') ? 'Status abfragen' : 'Check Status'}</span>
+                <span>{((t as any).ui?.u53 ?? 'Check Status')}</span>
               </button>
             </div>
           </form>
@@ -99,24 +93,24 @@ export function TrackingClient() {
           {result && (
             <div className="pt-6 border-t border-[#24262D] space-y-4 animate-in fade-in">
               <div className="flex items-center justify-between text-xs font-mono">
-                <span className="text-slate-400">{locale.startsWith('de') ? 'Dienstleister' : 'Carrier'}:</span>
+                <span className="text-slate-400">{((t as any).ui?.u54 ?? 'Carrier')}:</span>
                 <span className="text-white font-bold">{result.carrier}</span>
               </div>
               <div className="flex items-center justify-between text-xs font-mono">
-                <span className="text-slate-400">{locale.startsWith('de') ? 'Status' : 'Status'}:</span>
+                <span className="text-slate-400">{((t as any).ui?.u55 ?? 'Status')}:</span>
                 <span className="text-emerald-400 font-bold">{result.status}</span>
               </div>
 
               {/* Progress Steps */}
               <div className="grid grid-cols-3 gap-2 py-3 text-center text-[10px] font-mono">
                 <div className="p-2 rounded bg-emerald-950/60 border border-emerald-800 text-emerald-300">
-                  1. {locale.startsWith('de') ? 'Warenausgang' : 'Dispatch'}
+                  1. {((t as any).ui?.u56 ?? 'Dispatch')}
                 </div>
                 <div className="p-2 rounded bg-emerald-950/60 border border-emerald-800 text-emerald-300">
-                  2. {locale.startsWith('de') ? 'In Zustellung' : 'Transit'}
+                  2. {((t as any).ui?.u57 ?? 'Transit')}
                 </div>
                 <div className="p-2 rounded bg-[#1E2027] border border-[#2E3037] text-slate-300">
-                  3. {locale.startsWith('de') ? 'Avisierung' : 'Delivery'}
+                  3. {((t as any).ui?.u58 ?? 'Delivery')}
                 </div>
               </div>
 
@@ -131,12 +125,10 @@ export function TrackingClient() {
         <div className="bg-[#11131A] border border-[#21232A] rounded-xl p-6 text-xs text-slate-400 space-y-3">
           <h2 className="text-sm font-bold text-white font-mono uppercase tracking-wider flex items-center gap-2">
             <Truck className="w-4 h-4 text-amber-500" />
-            <span>{locale.startsWith('de') ? 'Hinweise zur Speditionszustellung' : 'Freight Shipping Notes'}</span>
+            <span>{((t as any).ui?.u59 ?? 'Freight Shipping Notes')}</span>
           </h2>
           <p className="leading-relaxed">
-            {locale.startsWith('de') 
-              ? 'Speditionslieferungen (z. B. komplette E-Motos oder Akkus) erfolgen mit LKW und Hebebühne. Der Spediteur meldet sich telefonisch vor der Anlieferung.'
-              : 'Freight deliveries (e.g. complete bikes or batteries) are made via truck with hydraulic tail-lift. The carrier will call you to schedule delivery.'}
+            {((t as any).ui?.u60 ?? 'Freight deliveries (e.g. complete bikes or batteries) are made via truck with hydraulic tail-lift. The carrier will call you to schedule delivery.')}
           </p>
         </div>
 

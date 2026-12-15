@@ -4,17 +4,14 @@ import { SITE, BRAND } from '@/src/config/site';
 import { JsonLd } from '@/src/components/JsonLd';
 import { AboutClient } from '@/src/components/AboutClient';
 import { setRequestLocale } from 'next-intl/server';
-import { getHrefLangAlternates } from '@/src/lib/i18n';
+import { getHrefLangAlternates, pageMeta, getTranslation, type Locale } from '@/src/lib/i18n';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const alternates = getHrefLangAlternates('/about');
   
   return {
-    title: locale === 'de' || locale === 'de-CH' 
-      ? `Über uns & Werkstatt München | ${SITE.name}`
-      : `About Us & Munich Workshop | ${SITE.name}`,
-    description: `Learn more about ${SITE.name}: Engineering history since 2021, dyno testing in Freising near Munich, ADR 9 hazmat logistics, and German engineering excellence.`,
+    ...pageMeta(locale, 'about'),
     alternates: {
       canonical: alternates.canonical,
       languages: alternates.languages,

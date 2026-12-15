@@ -4,17 +4,14 @@ import { SITE } from '@/src/config/site';
 import { JsonLd } from '@/src/components/JsonLd';
 import { MagazineIndexClient } from '@/src/components/MagazineIndexClient';
 import { setRequestLocale } from 'next-intl/server';
-import { getHrefLangAlternates } from '@/src/lib/i18n';
+import { getHrefLangAlternates, pageMeta, getTranslation, type Locale } from '@/src/lib/i18n';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const alternates = getHrefLangAlternates('/magazin');
   
   return {
-    title: locale === 'de' || locale === 'de-CH' 
-      ? `Magazin & Rechtsratgeber | ${SITE.name}`
-      : `Magazine & Legal Guides | ${SITE.name}`,
-    description: 'Fachartikel zu StVZO-Regelungen, ADR Klasse 9 Gefahrgut-Logistik für Traktionsbatterien, Pedelec EN 15194 vs E-Moto Unterschiede.',
+    ...pageMeta(locale, 'magazin'),
     alternates: {
       canonical: alternates.canonical,
       languages: alternates.languages,
@@ -36,13 +33,13 @@ export default async function MagazineIndexPage({ params }: { params: Promise<{ 
       {
         '@type': 'ListItem',
         position: 1,
-        name: locale === 'de' || locale === 'de-CH' ? 'Startseite' : 'Home',
+        name: ((getTranslation(locale as Locale)?.nav?.home) || 'Home'),
         item: `https://${SITE.domain}/`
       },
       {
         '@type': 'ListItem',
         position: 2,
-        name: locale === 'de' || locale === 'de-CH' ? 'Magazin & Recht' : 'Magazine & Law',
+        name: ((getTranslation(locale as Locale)?.ui?.u94) ?? 'Magazine & Law'),
         item: `https://${SITE.domain}/${locale}/magazin/`
       }
     ]

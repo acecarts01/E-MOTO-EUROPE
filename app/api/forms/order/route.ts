@@ -1,4 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { notifyOrder, notifyEnquiry } from '@/src/lib/reply/notify';
+import { localeFromRequest } from '@/src/lib/reply/text';
 
 function sanitize(str: unknown): string {
   if (typeof str !== 'string') return '';
@@ -77,6 +79,22 @@ export async function POST(req: NextRequest) {
         console.error('Order webhook delivery error:', webhookErr);
       }
     }
+
+    await notifyOrder({
+      id: orderNumber,
+      createdAt: new Date().toISOString(),
+      locale: localeFromRequest(req),
+      channel: paymentMethod === 'whatsapp-concierge' ? 'whatsapp' : 'email',
+      status: 'new',
+      name, email, phone,
+      address: `${street}, ${zip} ${city}, ${country}`,
+      paymentMethod,
+      items: items.map((i: any) => ({ name: String(i.name || ''), quantity: Number(i.quantity) || 1, price: Number(i.price) || 0 })),
+      subtotal: total,
+      cryptoDiscount,
+      finalTotal,
+      notes,
+    });
 
     return NextResponse.json({
       success: true,

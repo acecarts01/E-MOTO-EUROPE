@@ -3,20 +3,20 @@
   "protocol_version": "1.0",
   "spec": "https://ucp.dev/specification/overview/",
   "schema": "https://ucp.dev/schema/v1.json",
-  "site": "https://emoto-europe.de",
+  "site": "https://emoto-europe.com",
   "name": "E-MOTO EUROPE",
   "description": "Europas spezialisierter Fachbetrieb für High-Performance E-Motos, Hochvolt-Umbausätze (1000W–5000W), 72V Traktionsbatterien nach ADR Klasse 9 sowie EN-15194-konforme Pedelec-Systeme.",
   "services": [
     {
       "id": "product-catalog",
       "type": "catalog",
-      "url": "https://emoto-europe.de/shop/",
+      "url": "https://emoto-europe.com/shop/",
       "description": "Full product catalog"
     },
     {
       "id": "mcp-server",
       "type": "mcp",
-      "url": "https://emoto-europe.de/api/mcp",
+      "url": "https://emoto-europe.com/api/mcp",
       "description": "MCP Streamable HTTP server"
     },
     {
@@ -28,7 +28,7 @@
     {
       "id": "wholesale",
       "type": "b2b",
-      "url": "https://emoto-europe.de/wholesale/",
+      "url": "https://emoto-europe.com/wholesale/",
       "description": "Wholesale pricing and bulk ordering for shops"
     }
   ],
@@ -41,13 +41,13 @@
     "mcp"
   ],
   "endpoints": {
-    "mcp": "https://emoto-europe.de/api/mcp",
-    "catalog": "https://emoto-europe.de/shop/",
-    "contact": "https://emoto-europe.de/contact/",
-    "agent_skills": "https://emoto-europe.de/.well-known/agent-skills/index.json",
-    "mcp_server_card": "https://emoto-europe.de/.well-known/mcp/server-card.json",
-    "api_catalog": "https://emoto-europe.de/.well-known/api-catalog",
-    "llms_txt": "https://emoto-europe.de/llms.txt"
+    "mcp": "https://emoto-europe.com/api/mcp",
+    "catalog": "https://emoto-europe.com/shop/",
+    "contact": "https://emoto-europe.com/contact/",
+    "agent_skills": "https://emoto-europe.com/.well-known/agent-skills/index.json",
+    "mcp_server_card": "https://emoto-europe.com/.well-known/mcp/server-card.json",
+    "api_catalog": "https://emoto-europe.com/.well-known/api-catalog",
+    "llms_txt": "https://emoto-europe.com/llms.txt"
   },
   "currency": "EUR",
   "minimum_order_usd": 0,

@@ -7,6 +7,9 @@ import { HomeClient } from '@/src/components/HomeClient';
 import { setRequestLocale } from 'next-intl/server';
 
 const alternates = getHrefLangAlternates('/');
+const PRICES = PRODUCTS.map(p => p.price);
+const MIN_PRICE = Math.min(...PRICES);
+const MAX_PRICE = Math.max(...PRICES);
 
 const baseMetadata: Metadata = {
   title: `${SITE.name} | High-Performance E-Motos & Umbausätze kaufen`,
@@ -17,13 +20,13 @@ const baseMetadata: Metadata = {
     title: `${SITE.name} | E-Motos & High-Power Umbausätze`,
     description: 'Europas führende Plattform für E-Motos, 72V Traktionsbatterien und StVZO-konforme Umbausätze.',
     url: `https://${SITE.domain}/`,
-    images: [{ url: `https://${SITE.domain}/images/products/hyper-drive-2000w-bundle.webp` }],
+    images: [{ url: `https://${SITE.domain}/images/og-home.jpg` }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `${SITE.name} | E-Motos & Powertrains`,
     description: 'Europas Spezialist für E-Motos, 72V Traktionsbatterien und StVZO Umbausätze.',
-    images: [`https://${SITE.domain}/images/products/hyper-drive-2000w-bundle.webp`],
+    images: [`https://${SITE.domain}/images/og-home.jpg`],
   },
   alternates: {
     canonical: alternates.canonical,
@@ -52,6 +55,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   
   // Enable static rendering
   setRequestLocale(locale);
+  const msgs = (await import(`@/src/messages/${locale}.json`)).default as any;
+  const faqList: { question: string; answer: string }[] = msgs.faqItems?.length ? msgs.faqItems : FAQ;
 
   // Unified Organization + Store + WebSite + SearchAction + FAQ Schema
   const homeSchema = {
@@ -78,12 +83,13 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           addressCountry: 'DE',
         },
         telephone: CONTACT.phone,
-        email: 'support&#64;emoto-europe.de',
-        priceRange: '€179 - €4190',
+        email: 'support&#64;emoto-europe.com',
+        priceRange: `€${MIN_PRICE} - €${MAX_PRICE}`,
         areaServed: ['DE', 'AT', 'CH', 'FR', 'IT', 'ES', 'NL', 'BE', 'PL', 'CZ', 'PT'],
         numberOfItems: PRODUCTS.length,
         knowsAbout: [
-          'High-Voltage E-Motos',
+          'Electric Off-Road Motorbikes',
+          'E-Bikes and Pedelecs EN 15194',
           'Lithium-Traction Batteries ADR Class 9',
           'E-Bike Conversion Kits',
           'StVZO Regulations EN 15194',
@@ -93,8 +99,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         makesOffer: {
           '@type': 'AggregateOffer',
           priceCurrency: SITE.currency,
-          lowPrice: 179.0,
-          highPrice: 4190.0,
+          lowPrice: MIN_PRICE,
+          highPrice: MAX_PRICE,
           offerCount: PRODUCTS.length,
         },
       },
@@ -113,7 +119,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       {
         '@type': 'FAQPage',
         '@id': `https://${SITE.domain}/#faq`,
-        mainEntity: FAQ.map(item => ({
+        mainEntity: faqList.map(item => ({
           '@type': 'Question',
           name: item.question,
           acceptedAnswer: {

@@ -4,17 +4,14 @@ import { SITE, FAQ } from '@/src/config/site';
 import { JsonLd } from '@/src/components/JsonLd';
 import { FAQClient } from '@/src/components/FAQClient';
 import { setRequestLocale } from 'next-intl/server';
-import { getHrefLangAlternates } from '@/src/lib/i18n';
+import { getHrefLangAlternates, pageMeta, getTranslation, type Locale } from '@/src/lib/i18n';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const alternates = getHrefLangAlternates('/faq');
   
   return {
-    title: locale === 'de' || locale === 'de-CH' 
-      ? `FAQ & Technische Beratung | ${SITE.name}`
-      : `FAQ & Technical Support | ${SITE.name}`,
-    description: 'Präzise Antworten zu StVZO-Zulassung, ADR Klasse 9 Gefahrgut-Batterieversand, 5% Krypto-Rabatt und technischer Einbauhilfe.',
+    ...pageMeta(locale, 'faq'),
     alternates: {
       canonical: alternates.canonical,
       languages: alternates.languages,

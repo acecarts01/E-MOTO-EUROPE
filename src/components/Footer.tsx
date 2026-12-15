@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/src/i18n/routing';
 import { SITE, CONTACT, SHOP, CATEGORIES } from '@/src/config/site';
 import { useCart } from '@/src/lib/cart-context';
 import {
@@ -95,19 +95,19 @@ export function Footer() {
             </div>
             <ul className="space-y-2 text-xs">
               <li>
-                <Link href="/shop/" className="hover:text-white transition-colors">
+                <Link href={'/shop' as any} className="hover:text-white transition-colors">
                   {t.nav?.shop || 'Gesamter Katalog'}
                 </Link>
               </li>
               {CATEGORIES.map(cat => (
                 <li key={cat.slug}>
-                  <Link href={`/shop/${cat.slug}/`} className="hover:text-white transition-colors">
+                  <Link href={`/shop/${cat.slug}` as any} className="hover:text-white transition-colors">
                     {cat.name}
                   </Link>
                 </li>
               ))}
               <li>
-                <Link href="/shop/e-bike-umbausaetze/" className="hover:text-white transition-colors text-emerald-400">
+                <Link href={'/shop/e-bike-umbausaetze' as any} className="hover:text-white transition-colors text-emerald-400">
                   {t.nav?.kits || '250W Pedelec (EN 15194)'}
                 </Link>
               </li>
@@ -121,37 +121,37 @@ export function Footer() {
             </div>
             <ul className="space-y-2 text-xs">
               <li>
-                <Link href="/magazin/" className="hover:text-white transition-colors">
+                <Link href={'/magazin' as any} className="hover:text-white transition-colors">
                   {t.nav?.legalGuides || 'Magazin & Rechtsleitfaden'}
                 </Link>
               </li>
               <li>
-                <Link href="/vergleich/" className="hover:text-white transition-colors">
+                <Link href={'/compare' as any} className="hover:text-white transition-colors">
                   {t.nav?.compare || 'Modell- & Motorenvergleich'}
                 </Link>
               </li>
               <li>
-                <Link href="/foerderung/" className="hover:text-white transition-colors">
+                <Link href={'/subsidies' as any} className="hover:text-white transition-colors">
                   {t.nav?.subsidies || 'E-Mobilitäts-Förderrechner'}
                 </Link>
               </li>
               <li>
-                <Link href="/wholesale/" className="hover:text-white transition-colors">
+                <Link href={'/wholesale' as any} className="hover:text-white transition-colors">
                   {t.nav?.b2b || 'B2B Händlerportal & Werkstätten'}
                 </Link>
               </li>
               <li>
-                <Link href="/sendungsverfolgung/" className="hover:text-white transition-colors">
+                <Link href={'/tracking' as any} className="hover:text-white transition-colors">
                   {t.footer?.tracking || 'Speditions- & Sendungsverfolgung'}
                 </Link>
               </li>
               <li>
-                <Link href="/faq/" className="hover:text-white transition-colors">
+                <Link href={'/faq' as any} className="hover:text-white transition-colors">
                   {t.nav?.faq || 'Häufige Fragen (FAQ)'}
                 </Link>
               </li>
               <li>
-                <Link href="/kontakt/" className="hover:text-white transition-colors">
+                <Link href={'/contact' as any} className="hover:text-white transition-colors">
                   {t.nav?.contact || 'Werkstatt & Vor-Ort-Termine'}
                 </Link>
               </li>
@@ -165,27 +165,27 @@ export function Footer() {
             </div>
             <ul className="space-y-2 text-xs">
               <li>
-                <Link href="/impressum/" className="hover:text-white transition-colors font-medium">
+                <Link href={'/impressum' as any} className="hover:text-white transition-colors font-medium">
                   {t.footer?.impressum || 'Impressum (§ 5 DDG)'}
                 </Link>
               </li>
               <li>
-                <Link href="/datenschutz/" className="hover:text-white transition-colors font-medium">
+                <Link href={'/datenschutz' as any} className="hover:text-white transition-colors font-medium">
                   {t.footer?.privacy || 'Datenschutzerklärung (DSGVO)'}
                 </Link>
               </li>
               <li>
-                <Link href="/agb/" className="hover:text-white transition-colors font-medium">
+                <Link href={'/agb' as any} className="hover:text-white transition-colors font-medium">
                   {t.footer?.terms || 'Allgemeine Geschäftsbedingungen (AGB)'}
                 </Link>
               </li>
               <li>
-                <Link href="/widerruf/" className="hover:text-white transition-colors font-medium">
+                <Link href={'/widerruf' as any} className="hover:text-white transition-colors font-medium">
                   {t.footer?.revocation || 'Widerrufsbelehrung & Formular'}
                 </Link>
               </li>
               <li>
-                <Link href="/batteriehinweise/" className="hover:text-white transition-colors font-medium">
+                <Link href={'/batteriehinweise' as any} className="hover:text-white transition-colors font-medium">
                   {t.footer?.batteryNotice || 'Batterie- & Entsorgung (BattG/ElektroG)'}
                 </Link>
               </li>
@@ -202,9 +202,9 @@ export function Footer() {
         {/* Payment Methods & Shipping Partners */}
         <div className="border-t border-[#171920] pt-8 pb-4 flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="text-[11px] text-slate-400 font-mono mr-2">Zahlungsarten:</span>
+            <span className="text-[11px] text-slate-400 font-mono mr-2">{(t as any).ui?.payMethodsLabel}</span>
             <span className="bg-[#13151C] border border-[#26282F] px-2.5 py-1 rounded text-[11px] text-slate-300">
-              SEPA Vorkasse / Überweisung
+              {(t as any).ui?.footSepa}
             </span>
             <span className="bg-[#13151C] border border-[#26282F] px-2.5 py-1 rounded text-[11px] text-slate-300">
               Bitcoin (BTC) -5% Rabatt
@@ -225,7 +225,7 @@ export function Footer() {
 
           <div className="flex items-center gap-2 text-[11px] text-slate-400 font-mono">
             <Truck className="w-4 h-4 text-slate-500" />
-            <span>DHL Paket · Dachser Spedition (Hebebühne) · DB Schenker</span>
+            <span>{(t as any).ui?.footCarriers}</span>
           </div>
         </div>
 

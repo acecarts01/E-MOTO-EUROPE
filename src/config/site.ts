@@ -93,7 +93,7 @@ export const SITE = {
   legalName: 'E-MOTO Europe Mobility Systems GmbH i.Gr.',
   tagline: 'Europas Spezialist für High-Performance E-Motos, Umbausätze & Custom Upgrades',
   taglineEn: "Europe's High-Performance E-Motos, Conversion Kits & Custom Upgrades Hub",
-  domain: 'emoto-europe.de',
+  domain: 'emoto-europe.com',
   locale: 'de',
   defaultLanguage: 'de',
   supportedLanguages: [
@@ -120,8 +120,8 @@ export const SITE = {
 };
 
 export const CONTACT = {
-  email: 'support@emoto-europe.de',
-  emailEncoded: 'support&#64;emoto-europe.de',
+  email: 'support@emoto-europe.com',
+  emailEncoded: 'support&#64;emoto-europe.com',
   phone: '+49 (0) 89 2154 7890',
   phoneClean: '+498921547890',
   whatsapp: '+49 176 8923 4510',
@@ -176,7 +176,7 @@ export const CHAT = {
     { type: 'whatsapp', label: 'WhatsApp Fachberatung', value: '+49 176 8923 4510', href: 'https://wa.me/4917689234510?text=Hallo%20E-MOTO%20Europe%2C%20ich%20habe%20eine%20technische%20Frage' },
     { type: 'telegram', label: 'Telegram Support', value: '@EMotoEuropeSupport', href: 'https://t.me/EMotoEuropeSupport' },
     { type: 'phone', label: 'Zentrale München', value: '+49 (0) 89 2154 7890', href: 'tel:+498921547890' },
-    { type: 'email', label: 'E-Mail Ticketsystem', value: 'support@emoto-europe.de', href: 'mailto:support@emoto-europe.de' }
+    { type: 'email', label: 'E-Mail Ticketsystem', value: 'support@emoto-europe.com', href: 'mailto:support@emoto-europe.com' }
   ]
 };
 
@@ -199,7 +199,7 @@ export const BRAND = {
     'Eigene Fachwerkstatt in Bayern für Akku-Diagnostik, Controller-Mapping und Ersatzteilversorgung'
   ],
   sameAs: [
-    'https://de.trustpilot.com/review/emoto-europe.de',
+    'https://de.trustpilot.com/review/emoto-europe.com',
     'https://www.youtube.com/@EMotoEurope',
     'https://www.instagram.com/emoto_europe'
   ],
@@ -404,7 +404,7 @@ export const PRODUCTS: Product[] = [
       connector: 'HiGo 3-Pin wasserdicht vergossen',
       compatibility: '22mm Standardlenker (Sur-Ron Light Bee, Talaria Sting, E-Ride, DIY)'
     },
-    images: ['/images/products/cnc-throttle-grip.webp']
+    images: ['/images/products/cnc-throttle-grip.webp', '/images/products/cnc-throttle-grip-2.webp']
   },
   {
     slug: '250w-pedelec-umbausatz-en-15194',
@@ -426,7 +426,7 @@ export const PRODUCTS: Product[] = [
       sensor: 'Präziser Tretlager-Drehmomentsensor (kein unzulässiges Daumengas)',
       display: 'Kompaktes OLED-Display mit Schiebehilfe bis 6 km/h'
     },
-    images: ['/images/products/pedelec-250w-kit.webp']
+    images: ['/images/products/pedelec-250w-kit.webp', '/images/products/pedelec-250w-kit-2.webp']
   },
   {
     slug: '72v-42ah-traktionsakku-smart-bms-adr9',
@@ -447,7 +447,7 @@ export const PRODUCTS: Product[] = [
       bms: '150A Dauer / 300A Peak Bluetooth Smart BMS',
       weight: '14.8 kg'
     },
-    images: ['/images/products/battery-72v-42ah.webp']
+    images: ['/images/products/battery-72v-42ah.webp', '/images/products/battery-72v-42ah-2.webp']
   },
   {
     slug: 'torp-tc500-controller-sur-ron-talaria',
@@ -468,7 +468,7 @@ export const PRODUCTS: Product[] = [
       connectivity: 'Bluetooth 5.0 mit Echtzeit-Telemetrie-App',
       weight: '1.1 kg'
     },
-    images: ['/images/products/torp-tc500-controller.webp']
+    images: ['/images/products/torp-tc500-controller.webp', '/images/products/torp-tc500-controller-2.webp']
   },
   {
     "slug": "sur-ron-light-bee-x",
@@ -3815,7 +3815,7 @@ export const POSTS: Post[] = [
     date: '2026-02-15',
     readTime: '6 Min. Lesezeit',
     image: '/images/blog/blog-stvzo.webp',
-    author: 'Dipl.-Ing. M. Schneider (Prüftechnik)',
+    author: 'E-MOTO Europe Redaktion',
     content: `Elektromobilität auf zwei Rädern erlebt eine beispiellose Dynamik. Gleichzeitig herrscht im Markt erhebliche Verunsicherung bezüglich der rechtlichen Rahmenbedingungen im Geltungsbereich der Straßenverkehrs-Zulassungs-Ordnung (StVZO), des Straßenverkehrsgesetzes (StVG) sowie der europäischen Fahrzeugklassenverordnung (EU) Nr. 168/2013.\n\n### Die drei rechtlichen Säulen im Überblick\n\n1. **Pedelec nach § 63a Abs. 2 StVZO & EN 15194**:\n   Ein Fahrrad mit Trethilfe, dessen Motor maximal 250 Watt Nenndauerleistung erbringt und die Unterstützung beim Erreichen von 25 km/h oder bei Beendigung des Tretens abbricht. Gilt verkehrsrechtlich als Fahrrad: Keine Helmpflicht (wird dringend empfohlen), kein Kennzeichen, keine Versicherungspflicht, freie Radwegbenutzung.\n\n2. **S-Pedelec & E-Motos mit Straßenzulassung (L1e-B)**:\n   Fahrzeuge bis 45 km/h oder über 250W mit EU-Typgenehmigung (CoC). Versicherungskennzeichen, Führerschein (mind. Klasse AM) und Helmpflicht sind zwingend erforderlich. Radwege innerorts dürfen nicht befahren werden.\n\n3. **Reine Offroad-Sportgeräte (Sur-Ron, Talaria, ETM, High-Power DIY-Kits)**:\n   Leistungen von 1000W bis 15kW ohne CoC-Papiere. Diese Fahrzeuge dürfen im Geltungsbereich der StVZO NICHT im öffentlichen Straßenraum, auf Radwegen oder in öffentlichen Forsten betrieben werden. Der Betrieb ist ausschließlich auf abgesperrtem Privatgrundstück oder ausgewiesenen Motorsportstrecken gestattet.`
   },
   {
@@ -3826,7 +3826,7 @@ export const POSTS: Post[] = [
     date: '2026-01-28',
     readTime: '5 Min. Lesezeit',
     image: '/images/blog/blog-battery-adr.webp',
-    author: 'Fachkraft für Gefahrgutlogistik (IHK)',
+    author: 'E-MOTO Europe Redaktion',
     content: `Traktionsbatterien moderner E-Motos speichern zwischen 1.000 und über 3.000 Wattstunden chemischer Energie. Gesetzlich gelten Lithium-Ionen-Zellen ab 100Wh Nennenergie gemäß dem Europäischen Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße (ADR) ausnahmslos als Gefahrgut der Klasse 9 (UN 3480 für reine Batterien, UN 3481 für Batterien in Ausrüstungen).\n\n### Verpackung und Kennzeichnung\n\nJede unserer Batterielieferungen erfolgt in UN-zertifizierten 4G-Kartonagen mit stoßabsorbierendem, nicht brennbarem Innenfutter (Vermiculit/Spezialschaum). Alle Sendungen tragen den standardisierten Gefahrgutaufkleber Klasse 9A mit UN-Nummer sowie eine offizielle Speditionsbegleiterklärung.`
   },
   {
@@ -3901,13 +3901,13 @@ export const SEO = {
       primary: 'moto elettrica prezzo',
       secondary: ['moto elettrica vendita', 'moto elettrica', 'moto elettrica economica'],
       title: 'Moto elettrica prezzo – E-moto off-road | E-MOTO EUROPE',
-      description: 'Moto elettrica: prezzi e vendita di e-moto off-road per terreni privati e piste, kit di conversione e batterie. Spedizione in tutta l\'UE e in Svizzera.'
+      description: 'Moto elettrica prezzo e vendita: e-moto off-road per terreni privati e piste, kit di conversione e batterie. Spedizione in tutta l\'UE e in Svizzera.'
     },
     'es': {
       primary: 'moto electrica precio',
       secondary: ['moto electrica venta', 'moto electrica oferta', 'moto electrica barata'],
       title: 'Moto eléctrica precio – E-motos off-road | E-MOTO EUROPE',
-      description: 'Moto eléctrica: precio, venta y ofertas de e-motos off-road para terreno privado y circuito, kits de conversión y baterías. Envío a la UE y Suiza.'
+      description: 'Moto eléctrica precio, venta y ofertas: e-motos off-road para terreno privado y circuito, kits de conversión y baterías. Envío a la UE y Suiza.'
     },
     'nl': {
       primary: 'elektrische motor kopen',
@@ -3919,13 +3919,13 @@ export const SEO = {
       primary: 'motor elektryczny cena',
       secondary: ['kup motor elektryczny', 'motor elektryczny sklep', 'motor elektryczny sprzedaż'],
       title: 'Motor elektryczny cena – e-moto offroad | E-MOTO EUROPE',
-      description: 'Motor elektryczny: cena i sprzedaż motocykli offroad na teren prywatny i tor, zestawy konwersyjne i akumulatory. Wysyłka do UE i Szwajcarii.'
+      description: 'Motor elektryczny cena i sprzedaż: motocykle offroad na teren prywatny i tor, zestawy konwersyjne i akumulatory. Wysyłka do UE i Szwajcarii.'
     },
     'pt': {
       primary: 'moto eletrica preço',
       secondary: ['comprar moto eletrica', 'moto eletrica venda', 'moto eletrica', 'mota eletrica', 'mota eletrica barata'],
       title: 'Moto elétrica preço – E-motos off-road | E-MOTO EUROPE',
-      description: 'Moto elétrica: preço e venda de e-motos off-road para terreno privado e pista, kits de conversão e baterias. Envio para toda a UE e para a Suíça.'
+      description: 'Moto elétrica preço e venda: e-motos off-road para terreno privado e pista, kits de conversão e baterias. Envio para toda a UE e a Suíça.'
     },
     'cs': {
       primary: 'elektromotorka',

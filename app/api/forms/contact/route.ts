@@ -1,4 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { notifyOrder, notifyEnquiry } from '@/src/lib/reply/notify';
+import { localeFromRequest } from '@/src/lib/reply/text';
 
 function sanitize(str: unknown): string {
   if (typeof str !== 'string') return '';
@@ -70,6 +72,8 @@ export async function POST(req: NextRequest) {
         console.error('Contact webhook delivery error:', webhookErr);
       }
     }
+
+    await notifyEnquiry({ id: ticketNumber, createdAt: new Date().toISOString(), locale: localeFromRequest(req), type: 'contact', status: 'new', name, email, phone, subject, message });
 
     return NextResponse.json({
       success: true,

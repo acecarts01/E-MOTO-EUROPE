@@ -56,3 +56,16 @@ export function getHrefLangAlternates(path: string = '') {
     }
   };
 }
+
+/**
+ * Localized <title> + meta description for a page, from the `metaPages` dictionary section.
+ */
+export function pageMeta(locale: string, id: string): { title: string; description: string } {
+  const dict = getTranslation((locale as Locale) in translations ? (locale as Locale) : 'de');
+  const m = dict?.metaPages?.[id] || translations.en.metaPages?.[id];
+  const shop = SITE.name;
+  return {
+    title: `${m.title} | ${shop}`,
+    description: String(m.description).replace(/\{shop\}/g, shop),
+  };
+}

@@ -1,11 +1,12 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
-import { useCart } from '@/src/lib/cart-context';
+import { Link } from '@/src/i18n/routing';
+import { useCart, useI18n } from '@/src/lib/cart-context';
 import { ShieldCheck, Cookie } from 'lucide-react';
 
 export function CookieBanner() {
+  const { t } = useI18n();
   const { cookieConsent, acceptCookies, declineCookies, mounted } = useCart();
 
   if (!mounted || cookieConsent !== null) return null;
@@ -13,7 +14,7 @@ export function CookieBanner() {
   return (
     <div
       role="region"
-      aria-label="Datenschutzeinstellungen"
+      aria-label={t.a11y?.privacySettings || 'Privacy settings'}
       className="fixed bottom-0 inset-x-0 z-50 p-4 bg-[#0F1118]/98 border-t border-[#2A2C33] text-white shadow-2xl backdrop-blur-md"
     >
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
@@ -24,20 +25,19 @@ export function CookieBanner() {
           </div>
           <div className="space-y-1">
             <div className="font-bold text-white font-mono flex items-center gap-2">
-              <span>Datenschutz & Cookie-Einstellungen (DSGVO / TTDSG)</span>
+              <span>{t.compliance?.cookieTitle}</span>
               <span className="text-[10px] text-emerald-400 font-normal border border-emerald-500/30 px-1.5 py-0.2 rounded">
-                Keine Werbetracker
+                {t.compliance?.noTrackers}
               </span>
             </div>
             <p className="text-[11px] text-slate-400 leading-relaxed">
-              Wir verwenden ausschließlich technisch notwendige Cookies (z. B. für den Warenkorb und Ihre Spracheinstellungen). Es werden standardmäßig keinerlei Werbe- oder Tracking-Cookies an Dritte übermittelt. Weitere Informationen finden Sie in unserer{' '}
-              <Link href="/datenschutz/" className="text-white underline hover:text-[#7FA8FF]">
-                Datenschutzerklärung
-              </Link>{' '}
-              und im{' '}
-              <Link href="/impressum/" className="text-white underline hover:text-[#7FA8FF]">
-                Impressum
-              </Link>.
+              {t.compliance?.cookieText}{' '}
+              <Link href={'/datenschutz' as any} className="text-white underline hover:text-[#7FA8FF]">
+                {t.footer?.privacy}
+              </Link>{' · '}
+              <Link href={'/impressum' as any} className="text-white underline hover:text-[#7FA8FF]">
+                {t.legalContent?.impressumTitle}
+              </Link>
             </p>
           </div>
         </div>
@@ -48,14 +48,14 @@ export function CookieBanner() {
             onClick={acceptCookies}
             className="flex-1 md:flex-none py-2 px-4 bg-[#2F6BFF] hover:bg-[#2459E0] text-white font-mono text-xs font-bold rounded transition-colors"
           >
-            Alle akzeptieren
+            {t.compliance?.cookieAccept}
           </button>
           <button
             type="button"
             onClick={declineCookies}
             className="flex-1 md:flex-none py-2 px-4 bg-[#1D1F26] hover:bg-[#282A31] text-slate-300 hover:text-white font-mono text-xs rounded transition-colors border border-[#303239]"
           >
-            Nur notwendige Cookies
+            {t.compliance?.cookieNecessary}
           </button>
         </div>
 

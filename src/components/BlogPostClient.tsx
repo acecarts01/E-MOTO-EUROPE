@@ -24,6 +24,7 @@ export function BlogPostClient({ slug }: { slug: string }) {
     title: loc.title || basePost.title,
     excerpt: loc.excerpt || basePost.excerpt,
     category: loc.category || basePost.category,
+    readTime: loc.readTime || basePost.readTime,
     content: loc.content || basePost.content, // Fallback to base content (German)
   };
 
@@ -38,9 +39,9 @@ export function BlogPostClient({ slug }: { slug: string }) {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Breadcrumb Navigation */}
-        <nav aria-label="Breadcrumb" className="text-xs font-mono text-slate-500 flex items-center gap-1.5 mb-8">
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-500 flex items-center gap-1.5 mb-8">
           <Link href="/" className="hover:text-white transition-colors">
-            {locale === 'de' || locale === 'de-CH' ? 'Startseite' : 'Home'}
+            {t.nav?.home || 'Home'}
           </Link>
           <span>/</span>
           <Link href="/magazin" className="hover:text-white transition-colors">{t.magazine?.breadcrumb || 'Magazine'}</Link>
@@ -61,7 +62,7 @@ export function BlogPostClient({ slug }: { slug: string }) {
           <div className="flex flex-wrap items-center gap-4 text-[10px] font-mono text-slate-500 pt-2 border-b border-white/5 pb-6">
             <span className="flex items-center gap-1.5">
               <Calendar className="w-4 h-4 text-slate-600" />
-              <span>{t.magazine?.publishedOn || 'Veröffentlicht am'} {post.date}</span>
+              <span>{t.magazine?.publishedOn || 'Veröffentlicht am'} {new Date(post.date).toLocaleDateString(locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}</span>
             </span>
             <span>·</span>
             <span className="flex items-center gap-1.5">
@@ -69,7 +70,7 @@ export function BlogPostClient({ slug }: { slug: string }) {
               <span>{t.magazine?.readTime || 'Lesezeit:'} {post.readTime}</span>
             </span>
             <span>·</span>
-            <span className="text-slate-400 uppercase tracking-tighter">{SITE.name} {t.magazine?.workshopEditorial || 'Werkstattredaktion'}</span>
+            <Link href={'/about' as any} rel="author" className="text-slate-400 hover:text-white uppercase tracking-tighter underline-offset-2 hover:underline">{post.author}</Link>
           </div>
         </header>
 

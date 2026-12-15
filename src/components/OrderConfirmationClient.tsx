@@ -27,7 +27,7 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
   const orderNumber = (searchParams.order as string) || 'EMO-849201-EU';
   const paymentMethod = (searchParams.method as string) || 'sepa-vorkasse';
   const totalParam = (searchParams.total as string) || '995.00';
-  const customerName = (searchParams.name as string) || (locale === 'de' ? 'Kunde' : 'Customer');
+  const customerName = (searchParams.name as string) || (((t as any).ui?.u4 ?? 'Customer'));
 
   const [copiedField, setCopiedField] = useState<string | null>(null);
 
@@ -70,17 +70,14 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
             </div>
 
             <div className="text-left sm:text-right space-y-1">
-              <div className="text-[10px] text-slate-500 font-bold uppercase tracking-widest">{locale === 'de' ? 'Ausgestellt durch:' : 'Issued by:'}</div>
+              <div className="text-[10px] text-slate-500 font-bold uppercase tracking-widest">{((t as any).ui?.u5 ?? 'Issued by:')}</div>
               <div className="text-xs font-bold text-white">{SITE.legalName}</div>
-              <div className="text-[10px] text-slate-500">{locale === 'de' ? 'Zentraldepot: München / Freising' : 'Central Depot: Munich'}</div>
+              <div className="text-[10px] text-slate-500">{((t as any).ui?.u6 ?? 'Central Depot: Munich')}</div>
             </div>
           </div>
 
           <div className="mt-8 text-sm text-slate-300 leading-relaxed font-sans normal-case">
-            {locale === 'de' 
-              ? <>Sehr geehrte/r <strong>{customerName}</strong>, vielen Dank für Ihren Bestellentwurf bei {SITE.name}. Ihr Auftrag wurde verbindlich registriert und für die technische Werkstattprüfung freigegeben.</>
-              : <>Dear <strong>{customerName}</strong>, thank you for your order draft with {SITE.name}. Your inquiry has been registered and cleared for technical verification.</>
-            }
+            {(((t as any).ui?.ordGreeting) || 'Dear {name}, thank you for your order draft with {shop}.').split('{name}').flatMap((part: string, i: number, arr: string[]) => i < arr.length - 1 ? [part.replace('{shop}', SITE.name), <strong key={i}>{customerName}</strong>] : [part.replace('{shop}', SITE.name)])}
           </div>
         </div>
 
@@ -103,8 +100,8 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
               <tbody className="divide-y divide-white/5 text-slate-300">
                 <tr>
                   <td className="py-5">
-                    <div className="font-bold text-white">{locale === 'de' ? 'E-MOTO Komponenten / Traktionssystem' : 'E-MOTO Powertrain Components'}</div>
-                    <div className="text-[10px] text-slate-500 mt-1 font-sans normal-case">{locale === 'de' ? 'Auftragsbezogene Kommissionierung' : 'Order-specific picking and packing'}</div>
+                    <div className="font-bold text-white">{((t as any).ui?.u7 ?? 'E-MOTO Powertrain Components')}</div>
+                    <div className="text-[10px] text-slate-500 mt-1 font-sans normal-case">{((t as any).ui?.u8 ?? 'Order-specific picking and packing')}</div>
                   </td>
                   <td className="py-5 text-right font-bold text-white text-sm">€{totalNum.toFixed(2)}</td>
                 </tr>
@@ -122,17 +119,17 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
                 )}
 
                 <tr>
-                  <td className="py-4 text-slate-500">{locale === 'de' ? 'Zwischensumme (Netto)' : 'Subtotal (Net)'}</td>
+                  <td className="py-4 text-slate-500">{((t as any).ui?.u9 ?? 'Subtotal (Net)')}</td>
                   <td className="py-4 text-right text-slate-400">€{netAmount}</td>
                 </tr>
 
                 <tr>
-                  <td className="py-4 text-slate-500">{locale === 'de' ? 'Gesetzliche MwSt. (19%)' : 'Statutory VAT (19%)'}</td>
+                  <td className="py-4 text-slate-500">{((t as any).ui?.u10 ?? 'Statutory VAT (19%)')}</td>
                   <td className="py-4 text-right text-slate-400">€{vatAmount}</td>
                 </tr>
 
                 <tr className="border-t-2 border-white/20">
-                  <td className="py-6 font-black text-white text-sm uppercase">{locale === 'de' ? 'ENDGÜLTIGER ZAHLBETRAG' : 'TOTAL PAYABLE AMOUNT'}</td>
+                  <td className="py-6 font-black text-white text-sm uppercase">{((t as any).ui?.u11 ?? 'TOTAL PAYABLE AMOUNT')}</td>
                   <td className="py-6 text-right font-black text-[#FFB020] text-xl">€{finalPayable}</td>
                 </tr>
               </tbody>
@@ -144,7 +141,7 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
         <div className="bg-[#11131A] border border-white/10 rounded-2xl p-6 sm:p-8 space-y-6 shadow-xl">
           <h2 className="text-sm font-bold text-white uppercase tracking-[0.2em] flex items-center gap-3">
             <span className="w-1.5 h-1.5 rounded-full bg-[#2F6BFF]" />
-            <span>{locale === 'de' ? '2. Zahlungsanweisung' : '2. Payment Instructions'}</span>
+            <span>{((t as any).ui?.u12 ?? '2. Payment Instructions')}</span>
           </h2>
 
           {isCrypto ? (
@@ -156,9 +153,7 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
                   <span>KRYPTO-RABATT AKTIVIERT: €{finalPayable}</span>
                 </div>
                 <p className="text-slate-300 font-sans normal-case leading-relaxed">
-                  {locale === 'de' 
-                    ? 'Bitte senden Sie den rabattierten Betrag an eine der untenstehenden Adressen. Geben Sie Ihre Auftragsnummer im Memo an.'
-                    : 'Please send the discounted total to one of the addresses below. Mention your order reference in the memo.'}
+                  {((t as any).ui?.u13 ?? 'Please send the discounted total to one of the addresses below. Mention your order reference in the memo.')}
                 </p>
               </div>
 
@@ -198,12 +193,10 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
               <div className="p-5 bg-emerald-500/10 border border-emerald-500/20 rounded-xl space-y-3">
                 <div className="font-bold text-emerald-400 flex items-center gap-2">
                   <Building2 className="w-5 h-5" />
-                  <span>SEPA BANKÜBERWEISUNG / INSTANT TRANSFER</span>
+                  <span>{(t as any).ui?.sepaBankTitle}</span>
                 </div>
                 <p className="text-slate-300 font-sans normal-case leading-relaxed">
-                   {locale === 'de' 
-                    ? 'Überweisen Sie den Rechnungsbetrag auf unser deutsches Geschäftskonto. Bei SEPA Instant erfolgt die Freigabe noch heute.'
-                    : 'Transfer the total amount to our German business account. SEPA Instant payments are processed same-day.'}
+                   {((t as any).ui?.u14 ?? 'Transfer the total amount to our German business account. SEPA Instant payments are processed same-day.')}
                 </p>
               </div>
 
@@ -240,7 +233,7 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
               </div>
 
               <div className="p-5 bg-[#11131A] border border-[#FFB020]/30 rounded-xl space-y-2">
-                <div className="text-[#FFB020] font-bold tracking-widest uppercase">{locale === 'de' ? 'VERWENDUNGSZWECK (WICHTIG):' : 'PAYMENT REFERENCE (REQUIRED):'}</div>
+                <div className="text-[#FFB020] font-bold tracking-widest uppercase">{((t as any).ui?.u15 ?? 'PAYMENT REFERENCE (REQUIRED):')}</div>
                 <div className="flex items-center justify-between gap-4">
                   <span className="font-black text-white text-base tracking-widest uppercase break-all">{orderNumber} - {customerName}</span>
                   <button onClick={() => copyToClipboard(`${orderNumber} - ${customerName}`, 'ref')} className="p-2 bg-white/10 rounded-lg text-[#FFB020] shrink-0">
@@ -257,13 +250,13 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
           <div className="space-y-2 text-center sm:text-left">
             <div className="text-[10px] font-bold text-emerald-400 uppercase tracking-[0.2em] flex items-center justify-center sm:justify-start gap-3">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>{locale === 'de' ? 'Direkter Meister-Concierge' : 'Direct Engineering Concierge'}</span>
+              <span>{((t as any).ui?.u16 ?? 'Direct Engineering Concierge')}</span>
             </div>
             <h3 className="text-xl font-black text-white">
-              {locale === 'de' ? 'Bestellung per WhatsApp verifizieren' : 'Verify Order via WhatsApp'}
+              {((t as any).ui?.u17 ?? 'Verify Order via WhatsApp')}
             </h3>
             <p className="text-xs text-slate-500 font-sans normal-case tracking-normal">
-              {locale === 'de' ? 'Senden Sie Ihre Auftragsnummer für sofortige Freigabe.' : 'Send your order reference for instant clearance.'}
+              {((t as any).ui?.u18 ?? 'Send your order reference for instant clearance.')}
             </p>
           </div>
 
@@ -301,9 +294,7 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
         {/* Legal Disclaimer */}
         <div className="p-4 bg-[#0E1017] border border-white/5 rounded-xl text-[11px] text-slate-400 font-mono leading-relaxed text-center uppercase tracking-tight">
           <ShieldAlert className="w-4 h-4 inline mr-1 text-amber-400" />
-          {locale === 'de' 
-            ? 'Gefahrgut-Transportzertifizierung gemäß ADR Klasse 9 (UN 3480/3481) für Traktionsbatterien. Gewährleistung 2 Jahre nach BGB.'
-            : 'Hazmat transport certified under ADR Class 9 (UN 3480/3481) for traction batteries. 2-year EU statutory warranty applies.'}
+          {((t as any).ui?.u19 ?? 'Hazmat transport certified under ADR Class 9 (UN 3480/3481) for traction batteries. 2-year EU statutory warranty applies.')}
         </div>
       </div>
     </div>

@@ -16,89 +16,131 @@
     "search": "Modell, Motor oder Volt suchen...",
     "lang": "Sprache",
     "allCategories": "Alle Produkte & Umbausätze",
-    "skipToMain": "Zum Hauptinhalt springen"
+    "skipToMain": "Zum Hauptinhalt springen",
+    "home": "Startseite",
+    "blog": "Blog",
+    "viewAll": "Alle {n} Produkte ansehen",
+    "shopShort": "Shop",
+    "aboutShort": "Über uns",
+    "more": "Mehr",
+    "contactShort": "Kontakt"
   },
   "announcements": {
     "cryptoDiscount": "5% Sofortrabatt bei Zahlung mit Krypto (Bitcoin & USDT)",
     "freeShipping": "Versandkostenfrei ab 199 € für Zubehör & Komponenten innerhalb DE",
     "adrSafety": "Gefahrgut-Zertifiziert: Gesetzeskonformer ADR Klasse 9 Versand für Traktionsakkus",
-    "whatsappAdvice": "Technische Werkstattberatung per WhatsApp: +49 176 8923 4510"
+    "whatsappAdvice": "Technische Werkstattberatung per WhatsApp: +49 176 8923 4510",
+    "shipEU": "Versand in die Schweiz, nach Deutschland und in alle EU-27-Staaten",
+    "payments": "Zahlung per SEPA, Klarna, iDEAL, BLIK oder Krypto: 5 % Rabatt auf BTC & USDT",
+    "offroad": "E-Motos ausschliesslich für Privatgelände und Rennstrecken (Off-Road only)"
   },
   "chat": {
     "title": "E-MOTO EUROPE Werkstatt-Concierge",
     "status": "Online · Werkstatt München / Freising",
     "subtitle": "Persönliche Beratung durch unsere Meisterwerkstatt",
-    "whatsappFastLane": "WhatsApp Fast-Lane",
+    "whatsappFastLane": "WhatsApp-Schnellkontakt",
     "phoneDirect": "Zentrale München anrufen",
     "emailTickets": "E-Mail Ticket eröffnen",
     "faqDirect": "Häufige Fragen öffnen",
     "availabilityNotice": "Mo–Fr 09:00–18:00 Uhr MEZ · Ingenieur antwortet in < 2 Std.",
-    "close": "Chat schließen",
+    "close": "Chat schliessen",
     "open": "Werkstatt-Chat"
   },
   "hero": {
     "badge": "DEUTSCHES INGENIEURSWERK & SCHWEIZER DIREKTVERSAND",
-    "h1": "HIGH-PERFORMANCE",
-    "h1Highlight": "E-MOTOS & DRIVETRAINS",
-    "subtitle": "Europas führende Plattform für extreme Drehmomente, 72V Traktionsbatterien nach ADR Klasse 9 und EN 15194 Pedelec-konforme Pedelec-Systeme mit direkter Verzollung in die Schweiz.",
+    "h1": "E-Motorrad kaufen",
+    "h1Highlight": "E-Motos, E-Bikes & Umbausätze",
+    "subtitle": "Elektro-Motorräder von Sur-Ron, Talaria, Stark Varg und KTM, Pedelecs von Cube, Haibike und Specialized sowie Umbausätze, Akkus und Schutzausrüstung. E-Motos ausschliesslich für Privatgelände und Rennstrecken (Off-Road only); Pedelecs nach EN 15194:2017+A1:2024 (250 W, 25 km/h). Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz.",
     "ctaShop": "Gesamtkatalog entdecken",
     "ctaKits": "Umbausätze 250W–5kW",
-    "entityStatement": "E-MOTO EUROPE: Werkstatt- und Entwicklungsstandort Freising bei München mit täglicher Schweizer Zollabfertigung und Speditionsversand in alle Kantone.",
+    "entityStatement": "E-MOTO Europe Mobility Systems GmbH i.Gr., gegründet 2021 in Freising bei München. Versand per Spedition mit Hebebühne in die Schweiz, nach Deutschland und in alle EU-27-Staaten.",
     "fastDispatch": "Lagernd in Deutschland — Express- & Speditionsversand",
     "adrSafety": "ADR Klasse 9 Gefahrgut-zertifiziert für sichere Akku-Zustellung",
     "telemetry": {
       "voltageLabel": "SPANNUNG",
       "voltageValue": "72V DC",
-      "voltageSub": "High-Rate Bus",
+      "voltageSub": "Hochstrom-Bus",
       "powerLabel": "PEAK LEISTUNG",
       "powerValue": "12 kW",
       "powerSub": "Dyno Validiert",
       "torqueLabel": "DREHMOMENT",
       "torqueValue": "280 Nm",
       "torqueSub": "Sofort am Rad",
-      "speedLabel": "SPEED",
+      "speedLabel": "TEMPO",
       "speedValue": "85 km/h",
-      "speedSub": "Off-Road Only"
-    }
+      "speedSub": "Nur Offroad"
+    },
+    "ctaMotos": "E-Motos ansehen",
+    "stats": {
+      "products": "PRODUKTE",
+      "productsSub": "ab",
+      "categories": "KATEGORIEN",
+      "categoriesSub": "E-Motos · E-Bikes · Kits",
+      "shipping": "VERSAND",
+      "shippingValue": "EU-27 + CH",
+      "shippingSub": "Express & Spedition",
+      "crypto": "KRYPTO-RABATT",
+      "cryptoSub": "BTC & USDT"
+    },
+    "slides": [
+      {
+        "title": "E-Motorrad kaufen: Offroad-E-Motos",
+        "text": "Sur-Ron, Talaria, Stark Varg, KTM und mehr. Ausschliesslich für Privatgelände und Rennstrecken (Off-Road only).",
+        "cta": "E-Motos ansehen",
+        "alt": "Elektro-Motorrad (E-Moto) fährt im Gelände auf einem felsigen Offroad-Trail"
+      },
+      {
+        "title": "E-Bikes & Pedelecs",
+        "text": "Von Trekking bis E-Mountainbike: Preis und Technische Eckdaten zu jedem Modell, Versand in die EU und die Schweiz.",
+        "cta": "E-Bikes ansehen",
+        "alt": "E-Bike auf einem Trail oberhalb eines klaren Bergsees"
+      },
+      {
+        "title": "Schutzausrüstung für Offroad-Fahrer",
+        "text": "Helme, Stiefel und Protektoren von Alpinestars, Fox, Leatt und weiteren Marken.",
+        "cta": "Ausrüstung ansehen",
+        "alt": "Motocross-Fahrer mit Integralhelm, Brille und Schutzjersey"
+      }
+    ]
   },
   "trust": {
-    "engineering": "Deutsches Ingenieurswesen",
-    "engineeringSub": "Transparente Prüfstandsdaten, HiGo-Stecker & CNC-Drehmomentstützen",
+    "engineering": "Sitz in Freising bei München",
+    "engineeringSub": "Gegründet 2021 · Versand in die EU-27 und die Schweiz",
     "adrLogistics": "ADR Klasse 9 Gefahrgut",
-    "adrLogisticsSub": "Zertifizierter Speditionsversand mit Schweizer Zollabfertigung für 52V & 72V Akkus",
+    "adrLogisticsSub": "Akku-Versand nach ADR Klasse 9 (UN 3480 / UN 3481)",
     "plugAndPlay": "Rechtliche Klarheit",
     "plugAndPlaySub": "Strikte Trennung zwischen 250W StVZO Pedelecs und Offroad-Sportgeräten",
     "payment": "Sichere Bezahlung",
     "paymentSub": "SEPA Vorkasse, Klarna, iDEAL, BLIK & 5% Krypto-Rabatt (Kein PayPal)"
   },
   "bento": {
-    "badge": "INGENIEURSKUNST & SICHERHEIT",
-    "title": "Zertifizierte Hochvolt-Ingenieursmatrix",
-    "subtitle": "Warum Europas anspruchsvollste Fahrer und Werkstätten auf E-MOTO EUROPE Antriebe vertrauen.",
-    "card1Badge": "MESSSTAND-VALIDIERT",
-    "card1Title": "Reale Spitzenleistungen statt Scheinangaben",
-    "card1Text": "Jedes System wird auf unserem stationären Motorprüfstand in Freising dynamisch belastet. 12kW Spitzenleistung bedeuten echte, thermisch überwachte Phasenströme bis 500A.",
+    "badge": "WARUM E-MOTO EUROPE",
+    "title": "Sortiment, Recht und Versand – klar geregelt",
+    "subtitle": "Was Sie vor dem Kauf eines E-Motorrads, E-Bikes oder Umbausatzes wissen sollten.",
+    "card1Badge": "SORTIMENT",
+    "card1Title": "Ein Katalog statt vieler Shops",
+    "card1Text": "E-Motos, E-Bikes, Umbausätze, Akkus, Komponenten und Schutzausrüstung bekannter Marken – mit Preis in Euro und Technischen Eckdaten nach Herstellerangabe.",
     "card2Badge": "SICHERHEITSNORM",
     "card2Title": "Strikte Trennung: StVZO vs. Offroad",
     "card2Text": "Keine faulen Kompromisse: Unser 250W Pedelec-Kit erfüllt strikt EN 15194 (zulassungs- und helmpflichtfrei). Offroad-Kits bis 5000W sind klar als Sportgeräte deklariert.",
     "card3Badge": "GEFAHRGUT ADR 9",
-    "card3Title": "Gefahrgut-Transportzertifizierung",
-    "card3Text": "Traktionsakkus über 100Wh sind Gefahrgut der Klasse 9 (UN 3480/3481). Wir versenden ausschließlich in 4G-zertifizierten Spezialkartons mit Hebebühnen-Spedition.",
-    "card4Badge": "PAN-EUROPA SUPPORT",
-    "card4Title": "Zentraldepot & Schnelle Ersatzteilversorgung",
-    "card4Text": "Alle Verschleißteile, HiGo-Kabelbäume, Smart-BMS und FOC-Controller lagern im Münchener Zentraldepot. Versand in die gesamte EU innerhalb von 24–48 Stunden."
+    "card3Title": "Gefahrguttransport gemäss ADR Klasse 9",
+    "card3Text": "Traktionsakkus über 100 Wh sind Gefahrgut der Klasse 9 (UN 3480 / UN 3481). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "card4Badge": "EU-VERSAND",
+    "card4Title": "Versand in die Schweiz und die EU-27",
+    "card4Text": "Express oder Spedition nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Kostenloser Versand für Kleinteile und Zubehör ab 199 €. Zahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt)."
   },
   "categoriesSection": {
     "badge": "PRODUKTSPEKTRUM",
-    "title": "Kategorien & Modellreihen",
-    "subtitle": "Vom EN 15194 Pedelec-konformen Pedelec-Umbau bis zum kompromisslosen 72V Renngerät.",
+    "title": "Sortiment nach Kategorien",
+    "subtitle": "Von Offroad-E-Motos und Pedelecs bis zu Umbausätzen, Akkus und Schutzausrüstung.",
     "viewCategory": "Kategorie ansehen",
     "productsCount": "Artikel verfügbar"
   },
   "bestsellersSection": {
-    "badge": "WERKSTATT-EMPFEHLUNGEN",
-    "title": "Aktuelle Bestseller aus unserer Werkstatt",
-    "subtitle": "Vorkonfigurierte Hochleistungs-Aggregate mit bester Kundenbewertung und sofortiger Verfügbarkeit.",
+    "badge": "AUSGEWÄHLTE MODELLE",
+    "title": "E-Motos, E-Bikes & Umbausätze im Überblick",
+    "subtitle": "Eine Auswahl aus allen Kategorien – mit Preis, Technischen Eckdaten und Versand in die EU und die Schweiz.",
     "viewDetails": "Details & Konfiguration",
     "addToCart": "In den Warenkorb",
     "cryptoPrice": "Krypto-Preis (-5%)",
@@ -112,24 +154,28 @@
     "subtitle": "Europas Fachanbieter für High-Performance E-Motos, Hochvolt-Umbausätze (1000W–5000W), 72V Traktionsbatterien nach ADR Klasse 9 sowie EN 15194 Pedelec-konforme Pedelec-Systeme.",
     "p1": "Die Begeisterung für elektrisch angetriebene Zweiräder wächst rasant. Doch mit der Zunahme von unkontrollierten Importen entstanden erhebliche Risiken: thermisch instabile Batterien, unterdimensionierte Ausfallenden an Fahrradrahmen und irreführende Angaben zur StVZO.",
     "p2": "E-MOTO EUROPE wurde in Freising bei München gegründet, um Hochvolt-Antriebstechnik mit kompromissloser mechanischer Sicherheit, transparenter Rechtsaufklärung und zertifizierter Gefahrgutlogistik zu verbinden.",
-    "v1Title": "Eigene Prüfstandsdaten",
-    "v1Text": "Echte Dauer- und Spitzenleistungen, thermische Überwachung und FOC-Sinusabstimmung.",
-    "v2Title": "ADR Klasse 9 Gefahrgut",
-    "v2Text": "Zertifizierter Speditionsversand für Akkus > 100Wh mit Hebebühne und Avisierung.",
+    "v1Title": "Technische Eckdaten",
+    "v1Text": "Leistung, Akku, Reichweite und Gewicht zu jedem Modell – nach Herstellerangabe.",
+    "v2Title": "ADR-Klasse-9-Versand",
+    "v2Text": "Akkus über 100 Wh reisen als Gefahrgut per Spedition mit Hebebühne.",
     "v3Title": "Pedelec (EN 15194) vs. Offroad",
     "v3Text": "Vollkommene Rechtssicherheit durch strikte Trennung von Pedelec und Sportgerät.",
-    "v4Title": "Ersatzteilgarantie",
-    "v4Text": "Controller, BMS, Displays und HiGo-Kabelbäume dauerhaft ab München lieferbar.",
-    "learnMoreBtn": "Mehr über unsere Werkstatt erfahren"
+    "v4Title": "Faire Zahlungsarten",
+    "v4Text": "SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto mit 5 % Rabatt – kein PayPal.",
+    "learnMoreBtn": "Mehr über unsere Werkstatt erfahren",
+    "stat1Label": "Gegründet in Freising bei München",
+    "stat2Label": "Rabatt bei Zahlung mit BTC & USDT",
+    "stat3Label": "Gefahrgutversand nach ADR Klasse 9",
+    "stat4Label": "EU-27-Staaten und Schweiz"
   },
   "legalSection": {
     "title": "Rechtliche Beratung & StVZO-Transparenz",
-    "text": "Wir stehen für ehrliche Aufklärung: 250W Pedelecs nach EN 15194 sind auf allen öffentlichen Straßen und Radwegen führerschein-, zulassungs- und helmbefreit fahrbar. Hochvolt-Aggregate (1000W–5000W, 72V) sind reine Offroad-Sportgeräte und ausschließlich auf abgesperrtem Privatgelände oder speziellen Rennstrecken gestattet.",
+    "text": "Wir stehen für ehrliche Aufklärung: Pedelecs nach EN 15194:2017+A1:2024 (250 W, 25 km/h) sind eine eigene Kategorie und von unseren E-Motos klar getrennt. Hochvolt-Systeme (1000 W–5000 W, 72 V) sind reine Offroad-Sportgeräte und ausschliesslich auf abgesperrtem Privatgelände oder speziellen Rennstrecken gestattet (Off-Road only).",
     "readGuideBtn": "Vollständigen Rechtsleitfaden lesen"
   },
   "legalBanner": {
     "title": "Wichtiger Hinweis zur Rechtslage in Deutschland & der EU",
-    "text": "Fahrzeuge und Umbausätze mit mehr als 250W Nenndauerleistung oder Unterstützung über 25 km/h sind reine Offroad-Sportgeräte ohne StVZO-Zulassung (Nutzung nur auf Privatgelände/Rennstrecken). Unser 250W Pedelec-Kit entspricht EN 15194 und ist zu 100% straßenzugelassen.",
+    "text": "Fahrzeuge und Umbausätze mit mehr als 250W Nenndauerleistung oder Unterstützung über 25 km/h sind reine Offroad-Sportgeräte ohne StVZO-Zulassung (Nutzung nur auf Privatgelände/Rennstrecken). Unser 250W Pedelec-Kit entspricht EN 15194 und ist zu 100% strassenzugelassen.",
     "learnMore": "Rechtsleitfaden lesen",
     "offroadWarning": "Reines Offroad-Sportgerät (Nicht im Geltungsbereich der StVZO)",
     "pedelecCertified": "Pedelec-konform nach EN 15194:2017+A1:2024"
@@ -137,7 +183,7 @@
   "shopPage": {
     "breadcrumb": "Shop",
     "title": "E-Motos, Umbausätze & 72V Komponenten",
-    "subtitle": "Wählen Sie zwischen EN 15194 Pedelec-konformen Pedelec-Umbausätzen (250W, EN 15194) für den Straßenverkehr und kompromisslosen Offroad-Sportgeräten (1000W–5000W, 72V) für Privatgelände.",
+    "subtitle": "Wählen Sie zwischen EN 15194 Pedelec-konformen Pedelec-Umbausätzen (250W, EN 15194) für den Strassenverkehr und kompromisslosen Offroad-Sportgeräten (1000W–5000W, 72V) für Privatgelände.",
     "filterAll": "Alle Artikel",
     "filterStVZOAll": "Alle Zulassungsarten",
     "filterStVZOOnly": "EN 15194 Pedelec",
@@ -197,7 +243,7 @@
     "legalTitle": "2. Deutsches Recht & Klare Trennung: StVZO vs. Offroad",
     "legalP1": "Wir stehen für absolute Rechtssicherheit. In der Branche wird häufig versucht, hochmotorisierte Fahrzeuge fälschlicherweise als Fahrrad anzupreisen. Wir erteilen solchen Täuschungen eine klare Absage:",
     "legalPedelecTitle": "Pedelecs nach EN 15194",
-    "legalPedelecText": "Unser 250W Umbausatz entspricht der europäischen Norm EN 15194:2017+A1:2024. Die Motorunterstützung wirkt nur beim Treten bis 25 km/h. Die Zulässigkeit im Straßenverkehr hängt vom fertig umgebauten Fahrrad und der korrekten Montage ab und liegt in der Verantwortung des Betreibers.",
+    "legalPedelecText": "Unser 250W Umbausatz entspricht der europäischen Norm EN 15194:2017+A1:2024. Die Motorunterstützung wirkt nur beim Treten bis 25 km/h. Die Zulässigkeit im Strassenverkehr hängt vom fertig umgebauten Fahrrad und der korrekten Montage ab und liegt in der Verantwortung des Betreibers.",
     "legalOffroadTitle": "High-Power E-Motos & 1000W–5000W Umbausätze",
     "legalOffroadText": "Diese Aggregate sind reine Offroad-Sportgeräte für Privatgrundstücke, Motocross-Strecken und Hard-Enduro Parks. Sie sind im Geltungsbereich der StVZO nicht zugelassen.",
     "adrTitle": "3. Zertifizierte Gefahrgut-Logistik nach ADR Klasse 9",
@@ -315,7 +361,23 @@
     "vatNotice": "Preise inkl. MwSt., Netto-Ausfuhr und Verzollung für die Schweiz verfügbar",
     "paymentMethodsTitle": "Zahlungsmethoden (Kein PayPal, keine direkte Kreditkarteneingabe):",
     "ageNotice": "Mit der Bestellung bestätigen Sie, dass Sie mindestens 16 Jahre alt sind.",
-    "orderSuccessTitle": "Vielen Dank für Ihre Bestellung!"
+    "orderSuccessTitle": "Vielen Dank für Ihre Bestellung!",
+    "errFields": "Bitte füllen Sie alle erforderlichen Lieferdaten aus.",
+    "errAge": "Sie müssen bestätigen, dass Sie mindestens 16 Jahre alt sind.",
+    "waGreeting": "Hallo {shop} Werkstatt,\nich möchte folgende Komponenten anfragen:\n\n{items}\n\nGesamtsumme: €{total}\nName: {name}\nLieferort: {place}",
+    "prepareOrder": "Bestellung vorbereiten",
+    "backToCart": "← Zurück zum Warenkorb",
+    "cryptoTitle": "5% Krypto-Rabatt (Bitcoin & USDT)",
+    "cryptoText": "Sparen Sie €{amount} bei Zahlung mit BTC oder USDT. Der Rabatt wird im nächsten Schritt automatisch angewendet.",
+    "qtyDec": "Menge für {name} verringern",
+    "qtyInc": "Menge für {name} erhöhen",
+    "phStreet": "Hauptstrasse 12",
+    "phCity": "München",
+    "choosePayment": "Zahlungsart auswählen:",
+    "ageFull": "Ich bestätige, dass ich mindestens 16 Jahre alt bin, und nehme zur Kenntnis, dass Fahrzeuge und Umbausätze über 250 W ausschliesslich auf Privatgelände und Rennstrecken (Off-Road only) betrieben werden dürfen.",
+    "free": "Kostenlos",
+    "cryptoLine": "Krypto-Rabatt (bei Krypto-Zahlung):",
+    "regularTotal": "Regulärer Gesamtbetrag:"
   },
   "checkout": {
     "step1": "Kontaktdaten",
@@ -324,7 +386,7 @@
     "name": "Vollständiger Name",
     "email": "E-Mail-Adresse",
     "phone": "Telefonnummer (für Speditionsavisierung)",
-    "address": "Straße und Hausnummer",
+    "address": "Strasse und Hausnummer",
     "city": "Stadt",
     "zip": "Postleitzahl",
     "country": "Land",
@@ -341,7 +403,7 @@
     "totalCol": "BETRAG",
     "cryptoNotice": "5% Krypto-Sofortrabatt",
     "sepaBankName": "BANK",
-    "sepaHolder": "HOLDER",
+    "sepaHolder": "KONTOINHABER",
     "inquiryTitle": "Vielen Dank für Ihre Anfrage!",
     "inquirySubtitle": "Ticket erfolgreich eröffnet.",
     "b2bTitle": "Willkommen im Händlernetzwerk!",
@@ -352,8 +414,8 @@
   },
   "footer": {
     "brandDescription": "E-MOTO EUROPE ist Europas spezialisierter Hub für High-Performance E-Motos, E-MTB Umbausätze und gefahrgut-zertifizierte 72V Traktionsbatterien nach ADR Klasse 9.",
-    "legalNotice": "Reine Offroad-Modelle und Umbausätze >250W sind im Geltungsbereich der StVZO nicht für den öffentlichen Straßenverkehr zugelassen. 250W Pedelec-Systeme entsprechen EN 15194.",
-    "adrNotice": "Traktionsbatterien mit mehr als 100Wh unterliegen den europäischen Gefahrgutvorschriften ADR Klasse 9 (UN 3480 / UN 3481) und werden ausschließlich in UN-geprüften Spezialkartons per Spedition mit Hebebühne versandt.",
+    "legalNotice": "Reine Offroad-Modelle und Umbausätze >250W sind im Geltungsbereich der StVZO nicht für den öffentlichen Strassenverkehr zugelassen. 250W Pedelec-Systeme entsprechen EN 15194.",
+    "adrNotice": "Traktionsbatterien mit mehr als 100Wh unterliegen den europäischen Gefahrgutvorschriften ADR Klasse 9 (UN 3480 / UN 3481) und werden ausschliesslich in UN-geprüften Spezialkartons per Spedition mit Hebebühne versandt.",
     "dispatchNotice": "Express- und Gefahrgut-Speditionsversand in alle EU-Mitgliedstaaten und die Schweiz.",
     "rightsReserved": "Alle Rechte vorbehalten. Preise inkl. gesetzlicher 19% MwSt., zzgl. Versand.",
     "catalogCol": "Shop & Systeme",
@@ -376,71 +438,72 @@
     "ageGateConfirm": "Ich bin mindestens 16 Jahre alt",
     "ageGateLeave": "Abbrechen / Seite verlassen",
     "cookieTitle": "Datenschutz & Cookie-Einstellungen (DSGVO / TTDSG)",
-    "cookieText": "Wir verwenden ausschließlich technisch notwendige Cookies (z. B. für den Warenkorb und Spracheinstellungen). Es werden standardmäßig keinerlei Werbe- oder Tracking-Cookies an Dritte übermittelt.",
+    "cookieText": "Wir verwenden ausschliesslich technisch notwendige Cookies (z. B. für den Warenkorb und Spracheinstellungen). Es werden standardmässig keinerlei Werbe- oder Tracking-Cookies an Dritte übermittelt.",
     "cookieAccept": "Alle akzeptieren",
-    "cookieNecessary": "Nur notwendige Cookies"
+    "cookieNecessary": "Nur notwendige Cookies",
+    "noTrackers": "Keine Werbetracker"
   },
   "faqItems": [
     {
-      "question": "Sind Ihre E-Motos und Hochleistungs-Umbausätze für den öffentlichen Straßenverkehr (StVZO) zugelassen?",
-      "answer": "Nein, E-Motos und Umbausätze mit mehr als 250 Watt oder Geschwindigkeiten über 25 km/h sind reine Offroad-Sportgeräte ohne Straßenzulassung. Der Betrieb ist ausschließlich auf abgesperrtem Privatgelände oder speziellen Rennstrecken gestattet. Einzige Ausnahme ist unser 250W Pedelec-Kit nach EN 15194, das zu EN 15194 Pedelec-konform im Straßenverkehr gefahren werden darf."
+      "question": "Sind Ihre E-Motos für den Strassenverkehr (StVZO) zugelassen?",
+      "answer": "Nein. Unsere E-Motos sind ausschliesslich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) gedacht und nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Pedelecs nach EN 15194:2017+A1:2024 (250 W, 25 km/h) sind davon getrennt und in den Produktbeschreibungen gekennzeichnet."
     },
     {
-      "question": "Warum bieten Sie weder PayPal noch direkte Kreditkarteneingabe an?",
-      "answer": "High-Power E-Motos, Lithium-Traktionsbatterien nach ADR Klasse 9 und Motorsportkomponenten werden von Standard-US-Konsumenten-Gateways häufig wegen regulatorischer Pauschalklauseln blockiert. Wir setzen daher auf hochgradig sichere europäische Banküberweisung (SEPA Vorkasse / Instant), verifizierte Zahlarten wie Klarna, iDEAL, BLIK sowie Kryptowährungen mit 5% Direktrabatt."
+      "question": "Wo kann ich ein E-Motorrad kaufen und was kostet es?",
+      "answer": "Sie können ein E-Motorrad direkt bei E-MOTO EUROPE kaufen. Jede Produktseite zeigt den Preis in Euro, die Technischen Eckdaten nach Herstellerangabe und Hinweise zum Versand. Die Preise der E-Motos reichen vom vierstelligen bis in den niedrigen fünfstelligen Euro-Bereich, je nach Leistung und Akku."
     },
     {
-      "question": "Wie funktioniert der 5% Krypto-Rabatt (Bitcoin & USDT)?",
-      "answer": "Wählen Sie im Bestellformular Krypto als Zahlungsmethode. Der Rabatt von 5% wird im Warenkorb und in der Proforma-Rechnung automatisch in Abzug gebracht. Nach Auftragserfassung erhalten Sie unsere offizielle Wallet-Adresse sowie den tagesaktuellen Wechselkurs zur unkomplizierten Überweisung."
+      "question": "Welche Zahlungsarten gibt es und warum kein PayPal?",
+      "answer": "Sie zahlen per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Kryptowährung (BTC und USDT mit 5 % Rabatt). PayPal und direkte Kreditkartenzahlung bieten wir nicht an. Den Krypto-Rabatt ziehen wir im Warenkorb automatisch ab."
     },
     {
-      "question": "Wie erfolgt der Versand von 72V Traktionsbatterien und Komplettfahrzeugen?",
-      "answer": "Traktionsakkus über 100Wh werden gemäß internationalem Gefahrgutrecht ADR Klasse 9 (UN 3480/3481) in UN-geprüften Spezialverpackungen per Spedition versendet. Bei Komplettfahrzeugen erfolgt die Lieferung auf Palette mit Ladebordwand und vorheriger telefonischer Avisierung durch die Spedition."
+      "question": "Wie werden Akkus und Komplettfahrzeuge versendet?",
+      "answer": "Traktionsakkus über 100 Wh sind Gefahrgut der Klasse 9 und werden gemäss ADR Klasse 9 (UN 3480 / UN 3481) versendet. Komplettfahrzeuge und schwere Ware liefern wir per Spedition mit Hebebühne; Kleinteile und Zubehör gehen per Express."
     },
     {
-      "question": "Gibt es eine Garantie und wie sieht die Ersatzteilversorgung aus?",
-      "answer": "Alle Artikel unterliegen der gesetzlichen zweijährigen Gewährleistung nach deutschem BGB. In unserem Werkstattstützpunkt in Freising bei München lagern wir alle wesentlichen Verschleißteile wie Sinus-Controller, Smart-BMS, HiGo-Kabelbäume, Hall-Sensoren und Display-Einheiten für rasche Reparaturen."
+      "question": "In welche Länder liefern Sie und ab wann ist der Versand kostenlos?",
+      "answer": "Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Für Kleinteile und Zubehör ist der Versand ab 199 € kostenlos; für Spedition und Komplettfahrzeuge werden die Kosten vor der Bestellung angezeigt."
     },
     {
-      "question": "Kann ich als Händler oder Werkstatt zu Großhandelskonditionen (B2B) bestellen?",
-      "answer": "Ja. Gewerbliche Zweiradwerkstätten, Fachhändler und Rennsport-Teams mit verifizierter USt-IdNr. können über unser B2B-Großhandelsportal gestaffelte Rabatte, Direktbelieferung per Spedition sowie Priority-Teileversorgung anfragen. Nach Prüfung der Gewerbeanmeldung schalten wir Ihren Händler-Zugang innerhalb von 24 Stunden frei."
+      "question": "Gibt es Gewährleistung auf die Produkte?",
+      "answer": "Es gelten die gesetzlichen Gewährleistungsrechte der EU. Details zu Widerruf, Rückgabe und Gewährleistung finden Sie in unseren Rechtsinformationen; bei Fragen zu einem Modell hilft Ihnen unser Support per E-Mail oder WhatsApp."
     }
   ],
   "categories": [
     {
       "slug": "komplette-e-motos",
       "name": "Komplette E-Motos & Dirt Bikes",
-      "description": "Leistungsstarke elektrische Offroad-Motorräder, Trail-Bikes und Enduros für abgesperrte Strecken und Privatgelände.",
+      "description": "Elektrische Offroad-Motorräder von Sur-Ron, Talaria, Stark Varg, KTM und mehr – ausschliesslich für Privatgelände und Rennstrecken.",
       "legalStatus": "Reine Offroad-Sportgeräte (Nicht zulässig im Geltungsbereich der StVZO)"
     },
     {
       "slug": "e-bike-umbausaetze",
       "name": "E-Bike Umbausätze & Motoren",
-      "description": "Umrüstsätze für Fahrräder und Mountainbikes – von 250W StVZO-Pedelec-Kits bis zu 5000W Offroad-Kraftpaketen.",
+      "description": "Mittelmotor- und Nabenmotor-Kits, Displays und Bundles – vom 250-W-Pedelec-Kit bis zum Offroad-Antrieb.",
       "legalStatus": "Differenziert: 250W StVZO-konform / 1000W–5000W Offroad-Sportgeräte"
     },
     {
       "slug": "akkus-ladetechnik",
       "name": "Akkus & Ladetechnik (ADR 9)",
-      "description": "Gefahrgut-zertifizierte 52V, 60V und 72V Lithium-Traktionsbatterien mit Smart-BMS und Schnellladegeräte.",
+      "description": "Lithium-Traktionsakkus mit Smart-BMS, Versand als Gefahrgut nach ADR Klasse 9 (UN 3480 / UN 3481).",
       "legalStatus": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) Speditionsversand"
     },
     {
       "slug": "komponenten-drivetrain",
       "name": "Komponenten, Drivetrain & Cockpit",
-      "description": "Verstärkte Drehmomentstützen, CNC Gasgriffe, FOC Sinuswellen-Controller, Kettenkits und Bremsen.",
+      "description": "Controller, Gasgriffe und Antriebskomponenten für Sur-Ron, Talaria und Eigenbauten.",
       "legalStatus": "Offroad- und Tuning-Ersatzteile"
     },
     {
       "slug": "sicherheitsausruestung",
-      "name": "Sicherheitsausrüstung & Zubehör",
-      "description": "ECE 22.06 zertifizierte Helme, Downhill-Protektoren, E-Prüfzeichen LED-Scheinwerfer und Schwerlast-Heckträger.",
+      "name": "Schutzausrüstung & Zubehör",
+      "description": "Helme, Stiefel, Protektoren und Nackenschutz von Fox, Alpinestars, Leatt und weiteren Marken.",
       "legalStatus": "ECE & TÜV-geprüfte Sicherheitsausrüstung"
     },
     {
       "slug": "e-bikes-pedelecs",
       "name": "E-Bikes & Pedelecs",
-      "description": "Elektrofahrräder, E-Mountainbikes, Lasten- und Falträder europäischer und internationaler Hersteller – lieferbar in die EU und die Schweiz.",
+      "description": "E-Mountainbikes, Trekking-, Lasten- und Stadträder – Pedelecs nach EN 15194:2017+A1:2024 (250 W, 25 km/h).",
       "legalStatus": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die jeweilige EU-Ausführung"
     }
   ],
@@ -449,35 +512,35 @@
       "slug": "hyper-drive-2000w-motor-52v-akku-bundle",
       "name": "HYPER-DRIVE 2000W Motor & 52V Akku Bundle (inkl. CNC Gasgriff)",
       "shortDescription": "Kraftvoller 2000W bürstenloser Hecknabenmotor gepaart mit einem kapazitätsstarken 52V Lithium-Ionen-Akkupack und direktem CNC-Gasgriff.",
-      "description": "Verwandeln Sie Ihr Mountainbike in ein kompromissloses Offroad-Fahrzeug. Das Set beinhaltet einen extrem drehmomentstarken 2000W Hecknabenmotor, eingespeicht in eine verstärkte Aluminium-Hohlkammerfelge, einen 52V High-Discharge-Akku mit Smart-BMS, Sinuswellen-Controller, Farb-LCD-Display sowie verstärkte CNC Drehmomentstützen. Plug-and-Play Anschluss. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO.",
-      "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO."
+      "description": "Verwandeln Sie Ihr Mountainbike in ein kompromissloses Offroad-Fahrzeug. Das Set beinhaltet einen extrem drehmomentstarken 2000W Hecknabenmotor, eingespeicht in eine verstärkte Aluminium-Hohlkammerfelge, einen 52V High-Discharge-Akku mit Smart-BMS, Sinuswellen-Controller, Farb-LCD-Display sowie verstärkte CNC Drehmomentstützen. Plug-and-Play Anschluss. Ausschliesslich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO.",
+      "legalNotice": "Ausschliesslich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO."
     },
     {
       "slug": "2026-etm-rtr-sport-elektro-dirt-bike",
       "name": "2026 ETM™ RTR SPORT Elektro Dirt Bike",
       "shortDescription": "Das 2026 ETM RTR Sport bietet maximale Beschleunigung, sofortige Gasannahme und eine verstärkte Offroad-Fahrwerksgeometrie.",
-      "description": "Gebaut für anspruchsvolle Singletrails und Motocross-Strecken. Ausgestattet mit einem hocheffizienten bürstenlosen Motor, einstellbarem Upside-Down-Fahrwerk, hydraulischen 4-Kolben-Bremsen und bissiger Bereifung. Keine Kupplung, kein Benzin, sofortiges Drehmoment. Reines Offroad-Sportgerät ohne StVZO-Zulassung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition mit Hebebühne.",
-      "legalNotice": "Reines Offroad-Sportgerät ohne StVZO-Zulassung. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only)."
+      "description": "Gebaut für anspruchsvolle Singletrails und Motocross-Strecken. Ausgestattet mit einem hocheffizienten bürstenlosen Motor, einstellbarem Upside-Down-Fahrwerk, hydraulischen 4-Kolben-Bremsen und bissiger Bereifung. Keine Kupplung, kein Benzin, sofortiges Drehmoment. Reines Offroad-Sportgerät ohne StVZO-Zulassung. Gefahrguttransport gemäss ADR Klasse 9 (UN 3480 / UN 3481) per Spedition mit Hebebühne.",
+      "legalNotice": "Reines Offroad-Sportgerät ohne StVZO-Zulassung. Ausschliesslich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only)."
     },
     {
       "slug": "strike-cycles-shadow-72v-7kw-dirt-bike",
       "name": "Strike Cycles SHADOW 72V / 7kW Elektro Dirt Bike",
       "shortDescription": "7000W Peak Motocross-Power mit kompromissloser 72V-Architektur für höchste Endgeschwindigkeiten und extreme Steigungen.",
-      "description": "Die Strike Cycles SHADOW liefert brachiale 72V-Performance. Entwickelt mit einem ultraleichten Aluminium-Brückenrahmen, 7kW Spitzenleistung, voll einstellbarer Dämpfung und Motocross-Standardrädern. Unbändige Offroad-Performance für Trails und private Tracks. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Gefahrguttransport gemäß ADR Klasse 9.",
-      "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO."
+      "description": "Die Strike Cycles SHADOW liefert brachiale 72V-Performance. Entwickelt mit einem ultraleichten Aluminium-Brückenrahmen, 7kW Spitzenleistung, voll einstellbarer Dämpfung und Motocross-Standardrädern. Unbändige Offroad-Performance für Trails und private Tracks. Ausschliesslich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Gefahrguttransport gemäss ADR Klasse 9.",
+      "legalNotice": "Ausschliesslich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO."
     },
     {
       "slug": "ultra-drive-3000w-motor-72v-batterie-bundle",
       "name": "ULTRA-DRIVE 3000W Motor & 72V Batterie Bundle",
       "shortDescription": "3000W Hecknabenmotor kombiniert mit einem thermisch stabilen 72V High-Amp Akkupack, programmierbarem Controller und Zubehör.",
-      "description": "Das ultimative Performance-Paket für eigene Umbauten. Beinhaltet einen robusten 3000W Hochleistungsmotor mit Temperaturüberwachung, massiven 72V Traktionsakku mit Hochstromzellen, programmierbaren 80A Sinus-Controller mit Rekuperation, Vollfarb-Display und lasergeschnittenen Drehmomentstützen. Reines Offroad-Setup. Gefahrguttransport gemäß ADR Klasse 9.",
-      "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO."
+      "description": "Das ultimative Performance-Paket für eigene Umbauten. Beinhaltet einen robusten 3000W Hochleistungsmotor mit Temperaturüberwachung, massiven 72V Traktionsakku mit Hochstromzellen, programmierbaren 80A Sinus-Controller mit Rekuperation, Vollfarb-Display und lasergeschnittenen Drehmomentstützen. Reines Offroad-Setup. Gefahrguttransport gemäss ADR Klasse 9.",
+      "legalNotice": "Ausschliesslich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO."
     },
     {
       "slug": "genuine-fx-cnc-praezisions-gasgriff",
       "name": "Genuine FX CNC Präzisions-Gasgriff (Passend für Sur-Ron / Talaria / DIY)",
       "shortDescription": "Hochpräziser CNC-Aluminium Gasdrehgriff mit kugelgelagertem Lauf für lineare, ruckfreie Gasannahme ohne Totbereich.",
-      "description": "Verhindert ruckartiges Anfahren und Schläge im Antriebsstrang. Aus dem Vollen gefrästes 6061-T6 Flugzeug-Aluminium, kontaktlose Hall-Sensoren und langlebige Doppelkugellager machen diesen Griff zum Maßstab für Sur-Ron, Talaria und leistungsstarke Umbauten. Plug-and-Play mit wasserdichtem HiGo-Steckverbinder.",
+      "description": "Verhindert ruckartiges Anfahren und Schläge im Antriebsstrang. Aus dem Vollen gefrästes 6061-T6 Flugzeug-Aluminium, kontaktlose Hall-Sensoren und langlebige Doppelkugellager machen diesen Griff zum Massstab für Sur-Ron, Talaria und leistungsstarke Umbauten. Plug-and-Play mit wasserdichtem HiGo-Steckverbinder.",
       "legalNotice": "Tuning- und Rennsport-Komponente für E-Motos und Offroad-Bikes."
     },
     {
@@ -485,14 +548,14 @@
       "name": "250W Pedelec Umbausatz (EN 15194 konform)",
       "shortDescription": "250W Pedelec-Umbausatz nach EN 15194 mit Tretsensor und automatischer Abschaltung bei 25 km/h.",
       "description": "Rüsten Sie Ihr Fahrrad zum Pedelec um. Der Satz entspricht EN 15194:2017+A1:2024: 250W Nenndauerleistung, Motorunterstützung nur beim Treten bis max. 25 km/h. Inklusive 36V Rahmenakku, Drehmoment-Sensor-Tretlager und Display mit Schiebehilfe.",
-      "legalNotice": "Pedelec-konform nach EN 15194:2017+A1:2024 (250W, 25 km/h). Die Zulässigkeit im Straßenverkehr hängt vom fertig umgebauten Fahrrad und der korrekten Montage ab und liegt in der Verantwortung des Betreibers. Akku: Gefahrguttransport gemäß ADR Klasse 9 (UN 3480)."
+      "legalNotice": "Pedelec-konform nach EN 15194:2017+A1:2024 (250W, 25 km/h). Die Zulässigkeit im Strassenverkehr hängt vom fertig umgebauten Fahrrad und der korrekten Montage ab und liegt in der Verantwortung des Betreibers. Akku: Gefahrguttransport gemäss ADR Klasse 9 (UN 3480)."
     },
     {
       "slug": "72v-42ah-traktionsakku-smart-bms-adr9",
       "name": "APEX High-Rate 72V 42Ah Traktionsakku (Smart Bluetooth BMS, 3024Wh)",
       "shortDescription": "Hochstromfeste 72V Traktionsbatterie mit Molicel P42A Zellen und 150A Smart BMS für maximale Dauerbelastung.",
-      "description": "Speziell konzipiert für anspruchsvolle 72V E-Motos und Renneinsätze. Ausgestattet mit Molicel INR-21700-P42A Hochstromzellen, reinem Nickelblech-Laserschweißverfahren und integriertem Bluetooth Smart BMS zur Überwachung jeder Einzelzelle per iOS/Android App. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480) im geprüften Stahl-Verbundgehäuse.",
-      "legalNotice": "Gefahrguttransport gemäß ADR Klasse 9 (UN 3480). Nur für den Offroad- und Renneinsatz."
+      "description": "Speziell konzipiert für anspruchsvolle 72V E-Motos und Renneinsätze. Ausgestattet mit Molicel INR-21700-P42A Hochstromzellen, reinem Nickelblech-Laserschweissverfahren und integriertem Bluetooth Smart BMS zur Überwachung jeder Einzelzelle per iOS/Android App. Gefahrguttransport gemäss ADR Klasse 9 (UN 3480) im geprüften Stahl-Verbundgehäuse.",
+      "legalNotice": "Gefahrguttransport gemäss ADR Klasse 9 (UN 3480). Nur für den Offroad- und Renneinsatz."
     },
     {
       "slug": "torp-tc500-controller-sur-ron-talaria",
@@ -1111,7 +1174,7 @@
       "slug": "segway-xyber",
       "name": "Segway Xyber",
       "shortDescription": "Segway Xyber kaufen – E-Bike im Moto-Style (Typ / Rahmen E-Moto Style). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
-      "description": "Segway Xyber ist ein E-Bike im Moto-Style für Style, Komfort und Spaß abseits befestigter Wege. Technische Eckdaten: Typ / Rahmen E-Moto Style. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäss ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Segway Xyber mit Versand in die Schweiz, nach Deutschland und in alle EU-27-Staaten. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+      "description": "Segway Xyber ist ein E-Bike im Moto-Style für Style, Komfort und Spass abseits befestigter Wege. Technische Eckdaten: Typ / Rahmen E-Moto Style. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäss ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Segway Xyber mit Versand in die Schweiz, nach Deutschland und in alle EU-27-Staaten. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
       "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschliesslich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
       "specs": {
         "frame": "E-Moto Style"
@@ -1131,7 +1194,7 @@
           "segway xyber technische daten",
           "segway xyber erfahrungen",
           "segway xyber reichweite",
-          "segway xyber rahmengröße",
+          "segway xyber rahmengrösse",
           "segway xyber gewicht"
         ]
       },
@@ -1167,7 +1230,7 @@
           "engwe m20 technische daten",
           "engwe m20 erfahrungen",
           "engwe m20 reichweite",
-          "engwe m20 rahmengröße",
+          "engwe m20 rahmengrösse",
           "engwe m20 gewicht"
         ]
       },
@@ -1203,7 +1266,7 @@
           "engwe ep-2 pro technische daten",
           "engwe ep-2 pro erfahrungen",
           "engwe ep-2 pro reichweite",
-          "engwe ep-2 pro rahmengröße",
+          "engwe ep-2 pro rahmengrösse",
           "engwe ep-2 pro gewicht"
         ]
       },
@@ -1239,7 +1302,7 @@
           "engwe ep-2 boost technische daten",
           "engwe ep-2 boost erfahrungen",
           "engwe ep-2 boost reichweite",
-          "engwe ep-2 boost rahmengröße",
+          "engwe ep-2 boost rahmengrösse",
           "engwe ep-2 boost gewicht"
         ]
       },
@@ -1275,7 +1338,7 @@
           "engwe l20 technische daten",
           "engwe l20 erfahrungen",
           "engwe l20 reichweite",
-          "engwe l20 rahmengröße",
+          "engwe l20 rahmengrösse",
           "engwe l20 gewicht"
         ]
       },
@@ -1311,7 +1374,7 @@
           "engwe e26 technische daten",
           "engwe e26 erfahrungen",
           "engwe e26 reichweite",
-          "engwe e26 rahmengröße",
+          "engwe e26 rahmengrösse",
           "engwe e26 gewicht"
         ]
       },
@@ -1345,7 +1408,7 @@
           "engwe x26 technische daten",
           "engwe x26 erfahrungen",
           "engwe x26 reichweite",
-          "engwe x26 rahmengröße",
+          "engwe x26 rahmengrösse",
           "engwe x26 gewicht"
         ]
       },
@@ -1381,7 +1444,7 @@
           "engwe le20 technische daten",
           "engwe le20 erfahrungen",
           "engwe le20 reichweite",
-          "engwe le20 rahmengröße",
+          "engwe le20 rahmengrösse",
           "engwe le20 gewicht"
         ]
       },
@@ -1416,7 +1479,7 @@
           "engwe t14 technische daten",
           "engwe t14 erfahrungen",
           "engwe t14 reichweite",
-          "engwe t14 rahmengröße",
+          "engwe t14 rahmengrösse",
           "engwe t14 gewicht"
         ]
       },
@@ -1452,7 +1515,7 @@
           "engwe engine x technische daten",
           "engwe engine x erfahrungen",
           "engwe engine x reichweite",
-          "engwe engine x rahmengröße",
+          "engwe engine x rahmengrösse",
           "engwe engine x gewicht"
         ]
       },
@@ -1488,7 +1551,7 @@
           "engwe engine pro technische daten",
           "engwe engine pro erfahrungen",
           "engwe engine pro reichweite",
-          "engwe engine pro rahmengröße",
+          "engwe engine pro rahmengrösse",
           "engwe engine pro gewicht"
         ]
       },
@@ -1523,7 +1586,7 @@
           "engwe p275 technische daten",
           "engwe p275 erfahrungen",
           "engwe p275 reichweite",
-          "engwe p275 rahmengröße",
+          "engwe p275 rahmengrösse",
           "engwe p275 gewicht"
         ]
       },
@@ -1558,7 +1621,7 @@
           "fiido c21 technische daten",
           "fiido c21 erfahrungen",
           "fiido c21 reichweite",
-          "fiido c21 rahmengröße",
+          "fiido c21 rahmengrösse",
           "fiido c21 gewicht"
         ]
       },
@@ -1594,7 +1657,7 @@
           "fiido c11 technische daten",
           "fiido c11 erfahrungen",
           "fiido c11 reichweite",
-          "fiido c11 rahmengröße",
+          "fiido c11 rahmengrösse",
           "fiido c11 gewicht"
         ]
       },
@@ -1630,7 +1693,7 @@
           "fiido m1 pro technische daten",
           "fiido m1 pro erfahrungen",
           "fiido m1 pro reichweite",
-          "fiido m1 pro rahmengröße",
+          "fiido m1 pro rahmengrösse",
           "fiido m1 pro gewicht"
         ]
       },
@@ -1666,7 +1729,7 @@
           "fiido titan technische daten",
           "fiido titan erfahrungen",
           "fiido titan reichweite",
-          "fiido titan rahmengröße",
+          "fiido titan rahmengrösse",
           "fiido titan gewicht"
         ]
       },
@@ -1702,7 +1765,7 @@
           "fiido d11 technische daten",
           "fiido d11 erfahrungen",
           "fiido d11 reichweite",
-          "fiido d11 rahmengröße",
+          "fiido d11 rahmengrösse",
           "fiido d11 gewicht"
         ]
       },
@@ -1738,7 +1801,7 @@
           "fiido x technische daten",
           "fiido x erfahrungen",
           "fiido x reichweite",
-          "fiido x rahmengröße",
+          "fiido x rahmengrösse",
           "fiido x gewicht"
         ]
       },
@@ -1773,7 +1836,7 @@
           "fiido air technische daten",
           "fiido air erfahrungen",
           "fiido air reichweite",
-          "fiido air rahmengröße",
+          "fiido air rahmengrösse",
           "fiido air gewicht"
         ]
       },
@@ -1809,7 +1872,7 @@
           "ado air 20 technische daten",
           "ado air 20 erfahrungen",
           "ado air 20 reichweite",
-          "ado air 20 rahmengröße",
+          "ado air 20 rahmengrösse",
           "ado air 20 gewicht"
         ]
       },
@@ -1845,7 +1908,7 @@
           "ado air 28 technische daten",
           "ado air 28 erfahrungen",
           "ado air 28 reichweite",
-          "ado air 28 rahmengröße",
+          "ado air 28 rahmengrösse",
           "ado air 28 gewicht"
         ]
       },
@@ -1879,7 +1942,7 @@
           "ado a20 technische daten",
           "ado a20 erfahrungen",
           "ado a20 reichweite",
-          "ado a20 rahmengröße",
+          "ado a20 rahmengrösse",
           "ado a20 gewicht"
         ]
       },
@@ -1913,7 +1976,7 @@
           "eleglide m1 plus technische daten",
           "eleglide m1 plus erfahrungen",
           "eleglide m1 plus reichweite",
-          "eleglide m1 plus rahmengröße",
+          "eleglide m1 plus rahmengrösse",
           "eleglide m1 plus gewicht"
         ]
       },
@@ -1949,7 +2012,7 @@
           "eleglide t1 technische daten",
           "eleglide t1 erfahrungen",
           "eleglide t1 reichweite",
-          "eleglide t1 rahmengröße",
+          "eleglide t1 rahmengrösse",
           "eleglide t1 gewicht"
         ]
       },
@@ -1982,7 +2045,7 @@
           "eleglide c1 technische daten",
           "eleglide c1 erfahrungen",
           "eleglide c1 reichweite",
-          "eleglide c1 rahmengröße",
+          "eleglide c1 rahmengrösse",
           "eleglide c1 gewicht"
         ]
       },
@@ -2015,7 +2078,7 @@
           "lankeleisi mg740 plus technische daten",
           "lankeleisi mg740 plus erfahrungen",
           "lankeleisi mg740 plus reichweite",
-          "lankeleisi mg740 plus rahmengröße",
+          "lankeleisi mg740 plus rahmengrösse",
           "lankeleisi mg740 plus gewicht"
         ]
       },
@@ -2047,7 +2110,7 @@
           "lankeleisi rv800 plus technische daten",
           "lankeleisi rv800 plus erfahrungen",
           "lankeleisi rv800 plus reichweite",
-          "lankeleisi rv800 plus rahmengröße",
+          "lankeleisi rv800 plus rahmengrösse",
           "lankeleisi rv800 plus gewicht"
         ]
       },
@@ -2078,7 +2141,7 @@
           "lankeleisi x3000 plus technische daten",
           "lankeleisi x3000 plus erfahrungen",
           "lankeleisi x3000 plus reichweite",
-          "lankeleisi x3000 plus rahmengröße",
+          "lankeleisi x3000 plus rahmengrösse",
           "lankeleisi x3000 plus gewicht"
         ]
       },
@@ -2112,7 +2175,7 @@
           "himiway zebra technische daten",
           "himiway zebra erfahrungen",
           "himiway zebra reichweite",
-          "himiway zebra rahmengröße",
+          "himiway zebra rahmengrösse",
           "himiway zebra gewicht"
         ]
       },
@@ -2148,7 +2211,7 @@
           "himiway cruiser technische daten",
           "himiway cruiser erfahrungen",
           "himiway cruiser reichweite",
-          "himiway cruiser rahmengröße",
+          "himiway cruiser rahmengrösse",
           "himiway cruiser gewicht"
         ]
       },
@@ -2184,7 +2247,7 @@
           "himiway d5 technische daten",
           "himiway d5 erfahrungen",
           "himiway d5 reichweite",
-          "himiway d5 rahmengröße",
+          "himiway d5 rahmengrösse",
           "himiway d5 gewicht"
         ]
       },
@@ -2220,7 +2283,7 @@
           "cube reaction hybrid technische daten",
           "cube reaction hybrid erfahrungen",
           "cube reaction hybrid reichweite",
-          "cube reaction hybrid rahmengröße",
+          "cube reaction hybrid rahmengrösse",
           "cube reaction hybrid gewicht"
         ]
       },
@@ -2255,7 +2318,7 @@
           "cube stereo hybrid technische daten",
           "cube stereo hybrid erfahrungen",
           "cube stereo hybrid reichweite",
-          "cube stereo hybrid rahmengröße",
+          "cube stereo hybrid rahmengrösse",
           "cube stereo hybrid gewicht"
         ]
       },
@@ -2291,7 +2354,7 @@
           "cube stereo hybrid 160 technische daten",
           "cube stereo hybrid 160 erfahrungen",
           "cube stereo hybrid 160 reichweite",
-          "cube stereo hybrid 160 rahmengröße",
+          "cube stereo hybrid 160 rahmengrösse",
           "cube stereo hybrid 160 gewicht"
         ]
       },
@@ -2327,7 +2390,7 @@
           "cube kathmandu hybrid technische daten",
           "cube kathmandu hybrid erfahrungen",
           "cube kathmandu hybrid reichweite",
-          "cube kathmandu hybrid rahmengröße",
+          "cube kathmandu hybrid rahmengrösse",
           "cube kathmandu hybrid gewicht"
         ]
       },
@@ -2363,7 +2426,7 @@
           "cube touring hybrid technische daten",
           "cube touring hybrid erfahrungen",
           "cube touring hybrid reichweite",
-          "cube touring hybrid rahmengröße",
+          "cube touring hybrid rahmengrösse",
           "cube touring hybrid gewicht"
         ]
       },
@@ -2398,7 +2461,7 @@
           "cube nuride hybrid technische daten",
           "cube nuride hybrid erfahrungen",
           "cube nuride hybrid reichweite",
-          "cube nuride hybrid rahmengröße",
+          "cube nuride hybrid rahmengrösse",
           "cube nuride hybrid gewicht"
         ]
       },
@@ -2434,7 +2497,7 @@
           "cube supreme hybrid technische daten",
           "cube supreme hybrid erfahrungen",
           "cube supreme hybrid reichweite",
-          "cube supreme hybrid rahmengröße",
+          "cube supreme hybrid rahmengrösse",
           "cube supreme hybrid gewicht"
         ]
       },
@@ -2470,7 +2533,7 @@
           "haibike trekking technische daten",
           "haibike trekking erfahrungen",
           "haibike trekking reichweite",
-          "haibike trekking rahmengröße",
+          "haibike trekking rahmengrösse",
           "haibike trekking gewicht"
         ]
       },
@@ -2505,7 +2568,7 @@
           "haibike allmtn technische daten",
           "haibike allmtn erfahrungen",
           "haibike allmtn reichweite",
-          "haibike allmtn rahmengröße",
+          "haibike allmtn rahmengrösse",
           "haibike allmtn gewicht"
         ]
       },
@@ -2541,7 +2604,7 @@
           "haibike sduro technische daten",
           "haibike sduro erfahrungen",
           "haibike sduro reichweite",
-          "haibike sduro rahmengröße",
+          "haibike sduro rahmengrösse",
           "haibike sduro gewicht"
         ]
       },
@@ -2576,7 +2639,7 @@
           "haibike hardseven technische daten",
           "haibike hardseven erfahrungen",
           "haibike hardseven reichweite",
-          "haibike hardseven rahmengröße",
+          "haibike hardseven rahmengrösse",
           "haibike hardseven gewicht"
         ]
       },
@@ -2611,7 +2674,7 @@
           "haibike nduro technische daten",
           "haibike nduro erfahrungen",
           "haibike nduro reichweite",
-          "haibike nduro rahmengröße",
+          "haibike nduro rahmengrösse",
           "haibike nduro gewicht"
         ]
       },
@@ -2646,7 +2709,7 @@
           "haibike alltrack technische daten",
           "haibike alltrack erfahrungen",
           "haibike alltrack reichweite",
-          "haibike alltrack rahmengröße",
+          "haibike alltrack rahmengrösse",
           "haibike alltrack gewicht"
         ]
       },
@@ -2957,7 +3020,7 @@
           "alpinestars tech 7 online bestellen"
         ],
         "tags": [
-          "alpinestars tech 7 größentabelle",
+          "alpinestars tech 7 grössentabelle",
           "alpinestars tech 7 technische daten",
           "alpinestars tech 7 erfahrungen",
           "alpinestars tech 7 passform",
@@ -2988,7 +3051,7 @@
           "alpinestars tech 10 online bestellen"
         ],
         "tags": [
-          "alpinestars tech 10 größentabelle",
+          "alpinestars tech 10 grössentabelle",
           "alpinestars tech 10 technische daten",
           "alpinestars tech 10 erfahrungen",
           "alpinestars tech 10 passform",
@@ -3019,7 +3082,7 @@
           "alpinestars tech 3 online bestellen"
         ],
         "tags": [
-          "alpinestars tech 3 größentabelle",
+          "alpinestars tech 3 grössentabelle",
           "alpinestars tech 3 technische daten",
           "alpinestars tech 3 erfahrungen",
           "alpinestars tech 3 passform",
@@ -3049,7 +3112,7 @@
           "alpinestars bionic online bestellen"
         ],
         "tags": [
-          "alpinestars bionic größentabelle",
+          "alpinestars bionic grössentabelle",
           "alpinestars bionic technische daten",
           "alpinestars bionic erfahrungen",
           "alpinestars bionic passform",
@@ -3080,7 +3143,7 @@
           "fox v1 online bestellen"
         ],
         "tags": [
-          "fox v1 größentabelle",
+          "fox v1 grössentabelle",
           "fox v1 technische daten",
           "fox v1 erfahrungen",
           "fox v1 passform",
@@ -3112,7 +3175,7 @@
           "fox v3 online bestellen"
         ],
         "tags": [
-          "fox v3 größentabelle",
+          "fox v3 grössentabelle",
           "fox v3 technische daten",
           "fox v3 erfahrungen",
           "fox v3 passform",
@@ -3144,7 +3207,7 @@
           "fox v3 rs online bestellen"
         ],
         "tags": [
-          "fox v3 rs größentabelle",
+          "fox v3 rs grössentabelle",
           "fox v3 rs technische daten",
           "fox v3 rs erfahrungen",
           "fox v3 rs passform",
@@ -3175,7 +3238,7 @@
           "fox instinct online bestellen"
         ],
         "tags": [
-          "fox instinct größentabelle",
+          "fox instinct grössentabelle",
           "fox instinct technische daten",
           "fox instinct erfahrungen",
           "fox instinct passform",
@@ -3206,7 +3269,7 @@
           "fox comp online bestellen"
         ],
         "tags": [
-          "fox comp größentabelle",
+          "fox comp grössentabelle",
           "fox comp technische daten",
           "fox comp erfahrungen",
           "fox comp passform",
@@ -3236,7 +3299,7 @@
           "fox titan online bestellen"
         ],
         "tags": [
-          "fox titan größentabelle",
+          "fox titan grössentabelle",
           "fox titan technische daten",
           "fox titan erfahrungen",
           "fox titan passform",
@@ -3264,7 +3327,7 @@
           "fox handschuhe online bestellen"
         ],
         "tags": [
-          "fox handschuhe größentabelle",
+          "fox handschuhe grössentabelle",
           "fox handschuhe technische daten",
           "fox handschuhe erfahrungen",
           "fox handschuhe passform",
@@ -3292,7 +3355,7 @@
           "leatt neck brace online bestellen"
         ],
         "tags": [
-          "leatt neck brace größentabelle",
+          "leatt neck brace grössentabelle",
           "leatt neck brace technische daten",
           "leatt neck brace erfahrungen",
           "leatt neck brace passform",
@@ -3322,7 +3385,7 @@
           "leatt body protector online bestellen"
         ],
         "tags": [
-          "leatt body protector größentabelle",
+          "leatt body protector grössentabelle",
           "leatt body protector technische daten",
           "leatt body protector erfahrungen",
           "leatt body protector passform",
@@ -3352,7 +3415,7 @@
           "leatt 3.5 online bestellen"
         ],
         "tags": [
-          "leatt 3.5 größentabelle",
+          "leatt 3.5 grössentabelle",
           "leatt 3.5 technische daten",
           "leatt 3.5 erfahrungen",
           "leatt 3.5 passform",
@@ -3383,7 +3446,7 @@
           "leatt 7.5 online bestellen"
         ],
         "tags": [
-          "leatt 7.5 größentabelle",
+          "leatt 7.5 grössentabelle",
           "leatt 7.5 technische daten",
           "leatt 7.5 erfahrungen",
           "leatt 7.5 passform",
@@ -3414,7 +3477,7 @@
           "troy lee designs se5 online bestellen"
         ],
         "tags": [
-          "troy lee designs se5 größentabelle",
+          "troy lee designs se5 grössentabelle",
           "troy lee designs se5 technische daten",
           "troy lee designs se5 erfahrungen",
           "troy lee designs se5 passform",
@@ -3445,7 +3508,7 @@
           "ixs trigger online bestellen"
         ],
         "tags": [
-          "ixs trigger größentabelle",
+          "ixs trigger grössentabelle",
           "ixs trigger technische daten",
           "ixs trigger erfahrungen",
           "ixs trigger passform",
@@ -3486,7 +3549,7 @@
           "specialized turbo levo technische daten",
           "specialized turbo levo erfahrungen",
           "specialized turbo levo reichweite",
-          "specialized turbo levo rahmengröße",
+          "specialized turbo levo rahmengrösse",
           "specialized turbo levo gewicht"
         ]
       },
@@ -3521,7 +3584,7 @@
           "orbea wild technische daten",
           "orbea wild erfahrungen",
           "orbea wild reichweite",
-          "orbea wild rahmengröße",
+          "orbea wild rahmengrösse",
           "orbea wild gewicht"
         ]
       },
@@ -3557,7 +3620,7 @@
           "orbea rise technische daten",
           "orbea rise erfahrungen",
           "orbea rise reichweite",
-          "orbea rise rahmengröße",
+          "orbea rise rahmengrösse",
           "orbea rise gewicht"
         ]
       },
@@ -3592,7 +3655,7 @@
           "ktm macina technische daten",
           "ktm macina erfahrungen",
           "ktm macina reichweite",
-          "ktm macina rahmengröße",
+          "ktm macina rahmengrösse",
           "ktm macina gewicht"
         ]
       },
@@ -3628,7 +3691,7 @@
           "tenways cgo600 technische daten",
           "tenways cgo600 erfahrungen",
           "tenways cgo600 reichweite",
-          "tenways cgo600 rahmengröße",
+          "tenways cgo600 rahmengrösse",
           "tenways cgo600 gewicht"
         ]
       },
@@ -3662,7 +3725,7 @@
           "vanmoof s3 technische daten",
           "vanmoof s3 erfahrungen",
           "vanmoof s3 reichweite",
-          "vanmoof s3 rahmengröße",
+          "vanmoof s3 rahmengrösse",
           "vanmoof s3 gewicht"
         ]
       },
@@ -3698,7 +3761,7 @@
           "kalkhoff endeavour technische daten",
           "kalkhoff endeavour erfahrungen",
           "kalkhoff endeavour reichweite",
-          "kalkhoff endeavour rahmengröße",
+          "kalkhoff endeavour rahmengrösse",
           "kalkhoff endeavour gewicht"
         ]
       },
@@ -3733,7 +3796,7 @@
           "cannondale moterra technische daten",
           "cannondale moterra erfahrungen",
           "cannondale moterra reichweite",
-          "cannondale moterra rahmengröße",
+          "cannondale moterra rahmengrösse",
           "cannondale moterra gewicht"
         ]
       },
@@ -3769,7 +3832,7 @@
           "gazelle grenoble technische daten",
           "gazelle grenoble erfahrungen",
           "gazelle grenoble reichweite",
-          "gazelle grenoble rahmengröße",
+          "gazelle grenoble rahmengrösse",
           "gazelle grenoble gewicht"
         ]
       },
@@ -3805,7 +3868,7 @@
           "tern gsd technische daten",
           "tern gsd erfahrungen",
           "tern gsd reichweite",
-          "tern gsd rahmengröße",
+          "tern gsd rahmengrösse",
           "tern gsd gewicht"
         ]
       },
@@ -3841,7 +3904,7 @@
           "gazelle paris c7 technische daten",
           "gazelle paris c7 erfahrungen",
           "gazelle paris c7 reichweite",
-          "gazelle paris c7 rahmengröße",
+          "gazelle paris c7 rahmengrösse",
           "gazelle paris c7 gewicht"
         ]
       },
@@ -3877,7 +3940,7 @@
           "trek rail technische daten",
           "trek rail erfahrungen",
           "trek rail reichweite",
-          "trek rail rahmengröße",
+          "trek rail rahmengrösse",
           "trek rail gewicht"
         ]
       },
@@ -3912,7 +3975,7 @@
           "tenways ago x technische daten",
           "tenways ago x erfahrungen",
           "tenways ago x reichweite",
-          "tenways ago x rahmengröße",
+          "tenways ago x rahmengrösse",
           "tenways ago x gewicht"
         ]
       },
@@ -3947,7 +4010,7 @@
           "mondraker crafty technische daten",
           "mondraker crafty erfahrungen",
           "mondraker crafty reichweite",
-          "mondraker crafty rahmengröße",
+          "mondraker crafty rahmengrösse",
           "mondraker crafty gewicht"
         ]
       },
@@ -3983,7 +4046,7 @@
           "focus jam2 technische daten",
           "focus jam2 erfahrungen",
           "focus jam2 reichweite",
-          "focus jam2 rahmengröße",
+          "focus jam2 rahmengrösse",
           "focus jam2 gewicht"
         ]
       },
@@ -4019,7 +4082,7 @@
           "trek powerfly technische daten",
           "trek powerfly erfahrungen",
           "trek powerfly reichweite",
-          "trek powerfly rahmengröße",
+          "trek powerfly rahmengrösse",
           "trek powerfly gewicht"
         ]
       },
@@ -4053,7 +4116,7 @@
           "vanmoof s5 technische daten",
           "vanmoof s5 erfahrungen",
           "vanmoof s5 reichweite",
-          "vanmoof s5 rahmengröße",
+          "vanmoof s5 rahmengrösse",
           "vanmoof s5 gewicht"
         ]
       },
@@ -4088,7 +4151,7 @@
           "brompton electric technische daten",
           "brompton electric erfahrungen",
           "brompton electric reichweite",
-          "brompton electric rahmengröße",
+          "brompton electric rahmengrösse",
           "brompton electric gewicht"
         ]
       },
@@ -4123,7 +4186,7 @@
           "urban arrow family technische daten",
           "urban arrow family erfahrungen",
           "urban arrow family reichweite",
-          "urban arrow family rahmengröße",
+          "urban arrow family rahmengrösse",
           "urban arrow family gewicht"
         ]
       },
@@ -4189,7 +4252,7 @@
           "lapierre overvolt technische daten",
           "lapierre overvolt erfahrungen",
           "lapierre overvolt reichweite",
-          "lapierre overvolt rahmengröße",
+          "lapierre overvolt rahmengrösse",
           "lapierre overvolt gewicht"
         ]
       },
@@ -4225,7 +4288,7 @@
           "cube reaction hybrid pro technische daten",
           "cube reaction hybrid pro erfahrungen",
           "cube reaction hybrid pro reichweite",
-          "cube reaction hybrid pro rahmengröße",
+          "cube reaction hybrid pro rahmengrösse",
           "cube reaction hybrid pro gewicht"
         ]
       },
@@ -4262,7 +4325,7 @@
           "gazelle ultimate c380 technische daten",
           "gazelle ultimate c380 erfahrungen",
           "gazelle ultimate c380 reichweite",
-          "gazelle ultimate c380 rahmengröße",
+          "gazelle ultimate c380 rahmengrösse",
           "gazelle ultimate c380 gewicht"
         ]
       },
@@ -4297,7 +4360,7 @@
           "specialized turbo vado technische daten",
           "specialized turbo vado erfahrungen",
           "specialized turbo vado reichweite",
-          "specialized turbo vado rahmengröße",
+          "specialized turbo vado rahmengrösse",
           "specialized turbo vado gewicht"
         ]
       },
@@ -4333,7 +4396,7 @@
           "specialized turbo levo sl technische daten",
           "specialized turbo levo sl erfahrungen",
           "specialized turbo levo sl reichweite",
-          "specialized turbo levo sl rahmengröße",
+          "specialized turbo levo sl rahmengrösse",
           "specialized turbo levo sl gewicht"
         ]
       },
@@ -4367,7 +4430,7 @@
           "giant talon e+ technische daten",
           "giant talon e+ erfahrungen",
           "giant talon e+ reichweite",
-          "giant talon e+ rahmengröße",
+          "giant talon e+ rahmengrösse",
           "giant talon e+ gewicht"
         ]
       },
@@ -4403,7 +4466,7 @@
           "scott patron technische daten",
           "scott patron erfahrungen",
           "scott patron reichweite",
-          "scott patron rahmengröße",
+          "scott patron rahmengrösse",
           "scott patron gewicht"
         ]
       },
@@ -4472,7 +4535,7 @@
           "canyon spectral on technische daten",
           "canyon spectral on erfahrungen",
           "canyon spectral on reichweite",
-          "canyon spectral on rahmengröße",
+          "canyon spectral on rahmengrösse",
           "canyon spectral on gewicht"
         ]
       },
@@ -4508,7 +4571,7 @@
           "giant explore e+ technische daten",
           "giant explore e+ erfahrungen",
           "giant explore e+ reichweite",
-          "giant explore e+ rahmengröße",
+          "giant explore e+ rahmengrösse",
           "giant explore e+ gewicht"
         ]
       },
@@ -4544,7 +4607,7 @@
           "tern hsd technische daten",
           "tern hsd erfahrungen",
           "tern hsd reichweite",
-          "tern hsd rahmengröße",
+          "tern hsd rahmengrösse",
           "tern hsd gewicht"
         ]
       },
@@ -4580,7 +4643,7 @@
           "babboe curve technische daten",
           "babboe curve erfahrungen",
           "babboe curve reichweite",
-          "babboe curve rahmengröße",
+          "babboe curve rahmengrösse",
           "babboe curve gewicht"
         ]
       },
@@ -4625,7 +4688,7 @@
       "slug": "super73-rx",
       "name": "Super73-RX",
       "shortDescription": "Super73-RX kaufen – E-Bike im Moto-Style (Akku 960 Wh, Typ / Rahmen E-Moto Style). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
-      "description": "Super73-RX ist ein E-Bike im Moto-Style für Style, Komfort und Spaß abseits befestigter Wege. Technische Eckdaten: Akku 960 Wh; Typ / Rahmen E-Moto Style. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Diese Leistungsklasse ist nicht als Pedelec eingestuft. Ausschliesslich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäss ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Super73-RX mit Versand in die Schweiz, nach Deutschland und in alle EU-27-Staaten. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+      "description": "Super73-RX ist ein E-Bike im Moto-Style für Style, Komfort und Spass abseits befestigter Wege. Technische Eckdaten: Akku 960 Wh; Typ / Rahmen E-Moto Style. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Diese Leistungsklasse ist nicht als Pedelec eingestuft. Ausschliesslich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäss ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Super73-RX mit Versand in die Schweiz, nach Deutschland und in alle EU-27-Staaten. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
       "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschliesslich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
       "specs": {
         "battery": "960 Wh",
@@ -4646,7 +4709,7 @@
           "super73 rx technische daten",
           "super73 rx erfahrungen",
           "super73 rx reichweite",
-          "super73 rx rahmengröße",
+          "super73 rx rahmengrösse",
           "super73 rx gewicht"
         ]
       },
@@ -4713,7 +4776,7 @@
           "cowboy cruiser technische daten",
           "cowboy cruiser erfahrungen",
           "cowboy cruiser reichweite",
-          "cowboy cruiser rahmengröße",
+          "cowboy cruiser rahmengrösse",
           "cowboy cruiser gewicht"
         ]
       },
@@ -4748,7 +4811,7 @@
           "orbea kemen technische daten",
           "orbea kemen erfahrungen",
           "orbea kemen reichweite",
-          "orbea kemen rahmengröße",
+          "orbea kemen rahmengrösse",
           "orbea kemen gewicht"
         ]
       },
@@ -4784,7 +4847,7 @@
           "gazelle arroyo technische daten",
           "gazelle arroyo erfahrungen",
           "gazelle arroyo reichweite",
-          "gazelle arroyo rahmengröße",
+          "gazelle arroyo rahmengrösse",
           "gazelle arroyo gewicht"
         ]
       },
@@ -4856,7 +4919,7 @@
           "vanmoof a5 technische daten",
           "vanmoof a5 erfahrungen",
           "vanmoof a5 reichweite",
-          "vanmoof a5 rahmengröße",
+          "vanmoof a5 rahmengrösse",
           "vanmoof a5 gewicht"
         ]
       },
@@ -4891,7 +4954,7 @@
           "merida eone sixty technische daten",
           "merida eone sixty erfahrungen",
           "merida eone sixty reichweite",
-          "merida eone sixty rahmengröße",
+          "merida eone sixty rahmengrösse",
           "merida eone sixty gewicht"
         ]
       },
@@ -4927,7 +4990,7 @@
           "cube kathmandu hybrid one technische daten",
           "cube kathmandu hybrid one erfahrungen",
           "cube kathmandu hybrid one reichweite",
-          "cube kathmandu hybrid one rahmengröße",
+          "cube kathmandu hybrid one rahmengrösse",
           "cube kathmandu hybrid one gewicht"
         ]
       },
@@ -4937,7 +5000,7 @@
       "slug": "super73-s2",
       "name": "Super73-S2",
       "shortDescription": "Super73-S2 kaufen – E-Bike im Moto-Style (Akku 480–720 Wh, Typ / Rahmen E-Moto Style). Kaufen bei E-MOTO Europe – Versand EU & Schweiz.",
-      "description": "Super73-S2 ist ein E-Bike im Moto-Style für Style, Komfort und Spaß abseits befestigter Wege. Technische Eckdaten: Akku 480–720 Wh; Typ / Rahmen E-Moto Style. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Diese Leistungsklasse ist nicht als Pedelec eingestuft. Ausschliesslich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäss ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Super73-S2 mit Versand in die Schweiz, nach Deutschland und in alle EU-27-Staaten. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+      "description": "Super73-S2 ist ein E-Bike im Moto-Style für Style, Komfort und Spass abseits befestigter Wege. Technische Eckdaten: Akku 480–720 Wh; Typ / Rahmen E-Moto Style. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Diese Leistungsklasse ist nicht als Pedelec eingestuft. Ausschliesslich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäss ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Super73-S2 mit Versand in die Schweiz, nach Deutschland und in alle EU-27-Staaten. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
       "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschliesslich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
       "specs": {
         "battery": "480–720 Wh",
@@ -4958,7 +5021,7 @@
           "super73 s2 technische daten",
           "super73 s2 erfahrungen",
           "super73 s2 reichweite",
-          "super73 s2 rahmengröße",
+          "super73 s2 rahmengrösse",
           "super73 s2 gewicht"
         ]
       },
@@ -4993,7 +5056,7 @@
           "riese muller charger 4 technische daten",
           "riese muller charger 4 erfahrungen",
           "riese muller charger 4 reichweite",
-          "riese muller charger 4 rahmengröße",
+          "riese muller charger 4 rahmengrösse",
           "riese muller charger 4 gewicht"
         ]
       },
@@ -5029,7 +5092,7 @@
           "rose backroad plus technische daten",
           "rose backroad plus erfahrungen",
           "rose backroad plus reichweite",
-          "rose backroad plus rahmengröße",
+          "rose backroad plus rahmengrösse",
           "rose backroad plus gewicht"
         ]
       },
@@ -5064,7 +5127,7 @@
           "canyon neuron on technische daten",
           "canyon neuron on erfahrungen",
           "canyon neuron on reichweite",
-          "canyon neuron on rahmengröße",
+          "canyon neuron on rahmengrösse",
           "canyon neuron on gewicht"
         ]
       },
@@ -5099,7 +5162,7 @@
           "gocycle g4 technische daten",
           "gocycle g4 erfahrungen",
           "gocycle g4 reichweite",
-          "gocycle g4 rahmengröße",
+          "gocycle g4 rahmengrösse",
           "gocycle g4 gewicht"
         ]
       },
@@ -5133,7 +5196,7 @@
           "giant trance e+ technische daten",
           "giant trance e+ erfahrungen",
           "giant trance e+ reichweite",
-          "giant trance e+ rahmengröße",
+          "giant trance e+ rahmengrösse",
           "giant trance e+ gewicht"
         ]
       },
@@ -5231,7 +5294,7 @@
     "title": "Suche & Katalog-Index",
     "subtitle": "Finden Sie E-Motos, Umbausätze, 72V Batterien, CNC-Komponenten und StVZO-Rechtsratgeber.",
     "placeholder": "Suchbegriff eingeben (z. B. 2000W, ETM RTR, 72V Akku)...",
-    "filterLabel": "Filter nach Straßenzulassung:",
+    "filterLabel": "Filter nach Strassenzulassung:",
     "productsFound": "Gefundene Produkte & Systeme",
     "articlesFound": "Gefundene Rechtsleitfäden & Ratgeber",
     "noResults": "Keine passenden Ergebnisse gefunden."
@@ -5242,5 +5305,287 @@
     "impressumTitle": "Impressum (§ 5 DDG)",
     "widerrufTitle": "Widerrufsbelehrung",
     "batteryTitle": "Batterie- & Entsorgungshinweise (BattG)"
+  },
+  "seoBlock": {
+    "h2a": "E-Motorrad kaufen in der Schweiz",
+    "pa": "Sie möchten ein Elektromotorrad kaufen oder ein Elektro Motorrad kaufen? Bei E-MOTO EUROPE finden Sie E-Motorräder und Elektromotorräder von Sur-Ron, Talaria, Stark Varg und KTM für Privatgelände und Rennstrecken (Off-Road only). Jedes Modell nennt Preis, Leistung, Akku und Reichweite nach Herstellerangabe, der Versand geht in die Schweiz, nach Deutschland und in alle EU-27-Staaten.",
+    "h2b": "Elektromotorrad Preis: Was kostet ein E-Motorrad?",
+    "pb": "Der E-Motorrad-Preis hängt vor allem von Leistung und Akku ab. Bei uns kostet ein Elektro Motorrad zwischen {min} und {max}, Einstiegsmodelle starten ab {entry}. Den Elektromotorrad Preis sehen Sie auf jeder Produktseite in Euro inklusive Versandhinweis. Bezahlen können Sie per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto mit 5 % Rabatt."
+  },
+  "a11y": {
+    "mainNav": "Hauptnavigation",
+    "openSearch": "Produktsuche öffnen",
+    "openCart": "Warenkorb öffnen ({n} Artikel)",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schliessen",
+    "selectLanguage": "Sprache auswählen",
+    "prevAnnouncement": "Vorherige Ankündigung",
+    "nextAnnouncement": "Nächste Ankündigung",
+    "closeCart": "Warenkorb schliessen",
+    "close": "Schliessen",
+    "privacySettings": "Datenschutzeinstellungen",
+    "recentReview": "Kürzliche Trustpilot-Kundenbewertung",
+    "closeNotification": "Bewertungs-Benachrichtigung schliessen",
+    "clearSearch": "Suchtext löschen",
+    "closeSearch": "Suche schliessen",
+    "reviewsRegion": "Kundenbewertungen und Trustpilot-Erfahrungsberichte",
+    "prevReviews": "Vorherige Bewertungen",
+    "nextReviews": "Nächste Bewertungen",
+    "breadcrumb": "Brotkrümelnavigation"
+  },
+  "ui": {
+    "u0": "Spezialbereiche:",
+    "u1": "Mit dem Absenden erklären Sie sich mit der Verarbeitung Ihrer Angaben gemäss unserer Datenschutzerklärung einverstanden.",
+    "u3": "GERMANY HQ · HIGH PERFORMANCE",
+    "u4": "Kunde",
+    "u5": "Ausgestellt durch:",
+    "u6": "Zentraldepot: München / Freising",
+    "u7": "E-MOTO Komponenten / Traktionssystem",
+    "u8": "Auftragsbezogene Kommissionierung",
+    "u9": "Zwischensumme (Netto)",
+    "u10": "Gesetzliche MwSt. (19%)",
+    "u11": "ENDGÜLTIGER ZAHLBETRAG",
+    "u12": "2. Zahlungsanweisung",
+    "u13": "Bitte senden Sie den rabattierten Betrag an eine der untenstehenden Adressen. Geben Sie Ihre Auftragsnummer im Memo an.",
+    "u14": "Überweisen Sie den Rechnungsbetrag auf unser deutsches Geschäftskonto. Bei SEPA Instant erfolgt die Freigabe noch heute.",
+    "u15": "VERWENDUNGSZWECK (WICHTIG):",
+    "u16": "Direkter Meister-Concierge",
+    "u17": "Bestellung per WhatsApp verifizieren",
+    "u18": "Senden Sie Ihre Auftragsnummer für sofortige Freigabe.",
+    "u19": "Gefahrgut-Transportzertifizierung gemäss ADR Klasse 9 (UN 3480/3481) für Traktionsbatterien. Gewährleistung 2 Jahre nach BGB.",
+    "u20": "Gewährleistung",
+    "u21": "Alle",
+    "u22": "Drehmoment",
+    "u23": "STAATLICHE & KOMMUNALE ZUSCHÜSSE 2026",
+    "u24": "E-Mobilitäts-Förderungsrechner",
+    "u25": "Berechnen Sie staatliche Förderzuschüsse von Kommunen, Bundesländern und BAFA für den gewerblichen Einsatz und EN 15194 Pedelec-konforme Pedelec-Systeme.",
+    "u26": "Parameter konfigurieren",
+    "u27": "Kaufpreis (inkl. 19% MwSt.)",
+    "u28": "Käufer-Typ:",
+    "u29": "Gewerbe / B2B",
+    "u30": "Privat",
+    "u31": "Fahrzeugklasse:",
+    "u32": "Umbausatz (Pedelec EN 15194)",
+    "u33": "E-Lastenrad / Cargo",
+    "u34": "Bundesland / Fördergebiet:",
+    "u35": "Hinweis: Förderprogramme beziehen sich stets auf Pedelecs nach EN 15194 oder gewerbliche Lastenräder. Reine Offroad-Sportgeräte sind nicht förderfähig.",
+    "u36": "Ergebnis & Ersparnis",
+    "u37": "Brutto-Kaufpreis:",
+    "u38": "Geschätzter Förderzuschuss:",
+    "u39": "MwSt.-Vorsteuerabzug (19%):",
+    "u40": "Effektive Eigenkosten:",
+    "u41": "Bis zu {n}% Gesamtersparnis",
+    "u42": "Zusätzlich können gewerbliche Kunden die 0,25%-Dienstfahrrad-Regelung nach EStG in Anspruch nehmen.",
+    "u43": "Förderfähiges 250W Kit ansehen",
+    "u44": "Dachser Spedition (Gefahrgut ADR Klasse 9)",
+    "u45": "In Zustellung — Lieferavisierung erfolgt telefonisch",
+    "u46": "Gefahrgut-Traktionsakku UN 3480 im Spezialbehälter, Übergabe nur gegen Unterschrift.",
+    "u47": "Sendung im Paketzentrum bearbeitet",
+    "u48": "Paketversand für Zubehörteile und Komponenten.",
+    "u49": "LOGISTIK & SPEDITIONS-TRACKING",
+    "u50": "Sendungsverfolgung",
+    "u51": "Verfolgen Sie Ihre Bestellung von Kleinteilen (DHL) oder schweren E-Motos und Traktionsbatterien (Spedition Dachser / DB Schenker).",
+    "u52": "Sendungsnummer / Auftragsnummer eingeben:",
+    "u53": "Status abfragen",
+    "u54": "Dienstleister",
+    "u55": "Status",
+    "u56": "Warenausgang",
+    "u57": "In Zustellung",
+    "u58": "Avisierung",
+    "u59": "Hinweise zur Speditionszustellung",
+    "u60": "Speditionslieferungen (z. B. komplette E-Motos oder Akkus) erfolgen mit LKW und Hebebühne. Der Spediteur meldet sich telefonisch vor der Anlieferung.",
+    "u62": "Fehler beim Absenden.",
+    "u63": "Verbindungsfehler.",
+    "u64": "Kein Mindestumsatz",
+    "u65": "Rechnungskauf",
+    "u66": "Express Gefahrgut (24h)",
+    "u67": "Prüfstandsprotokolle",
+    "u68": "VIP Technik-Support",
+    "u69": "Eigene CNC-Logos",
+    "u70": "Paletten-Logistik",
+    "u71": "Nach Überprüfung Ihrer USt-IdNr. schalten wir Ihr Händlerkonto innerhalb von 24 Stunden frei.",
+    "u72": "Art des Betriebs",
+    "u73": "Fachwerkstatt",
+    "u74": "Fachhandel",
+    "u75": "Motorrad-Händler",
+    "u76": "Rennteam",
+    "u78": "Ihr Unternehmen",
+    "u82": "TECHNISCHE VERGLEICHSMATRIX",
+    "u83": "Modell-, Leistungs- & Zulassungsvergleich",
+    "u84": "Transparente Übersicht aller Leistungskennzahlen, Drehmomente, rechtlicher Anforderungen nach StVZO sowie Gefahrgut-Klassifizierungen.",
+    "u85": "Konfigurieren",
+    "u88": "Interessent",
+    "u89": "Nächste Schritte:",
+    "u90": "Antwort innerhalb von max. 2 Stunden (während der Geschäftszeiten)",
+    "u91": "Technische Prüfung Ihrer Motoren- oder Akku-Kompatibilität",
+    "u92": "Zusendung eines individuellen Angebots falls angefragt",
+    "u94": "Magazin & Recht",
+    "ordGreeting": "Sehr geehrte/r {name}, vielen Dank für Ihren Bestellentwurf bei {shop}. Ihr Auftrag wurde registriert und für die technische Prüfung freigegeben.",
+    "inqGreeting": "Hallo {name}, wir haben Ihre technische Anfrage erhalten. Ein Techniker unserer Münchener Werkstatt wurde zugewiesen.",
+    "b2bStatus": "Status: In Prüfung",
+    "b2bThanks": "Vielen Dank für Ihr Interesse an einer Partnerschaft mit {shop}. Der Antrag für {company} wird nun durch unsere Händlerbetreuung geprüft.",
+    "b2bVat": "Wir prüfen Ihre USt-IdNr. und Gewerbeanmeldung. Die Freischaltung erfolgt in der Regel innerhalb von 24 Stunden.",
+    "b2bBenefits": "Ihre B2B-Vorteile",
+    "b2bB1t": "Händlermargen",
+    "b2bB1d": "Attraktive Händlerkonditionen auf Kits & Akkus",
+    "b2bB2t": "Priorität",
+    "b2bB2d": "Bevorzugter Versand per Spedition",
+    "b2bB3d": "Direkte Anbindung an Ihr Warenwirtschaftssystem",
+    "b2bB4t": "Support",
+    "b2bB4d": "Exklusiver technischer Werkstatt-Support",
+    "b2bCatalog": "Öffentlicher Katalog",
+    "b2bDocs": "Dokumente nachreichen",
+    "footSepa": "SEPA Vorkasse / Überweisung",
+    "footCarriers": "DHL Paket · Dachser Spedition (Hebebühne) · DB Schenker",
+    "searchNone": "Keine passenden Produkte oder Artikel gefunden für „{q}“.",
+    "statusPedelec": "Pedelec EN 15194",
+    "statusOffroad": "Offroad-Sportgerät",
+    "tpVerifiedPct": "{n}% verifiziert",
+    "tpVerifiedPurchases": "100% verifizierte Käufe",
+    "tpKits": "E-Bike-Umbausätze",
+    "tpVerified": "Verifiziert",
+    "langEurope": "Europäische Sprachen",
+    "waChat": "Hallo {shop} Werkstatt, ich benötige Beratung.",
+    "restDE": "Übriges Deutschland",
+    "waInquiry": "Hallo {shop}, ich habe gerade Anfrage {ticket} gesendet.",
+    "payMethodsLabel": "Zahlungsarten:",
+    "viewReviews": "{n}+ Bewertungen ansehen",
+    "tpOn": "auf Trustpilot",
+    "tpNav": "4,9 / 5,0 Trustpilot ({n}+ Bewertungen)",
+    "tpAnnounce": "Trustpilot: 4,9 / 5,0 Hervorragend ({n}+ verifizierte Werkstatt- & Kundenbewertungen)",
+    "sepaBankTitle": "SEPA-BANKÜBERWEISUNG / INSTANT-ÜBERWEISUNG",
+    "searchPlaceholder": "Produkt, 2000W-Kit, 72V-Akku, StVZO oder Modell suchen …",
+    "allSystems": "Alle Systeme",
+    "allCategories": "Alle Kategorien",
+    "tpTitle": "Bewertungsübersicht",
+    "tpOrderLinked": "Jede Bewertung ist an eine reale Auftragsnummer gekoppelt.",
+    "tpAll": "Alle ({n}+)",
+    "tpMotos": "E-Motos & Dirt Bikes",
+    "tpAkkus": "72V-Akkus & ADR 9",
+    "tpParts": "Komponenten & Antriebsstrang",
+    "tpShare": "Fahrbericht teilen oder alle {n}+ Bewertungen lesen:",
+    "tpAllOn": "Alle {n}+ auf Trustpilot",
+    "inqNext": "Nächste Schritte:",
+    "inqN1": "Antwort innerhalb von max. 2 Stunden (während der Geschäftszeiten)",
+    "inqN2": "Technische Prüfung Ihrer Motoren- oder Akku-Kompatibilität",
+    "inqN3": "Zusendung eines individuellen Angebots, falls angefragt",
+    "ticketId": "Ticket-ID:",
+    "waFast": "WhatsApp-Direktkontakt",
+    "defCompany": "Ihr Unternehmen",
+    "defName": "Interessent"
+  },
+  "metaPages": {
+    "about": {
+      "title": "Über uns & Werkstatt München",
+      "description": "Lernen Sie {shop} kennen: 2021 in Freising bei München gegründet, Spezialist für E-Motos, Umbausätze und ADR-Klasse-9-Akkuversand in die gesamte EU."
+    },
+    "contact": {
+      "title": "Kontakt & Werkstatt München",
+      "description": "Technische Fragen? Unser Werkstatt-Team in Freising bei München berät Sie zu E-Motos, Akku-Kompatibilität und rechtlichen Vorgaben – per Formular oder WhatsApp."
+    },
+    "faq": {
+      "title": "FAQ & Technische Beratung",
+      "description": "Klare Antworten zu Pedelec-Regeln nach EN 15194, StVZO-Hinweisen, ADR-Klasse-9-Akkuversand, 5 % Krypto-Rabatt und Einbauhilfe."
+    },
+    "magazin": {
+      "title": "Magazin & Rechtsratgeber",
+      "description": "Fachartikel zu StVZO-Regeln, ADR-Klasse-9-Logistik für Traktionsbatterien und den Unterschieden zwischen Pedelec nach EN 15194 und E-Moto."
+    },
+    "search": {
+      "title": "Suche & Katalog",
+      "description": "Finden Sie E-Motos, Umbausätze, 72-V-Batterien, CNC-Komponenten und Ratgeber zu Pedelec-Regeln und Off-Road-Einsatz im gesamten Sortiment."
+    },
+    "shop": {
+      "title": "E-Motos, Umbausätze & 72V kaufen",
+      "description": "Pedelec-Umbausätze nach EN 15194 oder Off-Road-Sportgeräte für Privatgelände: E-Motos, Akkus und Komponenten mit schnellem Versand aus Deutschland."
+    },
+    "subsidies": {
+      "title": "Förderrechner & Zuschüsse",
+      "description": "Berechnen Sie mögliche Zuschüsse von Kommunen, Ländern und BAFA für gewerbliche Nutzung und Pedelec-Systeme nach EN 15194 – unverbindliche Schätzung."
+    },
+    "tracking": {
+      "title": "Sendungsverfolgung",
+      "description": "Verfolgen Sie Ihre Bestellung: Kleinteile per DHL, E-Motos und Traktionsbatterien per Dachser oder DB Schenker mit Hebebühne."
+    },
+    "wholesale": {
+      "title": "B2B-Händlerportal & Grosshandel",
+      "description": "Gewerbliche Konditionen für E-Bike-Werkstätten, Händler und Rennteams: Händlerkonto beantragen, Rechnungskauf und Gefahrgut-Speditionsversand in die EU."
+    },
+    "compare": {
+      "title": "Modellvergleich & Leistungsmatrix",
+      "description": "Direkter technischer Vergleich von 250-W-Pedelecs nach EN 15194, 2000- und 3000-W-Umbausätzen und 72-V-E-Motos für den Off-Road-Einsatz."
+    },
+    "inquiry": {
+      "title": "Anfrage bestätigt",
+      "description": ""
+    },
+    "b2bconf": {
+      "title": "B2B-Registrierung",
+      "description": ""
+    }
+  },
+  "compareMatrix": {
+    "rows": {
+      "feature": "Merkmal",
+      "status": "Status (StVZO)",
+      "power": "Spitzen-/Nennleistung",
+      "torque": "Drehmoment",
+      "battery": "Batteriesystem",
+      "speed": "Geschwindigkeit",
+      "license": "Führerschein-Status",
+      "gear": "Schutzausrüstung",
+      "hazmat": "Gefahrgutversand",
+      "crypto": "Krypto-Preis (−5 %)",
+      "use": "Empfohlener Einsatz",
+      "page": "Produktseite"
+    },
+    "cells": {
+      "stPedelec": "Pedelec-konform nach EN 15194:2017+A1:2024 (250W, 25 km/h)",
+      "stOff": "Ausschliesslich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only)",
+      "licPedelec": "Keiner bei Einstufung als Pedelec nach EN 15194",
+      "licOff": "Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt)",
+      "hlmRec": "Helm empfohlen",
+      "hlmFull": "Vollvisierhelm dringend angeraten",
+      "hlmEce": "Motocross-Helm nach ECE 22.06 erforderlich",
+      "hlmMx": "MX-Schutzausrüstung erforderlich",
+      "adr": "ADR Klasse 9 (UN 3480 / UN 3481)",
+      "speedCut": "25 km/h (Abschaltung)",
+      "speedApprox": "ca. {v} km/h (Off-Road)",
+      "use1": "Stadt, Pendeln, Waldwege, Alltag",
+      "use2": "Singletrails, Privatgelände, Bergstrecken",
+      "use3": "Extreme Steigungen, Custom Drag/Trail",
+      "use4": "Motocross-Strecken, Hard-Enduro",
+      "use5": "Freeride, Singletrail, Privatgelände"
+    }
+  },
+  "payMethods": {
+    "sepa-vorkasse": {
+      "name": "SEPA Vorkasse / Überweisung",
+      "note": "Sofortige Rechnung mit IBAN/BIC"
+    },
+    "crypto-btc": {
+      "name": "Kryptowährung (Bitcoin BTC)",
+      "note": "5% Sofortrabatt an der Kasse"
+    },
+    "crypto-usdt": {
+      "name": "Kryptowährung (USDT TRC20/ERC20)",
+      "note": "5% Sofortrabatt an der Kasse"
+    },
+    "klarna-rechnung": {
+      "name": "Klarna (Rechnung / Sofort bezahlen)",
+      "note": "Bequem mit Klarna Pay Later"
+    },
+    "ideal": {
+      "name": "iDEAL (Niederlande)",
+      "note": "Direktes Onlinebanking für NL"
+    },
+    "blik": {
+      "name": "BLIK (Polen)",
+      "note": "Sofort-Mobile-Banking für PL"
+    },
+    "whatsapp-concierge": {
+      "name": "WhatsApp VIP-Concierge",
+      "note": "Persönliche Prüfung durch unsere Werkstatt"
+    }
   }
 }

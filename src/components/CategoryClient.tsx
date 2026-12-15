@@ -41,9 +41,9 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Breadcrumbs */}
-        <nav aria-label="Breadcrumb" className="text-xs font-mono text-slate-500 flex items-center gap-1.5 mb-6">
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-500 flex items-center gap-1.5 mb-6">
           <Link href="/" className="hover:text-white transition-colors">
-            {locale === 'de' || locale === 'de-CH' ? 'Startseite' : 'Home'}
+            {t.nav?.home || 'Home'}
           </Link>
           <span>/</span>
           <Link href="/shop" className="hover:text-white transition-colors">{t.shopPage?.breadcrumb || 'Shop'}</Link>
@@ -68,7 +68,7 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
 
             <div className="flex flex-wrap gap-2 mt-6 pt-6 border-t border-white/5 text-[10px] font-mono text-slate-500">
               <span className="uppercase tracking-tighter text-slate-600">
-                {locale === 'de' || locale === 'de-CH' ? 'Spezialbereiche:' : 'Subcategories:'}
+                {((t as any).ui?.u0 ?? 'Subcategories:')}
               </span>
               {category.subcategories.map((sub, i) => (
                 <span key={i} className="bg-white/[0.02] px-2.5 py-1 rounded text-slate-400 border border-white/5">

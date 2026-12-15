@@ -4,11 +4,12 @@ import { SITE, CONTACT } from '@/src/config/site';
 import { Building2, CheckCircle2, FileText, ArrowRight, ShieldCheck } from 'lucide-react';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { Link } from '@/src/i18n/routing';
+import { getTranslation, pageMeta, type Locale } from '@/src/lib/i18n';
 
-export const metadata: Metadata = {
-  title: `B2B Registrierung | ${SITE.name}`,
-  robots: { index: false, follow: true },
-};
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  return { ...pageMeta(locale, 'b2bconf'), robots: { index: false, follow: true } };
+}
 
 async function B2BConfirmationContent({ 
   params, 
@@ -19,7 +20,9 @@ async function B2BConfirmationContent({
 }) {
   const t = await getTranslations('confirmation');
   const locale = params.locale;
-  const company = (searchParams.company as string) || (locale === 'de' ? 'Ihr Unternehmen' : 'Your Company');
+  const dict: any = getTranslation(locale as Locale);
+  const u = dict?.ui || {};
+  const company = (searchParams.company as string) || u.defCompany;
 
   return (
     <div className="py-24 bg-[#070910] text-slate-100 min-h-screen font-mono uppercase tracking-tight">
@@ -39,26 +42,26 @@ async function B2BConfirmationContent({
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="bg-[#11131A] border border-white/10 rounded-2xl p-8 space-y-6 normal-case font-sans shadow-2xl relative overflow-hidden">
             <div className="absolute top-0 right-0 w-32 h-32 bg-cyan-500/5 blur-[80px] pointer-events-none" />
-            <h2 className="text-xl font-bold text-white font-mono uppercase tracking-tight">Status: In Prüfung</h2>
+            <h2 className="text-xl font-bold text-white font-mono uppercase tracking-tight">{u.b2bStatus}</h2>
             <p className="text-slate-300 leading-relaxed">
-              Vielen Dank für Ihr Interesse an einer Partnerschaft mit <strong>{SITE.name}</strong>. Der Antrag für <strong>{company}</strong> wird nun durch unsere Händlerbetreuung verifiziert.
+              {(u.b2bThanks || '').split(/(\{shop\}|\{company\})/).map((p: string, i: number) => p === '{shop}' ? <strong key={i}>{SITE.name}</strong> : p === '{company}' ? <strong key={i}>{company}</strong> : p)}
             </p>
             <div className="flex items-center gap-4 p-4 bg-cyan-500/5 border border-cyan-500/20 rounded-xl">
               <ShieldCheck className="w-6 h-6 text-cyan-400 shrink-0" />
               <p className="text-xs text-slate-400">
-                Wir prüfen Ihre USt-IdNr. und Gewerbeanmeldung. Freischaltung erfolgt i.d.R. innerhalb von 24 Stunden.
+                {u.b2bVat}
               </p>
             </div>
           </div>
 
           <div className="bg-[#11131A] border border-white/10 rounded-2xl p-8 space-y-6 normal-case font-sans shadow-2xl">
-            <h2 className="text-xl font-bold text-white font-mono uppercase tracking-tight">Ihre B2B Vorteile</h2>
+            <h2 className="text-xl font-bold text-white font-mono uppercase tracking-tight">{u.b2bBenefits}</h2>
             <ul className="space-y-4">
               {[
-                { title: 'Händlermargen', desc: 'Bis zu 35% Rabatt auf Kits & Akkus' },
-                { title: 'Priorität', desc: 'Bevorzugter Versand per Spedition' },
-                { title: 'API & MCP', desc: 'Direkte Anbindung an Ihr Warenwirtschaftssystem' },
-                { title: 'Support', desc: 'Exklusiver technischer Werkstatt-Support' }
+                { title: u.b2bB1t, desc: u.b2bB1d },
+                { title: u.b2bB2t, desc: u.b2bB2d },
+                { title: 'API & MCP', desc: u.b2bB3d },
+                { title: u.b2bB4t, desc: u.b2bB4d }
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-4">
                   <div className="w-6 h-6 rounded bg-white/5 flex items-center justify-center text-[10px] font-bold text-cyan-400 shrink-0 border border-white/10">0{i+1}</div>
@@ -77,7 +80,7 @@ async function B2BConfirmationContent({
             href="/shop"
             className="w-full sm:w-auto px-12 py-5 bg-white text-black font-black text-xs uppercase tracking-[0.2em] rounded-xl hover:bg-slate-200 transition-all flex items-center justify-center gap-3"
           >
-            <span>Öffentlicher Katalog</span>
+            <span>{u.b2bCatalog}</span>
             <ArrowRight className="w-5 h-5" />
           </Link>
           
@@ -86,7 +89,7 @@ async function B2BConfirmationContent({
             className="w-full sm:w-auto px-12 py-5 bg-transparent border border-white/20 text-white font-bold text-xs uppercase tracking-[0.2em] rounded-xl hover:bg-white/5 transition-all flex items-center justify-center gap-3"
           >
             <FileText className="w-5 h-5" />
-            <span>Dokumente nachreichen</span>
+            <span>{u.b2bDocs}</span>
           </Link>
         </div>
       </div>
@@ -106,7 +109,7 @@ export default async function B2BConfirmationPage({
   setRequestLocale(resolvedParams.locale);
 
   return (
-    <Suspense fallback={<div className="p-16 text-center text-slate-400 font-mono uppercase tracking-widest">B2B PORTAL LOADING...</div>}>
+    <Suspense fallback={<div className="p-16 text-center text-slate-400 font-mono uppercase tracking-widest">…</div>}>
       <B2BConfirmationContent params={resolvedParams} searchParams={resolvedSearchParams} />
     </Suspense>
   );

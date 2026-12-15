@@ -1,11 +1,13 @@
 'use client';
 
 import React from 'react';
-import { useCart } from '@/src/lib/cart-context';
+import { useCart, useI18n } from '@/src/lib/cart-context';
 import { AlertTriangle, ShieldAlert, Check } from 'lucide-react';
 
 export function AgeGateModal() {
   const { isAgeVerified, verifyAge, locale, mounted } = useCart();
+  const { t } = useI18n();
+  const c = t.compliance || ({} as any);
 
   if (!mounted || isAgeVerified) return null;
 
@@ -19,27 +21,24 @@ export function AgeGateModal() {
           </div>
           <div>
             <h2 className="text-base font-extrabold font-mono tracking-wide text-white uppercase">
-              Altersüberprüfung & Sicherheitshinweis (16+)
+              {c.ageGateTitle}
             </h2>
             <div className="text-[11px] text-slate-400 font-mono">
-              German Law & Off-Road Motor Vehicle Safety Standard
+              {c.ageGateSubtitle}
             </div>
           </div>
         </div>
 
         <div className="bg-[#1A1C23] border border-[#2C2E35] rounded-lg p-3.5 text-xs text-slate-300 space-y-2 leading-relaxed">
           <p>
-            Unser Sortiment umfasst <strong>leistungsstarke E-Motos, Hochvolt-Umbausätze (1000W–5000W) und 72V Traktionsbatterien</strong>.
+            {c.ageGateText}
           </p>
           <div className="flex items-start gap-2 text-amber-400 text-[11px]">
             <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" />
             <span>
-              Reine Offroad-Modelle und Umbausätze mit &gt;250W sind im Geltungsbereich der StVZO nicht für den öffentlichen Straßenverkehr zugelassen (Nutzung ausschließlich auf Privatgelände/Rennstrecken).
+              {t.legalBanner?.offroadWarning}
             </span>
           </div>
-          <p className="text-slate-400 text-[11px]">
-            Um fortzufahren, bestätigen Sie bitte, dass Sie mindestens <strong>16 Jahre alt</strong> sind.
-          </p>
         </div>
 
         <div className="flex flex-col sm:flex-row gap-3 pt-2">
@@ -49,7 +48,7 @@ export function AgeGateModal() {
             className="flex-1 py-3 px-4 bg-[#2F6BFF] hover:bg-[#2459E0] text-white font-bold font-mono text-xs rounded-md transition-colors flex items-center justify-center gap-2 shadow-lg"
           >
             <Check className="w-4 h-4" />
-            <span>Ich bin mindestens 16 Jahre alt</span>
+            <span>{c.ageGateConfirm}</span>
           </button>
           
           <button
@@ -59,7 +58,7 @@ export function AgeGateModal() {
             }}
             className="py-3 px-4 bg-[#1D1F26] hover:bg-[#25272E] text-slate-400 hover:text-white font-mono text-xs rounded-md transition-colors"
           >
-            Abbrechen / Seite verlassen
+            {c.ageGateLeave}
           </button>
         </div>
 

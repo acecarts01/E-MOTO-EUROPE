@@ -3,7 +3,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link } from '@/src/i18n/routing';
 import { TRUSTPILOT_STATS, TRUSTPILOT_REVIEWS, TrustpilotReview } from '@/src/data/reviews';
-import { useCart } from '@/src/lib/cart-context';
+import { useCart, useI18n } from '@/src/lib/cart-context';
 import {
   Star,
   CheckCircle2,
@@ -20,6 +20,7 @@ import {
 } from 'lucide-react';
 
 export function TrustpilotReviewSlider() {
+  const { t } = useI18n();
   const { locale } = useCart();
   const [activeCategory, setActiveCategory] = useState<string>('all');
   const [currentIndex, setCurrentIndex] = useState<number>(0);
@@ -123,7 +124,7 @@ export function TrustpilotReviewSlider() {
   return (
     <section
       id="reviews"
-      aria-label="Kundenbewertungen und Trustpilot Erfahrungsberichte"
+      aria-label={t.a11y?.reviewsRegion || 'Customer reviews and Trustpilot testimonials'}
       className="py-16 sm:py-24 bg-[#0C0E15] border-y border-white/5 relative overflow-hidden"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
@@ -178,8 +179,8 @@ export function TrustpilotReviewSlider() {
             {/* Middle: Star Distribution Breakdown */}
             <div className="lg:col-span-4 space-y-2 py-2 border-t lg:border-t-0 lg:border-x border-white/5 lg:px-8">
               <div className="text-[11px] font-mono text-slate-400 uppercase tracking-wider mb-2 flex items-center justify-between">
-                <span>Bewertungsspiegel</span>
-                <span className="text-emerald-400 font-bold">{TRUSTPILOT_STATS.verifiedPurchasesPercent}% Verifiziert</span>
+                <span>{(t as any).ui?.tpTitle}</span>
+                <span className="text-emerald-400 font-bold">{((t as any).ui?.tpVerifiedPct || '{n}%').replace('{n}', String(TRUSTPILOT_STATS.verifiedPurchasesPercent))}</span>
               </div>
 
               <div className="space-y-1.5 text-xs font-mono">
@@ -212,8 +213,8 @@ export function TrustpilotReviewSlider() {
               <div className="flex items-start gap-3 text-xs text-slate-300">
                 <ShieldCheck className="w-5 h-5 text-[#00b67a] shrink-0 mt-0.5" />
                 <div>
-                  <div className="font-bold text-white font-mono">100% Verifizierte Käufe</div>
-                  <div className="text-[11px] text-slate-400">Jede Bewertung ist an eine reale Auftragsnummer gekoppelt.</div>
+                  <div className="font-bold text-white font-mono">{(t as any).ui?.tpVerifiedPurchases}</div>
+                  <div className="text-[11px] text-slate-400">{(t as any).ui?.tpOrderLinked}</div>
                 </div>
               </div>
 
@@ -247,11 +248,11 @@ export function TrustpilotReviewSlider() {
           {/* Category Filter Buttons */}
           <div className="flex flex-wrap items-center gap-2">
             {[
-              { id: 'all', label: `Alle (${TRUSTPILOT_STATS.totalReviews}+)` },
-              { id: 'motos', label: 'E-Motos & Dirt Bikes' },
-              { id: 'akkus', label: '72V Akkus & ADR 9' },
-              { id: 'kits', label: 'E-Bike Umbausätze' },
-              { id: 'parts', label: 'Komponenten & Drivetrain' },
+              { id: 'all', label: ((t as any).ui?.tpAll || 'All ({n}+)').replace('{n}', String(TRUSTPILOT_STATS.totalReviews)) },
+              { id: 'motos', label: (t as any).ui?.tpMotos },
+              { id: 'akkus', label: (t as any).ui?.tpAkkus },
+              { id: 'kits', label: (t as any).ui?.tpKits },
+              { id: 'parts', label: (t as any).ui?.tpParts },
             ].map(cat => (
               <button
                 key={cat.id}
@@ -295,7 +296,7 @@ export function TrustpilotReviewSlider() {
               type="button"
               onClick={handlePrev}
               className="p-2 bg-[#13151C] hover:bg-[#1C1E25] text-white rounded-lg border border-white/10 transition-colors focus-visible:ring-2 focus-visible:ring-[#00b67a]"
-              aria-label="Vorherige Bewertungen"
+              aria-label={t.a11y?.prevReviews || 'Previous reviews'}
             >
               <ChevronLeft className="w-5 h-5" />
             </button>
@@ -305,7 +306,7 @@ export function TrustpilotReviewSlider() {
               type="button"
               onClick={handleNext}
               className="p-2 bg-[#13151C] hover:bg-[#1C1E25] text-white rounded-lg border border-white/10 transition-colors focus-visible:ring-2 focus-visible:ring-[#00b67a]"
-              aria-label="Nächste Bewertungen"
+              aria-label={t.a11y?.nextReviews || 'Next reviews'}
             >
               <ChevronRight className="w-5 h-5" />
             </button>
@@ -393,7 +394,7 @@ export function TrustpilotReviewSlider() {
 
                         <div className="flex items-center gap-1 text-[11px] font-mono text-[#00b67a] font-semibold bg-[#00b67a]/10 px-2 py-1 rounded">
                           <CheckCircle2 className="w-3.5 h-3.5" />
-                          <span>Verifiziert</span>
+                          <span>{(t as any).ui?.tpVerified}</span>
                         </div>
                       </div>
 
@@ -468,7 +469,7 @@ export function TrustpilotReviewSlider() {
           {/* Direct CTA to leave review / view all */}
           <div className="flex items-center gap-4 text-xs font-mono">
             <span className="text-slate-400 hidden sm:inline">
-              Fahrbericht teilen oder alle 487+ Bewertungen lesen:
+              {((t as any).ui?.tpShare || '').replace('{n}', String(TRUSTPILOT_STATS.totalReviews))}
             </span>
             <a
               href={TRUSTPILOT_STATS.trustpilotUrl}
@@ -476,7 +477,7 @@ export function TrustpilotReviewSlider() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2 bg-[#13151C] hover:bg-[#1C1E25] text-white rounded-lg border border-white/10 font-bold transition-colors"
             >
-              <span>Alle 487+ auf Trustpilot</span>
+              <span>{((t as any).ui?.tpAllOn || '').replace('{n}', String(TRUSTPILOT_STATS.totalReviews))}</span>
               <ExternalLink className="w-3.5 h-3.5 text-[#00b67a]" />
             </a>
           </div>

@@ -1,8 +1,10 @@
 User-agent: *
+Disallow: /admin/
+Disallow: /order/
 Disallow: /thank-you-contact/
 Disallow: /thank-you-order/
 Disallow: /thank-you-wholesale/
-Sitemap: https://emoto-europe.de/sitemap.xml
+Sitemap: https://emoto-europe.com/sitemap.xml
 
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 
@@ -44,7 +46,7 @@ User-agent: cohere-ai
 Allow: /
 
 # Agent-readable resources
-# llms.txt: https://emoto-europe.de/llms.txt
-# API Catalog: https://emoto-europe.de/.well-known/api-catalog
-# Agent Skills: https://emoto-europe.de/.well-known/agent-skills/index.json
-# MCP Server Card: https://emoto-europe.de/.well-known/mcp/server-card.json
+# llms.txt: https://emoto-europe.com/llms.txt
+# API Catalog: https://emoto-europe.com/.well-known/api-catalog
+# Agent Skills: https://emoto-europe.com/.well-known/agent-skills/index.json
+# MCP Server Card: https://emoto-europe.com/.well-known/mcp/server-card.json

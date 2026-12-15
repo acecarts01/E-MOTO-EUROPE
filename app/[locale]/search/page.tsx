@@ -3,17 +3,14 @@ import { Metadata } from 'next';
 import { SITE } from '@/src/config/site';
 import { SearchClient } from '@/src/components/SearchClient';
 import { setRequestLocale } from 'next-intl/server';
-import { getHrefLangAlternates } from '@/src/lib/i18n';
+import { getHrefLangAlternates, pageMeta, getTranslation, type Locale } from '@/src/lib/i18n';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const alternates = getHrefLangAlternates('/search');
   
   return {
-    title: locale === 'de' || locale === 'de-CH' 
-      ? `Suche & Katalog-Index | ${SITE.name}`
-      : `Search & Catalog Index | ${SITE.name}`,
-    description: 'Finden Sie E-Motos, Umbausätze, 72V Batterien, CNC-Komponenten und StVZO-Rechtsratgeber.',
+    ...pageMeta(locale, 'search'),
     alternates: {
       canonical: alternates.canonical,
       languages: alternates.languages,

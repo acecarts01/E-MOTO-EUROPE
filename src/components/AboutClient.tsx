@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/src/i18n/routing';
 import { SITE, BRAND, CONTACT } from '@/src/config/site';
 import { useCart } from '@/src/lib/cart-context';
 import {
@@ -20,8 +20,8 @@ export function AboutClient() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         
         {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="text-xs font-mono text-slate-500 flex items-center gap-1.5">
-          <Link href="/" className="hover:text-white transition-colors">{locale === 'de' || locale === 'de-CH' ? 'Startseite' : 'Home'}</Link>
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-500 flex items-center gap-1.5">
+          <Link href="/" className="hover:text-white transition-colors">{t.nav?.home || 'Home'}</Link>
           <span>/</span>
           <span className="text-slate-300">{t.aboutPage?.breadcrumb || 'Über uns'}</span>
         </nav>
@@ -119,7 +119,7 @@ export function AboutClient() {
             </p>
           </div>
           <Link
-            href="/kontakt/"
+            href={'/contact' as any}
             className="px-6 py-3 bg-[#2F6BFF] hover:bg-[#2459E0] text-white font-mono font-bold text-xs uppercase tracking-wider rounded transition-colors whitespace-nowrap"
           >
             {t.contactPage?.submitBtn || 'Werkstatttermin anfragen'}

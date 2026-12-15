@@ -65,8 +65,15 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     datePublished: post.date,
     author: {
       '@type': 'Organization',
-      name: SITE.legalName
-    }
+      name: 'E-MOTO Europe Redaktion',
+      url: `https://${SITE.domain}/${locale}/about/`
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: SITE.legalName,
+      url: `https://${SITE.domain}/`
+    },
+    dateModified: post.date
   };
 
   return (

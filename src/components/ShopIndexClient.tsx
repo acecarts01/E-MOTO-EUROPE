@@ -71,7 +71,7 @@ export function ShopIndexClient() {
         {/* Header Breadcrumb & Title */}
         <div className="space-y-3 mb-8">
           <div className="text-xs font-mono text-slate-500 flex items-center gap-1.5">
-            <Link href="/" className="hover:text-white transition-colors">{locale === 'de' || locale === 'de-CH' ? 'Startseite' : 'Home'}</Link>
+            <Link href="/" className="hover:text-white transition-colors">{t.nav?.home || 'Home'}</Link>
             <span>/</span>
             <span className="text-slate-300">{t.shopPage?.breadcrumb || 'Shop'}</span>
           </div>
@@ -222,7 +222,7 @@ export function ShopIndexClient() {
                   )}
                   {p.specs.torque && (
                     <div className="flex justify-between">
-                      <span className="text-slate-500">{locale === 'de' || locale === 'de-CH' ? 'Drehmoment' : 'Torque'}:</span>
+                      <span className="text-slate-500">{((t as any).ui?.u22 ?? 'Torque')}:</span>
                       <span className="text-[#7FA8FF] font-medium">{p.specs.torque}</span>
                     </div>
                   )}

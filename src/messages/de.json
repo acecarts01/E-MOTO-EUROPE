@@ -16,19 +16,29 @@
     "search": "Modell, Motor oder Volt suchen...",
     "lang": "Sprache",
     "allCategories": "Alle Produkte & Umbausätze",
-    "skipToMain": "Zum Hauptinhalt springen"
+    "skipToMain": "Zum Hauptinhalt springen",
+    "home": "Startseite",
+    "blog": "Blog",
+    "viewAll": "Alle {n} Produkte ansehen",
+    "shopShort": "Shop",
+    "aboutShort": "Über uns",
+    "more": "Mehr",
+    "contactShort": "Kontakt"
   },
   "announcements": {
     "cryptoDiscount": "5% Sofortrabatt bei Zahlung mit Krypto (Bitcoin & USDT)",
     "freeShipping": "Versandkostenfrei ab 199 € für Zubehör & Komponenten innerhalb DE",
     "adrSafety": "Gefahrgut-Zertifiziert: Gesetzeskonformer ADR Klasse 9 Versand für Traktionsakkus",
-    "whatsappAdvice": "Technische Werkstattberatung per WhatsApp: +49 176 8923 4510"
+    "whatsappAdvice": "Technische Werkstattberatung per WhatsApp: +49 176 8923 4510",
+    "shipEU": "Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz",
+    "payments": "Zahlung per SEPA, Klarna, iDEAL, BLIK oder Krypto: 5 % Rabatt auf BTC & USDT",
+    "offroad": "E-Motos ausschließlich für Privatgelände und Rennstrecken (Off-Road only)"
   },
   "chat": {
     "title": "E-MOTO EUROPE Werkstatt-Concierge",
     "status": "Online · Werkstatt München / Freising",
     "subtitle": "Persönliche Beratung durch unsere Meisterwerkstatt",
-    "whatsappFastLane": "WhatsApp Fast-Lane",
+    "whatsappFastLane": "WhatsApp-Schnellkontakt",
     "phoneDirect": "Zentrale München anrufen",
     "emailTickets": "E-Mail Ticket eröffnen",
     "faqDirect": "Häufige Fragen öffnen",
@@ -38,67 +48,99 @@
   },
   "hero": {
     "badge": "DEUTSCHES INGENIEURSWERK & ZERTIFIZIERTE LOGISTIK",
-    "h1": "HIGH-PERFORMANCE",
-    "h1Highlight": "E-MOTOS & DRIVETRAINS",
-    "subtitle": "Europas führende Plattform für Hochvolt-Antriebstechnik, zertifizierte 72V Traktionsbatterien nach ADR Gefahrgutklasse 9 (UN 3480) und EN 15194 Pedelec-konforme 250W Pedelec-Systeme.",
+    "h1": "E-Motorrad kaufen",
+    "h1Highlight": "E-Motos, E-Bikes & Umbausätze",
+    "subtitle": "Elektro-Motorräder von Sur-Ron, Talaria, Stark Varg und KTM, Pedelecs von Cube, Haibike und Specialized sowie Umbausätze, Akkus und Schutzausrüstung. E-Motos ausschließlich für Privatgelände und Rennstrecken (Off-Road only); Pedelecs nach EN 15194:2017+A1:2024 (250 W, 25 km/h). Versand nach Deutschland, in alle EU-27-Staaten und in die Schweiz.",
     "ctaShop": "Gesamtkatalog entdecken",
     "ctaKits": "Umbausätze 250W–5kW",
-    "entityStatement": "E-MOTO EUROPE: Zentraler Werkstatt- und Entwicklungsstandort in Freising bei München. Eigene Prüfstandsdaten, HiGo-Industrie-Kabelbäume und gesetzeskonformer Speditionsversand in alle EU-Mitgliedstaaten.",
+    "entityStatement": "E-MOTO Europe Mobility Systems GmbH i.Gr., gegründet 2021 in Freising bei München. Versand per Spedition mit Hebebühne nach Deutschland, in alle EU-27-Staaten und in die Schweiz.",
     "fastDispatch": "Lagernd in Deutschland — Express- & Speditionsversand",
     "adrSafety": "ADR Klasse 9 Gefahrgut-zertifiziert für sichere Akku-Zustellung",
     "telemetry": {
       "voltageLabel": "SPANNUNG",
       "voltageValue": "72V DC",
-      "voltageSub": "High-Rate Bus",
+      "voltageSub": "Hochstrom-Bus",
       "powerLabel": "PEAK LEISTUNG",
       "powerValue": "12 kW",
       "powerSub": "Dyno Validiert",
       "torqueLabel": "DREHMOMENT",
       "torqueValue": "280 Nm",
       "torqueSub": "Sofort am Rad",
-      "speedLabel": "SPEED",
+      "speedLabel": "TEMPO",
       "speedValue": "85 km/h",
-      "speedSub": "Off-Road Only"
-    }
+      "speedSub": "Nur Offroad"
+    },
+    "ctaMotos": "E-Motos ansehen",
+    "stats": {
+      "products": "PRODUKTE",
+      "productsSub": "ab",
+      "categories": "KATEGORIEN",
+      "categoriesSub": "E-Motos · E-Bikes · Kits",
+      "shipping": "VERSAND",
+      "shippingValue": "EU-27 + CH",
+      "shippingSub": "Express & Spedition",
+      "crypto": "KRYPTO-RABATT",
+      "cryptoSub": "BTC & USDT"
+    },
+    "slides": [
+      {
+        "title": "E-Motorrad kaufen: Offroad-E-Motos",
+        "text": "Sur-Ron, Talaria, Stark Varg, KTM und mehr. Ausschließlich für Privatgelände und Rennstrecken (Off-Road only).",
+        "cta": "E-Motos ansehen",
+        "alt": "Elektro-Motorrad (E-Moto) fährt im Gelände auf einem felsigen Offroad-Trail"
+      },
+      {
+        "title": "E-Bikes & Pedelecs",
+        "text": "Von Trekking bis E-Mountainbike: Preis und Technische Eckdaten zu jedem Modell, Versand in die EU und die Schweiz.",
+        "cta": "E-Bikes ansehen",
+        "alt": "E-Bike auf einem Trail oberhalb eines klaren Bergsees"
+      },
+      {
+        "title": "Schutzausrüstung für Offroad-Fahrer",
+        "text": "Helme, Stiefel und Protektoren von Alpinestars, Fox, Leatt und weiteren Marken.",
+        "cta": "Ausrüstung ansehen",
+        "alt": "Motocross-Fahrer mit Integralhelm, Brille und Schutzjersey"
+      }
+    ]
   },
   "trust": {
-    "engineering": "Deutsches Ingenieurswesen",
-    "engineeringSub": "Transparente Prüfstandsdaten, HiGo-Stecker & CNC-Drehmomentstützen",
+    "engineering": "Sitz in Freising bei München",
+    "engineeringSub": "Gegründet 2021 · Versand in die EU-27 und die Schweiz",
     "adrLogistics": "ADR Klasse 9 Gefahrgut",
-    "adrLogisticsSub": "Zertifizierter Speditionsversand für 52V & 72V Traktionsakkus",
+    "adrLogisticsSub": "Akku-Versand nach ADR Klasse 9 (UN 3480 / UN 3481)",
     "plugAndPlay": "Rechtliche Klarheit",
     "plugAndPlaySub": "Strikte Trennung zwischen 250W StVZO Pedelecs und Offroad-Sportgeräten",
     "payment": "Sichere Bezahlung",
     "paymentSub": "SEPA Vorkasse, Klarna, iDEAL, BLIK & 5% Krypto-Rabatt (Kein PayPal)"
   },
   "bento": {
-    "badge": "INGENIEURSKUNST & SICHERHEIT",
-    "title": "Zertifizierte Hochvolt-Ingenieursmatrix",
-    "subtitle": "Warum Europas anspruchsvollste Fahrer und Werkstätten auf E-MOTO EUROPE Antriebe vertrauen.",
-    "card1Badge": "MESSSTAND-VALIDIERT",
-    "card1Title": "Reale Spitzenleistungen statt Scheinangaben",
-    "card1Text": "Jedes System wird auf unserem stationären Motorprüfstand in Freising dynamisch belastet. 12kW Spitzenleistung bedeuten echte, thermisch überwachte Phasenströme bis 500A.",
+    "badge": "WARUM E-MOTO EUROPE",
+    "title": "Sortiment, Recht und Versand – klar geregelt",
+    "subtitle": "Was Sie vor dem Kauf eines E-Motorrads, E-Bikes oder Umbausatzes wissen sollten.",
+    "card1Badge": "SORTIMENT",
+    "card1Title": "Ein Katalog statt vieler Shops",
+    "card1Text": "E-Motos, E-Bikes, Umbausätze, Akkus, Komponenten und Schutzausrüstung bekannter Marken – mit Preis in Euro und Technischen Eckdaten nach Herstellerangabe.",
     "card2Badge": "SICHERHEITSNORM",
     "card2Title": "Strikte Trennung: StVZO vs. Offroad",
     "card2Text": "Keine faulen Kompromisse: Unser 250W Pedelec-Kit erfüllt strikt EN 15194 (zulassungs- und helmpflichtfrei). Offroad-Kits bis 5000W sind klar als Sportgeräte deklariert.",
     "card3Badge": "GEFAHRGUT ADR 9",
-    "card3Title": "Gefahrgut-Transportzertifizierung",
-    "card3Text": "Traktionsakkus über 100Wh sind Gefahrgut der Klasse 9 (UN 3480/3481). Wir versenden ausschließlich in 4G-zertifizierten Spezialkartons mit Hebebühnen-Spedition.",
-    "card4Badge": "PAN-EUROPA SUPPORT",
-    "card4Title": "Zentraldepot & Schnelle Ersatzteilversorgung",
-    "card4Text": "Alle Verschleißteile, HiGo-Kabelbäume, Smart-BMS und FOC-Controller lagern im Münchener Zentraldepot. Versand in die gesamte EU innerhalb von 24–48 Stunden."
+    "card3Title": "Gefahrguttransport gemäß ADR Klasse 9",
+    "card3Text": "Traktionsakkus über 100 Wh sind Gefahrgut der Klasse 9 (UN 3480 / UN 3481). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "card4Badge": "EU-VERSAND",
+    "card4Title": "Versand in die EU-27 und die Schweiz",
+    "card4Text": "Express oder Spedition nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Kostenloser Versand für Kleinteile und Zubehör ab 199 €. Zahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt)."
   },
   "categoriesSection": {
     "badge": "PRODUKTSPEKTRUM",
-    "title": "Kategorien & Modellreihen",
-    "subtitle": "Vom EN 15194 Pedelec-konformen Pedelec-Umbau bis zum kompromisslosen 72V Renngerät.",
+    "title": "Sortiment nach Kategorien",
+    "subtitle": "Von Offroad-E-Motos und Pedelecs bis zu Umbausätzen, Akkus und Schutzausrüstung.",
     "viewCategory": "Kategorie ansehen",
     "productsCount": "Artikel verfügbar"
   },
   "bestsellersSection": {
-    "badge": "WERKSTATT-EMPFEHLUNGEN",
-    "title": "Aktuelle Bestseller aus unserer Werkstatt",
-    "subtitle": "Vorkonfigurierte Hochleistungs-Aggregate mit bester Kundenbewertung und sofortiger Verfügbarkeit.",
+    "badge": "AUSGEWÄHLTE MODELLE",
+    "title": "E-Motos, E-Bikes & Umbausätze im Überblick",
+    "subtitle": "Eine Auswahl aus allen Kategorien – mit Preis, Technischen Eckdaten und Versand in die EU und die Schweiz.",
     "viewDetails": "Details & Konfiguration",
     "addToCart": "In den Warenkorb",
     "cryptoPrice": "Krypto-Preis (-5%)",
@@ -112,19 +154,23 @@
     "subtitle": "Europas Fachanbieter für High-Performance E-Motos, Hochvolt-Umbausätze (1000W–5000W), 72V Traktionsbatterien nach ADR Klasse 9 sowie EN 15194 Pedelec-konforme Pedelec-Systeme.",
     "p1": "Die Begeisterung für elektrisch angetriebene Zweiräder wächst rasant. Doch mit der Zunahme von unkontrollierten Importen entstanden erhebliche Risiken: thermisch instabile Batterien, unterdimensionierte Ausfallenden an Fahrradrahmen und irreführende Angaben zur StVZO.",
     "p2": "E-MOTO EUROPE wurde in Freising bei München gegründet, um Hochvolt-Antriebstechnik mit kompromissloser mechanischer Sicherheit, transparenter Rechtsaufklärung und zertifizierter Gefahrgutlogistik zu verbinden.",
-    "v1Title": "Eigene Prüfstandsdaten",
-    "v1Text": "Echte Dauer- und Spitzenleistungen, thermische Überwachung und FOC-Sinusabstimmung.",
-    "v2Title": "ADR Klasse 9 Gefahrgut",
-    "v2Text": "Zertifizierter Speditionsversand für Akkus > 100Wh mit Hebebühne und Avisierung.",
+    "v1Title": "Technische Eckdaten",
+    "v1Text": "Leistung, Akku, Reichweite und Gewicht zu jedem Modell – nach Herstellerangabe.",
+    "v2Title": "ADR-Klasse-9-Versand",
+    "v2Text": "Akkus über 100 Wh reisen als Gefahrgut per Spedition mit Hebebühne.",
     "v3Title": "Pedelec (EN 15194) vs. Offroad",
     "v3Text": "Vollkommene Rechtssicherheit durch strikte Trennung von Pedelec und Sportgerät.",
-    "v4Title": "Ersatzteilgarantie",
-    "v4Text": "Controller, BMS, Displays und HiGo-Kabelbäume dauerhaft ab München lieferbar.",
-    "learnMoreBtn": "Mehr über unsere Werkstatt erfahren"
+    "v4Title": "Faire Zahlungsarten",
+    "v4Text": "SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto mit 5 % Rabatt – kein PayPal.",
+    "learnMoreBtn": "Mehr über unsere Werkstatt erfahren",
+    "stat1Label": "Gegründet in Freising bei München",
+    "stat2Label": "Rabatt bei Zahlung mit BTC & USDT",
+    "stat3Label": "Gefahrgutversand nach ADR Klasse 9",
+    "stat4Label": "EU-27-Staaten und Schweiz"
   },
   "legalSection": {
     "title": "Rechtliche Beratung & StVZO-Transparenz",
-    "text": "Wir stehen für ehrliche Aufklärung: 250W Pedelecs nach EN 15194 sind auf allen öffentlichen Straßen und Radwegen führerschein-, zulassungs- und helmbefreit fahrbar. Hochvolt-Aggregate (1000W–5000W, 72V) sind reine Offroad-Sportgeräte und ausschließlich auf abgesperrtem Privatgelände oder speziellen Rennstrecken gestattet.",
+    "text": "Wir stehen für ehrliche Aufklärung: Pedelecs nach EN 15194:2017+A1:2024 (250 W, 25 km/h) sind eine eigene Kategorie und von unseren E-Motos klar getrennt. Hochvolt-Systeme (1000 W–5000 W, 72 V) sind reine Offroad-Sportgeräte und ausschließlich auf abgesperrtem Privatgelände oder speziellen Rennstrecken gestattet (Off-Road only).",
     "readGuideBtn": "Vollständigen Rechtsleitfaden lesen"
   },
   "legalBanner": {
@@ -315,7 +361,23 @@
     "vatNotice": "Alle Preise inkl. 19% MwSt., zzgl. Versand",
     "paymentMethodsTitle": "Zahlungsmethoden (Kein PayPal, keine direkte Kreditkarteneingabe):",
     "ageNotice": "Mit der Bestellung bestätigen Sie, dass Sie mindestens 16 Jahre alt sind.",
-    "orderSuccessTitle": "Vielen Dank für Ihre Bestellung!"
+    "orderSuccessTitle": "Vielen Dank für Ihre Bestellung!",
+    "errFields": "Bitte füllen Sie alle erforderlichen Lieferdaten aus.",
+    "errAge": "Sie müssen bestätigen, dass Sie mindestens 16 Jahre alt sind.",
+    "waGreeting": "Hallo {shop} Werkstatt,\nich möchte folgende Komponenten anfragen:\n\n{items}\n\nGesamtsumme: €{total}\nName: {name}\nLieferort: {place}",
+    "prepareOrder": "Bestellung vorbereiten",
+    "backToCart": "← Zurück zum Warenkorb",
+    "cryptoTitle": "5% Krypto-Rabatt (Bitcoin & USDT)",
+    "cryptoText": "Sparen Sie €{amount} bei Zahlung mit BTC oder USDT. Der Rabatt wird im nächsten Schritt automatisch angewendet.",
+    "qtyDec": "Menge für {name} verringern",
+    "qtyInc": "Menge für {name} erhöhen",
+    "phStreet": "Hauptstraße 12",
+    "phCity": "München",
+    "choosePayment": "Zahlungsart auswählen:",
+    "ageFull": "Ich bestätige, dass ich mindestens 16 Jahre alt bin, und nehme zur Kenntnis, dass Fahrzeuge und Umbausätze über 250 W ausschließlich auf Privatgelände und Rennstrecken (Off-Road only) betrieben werden dürfen.",
+    "free": "Kostenlos",
+    "cryptoLine": "Krypto-Rabatt (bei Krypto-Zahlung):",
+    "regularTotal": "Regulärer Gesamtbetrag:"
   },
   "checkout": {
     "step1": "Kontaktdaten",
@@ -341,7 +403,7 @@
     "totalCol": "BETRAG",
     "cryptoNotice": "5% Krypto-Sofortrabatt",
     "sepaBankName": "BANK",
-    "sepaHolder": "HOLDER",
+    "sepaHolder": "KONTOINHABER",
     "inquiryTitle": "Vielen Dank für Ihre Anfrage!",
     "inquirySubtitle": "Ticket erfolgreich eröffnet.",
     "b2bTitle": "Willkommen im Händlernetzwerk!",
@@ -378,69 +440,70 @@
     "cookieTitle": "Datenschutz & Cookie-Einstellungen (DSGVO / TTDSG)",
     "cookieText": "Wir verwenden ausschließlich technisch notwendige Cookies (z. B. für den Warenkorb und Spracheinstellungen). Es werden standardmäßig keinerlei Werbe- oder Tracking-Cookies an Dritte übermittelt.",
     "cookieAccept": "Alle akzeptieren",
-    "cookieNecessary": "Nur notwendige Cookies"
+    "cookieNecessary": "Nur notwendige Cookies",
+    "noTrackers": "Keine Werbetracker"
   },
   "faqItems": [
     {
-      "question": "Sind Ihre E-Motos und Hochleistungs-Umbausätze für den öffentlichen Straßenverkehr (StVZO) zugelassen?",
-      "answer": "Nein, E-Motos und Umbausätze mit mehr als 250 Watt oder Geschwindigkeiten über 25 km/h sind reine Offroad-Sportgeräte ohne Straßenzulassung. Der Betrieb ist ausschließlich auf abgesperrtem Privatgelände oder speziellen Rennstrecken gestattet. Einzige Ausnahme ist unser 250W Pedelec-Kit nach EN 15194, das zu EN 15194 Pedelec-konform im Straßenverkehr gefahren werden darf."
+      "question": "Sind Ihre E-Motos für den Straßenverkehr (StVZO) zugelassen?",
+      "answer": "Nein. Unsere E-Motos sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) gedacht und nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Pedelecs nach EN 15194:2017+A1:2024 (250 W, 25 km/h) sind davon getrennt und in den Produktbeschreibungen gekennzeichnet."
     },
     {
-      "question": "Warum bieten Sie weder PayPal noch direkte Kreditkarteneingabe an?",
-      "answer": "High-Power E-Motos, Lithium-Traktionsbatterien nach ADR Klasse 9 und Motorsportkomponenten werden von Standard-US-Konsumenten-Gateways häufig wegen regulatorischer Pauschalklauseln blockiert. Wir setzen daher auf hochgradig sichere europäische Banküberweisung (SEPA Vorkasse / Instant), verifizierte Zahlarten wie Klarna, iDEAL, BLIK sowie Kryptowährungen mit 5% Direktrabatt."
+      "question": "Wo kann ich ein E-Motorrad kaufen und was kostet es?",
+      "answer": "Sie können ein E-Motorrad direkt bei E-MOTO EUROPE kaufen. Jede Produktseite zeigt den Preis in Euro, die Technischen Eckdaten nach Herstellerangabe und Hinweise zum Versand. Die Preise der E-Motos reichen vom vierstelligen bis in den niedrigen fünfstelligen Euro-Bereich, je nach Leistung und Akku."
     },
     {
-      "question": "Wie funktioniert der 5% Krypto-Rabatt (Bitcoin & USDT)?",
-      "answer": "Wählen Sie im Bestellformular Krypto als Zahlungsmethode. Der Rabatt von 5% wird im Warenkorb und in der Proforma-Rechnung automatisch in Abzug gebracht. Nach Auftragserfassung erhalten Sie unsere offizielle Wallet-Adresse sowie den tagesaktuellen Wechselkurs zur unkomplizierten Überweisung."
+      "question": "Welche Zahlungsarten gibt es und warum kein PayPal?",
+      "answer": "Sie zahlen per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Kryptowährung (BTC und USDT mit 5 % Rabatt). PayPal und direkte Kreditkartenzahlung bieten wir nicht an. Den Krypto-Rabatt ziehen wir im Warenkorb automatisch ab."
     },
     {
-      "question": "Wie erfolgt der Versand von 72V Traktionsbatterien und Komplettfahrzeugen?",
-      "answer": "Traktionsakkus über 100Wh werden gemäß internationalem Gefahrgutrecht ADR Klasse 9 (UN 3480/3481) in UN-geprüften Spezialverpackungen per Spedition versendet. Bei Komplettfahrzeugen erfolgt die Lieferung auf Palette mit Ladebordwand und vorheriger telefonischer Avisierung durch die Spedition."
+      "question": "Wie werden Akkus und Komplettfahrzeuge versendet?",
+      "answer": "Traktionsakkus über 100 Wh sind Gefahrgut der Klasse 9 und werden gemäß ADR Klasse 9 (UN 3480 / UN 3481) versendet. Komplettfahrzeuge und schwere Ware liefern wir per Spedition mit Hebebühne; Kleinteile und Zubehör gehen per Express."
     },
     {
-      "question": "Gibt es eine Garantie und wie sieht die Ersatzteilversorgung aus?",
-      "answer": "Alle Artikel unterliegen der gesetzlichen zweijährigen Gewährleistung nach deutschem BGB. In unserem Werkstattstützpunkt in Freising bei München lagern wir alle wesentlichen Verschleißteile wie Sinus-Controller, Smart-BMS, HiGo-Kabelbäume, Hall-Sensoren und Display-Einheiten für rasche Reparaturen."
+      "question": "In welche Länder liefern Sie und ab wann ist der Versand kostenlos?",
+      "answer": "Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Für Kleinteile und Zubehör ist der Versand ab 199 € kostenlos; für Spedition und Komplettfahrzeuge werden die Kosten vor der Bestellung angezeigt."
     },
     {
-      "question": "Kann ich als Händler oder Werkstatt zu Großhandelskonditionen (B2B) bestellen?",
-      "answer": "Ja. Gewerbliche Zweiradwerkstätten, Fachhändler und Rennsport-Teams mit verifizierter USt-IdNr. können über unser B2B-Großhandelsportal gestaffelte Rabatte, Direktbelieferung per Spedition sowie Priority-Teileversorgung anfragen. Nach Prüfung der Gewerbeanmeldung schalten wir Ihren Händler-Zugang innerhalb von 24 Stunden frei."
+      "question": "Gibt es Gewährleistung auf die Produkte?",
+      "answer": "Es gelten die gesetzlichen Gewährleistungsrechte der EU. Details zu Widerruf, Rückgabe und Gewährleistung finden Sie in unseren Rechtsinformationen; bei Fragen zu einem Modell hilft Ihnen unser Support per E-Mail oder WhatsApp."
     }
   ],
   "categories": [
     {
       "slug": "komplette-e-motos",
       "name": "Komplette E-Motos & Dirt Bikes",
-      "description": "Leistungsstarke elektrische Offroad-Motorräder, Trail-Bikes und Enduros für abgesperrte Strecken und Privatgelände.",
+      "description": "Elektrische Offroad-Motorräder von Sur-Ron, Talaria, Stark Varg, KTM und mehr – ausschließlich für Privatgelände und Rennstrecken.",
       "legalStatus": "Reine Offroad-Sportgeräte (Nicht zulässig im Geltungsbereich der StVZO)"
     },
     {
       "slug": "e-bike-umbausaetze",
       "name": "E-Bike Umbausätze & Motoren",
-      "description": "Umrüstsätze für Fahrräder und Mountainbikes – von 250W StVZO-Pedelec-Kits bis zu 5000W Offroad-Kraftpaketen.",
+      "description": "Mittelmotor- und Nabenmotor-Kits, Displays und Bundles – vom 250-W-Pedelec-Kit bis zum Offroad-Antrieb.",
       "legalStatus": "Differenziert: 250W StVZO-konform / 1000W–5000W Offroad-Sportgeräte"
     },
     {
       "slug": "akkus-ladetechnik",
       "name": "Akkus & Ladetechnik (ADR 9)",
-      "description": "Gefahrgut-zertifizierte 52V, 60V und 72V Lithium-Traktionsbatterien mit Smart-BMS und Schnellladegeräte.",
+      "description": "Lithium-Traktionsakkus mit Smart-BMS, Versand als Gefahrgut nach ADR Klasse 9 (UN 3480 / UN 3481).",
       "legalStatus": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) Speditionsversand"
     },
     {
       "slug": "komponenten-drivetrain",
       "name": "Komponenten, Drivetrain & Cockpit",
-      "description": "Verstärkte Drehmomentstützen, CNC Gasgriffe, FOC Sinuswellen-Controller, Kettenkits und Bremsen.",
+      "description": "Controller, Gasgriffe und Antriebskomponenten für Sur-Ron, Talaria und Eigenbauten.",
       "legalStatus": "Offroad- und Tuning-Ersatzteile"
     },
     {
       "slug": "sicherheitsausruestung",
-      "name": "Sicherheitsausrüstung & Zubehör",
-      "description": "ECE 22.06 zertifizierte Helme, Downhill-Protektoren, E-Prüfzeichen LED-Scheinwerfer und Schwerlast-Heckträger.",
+      "name": "Schutzausrüstung & Zubehör",
+      "description": "Helme, Stiefel, Protektoren und Nackenschutz von Fox, Alpinestars, Leatt und weiteren Marken.",
       "legalStatus": "ECE & TÜV-geprüfte Sicherheitsausrüstung"
     },
     {
       "slug": "e-bikes-pedelecs",
       "name": "E-Bikes & Pedelecs",
-      "description": "Elektrofahrräder, E-Mountainbikes, Lasten- und Falträder europäischer und internationaler Hersteller – lieferbar in die EU und die Schweiz.",
+      "description": "E-Mountainbikes, Trekking-, Lasten- und Stadträder – Pedelecs nach EN 15194:2017+A1:2024 (250 W, 25 km/h).",
       "legalStatus": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die jeweilige EU-Ausführung"
     }
   ],
@@ -5242,5 +5305,287 @@
     "impressumTitle": "Impressum (§ 5 DDG)",
     "widerrufTitle": "Widerrufsbelehrung",
     "batteryTitle": "Batterie- & Entsorgungshinweise (BattG)"
+  },
+  "seoBlock": {
+    "h2a": "E-Motorrad kaufen bei E-MOTO EUROPE",
+    "pa": "Sie möchten ein Elektromotorrad kaufen oder ein Elektro Motorrad kaufen? Bei E-MOTO EUROPE finden Sie Elektromotorräder von Sur-Ron, Talaria, Stark Varg und KTM für Privatgelände und Rennstrecken (Off-Road only). Jedes Modell nennt Preis, Leistung, Akku und Reichweite nach Herstellerangabe, der Versand geht nach Deutschland, in alle EU-27-Staaten und in die Schweiz.",
+    "h2b": "Elektromotorrad Preis: Was kostet ein E-Motorrad?",
+    "pb": "Der E-Motorrad Preis hängt vor allem von Leistung und Akku ab. Bei uns kostet ein Elektro Motorrad zwischen {min} und {max}, Einstiegsmodelle starten ab {entry}. Elektro Motorrad Preis und Elektromotorrad Preis sehen Sie auf jeder Produktseite in Euro inklusive Versandhinweis. Bezahlen können Sie per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto mit 5 % Rabatt."
+  },
+  "a11y": {
+    "mainNav": "Hauptnavigation",
+    "openSearch": "Produktsuche öffnen",
+    "openCart": "Warenkorb öffnen ({n} Artikel)",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "selectLanguage": "Sprache auswählen",
+    "prevAnnouncement": "Vorherige Ankündigung",
+    "nextAnnouncement": "Nächste Ankündigung",
+    "closeCart": "Warenkorb schließen",
+    "close": "Schließen",
+    "privacySettings": "Datenschutzeinstellungen",
+    "recentReview": "Kürzliche Trustpilot-Kundenbewertung",
+    "closeNotification": "Bewertungs-Benachrichtigung schließen",
+    "clearSearch": "Suchtext löschen",
+    "closeSearch": "Suche schließen",
+    "reviewsRegion": "Kundenbewertungen und Trustpilot-Erfahrungsberichte",
+    "prevReviews": "Vorherige Bewertungen",
+    "nextReviews": "Nächste Bewertungen",
+    "breadcrumb": "Brotkrümelnavigation"
+  },
+  "ui": {
+    "u0": "Spezialbereiche:",
+    "u1": "Mit dem Absenden erklären Sie sich mit der Verarbeitung Ihrer Angaben gemäß unserer Datenschutzerklärung einverstanden.",
+    "u3": "GERMANY HQ · HIGH PERFORMANCE",
+    "u4": "Kunde",
+    "u5": "Ausgestellt durch:",
+    "u6": "Zentraldepot: München / Freising",
+    "u7": "E-MOTO Komponenten / Traktionssystem",
+    "u8": "Auftragsbezogene Kommissionierung",
+    "u9": "Zwischensumme (Netto)",
+    "u10": "Gesetzliche MwSt. (19%)",
+    "u11": "ENDGÜLTIGER ZAHLBETRAG",
+    "u12": "2. Zahlungsanweisung",
+    "u13": "Bitte senden Sie den rabattierten Betrag an eine der untenstehenden Adressen. Geben Sie Ihre Auftragsnummer im Memo an.",
+    "u14": "Überweisen Sie den Rechnungsbetrag auf unser deutsches Geschäftskonto. Bei SEPA Instant erfolgt die Freigabe noch heute.",
+    "u15": "VERWENDUNGSZWECK (WICHTIG):",
+    "u16": "Direkter Meister-Concierge",
+    "u17": "Bestellung per WhatsApp verifizieren",
+    "u18": "Senden Sie Ihre Auftragsnummer für sofortige Freigabe.",
+    "u19": "Gefahrgut-Transportzertifizierung gemäß ADR Klasse 9 (UN 3480/3481) für Traktionsbatterien. Gewährleistung 2 Jahre nach BGB.",
+    "u20": "Gewährleistung",
+    "u21": "Alle",
+    "u22": "Drehmoment",
+    "u23": "STAATLICHE & KOMMUNALE ZUSCHÜSSE 2026",
+    "u24": "E-Mobilitäts-Förderungsrechner",
+    "u25": "Berechnen Sie staatliche Förderzuschüsse von Kommunen, Bundesländern und BAFA für den gewerblichen Einsatz und EN 15194 Pedelec-konforme Pedelec-Systeme.",
+    "u26": "Parameter konfigurieren",
+    "u27": "Kaufpreis (inkl. 19% MwSt.)",
+    "u28": "Käufer-Typ:",
+    "u29": "Gewerbe / B2B",
+    "u30": "Privat",
+    "u31": "Fahrzeugklasse:",
+    "u32": "Umbausatz (Pedelec EN 15194)",
+    "u33": "E-Lastenrad / Cargo",
+    "u34": "Bundesland / Fördergebiet:",
+    "u35": "Hinweis: Förderprogramme beziehen sich stets auf Pedelecs nach EN 15194 oder gewerbliche Lastenräder. Reine Offroad-Sportgeräte sind nicht förderfähig.",
+    "u36": "Ergebnis & Ersparnis",
+    "u37": "Brutto-Kaufpreis:",
+    "u38": "Geschätzter Förderzuschuss:",
+    "u39": "MwSt.-Vorsteuerabzug (19%):",
+    "u40": "Effektive Eigenkosten:",
+    "u41": "Bis zu {n}% Gesamtersparnis",
+    "u42": "Zusätzlich können gewerbliche Kunden die 0,25%-Dienstfahrrad-Regelung nach EStG in Anspruch nehmen.",
+    "u43": "Förderfähiges 250W Kit ansehen",
+    "u44": "Dachser Spedition (Gefahrgut ADR Klasse 9)",
+    "u45": "In Zustellung — Lieferavisierung erfolgt telefonisch",
+    "u46": "Gefahrgut-Traktionsakku UN 3480 im Spezialbehälter, Übergabe nur gegen Unterschrift.",
+    "u47": "Sendung im Paketzentrum bearbeitet",
+    "u48": "Paketversand für Zubehörteile und Komponenten.",
+    "u49": "LOGISTIK & SPEDITIONS-TRACKING",
+    "u50": "Sendungsverfolgung",
+    "u51": "Verfolgen Sie Ihre Bestellung von Kleinteilen (DHL) oder schweren E-Motos und Traktionsbatterien (Spedition Dachser / DB Schenker).",
+    "u52": "Sendungsnummer / Auftragsnummer eingeben:",
+    "u53": "Status abfragen",
+    "u54": "Dienstleister",
+    "u55": "Status",
+    "u56": "Warenausgang",
+    "u57": "In Zustellung",
+    "u58": "Avisierung",
+    "u59": "Hinweise zur Speditionszustellung",
+    "u60": "Speditionslieferungen (z. B. komplette E-Motos oder Akkus) erfolgen mit LKW und Hebebühne. Der Spediteur meldet sich telefonisch vor der Anlieferung.",
+    "u62": "Fehler beim Absenden.",
+    "u63": "Verbindungsfehler.",
+    "u64": "Kein Mindestumsatz",
+    "u65": "Rechnungskauf",
+    "u66": "Express Gefahrgut (24h)",
+    "u67": "Prüfstandsprotokolle",
+    "u68": "VIP Technik-Support",
+    "u69": "Eigene CNC-Logos",
+    "u70": "Paletten-Logistik",
+    "u71": "Nach Überprüfung Ihrer USt-IdNr. schalten wir Ihr Händlerkonto innerhalb von 24 Stunden frei.",
+    "u72": "Art des Betriebs",
+    "u73": "Fachwerkstatt",
+    "u74": "Fachhandel",
+    "u75": "Motorrad-Händler",
+    "u76": "Rennteam",
+    "u78": "Ihr Unternehmen",
+    "u82": "TECHNISCHE VERGLEICHSMATRIX",
+    "u83": "Modell-, Leistungs- & Zulassungsvergleich",
+    "u84": "Transparente Übersicht aller Leistungskennzahlen, Drehmomente, rechtlicher Anforderungen nach StVZO sowie Gefahrgut-Klassifizierungen.",
+    "u85": "Konfigurieren",
+    "u88": "Interessent",
+    "u89": "Nächste Schritte:",
+    "u90": "Antwort innerhalb von max. 2 Stunden (während der Geschäftszeiten)",
+    "u91": "Technische Prüfung Ihrer Motoren- oder Akku-Kompatibilität",
+    "u92": "Zusendung eines individuellen Angebots falls angefragt",
+    "u94": "Magazin & Recht",
+    "ordGreeting": "Sehr geehrte/r {name}, vielen Dank für Ihren Bestellentwurf bei {shop}. Ihr Auftrag wurde registriert und für die technische Prüfung freigegeben.",
+    "inqGreeting": "Hallo {name}, wir haben Ihre technische Anfrage erhalten. Ein Techniker unserer Münchener Werkstatt wurde zugewiesen.",
+    "b2bStatus": "Status: In Prüfung",
+    "b2bThanks": "Vielen Dank für Ihr Interesse an einer Partnerschaft mit {shop}. Der Antrag für {company} wird nun durch unsere Händlerbetreuung geprüft.",
+    "b2bVat": "Wir prüfen Ihre USt-IdNr. und Gewerbeanmeldung. Die Freischaltung erfolgt in der Regel innerhalb von 24 Stunden.",
+    "b2bBenefits": "Ihre B2B-Vorteile",
+    "b2bB1t": "Händlermargen",
+    "b2bB1d": "Attraktive Händlerkonditionen auf Kits & Akkus",
+    "b2bB2t": "Priorität",
+    "b2bB2d": "Bevorzugter Versand per Spedition",
+    "b2bB3d": "Direkte Anbindung an Ihr Warenwirtschaftssystem",
+    "b2bB4t": "Support",
+    "b2bB4d": "Exklusiver technischer Werkstatt-Support",
+    "b2bCatalog": "Öffentlicher Katalog",
+    "b2bDocs": "Dokumente nachreichen",
+    "footSepa": "SEPA Vorkasse / Überweisung",
+    "footCarriers": "DHL Paket · Dachser Spedition (Hebebühne) · DB Schenker",
+    "searchNone": "Keine passenden Produkte oder Artikel gefunden für „{q}“.",
+    "statusPedelec": "Pedelec EN 15194",
+    "statusOffroad": "Offroad-Sportgerät",
+    "tpVerifiedPct": "{n}% verifiziert",
+    "tpVerifiedPurchases": "100% verifizierte Käufe",
+    "tpKits": "E-Bike-Umbausätze",
+    "tpVerified": "Verifiziert",
+    "langEurope": "Europäische Sprachen",
+    "waChat": "Hallo {shop} Werkstatt, ich benötige Beratung.",
+    "restDE": "Übriges Deutschland",
+    "waInquiry": "Hallo {shop}, ich habe gerade Anfrage {ticket} gesendet.",
+    "payMethodsLabel": "Zahlungsarten:",
+    "viewReviews": "{n}+ Bewertungen ansehen",
+    "tpOn": "auf Trustpilot",
+    "tpNav": "4,9 / 5,0 Trustpilot ({n}+ Bewertungen)",
+    "tpAnnounce": "Trustpilot: 4,9 / 5,0 Hervorragend ({n}+ verifizierte Werkstatt- & Kundenbewertungen)",
+    "sepaBankTitle": "SEPA-BANKÜBERWEISUNG / INSTANT-ÜBERWEISUNG",
+    "searchPlaceholder": "Produkt, 2000W-Kit, 72V-Akku, StVZO oder Modell suchen …",
+    "allSystems": "Alle Systeme",
+    "allCategories": "Alle Kategorien",
+    "tpTitle": "Bewertungsübersicht",
+    "tpOrderLinked": "Jede Bewertung ist an eine reale Auftragsnummer gekoppelt.",
+    "tpAll": "Alle ({n}+)",
+    "tpMotos": "E-Motos & Dirt Bikes",
+    "tpAkkus": "72V-Akkus & ADR 9",
+    "tpParts": "Komponenten & Antriebsstrang",
+    "tpShare": "Fahrbericht teilen oder alle {n}+ Bewertungen lesen:",
+    "tpAllOn": "Alle {n}+ auf Trustpilot",
+    "inqNext": "Nächste Schritte:",
+    "inqN1": "Antwort innerhalb von max. 2 Stunden (während der Geschäftszeiten)",
+    "inqN2": "Technische Prüfung Ihrer Motoren- oder Akku-Kompatibilität",
+    "inqN3": "Zusendung eines individuellen Angebots, falls angefragt",
+    "ticketId": "Ticket-ID:",
+    "waFast": "WhatsApp-Direktkontakt",
+    "defCompany": "Ihr Unternehmen",
+    "defName": "Interessent"
+  },
+  "metaPages": {
+    "about": {
+      "title": "Über uns & Werkstatt München",
+      "description": "Lernen Sie {shop} kennen: 2021 in Freising bei München gegründet, Spezialist für E-Motos, Umbausätze und ADR-Klasse-9-Akkuversand in die gesamte EU."
+    },
+    "contact": {
+      "title": "Kontakt & Werkstatt München",
+      "description": "Technische Fragen? Unser Werkstatt-Team in Freising bei München berät Sie zu E-Motos, Akku-Kompatibilität und rechtlichen Vorgaben – per Formular oder WhatsApp."
+    },
+    "faq": {
+      "title": "FAQ & Technische Beratung",
+      "description": "Klare Antworten zu Pedelec-Regeln nach EN 15194, StVZO-Hinweisen, ADR-Klasse-9-Akkuversand, 5 % Krypto-Rabatt und Einbauhilfe."
+    },
+    "magazin": {
+      "title": "Magazin & Rechtsratgeber",
+      "description": "Fachartikel zu StVZO-Regeln, ADR-Klasse-9-Logistik für Traktionsbatterien und den Unterschieden zwischen Pedelec nach EN 15194 und E-Moto."
+    },
+    "search": {
+      "title": "Suche & Katalog",
+      "description": "Finden Sie E-Motos, Umbausätze, 72-V-Batterien, CNC-Komponenten und Ratgeber zu Pedelec-Regeln und Off-Road-Einsatz im gesamten Sortiment."
+    },
+    "shop": {
+      "title": "E-Motos, Umbausätze & 72V kaufen",
+      "description": "Pedelec-Umbausätze nach EN 15194 oder Off-Road-Sportgeräte für Privatgelände: E-Motos, Akkus und Komponenten mit schnellem Versand aus Deutschland."
+    },
+    "subsidies": {
+      "title": "Förderrechner & Zuschüsse",
+      "description": "Berechnen Sie mögliche Zuschüsse von Kommunen, Ländern und BAFA für gewerbliche Nutzung und Pedelec-Systeme nach EN 15194 – unverbindliche Schätzung."
+    },
+    "tracking": {
+      "title": "Sendungsverfolgung",
+      "description": "Verfolgen Sie Ihre Bestellung: Kleinteile per DHL, E-Motos und Traktionsbatterien per Dachser oder DB Schenker mit Hebebühne."
+    },
+    "wholesale": {
+      "title": "B2B-Händlerportal & Großhandel",
+      "description": "Gewerbliche Konditionen für E-Bike-Werkstätten, Händler und Rennteams: Händlerkonto beantragen, Rechnungskauf und Gefahrgut-Speditionsversand in die EU."
+    },
+    "compare": {
+      "title": "Modellvergleich & Leistungsmatrix",
+      "description": "Direkter technischer Vergleich von 250-W-Pedelecs nach EN 15194, 2000- und 3000-W-Umbausätzen und 72-V-E-Motos für den Off-Road-Einsatz."
+    },
+    "inquiry": {
+      "title": "Anfrage bestätigt",
+      "description": ""
+    },
+    "b2bconf": {
+      "title": "B2B-Registrierung",
+      "description": ""
+    }
+  },
+  "compareMatrix": {
+    "rows": {
+      "feature": "Merkmal",
+      "status": "Status (StVZO)",
+      "power": "Spitzen-/Nennleistung",
+      "torque": "Drehmoment",
+      "battery": "Batteriesystem",
+      "speed": "Geschwindigkeit",
+      "license": "Führerschein-Status",
+      "gear": "Schutzausrüstung",
+      "hazmat": "Gefahrgutversand",
+      "crypto": "Krypto-Preis (−5 %)",
+      "use": "Empfohlener Einsatz",
+      "page": "Produktseite"
+    },
+    "cells": {
+      "stPedelec": "Pedelec-konform nach EN 15194:2017+A1:2024 (250W, 25 km/h)",
+      "stOff": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only)",
+      "licPedelec": "Keiner bei Einstufung als Pedelec nach EN 15194",
+      "licOff": "Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt)",
+      "hlmRec": "Helm empfohlen",
+      "hlmFull": "Vollvisierhelm dringend angeraten",
+      "hlmEce": "Motocross-Helm nach ECE 22.06 erforderlich",
+      "hlmMx": "MX-Schutzausrüstung erforderlich",
+      "adr": "ADR Klasse 9 (UN 3480 / UN 3481)",
+      "speedCut": "25 km/h (Abschaltung)",
+      "speedApprox": "ca. {v} km/h (Off-Road)",
+      "use1": "Stadt, Pendeln, Waldwege, Alltag",
+      "use2": "Singletrails, Privatgelände, Bergstrecken",
+      "use3": "Extreme Steigungen, Custom Drag/Trail",
+      "use4": "Motocross-Strecken, Hard-Enduro",
+      "use5": "Freeride, Singletrail, Privatgelände"
+    }
+  },
+  "payMethods": {
+    "sepa-vorkasse": {
+      "name": "SEPA Vorkasse / Überweisung",
+      "note": "Sofortige Rechnung mit IBAN/BIC"
+    },
+    "crypto-btc": {
+      "name": "Kryptowährung (Bitcoin BTC)",
+      "note": "5% Sofortrabatt an der Kasse"
+    },
+    "crypto-usdt": {
+      "name": "Kryptowährung (USDT TRC20/ERC20)",
+      "note": "5% Sofortrabatt an der Kasse"
+    },
+    "klarna-rechnung": {
+      "name": "Klarna (Rechnung / Sofort bezahlen)",
+      "note": "Bequem mit Klarna Pay Later"
+    },
+    "ideal": {
+      "name": "iDEAL (Niederlande)",
+      "note": "Direktes Onlinebanking für NL"
+    },
+    "blik": {
+      "name": "BLIK (Polen)",
+      "note": "Sofort-Mobile-Banking für PL"
+    },
+    "whatsapp-concierge": {
+      "name": "WhatsApp VIP-Concierge",
+      "note": "Persönliche Prüfung durch unsere Werkstatt"
+    }
   }
 }

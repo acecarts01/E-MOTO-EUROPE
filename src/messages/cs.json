@@ -16,13 +16,23 @@
     "search": "Hledat model, motor, volty...",
     "lang": "Jazyk",
     "allCategories": "Všechny Produkty & Sady",
-    "skipToMain": "Zum Hauptinhalt springen"
+    "skipToMain": "Přeskočit na hlavní obsah",
+    "home": "Domů",
+    "blog": "Blog",
+    "viewAll": "Zobrazit všech {n} produktů",
+    "shopShort": "Obchod",
+    "aboutShort": "O nás",
+    "more": "Více",
+    "contactShort": "Kontakt"
   },
   "announcements": {
     "cryptoDiscount": "Okamžitá sleva 5 % při platbě kryptoměnami (Bitcoin & USDT)",
     "freeShipping": "Doprava zdarma od 199 € pro příslušenství a díly v rámci Německa",
     "adrSafety": "Certifikace ADR Třída 9: Bezpečná přeprava nebezpečného zboží pro baterie",
-    "whatsappAdvice": "Technické poradenství přes WhatsApp: +49 176 8923 4510"
+    "whatsappAdvice": "Technické poradenství přes WhatsApp: +49 176 8923 4510",
+    "shipEU": "Doprava do Německa, EU-27 a Švýcarska",
+    "payments": "Platba SEPA, Klarna, iDEAL, BLIK nebo kryptem: sleva 5 % u BTC a USDT",
+    "offroad": "E-moto výhradně pro soukromé pozemky a závodní tratě (off-road only)"
   },
   "chat": {
     "title": "E-MOTO EUROPE Servisní Concierge",
@@ -38,14 +48,14 @@
   },
   "hero": {
     "badge": "NĚMECKÉ INŽENÝRSTVÍ & CERTIFIKOVANÁ LOGISTIKA ADR 9",
-    "h1": "VYSOKÝ VÝKON",
-    "h1Highlight": "E-MOTORKY & ELEKTROPOHONY",
-    "subtitle": "Přední evropská platforma pro vysokonapěťové elektropohony, trakční baterie 72V dle ADR Třída 9 a sady Pedelec dle EN 15194.",
+    "h1": "Elektromotorka",
+    "h1Highlight": "e-moto, elektrokola a přestavbové sady",
+    "subtitle": "Offroad elektromotorky Sur-Ron, Talaria, Stark Varg a KTM, pedelec Cube, Haibike a Specialized, přestavbové sady, baterie a ochranné vybavení. E-moto výhradně pro soukromé pozemky a závodní tratě (off-road only); pedelec v souladu s EN 15194:2017+A1:2024 (250 W, 25 km/h). Doprava do Německa, celé EU-27 a Švýcarska.",
     "ctaShop": "Prohlédnout Celý Katalog",
     "ctaKits": "Přestavbové Sady 250W–5kW",
-    "entityStatement": "E-MOTO EUROPE: Vývojové centrum a dílna u Mnichova. Reálná data z motorové brzdy, průmyslové konektory HiGo a rychlé doručení do ČR.",
-    "fastDispatch": "Stocked in Germany — Express & Freight Dispatch",
-    "adrSafety": "ADR Class 9 Certified for Safe Battery Delivery",
+    "entityStatement": "E-MOTO Europe Mobility Systems GmbH i.Gr., založena v roce 2021 ve Freisingu u Mnichova. Zasílání spedicí s hydraulickým čelem do Německa, zemí EU-27 a Švýcarska.",
+    "fastDispatch": "Skladem v Německu: expresní a spediční doprava",
+    "adrSafety": "Certifikace ADR třídy 9 pro bezpečné doručení akumulátorů",
     "telemetry": {
       "voltageLabel": "NAPĚTÍ",
       "voltageValue": "72V DC",
@@ -59,80 +69,116 @@
       "speedLabel": "RYCHLOST",
       "speedValue": "85 km/h",
       "speedSub": "Pouze Off-Road"
-    }
+    },
+    "ctaMotos": "Zobrazit e-moto",
+    "stats": {
+      "products": "PRODUKTY",
+      "productsSub": "od",
+      "categories": "KATEGORIE",
+      "categoriesSub": "E-moto · Elektrokola · Sady",
+      "shipping": "DOPRAVA",
+      "shippingValue": "EU-27 + CH",
+      "shippingSub": "Expres a spedice",
+      "crypto": "SLEVA ZA KRYPTO",
+      "cryptoSub": "BTC a USDT"
+    },
+    "slides": [
+      {
+        "title": "Elektromotorka: offroad e-moto",
+        "text": "Sur-Ron, Talaria, Stark Varg, KTM a další. Výhradně pro soukromé pozemky a závodní tratě (off-road only).",
+        "cta": "Zobrazit e-moto",
+        "alt": "Elektrická crossová motorka na skalnaté offroad trase"
+      },
+      {
+        "title": "Elektrokola a pedelec",
+        "text": "Od trekingu po elektrokolo do terénu: cena a parametry každého modelu, doprava do EU a Švýcarska.",
+        "cta": "Zobrazit elektrokola",
+        "alt": "Elektrokolo na stezce nad horským jezerem"
+      },
+      {
+        "title": "Ochranné vybavení do terénu",
+        "text": "Přilby, boty a chrániče Alpinestars, Fox, Leatt a dalších značek.",
+        "cta": "Zobrazit vybavení",
+        "alt": "Motokrosový jezdec v integrální přilbě, brýlích a ochranném dresu"
+      }
+    ]
   },
   "trust": {
-    "engineering": "Německé Inženýrství",
-    "engineeringSub": "Měření na motorové brzdě, konektory HiGo a CNC záchyty točivého momentu",
+    "engineering": "Sídlo ve Freisingu u Mnichova",
+    "engineeringSub": "Založena 2021 · doprava do EU-27 a Švýcarska",
     "adrLogistics": "Logistika ADR Třída 9",
-    "adrLogisticsSub": "Certifikovaná paletová doprava pro trakční baterie 52V a 72V",
+    "adrLogisticsSub": "Přeprava baterií podle ADR třídy 9 (UN 3480 / UN 3481)",
     "plugAndPlay": "Právní Jistota",
     "plugAndPlaySub": "Přísné oddělení 250W silničních pedeleců od závodních strojů",
     "payment": "Bezpečné Platby",
     "paymentSub": "SEPA bankovní převod, Klarna, iDEAL, BLIK a 5% sleva na Krypto (Bez PayPal)"
   },
   "bento": {
-    "badge": "ENGINEERING EXCELLENCE & SAFETY",
-    "title": "Certified High-Voltage Engineering Matrix",
-    "subtitle": "Why Europe's top riders and custom builders choose E-MOTO EUROPE powertrains.",
-    "card1Badge": "DYNO-VALIDATED",
-    "card1Title": "Real Continuous & Peak Power",
-    "card1Text": "Every powertrain is dynamically verified on our stationary dyno near Munich. 12kW peak output corresponds to real, thermally managed phase currents up to 500A.",
-    "card2Badge": "SAFETY STANDARD",
-    "card2Title": "Strict Segregation: StVZO vs. Off-Road",
-    "card2Text": "No false claims: Our 250W pedelec kit complies strictly with EN 15194 (pedelec-compliant, 250W, 25 km/h). Off-road kits up to 5000W are clearly classified as race gear.",
-    "card3Badge": "HAZMAT ADR 9",
-    "card3Title": "Certified ADR 9 Dangerous Goods Transport",
-    "card3Text": "Traction packs above 100Wh are Class 9 dangerous goods (UN 3480/3481). We ship exclusively in 4G-certified packaging with hydraulic tail-lift freight carriers.",
-    "card4Badge": "PAN-EUROPE SUPPORT",
-    "card4Title": "Munich Depot & Rapid Parts Availability",
-    "card4Text": "All wear parts, HiGo harnesses, Smart-BMS and FOC controllers are stocked in Munich for rapid 24–48h shipment across all European Union member states."
+    "badge": "PROČ E-MOTO EUROPE",
+    "title": "Nabídka, pravidla a doprava přehledně",
+    "subtitle": "Co byste měli vědět před koupí elektromotorky, elektrokola nebo přestavbové sady.",
+    "card1Badge": "NABÍDKA",
+    "card1Title": "Jeden katalog místo mnoha obchodů",
+    "card1Text": "E-moto, elektrokola, přestavbové sady, baterie, komponenty a ochranné vybavení známých značek, s cenami v eurech a parametry podle výrobce.",
+    "card2Badge": "BEZPEČNOSTNÍ NORMA",
+    "card2Title": "Přísné oddělení: StVZO a terén (off-road)",
+    "card2Text": "Žádné falešné sliby: naše sada pedelec 250 W přísně splňuje normu EN 15194 (v souladu s pedelec, 250 W, 25 km/h). Terénní sady do 5000 W jsou jasně zařazeny jako sportovní vybavení.",
+    "card3Badge": "NEBEZPEČNÉ ZBOŽÍ ADR 9",
+    "card3Title": "Přeprava nebezpečného zboží podle ADR třídy 9",
+    "card3Text": "Trakční baterie nad 100 Wh jsou nebezpečné zboží třídy 9 (UN 3480 / UN 3481). Odesíláme je spedicí s hydraulickým čelem.",
+    "card4Badge": "DOPRAVA DO EU",
+    "card4Title": "Doprava do EU-27 a Švýcarska",
+    "card4Text": "Expres nebo spedice do Německa, všech zemí EU-27 a Švýcarska. Doprava zdarma u drobných dílů a příslušenství od 199 €. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptem (sleva 5 %)."
   },
   "categoriesSection": {
-    "badge": "PRODUCT SPECTRUM",
-    "title": "Performance Categories & Model Lines",
-    "subtitle": "From 250W EN 15194 pedelec conversions to uncompromising 72V competition dirt bikes.",
-    "viewCategory": "View Category",
-    "productsCount": "items available"
+    "badge": "NAŠE NABÍDKA",
+    "title": "Nakupujte podle kategorie",
+    "subtitle": "Od offroad e-moto a pedelec po přestavbové sady, baterie a ochranné vybavení.",
+    "viewCategory": "Zobrazit kategorii",
+    "productsCount": "položek skladem"
   },
   "bestsellersSection": {
-    "badge": "WORKSHOP PICKS",
-    "title": "Top Bestsellers from our Munich Depot",
-    "subtitle": "Pre-configured, dyno-tested high-performance drivetrains ready for immediate European dispatch.",
-    "viewDetails": "View Details & Specs",
-    "addToCart": "Add to Cart",
-    "cryptoPrice": "Crypto Price (-5%)",
-    "viewAll": "View Entire Catalog",
-    "stvzoBadge": "EN 15194 Pedelec",
-    "offroadBadge": "Offroad Sport"
+    "badge": "VYBRANÉ MODELY",
+    "title": "E-moto, elektrokola a přestavbové sady přehledně",
+    "subtitle": "Výběr z každé kategorie s cenou, hlavními parametry a dopravou do EU a Švýcarska.",
+    "viewDetails": "Detaily a specifikace",
+    "addToCart": "Přidat do košíku",
+    "cryptoPrice": "Cena v kryptu (-5 %)",
+    "viewAll": "Zobrazit celý katalog",
+    "stvzoBadge": "Pedelec EN 15194",
+    "offroadBadge": "Terénní sport"
   },
   "aboutSection": {
-    "badge": "GERMAN WORKSHOP SITE",
-    "title": "About E-MOTO EUROPE",
-    "subtitle": "Europe's specialist provider for high-performance e-motos, race conversion kits (1000W–5000W), 72V lithium traction batteries, and 250W EN 15194 systems.",
-    "p1": "Interest in electric two-wheelers is booming. Yet the influx of unverified imports poses severe safety hazards: thermal instability in battery packs, inadequate dropout reinforcements on bicycle frames, and misleading road-legality claims.",
-    "p2": "E-MOTO EUROPE was founded in Freising near Munich to combine high-power electric propulsion with uncompromising safety, honest regulatory guidance, and certified dangerous goods logistics.",
-    "v1Title": "Dyno-Verified Data",
-    "v1Text": "Real continuous and peak output, active thermal monitoring, and tuned FOC sine-wave curves.",
-    "v2Title": "ADR Class 9 Logistics",
-    "v2Text": "Certified palletized freight for batteries >100Wh with phone delivery avis.",
-    "v3Title": "Pedelec (EN 15194) vs. Off-Road",
-    "v3Text": "Total regulatory certainty through clear separation of EN 15194 pedelecs and race bikes.",
-    "v4Title": "Spare Parts Guarantee",
-    "v4Text": "Controllers, BMS units, displays and HiGo harnesses stocked in Germany.",
-    "learnMoreBtn": "Learn more about our Workshop"
+    "badge": "DÍLNA V NĚMECKU",
+    "title": "O společnosti E-MOTO EUROPE",
+    "subtitle": "Evropský specialista na výkonné elektromotorky, konverzní sady pro sportovní použití (1000 W–5000 W), lithiové trakční akumulátory 72 V a systémy pedelec 250 W v souladu s normou EN 15194.",
+    "p1": "Zájem o elektrické dvoukolové stroje rychle roste. S přílivem neověřeného dovozu však přicházejí vážná bezpečnostní rizika: tepelně nestabilní akumulátory, poddimenzované patky rámů jízdních kol a zavádějící tvrzení o povolení provozu na pozemních komunikacích.",
+    "p2": "Společnost E-MOTO EUROPE vznikla ve Freisingu u Mnichova, aby spojila výkonný elektrický pohon s bezkompromisní bezpečností, poctivými informacemi o předpisech a certifikovanou logistikou nebezpečného zboží.",
+    "v1Title": "Hlavní parametry",
+    "v1Text": "Výkon, baterie, dojezd a hmotnost každého modelu podle výrobce.",
+    "v2Title": "Doprava ADR třídy 9",
+    "v2Text": "Baterie nad 100 Wh cestují jako nebezpečné zboží spedicí s hydraulickým čelem.",
+    "v3Title": "Pedelec (EN 15194) a terén (off-road)",
+    "v3Text": "Plná právní jistota díky jasnému oddělení pedelců EN 15194 a sportovních strojů.",
+    "v4Title": "Férové platební metody",
+    "v4Text": "SEPA převod, Klarna, iDEAL, BLIK nebo krypto se slevou 5 %. Bez PayPalu.",
+    "learnMoreBtn": "Více o naší dílně",
+    "stat1Label": "Založeno ve Freisingu u Mnichova",
+    "stat2Label": "sleva při platbě BTC a USDT",
+    "stat3Label": "Přeprava ADR třídy 9",
+    "stat4Label": "Státy EU-27 a Švýcarsko"
   },
   "legalSection": {
-    "title": "Legal Certainty & Regulatory Transparency",
-    "text": "We stand for absolute compliance: 250W Pedelecs complying with EN 15194 are legal on all public roads and cycle paths in Europe without driver's license or insurance. High-voltage systems (1000W–5000W, 72V) are dedicated off-road sporting equipment intended strictly for private property and closed circuits.",
-    "readGuideBtn": "Read Complete Legal Guide"
+    "title": "Právní jistota a transparentnost předpisů",
+    "text": "Stavíme na jasných informacích: pedelec v souladu s normou EN 15194:2017+A1:2024 (250 W, 25 km/h) je samostatná kategorie vedle našich elektromotorek. Vysokonapěťové systémy (1000 W–5000 W, 72 V) jsou sportovní terénní vybavení určené výhradně pro uzavřené soukromé pozemky a okruhy (off-road only).",
+    "readGuideBtn": "Přečíst celého právního průvodce"
   },
   "legalBanner": {
-    "title": "Important Legal Notice regarding Germany & EU Regulations",
-    "text": "Vehicles and conversion kits exceeding 250W or 25 km/h are dedicated off-road sporting gear without public road authorization. Our 250W Pedelec kit complies with EN 15194:2017+A1:2024 (250W, 25 km/h).",
-    "learnMore": "Read Legal Guide",
-    "offroadWarning": "Off-Road Sporting Equipment (Not permitted on public roads without CoC)",
-    "pedelecCertified": "Pedelec-compliant to EN 15194:2017+A1:2024"
+    "title": "Důležité právní upozornění k Německu a předpisům EU",
+    "text": "Vozidla a konverzní sady nad 250 W nebo 25 km/h jsou sportovní terénní vybavení bez povolení provozu na pozemních komunikacích. Naše sada pedelec 250 W splňuje normu EN 15194:2017+A1:2024 (250 W, 25 km/h).",
+    "learnMore": "Přečíst právního průvodce",
+    "offroadWarning": "Sportovní terénní vybavení (bez CoC nepovoleno na pozemních komunikacích)",
+    "pedelecCertified": "V souladu s pedelec podle EN 15194:2017+A1:2024"
   },
   "shopPage": {
     "breadcrumb": "Obchod",
@@ -155,17 +201,17 @@
     "cryptoPrice": "Crypto Cena"
   },
   "product": {
-    "specs": "Technical Specifications",
-    "addToCart": "Add to Cart",
-    "buyNow": "Proceed to Checkout",
-    "inStock": "In Stock — Ready to ship in 24–48h",
-    "dispatchNotice": "Dispatched from central depot (Munich / Freising, Germany)",
-    "warranty": "2-Year EU Statutory Warranty",
-    "legalNotice": "Legal Status & Regulatory Classification",
-    "cryptoDiscountBadge": "5% Discount on Crypto Payments",
-    "relatedProducts": "Matching Components & Gear",
-    "quantity": "Quantity",
-    "vatNotice": "incl. 19% VAT, shipping calculated at checkout",
+    "specs": "Technické specifikace",
+    "addToCart": "Přidat do košíku",
+    "buyNow": "Přejít k pokladně",
+    "inStock": "Skladem: odeslání do 24–48 h",
+    "dispatchNotice": "Odesíláno z centrálního skladu (Mnichov / Freising, Německo)",
+    "warranty": "Zákonná záruka EU 2 roky",
+    "legalNotice": "Právní status a regulatorní klasifikace",
+    "cryptoDiscountBadge": "Sleva 5 % při platbě kryptem",
+    "relatedProducts": "Odpovídající komponenty a vybavení",
+    "quantity": "Množství",
+    "vatNotice": "vč. 19 % DPH; doprava se vypočítá v pokladně",
     "specLabels": {
       "power": "Výkon",
       "motor": "Motor",
@@ -187,119 +233,119 @@
     }
   },
   "aboutPage": {
-    "breadcrumb": "About Us",
-    "badge": "GERMAN ENGINEERING SITE",
-    "title": "About E-MOTO EUROPE",
-    "subtitle": "Specialist engineering provider for high-performance e-motos, race conversion kits (1000W–5000W), 72V high-rate lithium packs, and 250W EN 15194 pedelec systems.",
-    "storyTitle": "1. Founding Story & Engineering Philosophy",
-    "storyP1": "Interest in electric two-wheelers is booming. Yet the influx of unverified imports poses severe safety hazards: thermal instability in battery packs, inadequate dropout reinforcements on bicycle frames, and misleading road-legality claims.",
-    "storyP2": "E-MOTO EUROPE was founded in Freising near Munich to combine high-power electric propulsion with uncompromising safety, honest regulatory guidance, and certified dangerous goods logistics.",
-    "legalTitle": "2. German Legal Compliance: StVZO vs. Off-Road",
-    "legalP1": "We believe in total regulatory transparency. In the industry, high-powered bikes are often mislabeled as regular bicycles. We reject such deception:",
-    "legalPedelecTitle": "EN 15194 Pedelecs",
-    "legalPedelecText": "Our 250W conversion kit complies with the European standard EN 15194:2017+A1:2024. Assist works only while pedalling, up to 25 km/h. Road use depends on the finished, correctly installed bicycle and is the operator's responsibility.",
-    "legalOffroadTitle": "High-Power E-Motos & 1000W–5000W Kits",
-    "legalOffroadText": "These systems are dedicated off-road sporting gear for private property, closed tracks, and hard enduro parks. They are not permitted on public roads unless licensed with a CoC.",
-    "adrTitle": "3. Certified ADR Class 9 Dangerous Goods Logistics",
-    "adrText": "Traction batteries above 100Wh are Class 9 dangerous goods (UN 3480/3481). We ship exclusively in UN-certified 4G packaging with non-flammable vermiculite cushioning and specialized freight carriers (Dachser, Schenker).",
-    "diffTitle": "4. Our 4 Key Competitive Differentiators",
-    "milestonesTitle": "5. Historical Milestones"
+    "breadcrumb": "O nás",
+    "badge": "NĚMECKÉ INŽENÝRSTVÍ",
+    "title": "O společnosti E-MOTO EUROPE",
+    "subtitle": "Inženýrský specialista na výkonné elektromotorky, konverzní sady pro sportovní použití (1000 W–5000 W), vysokoproudé lithiové akumulátory 72 V a systémy pedelec 250 W v souladu s normou EN 15194.",
+    "storyTitle": "1. Náš příběh a inženýrská filozofie",
+    "storyP1": "Zájem o elektrické dvoukolové stroje rychle roste. S přílivem neověřeného dovozu však přicházejí vážná bezpečnostní rizika: tepelně nestabilní akumulátory, poddimenzované patky rámů jízdních kol a zavádějící tvrzení o povolení provozu na pozemních komunikacích.",
+    "storyP2": "Společnost E-MOTO EUROPE vznikla ve Freisingu u Mnichova, aby spojila výkonný elektrický pohon s bezkompromisní bezpečností, poctivými informacemi o předpisech a certifikovanou logistikou nebezpečného zboží.",
+    "legalTitle": "2. Soulad s německým právem: StVZO a terén (off-road)",
+    "legalP1": "Věříme v naprostou transparentnost předpisů. V oboru se výkonná kola často prezentují jako běžná jízdní kola. Takové klamání odmítáme:",
+    "legalPedelecTitle": "Pedelec EN 15194",
+    "legalPedelecText": "Naše konverzní sada 250 W splňuje evropskou normu EN 15194:2017+A1:2024. Podpora funguje jen při šlapání, do 25 km/h. Provoz na pozemních komunikacích závisí na hotovém, správně smontovaném kole a je odpovědností provozovatele.",
+    "legalOffroadTitle": "Výkonné elektromotorky a sady 1000 W–5000 W",
+    "legalOffroadText": "Tyto systémy jsou sportovní terénní vybavení pro soukromé pozemky, uzavřené okruhy a parky pro hard enduro. Bez schválení s CoC nejsou povoleny na pozemních komunikacích.",
+    "adrTitle": "3. Certifikovaná logistika nebezpečného zboží ADR třídy 9",
+    "adrText": "Trakční akumulátory nad 100 Wh jsou nebezpečné zboží třídy 9 (UN 3480/3481). Zasíláme je výhradně v obalech 4G s certifikací UN, s nehořlavou vermikulitovou výplní a specializovanými dopravci (Dachser, Schenker).",
+    "diffTitle": "4. Naše 4 hlavní přednosti",
+    "milestonesTitle": "5. Významné milníky"
   },
   "contactPage": {
-    "breadcrumb": "Contact",
-    "badge": "WORKSHOP ADVISORY & MUNICH SITE",
-    "title": "Contact & Workshop Advisory",
-    "subtitle": "Have technical questions about motor sizing, battery compatibility, European road-legality, or custom assembly? Our certified engineers in Freising near Munich are here to help.",
-    "formTitle": "Send message to the technical workshop",
-    "nameLabel": "Full Name",
-    "emailLabel": "Email Address",
-    "phoneLabel": "Phone Number (for callback)",
-    "subjectLabel": "Topic / Inquiry Subject",
-    "subjectGeneral": "General Technical Advisory",
-    "subjectTechnical": "Conversion Kit & Motor Compatibility",
-    "subjectOrder": "Order Inquiry & Payment Verification",
-    "subjectB2B": "B2B Dealer & Workshop Inquiry",
-    "messageLabel": "Your Message to our Workshop",
-    "submitBtn": "Submit Technical Inquiry",
-    "submitting": "Submitting...",
-    "guaranteeTitle": "Guaranteed Response < 2 Hours",
-    "guaranteeText": "On European business days (Mon–Fri 09:00–18:00 CET), our engineers respond to your technical inquiries within two hours.",
-    "directPhone": "Workshop Direct Line",
-    "directWhatsapp": "WhatsApp Concierge",
-    "directEmail": "Email Ticket Desk",
-    "directAddress": "Workshop & Testing Site Munich"
+    "breadcrumb": "Kontakt",
+    "badge": "DÍLENSKÉ PORADENSTVÍ A POBOČKA V MNICHOVĚ",
+    "title": "Kontakt a dílenské poradenství",
+    "subtitle": "Máte technické dotazy k dimenzování motoru, kompatibilitě akumulátoru, evropským silničním předpisům nebo montáži na míru? Naši certifikovaní inženýři ve Freisingu u Mnichova vám rádi pomohou.",
+    "formTitle": "Odeslat zprávu technické dílně",
+    "nameLabel": "Celé jméno",
+    "emailLabel": "E-mailová adresa",
+    "phoneLabel": "Telefonní číslo (pro zpětné zavolání)",
+    "subjectLabel": "Předmět dotazu",
+    "subjectGeneral": "Obecné technické poradenství",
+    "subjectTechnical": "Kompatibilita konverzní sady a motoru",
+    "subjectOrder": "Dotaz k objednávce a ověření platby",
+    "subjectB2B": "Poptávka prodejců a dílen (B2B)",
+    "messageLabel": "Vaše zpráva naší dílně",
+    "submitBtn": "Odeslat technický dotaz",
+    "submitting": "Odesílání…",
+    "guaranteeTitle": "Zaručená odpověď do 2 hodin",
+    "guaranteeText": "V evropské pracovní dny (po–pá, 9:00–18:00 SEČ) naši inženýři odpovídají na technické dotazy do dvou hodin.",
+    "directPhone": "Přímá linka dílny",
+    "directWhatsapp": "WhatsApp concierge",
+    "directEmail": "E-mailová podpora (tickety)",
+    "directAddress": "Dílna a testovací středisko, Mnichov"
   },
   "faqPage": {
     "breadcrumb": "FAQ",
-    "title": "Frequently Asked Questions & Support",
-    "subtitle": "Clear, authoritative answers from our engineering workshop regarding StVZO road legality, ADR Class 9 dangerous goods logistics, payment methods, and warranties.",
-    "moreQuestions": "Have a specific custom inquiry?",
-    "askWhatsapp": "Ask via WhatsApp",
-    "askEmail": "Open Email Ticket"
+    "title": "Časté dotazy a podpora",
+    "subtitle": "Jasné odpovědi naší inženýrské dílny k povolování podle StVZO, logistice ADR třídy 9, platebním metodám a zárukám.",
+    "moreQuestions": "Máte konkrétní dotaz?",
+    "askWhatsapp": "Zeptat se přes WhatsApp",
+    "askEmail": "Otevřít e-mailový ticket"
   },
   "comparePage": {
-    "breadcrumb": "Comparison",
-    "title": "Powertrain & E-Moto Technical Comparison",
-    "subtitle": "Direct technical comparison of peak power, torque, road-legality, and battery architecture across all models.",
-    "colModel": "Model / System",
-    "colCategory": "Category",
-    "colPower": "Peak Power",
-    "colTorque": "Torque",
-    "colBattery": "Traction Battery",
-    "colSpeed": "Top Speed",
-    "colStVZO": "Road Legal",
-    "colPrice": "Price (incl. VAT)",
-    "colAction": "Action",
-    "yesStVZO": "EN 15194 Pedelec",
-    "noStVZO": "Off-Road Sport"
+    "breadcrumb": "Srovnání",
+    "title": "Technické srovnání pohonů a elektromotorek",
+    "subtitle": "Přímé technické srovnání špičkového výkonu, točivého momentu, povolení provozu na silnici a architektury akumulátorů u všech modelů.",
+    "colModel": "Model / systém",
+    "colCategory": "Kategorie",
+    "colPower": "Špičkový výkon",
+    "colTorque": "Točivý moment",
+    "colBattery": "Trakční akumulátor",
+    "colSpeed": "Maximální rychlost",
+    "colStVZO": "Status na silnici",
+    "colPrice": "Cena (vč. DPH)",
+    "colAction": "Akce",
+    "yesStVZO": "Pedelec EN 15194",
+    "noStVZO": "Terénní sport"
   },
   "subsidiesPage": {
-    "breadcrumb": "Subsidies",
-    "title": "European E-Mobility Subsidy Calculator",
-    "subtitle": "Determine potential climate bonus programs and regional subsidies for commercial and commuter electric vehicles across Europe.",
-    "selectCountry": "Select Your Country",
-    "userType": "Application Type",
-    "commercialUser": "Commercial Fleet / B2B Operator",
-    "privateUser": "Private Commuter / Individual",
-    "potentialSubsidy": "Estimated Maximum Subsidy:",
-    "subsidyNote": "Subsidies vary by region, canton, and municipal policy. Official confirmation from your local agency is recommended prior to ordering."
+    "breadcrumb": "Dotace",
+    "title": "Kalkulačka dotací na elektromobilitu v Evropě",
+    "subtitle": "Zjistěte možné klimatické bonusy a regionální dotace pro firemní a dojíždějící elektrická vozidla v Evropě.",
+    "selectCountry": "Vyberte svou zemi",
+    "userType": "Typ použití",
+    "commercialUser": "Firemní flotila / provozovatel B2B",
+    "privateUser": "Soukromá osoba / denní dojíždění",
+    "potentialSubsidy": "Odhadovaná maximální dotace:",
+    "subsidyNote": "Dotace se liší podle regionu, kantonu a obce. Před objednávkou doporučujeme vyžádat si oficiální potvrzení u místního úřadu."
   },
   "trackingPage": {
-    "breadcrumb": "Order Tracking",
-    "title": "Track Palletized Freight & Parcel Shipments",
-    "subtitle": "Track your ADR Class 9 certified traction battery freight or express component parcels in real time.",
-    "trackingInputPlaceholder": "Order reference or carrier tracking code (e.g. EMO-849201-EU)...",
-    "trackBtn": "Check Shipment Status",
-    "carrierNotice": "High-voltage traction batteries and complete bikes are dispatched via freight carrier (Dachser / DB Schenker) with hydraulic tail-lift delivery."
+    "breadcrumb": "Sledování objednávky",
+    "title": "Sledování paletových zásilek a balíků",
+    "subtitle": "Sledujte v reálném čase své trakční akumulátory odeslané podle ADR třídy 9 nebo expresní balíky s komponenty.",
+    "trackingInputPlaceholder": "Číslo objednávky nebo sledovací kód dopravce (např. EMO-849201-EU)…",
+    "trackBtn": "Zkontrolovat stav zásilky",
+    "carrierNotice": "Vysokonapěťové trakční akumulátory a kompletní kola odesíláme spediční dopravou (Dachser / DB Schenker) s doručením na hydraulické čelo."
   },
   "magazine": {
-    "breadcrumb": "Magazine & Guides",
-    "title": "Technical, Legal & Hazmat Guides",
-    "subtitle": "In-depth guides from our Munich workshop covering StVZO road legality, ADR Class 9 dangerous goods logistics, and performance tuning.",
-    "readGuide": "Read Guide",
-    "publishedOn": "Published on",
-    "readTime": "Read time:",
-    "workshopEditorial": "Workshop Editorial Desk",
-    "summary": "Executive Summary:",
-    "disclaimerTitle": "Statutory Notice from E-MOTO EUROPE",
-    "disclaimerText": "All information is provided to the best of our knowledge based on StVZO, European norm EN 15194, and international ADR transport regulations.",
-    "relatedProducts": "Matching Systems & Components from our Workshop",
-    "backToOverview": "Back to Magazine Overview"
+    "breadcrumb": "Magazín a průvodci",
+    "title": "Průvodci technikou, předpisy a nebezpečným zbožím",
+    "subtitle": "Podrobní průvodci z naší mnichovské dílny o povolování podle StVZO, logistice ADR třídy 9 a ladění výkonu.",
+    "readGuide": "Číst průvodce",
+    "publishedOn": "Zveřejněno:",
+    "readTime": "Doba čtení:",
+    "workshopEditorial": "Redakce dílny",
+    "summary": "Shrnutí:",
+    "disclaimerTitle": "Zákonné upozornění společnosti E-MOTO EUROPE",
+    "disclaimerText": "Všechny informace uvádíme podle nejlepšího vědomí na základě StVZO, evropské normy EN 15194 a mezinárodních předpisů ADR.",
+    "relatedProducts": "Odpovídající systémy a komponenty z naší dílny",
+    "backToOverview": "Zpět na přehled magazínu"
   },
   "b2b": {
-    "title": "B2B Dealer & Workshop Portal",
-    "subtitle": "Exclusive tiered pricing for motorcycle shops, bike builders, and race teams in the European Single Market.",
-    "tier1": "Tier 1 (from 3 units): 15% dealer discount",
-    "tier2": "Tier 2 (from 10 units): 25% dealer discount + freight priority",
-    "tier3": "Tier 3 (OEM / Framework): Up to 35% discount + white-label engineering options",
-    "formTitle": "Request Dealer Access",
-    "companyLabel": "Company Name / Workshop",
-    "vatLabel": "EU VAT Identification Number (USt-IdNr.)",
-    "contactLabel": "Contact Person",
-    "emailLabel": "Business Email",
-    "phoneLabel": "Phone Number",
-    "volumeLabel": "Estimated Annual Volume of Powertrains/Packs",
-    "submitBtn": "Apply for Dealer Terms"
+    "title": "B2B portál pro prodejce a dílny",
+    "subtitle": "Exkluzivní odstupňované ceny pro motoprodejny, stavitele kol a závodní týmy na evropském jednotném trhu.",
+    "tier1": "Úroveň 1 (od 3 kusů): sleva pro prodejce 15 %",
+    "tier2": "Úroveň 2 (od 10 kusů): sleva pro prodejce 25 % + přednostní doprava",
+    "tier3": "Úroveň 3 (OEM / rámcová smlouva): sleva až 35 % + možnosti inženýrství white label",
+    "formTitle": "Požádat o přístup pro prodejce",
+    "companyLabel": "Název firmy / dílny",
+    "vatLabel": "Identifikační číslo DPH v EU (USt-IdNr.)",
+    "contactLabel": "Kontaktní osoba",
+    "emailLabel": "Firemní e-mail",
+    "phoneLabel": "Telefonní číslo",
+    "volumeLabel": "Odhadovaný roční objem pohonů / bateriových sad",
+    "submitBtn": "Požádat o podmínky pro prodejce"
   },
   "cart": {
     "title": "Váš Nákupní Košík",
@@ -315,23 +361,39 @@
     "vatNotice": "Ceny jsou uvedeny včetně 19% DPH, doprava se počítá v dalším kroku",
     "paymentMethodsTitle": "Způsoby Platby (Bezpečný bankovní převod a krypto, bez PayPal):",
     "ageNotice": "Odesláním potvrzujete, že vám je alespoň 16 let.",
-    "orderSuccessTitle": "Děkujeme za vaši objednávku!"
+    "orderSuccessTitle": "Děkujeme za vaši objednávku!",
+    "errFields": "Vyplňte prosím všechny povinné dodací údaje.",
+    "errAge": "Musíte potvrdit, že je vám nejméně 16 let.",
+    "waGreeting": "Dobrý den, dílno {shop},\nchtěl/a bych se zeptat na tyto komponenty:\n\n{items}\n\nCelkem: {total} €\nJméno: {name}\nDodání do: {place}",
+    "prepareOrder": "Připravit objednávku",
+    "backToCart": "← Zpět do košíku",
+    "cryptoTitle": "Sleva 5 % při platbě kryptem (Bitcoin a USDT)",
+    "cryptoText": "Ušetříte {amount} € při platbě BTC nebo USDT. Sleva se uplatní automaticky v dalším kroku.",
+    "qtyDec": "Snížit množství: {name}",
+    "qtyInc": "Zvýšit množství: {name}",
+    "phStreet": "Hlavní 12",
+    "phCity": "Mnichov",
+    "choosePayment": "Vyberte způsob platby:",
+    "ageFull": "Potvrzuji, že mi je nejméně 16 let, a beru na vědomí, že vozidla a konverzní sady nad 250 W lze provozovat pouze na soukromých pozemcích nebo okruzích (off-road only).",
+    "free": "Zdarma",
+    "cryptoLine": "Sleva při platbě kryptem:",
+    "regularTotal": "Běžná celková částka:"
   },
   "checkout": {
-    "step1": "Contact Details",
-    "step2": "Shipping Address (EU / DE / CH)",
-    "step3": "Payment Method & Review",
-    "name": "Full Name",
-    "email": "Email Address",
-    "phone": "Phone Number (for freight scheduling)",
-    "address": "Street Address and Number",
-    "city": "City",
-    "zip": "Postal Code",
-    "country": "Country",
-    "notes": "Notes regarding bike frame or assembly",
-    "confirmAge": "I confirm that I am at least 16 years old and have read the StVZO compliance notice.",
-    "placeOrder": "Submit Binding Order Draft",
-    "submitting": "Submitting..."
+    "step1": "Kontaktní údaje",
+    "step2": "Dodací adresa (EU / DE / CH)",
+    "step3": "Způsob platby a kontrola",
+    "name": "Celé jméno",
+    "email": "E-mailová adresa",
+    "phone": "Telefonní číslo (pro domluvu doručení)",
+    "address": "Ulice a číslo popisné",
+    "city": "Město",
+    "zip": "PSČ",
+    "country": "Země",
+    "notes": "Poznámky k rámu kola nebo montáži",
+    "confirmAge": "Potvrzuji, že je mi nejméně 16 let a že jsem si přečetl/a upozornění o souladu se StVZO.",
+    "placeOrder": "Odeslat závaznou objednávku",
+    "submitting": "Odesílání…"
   },
   "confirmation": {
     "orderTitle": "Potvrzení Objednávky & Platební Pokyny",
@@ -370,115 +432,116 @@
     "compare": "Porovnání Modelů"
   },
   "compliance": {
-    "ageGateTitle": "Age Verification & Safety Notice (16+)",
-    "ageGateSubtitle": "European Law & Off-Road Motor Vehicle Safety Standard",
-    "ageGateText": "Our catalog features powerful e-motos, high-voltage conversion kits (1000W–5000W), and 72V traction batteries. Please confirm that you are at least 16 years of age.",
-    "ageGateConfirm": "I am at least 16 years old",
-    "ageGateLeave": "Cancel / Leave Website",
-    "cookieTitle": "Privacy & Cookie Preferences (GDPR / ePrivacy)",
-    "cookieText": "We use only strictly necessary technical cookies (for your cart and language settings). No third-party marketing or tracking cookies are set by default.",
-    "cookieAccept": "Accept Necessary & Functional",
-    "cookieNecessary": "Strictly Necessary Only"
+    "ageGateTitle": "Ověření věku a bezpečnostní upozornění (16+)",
+    "ageGateSubtitle": "Evropské právo a bezpečnostní norma pro terénní motorová vozidla",
+    "ageGateText": "Náš katalog zahrnuje výkonné elektromotorky, vysokonapěťové konverzní sady (1000 W–5000 W) a trakční akumulátory 72 V. Potvrďte prosím, že je vám nejméně 16 let.",
+    "ageGateConfirm": "Je mi nejméně 16 let",
+    "ageGateLeave": "Zrušit / opustit web",
+    "cookieTitle": "Soukromí a předvolby cookies (GDPR / ePrivacy)",
+    "cookieText": "Používáme pouze nezbytné technické cookies (pro váš košík a jazykové nastavení). Marketingové ani sledovací cookies třetích stran se ve výchozím nastavení neukládají.",
+    "cookieAccept": "Přijmout nezbytné a funkční",
+    "cookieNecessary": "Pouze nezbytné",
+    "noTrackers": "Žádné reklamní trackery"
   },
   "faqItems": [
     {
-      "question": "Sind Ihre E-Motos und Hochleistungs-Umbausätze für den öffentlichen Straßenverkehr (StVZO) zugelassen?",
-      "answer": "Nein, E-Motos und Umbausätze mit mehr als 250 Watt oder Geschwindigkeiten über 25 km/h sind reine Offroad-Sportgeräte ohne Straßenzulassung. Der Betrieb ist ausschließlich auf abgesperrtem Privatgelände oder speziellen Rennstrecken gestattet. Einzige Ausnahme ist unser 250W Pedelec-Kit nach EN 15194, das zu EN 15194 Pedelec-konform im Straßenverkehr gefahren werden darf."
+      "question": "Jsou vaše e-moto schválené pro provoz na silnici (StVZO)?",
+      "answer": "Ne. Naše e-moto jsou určena výhradně pro soukromé pozemky a závodní tratě (off-road only) a nejsou povolena v rozsahu působnosti StVZO (pokud není k dispozici L1e-B CoC). Pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) jsou oddělená a v popisech označená."
     },
     {
-      "question": "Warum bieten Sie weder PayPal noch direkte Kreditkarteneingabe an?",
-      "answer": "High-Power E-Motos, Lithium-Traktionsbatterien nach ADR Klasse 9 und Motorsportkomponenten werden von Standard-US-Konsumenten-Gateways häufig wegen regulatorischer Pauschalklauseln blockiert. Wir setzen daher auf hochgradig sichere europäische Banküberweisung (SEPA Vorkasse / Instant), verifizierte Zahlarten wie Klarna, iDEAL, BLIK sowie Kryptowährungen mit 5% Direktrabatt."
+      "question": "Kde mohu koupit elektromotorku a kolik stojí?",
+      "answer": "Elektromotorku koupíte přímo u E-MOTO EUROPE. Každá stránka produktu ukazuje cenu v eurech, parametry podle výrobce a informace o dopravě. Ceny e-moto se pohybují od čtyřmístných po nižší pětimístné částky v eurech podle výkonu a baterie."
     },
     {
-      "question": "Wie funktioniert der 5% Krypto-Rabatt (Bitcoin & USDT)?",
-      "answer": "Wählen Sie im Bestellformular Krypto als Zahlungsmethode. Der Rabatt von 5% wird im Warenkorb und in der Proforma-Rechnung automatisch in Abzug gebracht. Nach Auftragserfassung erhalten Sie unsere offizielle Wallet-Adresse sowie den tagesaktuellen Wechselkurs zur unkomplizierten Überweisung."
+      "question": "Jaké platební metody přijímáte a proč ne PayPal?",
+      "answer": "Platit můžete SEPA převodem, Klarna, iDEAL, BLIK nebo kryptem (BTC a USDT se slevou 5 %). PayPal ani přímou platbu kartou nenabízíme. Slevu za krypto odečítáme automaticky v košíku."
     },
     {
-      "question": "Wie erfolgt der Versand von 72V Traktionsbatterien und Komplettfahrzeugen?",
-      "answer": "Traktionsakkus über 100Wh werden gemäß internationalem Gefahrgutrecht ADR Klasse 9 (UN 3480/3481) in UN-geprüften Spezialverpackungen per Spedition versendet. Bei Komplettfahrzeugen erfolgt die Lieferung auf Palette mit Ladebordwand und vorheriger telefonischer Avisierung durch die Spedition."
+      "question": "Jak se zasílají baterie a kompletní vozidla?",
+      "answer": "Trakční baterie nad 100 Wh jsou nebezpečné zboží třídy 9 a zasílají se podle ADR třídy 9 (UN 3480 / UN 3481). Kompletní vozidla a těžké zásilky jedou spedicí s hydraulickým čelem; drobné díly a příslušenství expresem."
     },
     {
-      "question": "Gibt es eine Garantie und wie sieht die Ersatzteilversorgung aus?",
-      "answer": "Alle Artikel unterliegen der gesetzlichen zweijährigen Gewährleistung nach deutschem BGB. In unserem Werkstattstützpunkt in Freising bei München lagern wir alle wesentlichen Verschleißteile wie Sinus-Controller, Smart-BMS, HiGo-Kabelbäume, Hall-Sensoren und Display-Einheiten für rasche Reparaturen."
+      "question": "Do jakých zemí dodáváte a od kdy je doprava zdarma?",
+      "answer": "Dodáváme do Německa, všech zemí EU-27 a Švýcarska. Doprava je zdarma u drobných dílů a příslušenství od 199 €; náklady na spedici kompletních vozidel uvidíte před objednávkou."
     },
     {
-      "question": "Kann ich als Händler oder Werkstatt zu Großhandelskonditionen (B2B) bestellen?",
-      "answer": "Ja. Gewerbliche Zweiradwerkstätten, Fachhändler und Rennsport-Teams mit verifizierter USt-IdNr. können über unser B2B-Großhandelsportal gestaffelte Rabatte, Direktbelieferung per Spedition sowie Priority-Teileversorgung anfragen. Nach Prüfung der Gewerbeanmeldung schalten wir Ihren Händler-Zugang innerhalb von 24 Stunden frei."
+      "question": "Mají produkty záruku?",
+      "answer": "Platí zákonná práva ze záruky v EU. Podrobnosti o odstoupení, vrácení a záruce najdete v našich právních informacích; s dotazy k modelu pomůže podpora e-mailem nebo přes WhatsApp."
     }
   ],
   "categories": [
     {
       "slug": "komplette-e-motos",
-      "name": "Komplette E-Motos & Dirt Bikes",
-      "description": "Leistungsstarke elektrische Offroad-Motorräder, Trail-Bikes und Enduros für abgesperrte Strecken und Privatgelände.",
-      "legalStatus": "Reine Offroad-Sportgeräte (Nicht zulässig im Geltungsbereich der StVZO)"
+      "name": "Kompletní e-moto a dirt biky",
+      "description": "Offroad elektromotorky Sur-Ron, Talaria, Stark Varg, KTM a další, výhradně pro soukromé pozemky a závodní tratě.",
+      "legalStatus": "Výhradně sportovní terénní vybavení (nepovoleno v rozsahu působnosti StVZO)"
     },
     {
       "slug": "e-bike-umbausaetze",
-      "name": "E-Bike Umbausätze & Motoren",
-      "description": "Umrüstsätze für Fahrräder und Mountainbikes – von 250W StVZO-Pedelec-Kits bis zu 5000W Offroad-Kraftpaketen.",
-      "legalStatus": "Differenziert: 250W StVZO-konform / 1000W–5000W Offroad-Sportgeräte"
+      "name": "Přestavbové sady a motory",
+      "description": "Sady se středovým a nábovým motorem, displeje a balíčky, od 250W pedelec sady po offroad pohon.",
+      "legalStatus": "Rozlišeno: 250 W v souladu se StVZO / 1000 W–5000 W sportovní terénní vybavení"
     },
     {
       "slug": "akkus-ladetechnik",
-      "name": "Akkus & Ladetechnik (ADR 9)",
-      "description": "Gefahrgut-zertifizierte 52V, 60V und 72V Lithium-Traktionsbatterien mit Smart-BMS und Schnellladegeräte.",
-      "legalStatus": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) Speditionsversand"
+      "name": "Baterie a nabíječky (ADR 9)",
+      "description": "Lithiové trakční baterie s chytrým BMS, přeprava jako nebezpečné zboží podle ADR třídy 9 (UN 3480 / UN 3481).",
+      "legalStatus": "Nebezpečné zboží ADR třídy 9 (UN 3480 / UN 3481), spediční doprava"
     },
     {
       "slug": "komponenten-drivetrain",
-      "name": "Komponenten, Drivetrain & Cockpit",
-      "description": "Verstärkte Drehmomentstützen, CNC Gasgriffe, FOC Sinuswellen-Controller, Kettenkits und Bremsen.",
-      "legalStatus": "Offroad- und Tuning-Ersatzteile"
+      "name": "Komponenty, pohon a kokpit",
+      "description": "Řídicí jednotky, plynové rukojeti a součásti pohonu pro Sur-Ron, Talaria a vlastní stavby.",
+      "legalStatus": "Terénní a tuningové náhradní díly"
     },
     {
       "slug": "sicherheitsausruestung",
-      "name": "Sicherheitsausrüstung & Zubehör",
-      "description": "ECE 22.06 zertifizierte Helme, Downhill-Protektoren, E-Prüfzeichen LED-Scheinwerfer und Schwerlast-Heckträger.",
-      "legalStatus": "ECE & TÜV-geprüfte Sicherheitsausrüstung"
+      "name": "Ochranné vybavení a příslušenství",
+      "description": "Přilby, boty, chrániče a krční ortézy Fox, Alpinestars, Leatt a dalších značek.",
+      "legalStatus": "Ochranné vybavení schválené ECE a testované TÜV"
     },
     {
       "slug": "e-bikes-pedelecs",
       "name": "Elektrokola a pedelec",
-      "description": "Elektrokola, elektrické horské bicykly, nákladní a skládací modely evropských i světových značek – dodání do EU a Švýcarska.",
+      "description": "Elektrické horské, trekingové, nákladní a městské kolo. Pedelec v souladu s EN 15194:2017+A1:2024 (250 W, 25 km/h).",
       "legalStatus": "Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) jen pro příslušnou verzi pro EU"
     }
   ],
   "products": [
     {
       "slug": "hyper-drive-2000w-motor-52v-akku-bundle",
-      "name": "HYPER-DRIVE 2000W Motor & 52V Akku Bundle (inkl. CNC Gasgriff)",
-      "shortDescription": "Kraftvoller 2000W bürstenloser Hecknabenmotor gepaart mit einem kapazitätsstarken 52V Lithium-Ionen-Akkupack und direktem CNC-Gasgriff.",
-      "description": "Verwandeln Sie Ihr Mountainbike in ein kompromissloses Offroad-Fahrzeug. Das Set beinhaltet einen extrem drehmomentstarken 2000W Hecknabenmotor, eingespeicht in eine verstärkte Aluminium-Hohlkammerfelge, einen 52V High-Discharge-Akku mit Smart-BMS, Sinuswellen-Controller, Farb-LCD-Display sowie verstärkte CNC Drehmomentstützen. Plug-and-Play Anschluss. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO.",
-      "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO."
+      "name": "Sada HYPER-DRIVE: motor 2000 W a baterie 52 V (včetně CNC plynové rukojeti)",
+      "shortDescription": "Výkonný bezkartáčový motor v zadním náboji 2000 W spojený s velkokapacitní lithium-iontovou baterií 52 V a CNC plynovou rukojetí.",
+      "description": "Proměňte své horské kolo v nekompromisní off-roadový stroj. Sada obsahuje motor v zadním náboji 2000 W s extrémním točivým momentem, zaplétaný do zesíleného hliníkového dutokomorového ráfku, baterii 52 V s vysokým vybíjecím proudem a chytrým BMS, sinusový řadič, barevný LCD displej a zesílené CNC momentové vzpěry. Zapojení plug-and-play. Výhradně pro použití na soukromých pozemcích a okruzích (pouze off-road). Nepovoleno v rozsahu působnosti německého StVZO.",
+      "legalNotice": "Výhradně pro použití na soukromých pozemcích a okruzích (pouze off-road). Nepovoleno v rozsahu působnosti německého StVZO."
     },
     {
       "slug": "2026-etm-rtr-sport-elektro-dirt-bike",
-      "name": "2026 ETM™ RTR SPORT Elektro Dirt Bike",
-      "shortDescription": "Das 2026 ETM RTR Sport bietet maximale Beschleunigung, sofortige Gasannahme und eine verstärkte Offroad-Fahrwerksgeometrie.",
-      "description": "Gebaut für anspruchsvolle Singletrails und Motocross-Strecken. Ausgestattet mit einem hocheffizienten bürstenlosen Motor, einstellbarem Upside-Down-Fahrwerk, hydraulischen 4-Kolben-Bremsen und bissiger Bereifung. Keine Kupplung, kein Benzin, sofortiges Drehmoment. Reines Offroad-Sportgerät ohne StVZO-Zulassung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition mit Hebebühne.",
-      "legalNotice": "Reines Offroad-Sportgerät ohne StVZO-Zulassung. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only)."
+      "name": "Elektrický dirt bike 2026 ETM™ RTR SPORT",
+      "shortDescription": "Model 2026 ETM RTR Sport nabízí maximální zrychlení, okamžitou odezvu plynu a zesílenou geometrii podvozku pro terén.",
+      "description": "Postaven pro náročné singletracky a motokrosové tratě. Vybaven vysoce účinným bezkartáčovým motorem, nastavitelným upside-down odpružením, hydraulickými čtyřpístkovými brzdami a hrubými pneumatikami. Bez spojky, bez benzinu, s okamžitým točivým momentem. Přeprava nebezpečného zboží podle ADR třídy 9 (UN 3480 / UN 3481) přepravcem s hydraulickým čelem.",
+      "legalNotice": "Čistě off-roadové sportovní zařízení bez schválení StVZO. Výhradně pro použití na soukromých pozemcích a okruzích (pouze off-road)."
     },
     {
       "slug": "strike-cycles-shadow-72v-7kw-dirt-bike",
-      "name": "Strike Cycles SHADOW 72V / 7kW Elektro Dirt Bike",
-      "shortDescription": "7000W Peak Motocross-Power mit kompromissloser 72V-Architektur für höchste Endgeschwindigkeiten und extreme Steigungen.",
-      "description": "Die Strike Cycles SHADOW liefert brachiale 72V-Performance. Entwickelt mit einem ultraleichten Aluminium-Brückenrahmen, 7kW Spitzenleistung, voll einstellbarer Dämpfung und Motocross-Standardrädern. Unbändige Offroad-Performance für Trails und private Tracks. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Gefahrguttransport gemäß ADR Klasse 9.",
-      "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO."
+      "name": "Elektrický dirt bike Strike Cycles SHADOW 72 V / 7 kW",
+      "shortDescription": "Špičkový motokrosový výkon 7000 W s nekompromisní architekturou 72 V pro vysoké maximální rychlosti a extrémní stoupání.",
+      "description": "Strike Cycles SHADOW nabízí brutální výkon 72 V. Postaven na ultralehkém hliníkovém mostovém rámu se špičkovým výkonem 7 kW, plně nastavitelným tlumením a standardními motokrosovými koly. Nezkrotný off-roadový výkon pro trasy i soukromé tratě. Výhradně pro použití na soukromých pozemcích a okruzích (pouze off-road). Přeprava nebezpečného zboží podle ADR třídy 9.",
+      "legalNotice": "Výhradně pro použití na soukromých pozemcích a okruzích (pouze off-road). Nepovoleno v rozsahu působnosti německého StVZO."
     },
     {
       "slug": "ultra-drive-3000w-motor-72v-batterie-bundle",
-      "name": "ULTRA-DRIVE 3000W Motor & 72V Batterie Bundle",
-      "shortDescription": "3000W Hecknabenmotor kombiniert mit einem thermisch stabilen 72V High-Amp Akkupack, programmierbarem Controller und Zubehör.",
-      "description": "Das ultimative Performance-Paket für eigene Umbauten. Beinhaltet einen robusten 3000W Hochleistungsmotor mit Temperaturüberwachung, massiven 72V Traktionsakku mit Hochstromzellen, programmierbaren 80A Sinus-Controller mit Rekuperation, Vollfarb-Display und lasergeschnittenen Drehmomentstützen. Reines Offroad-Setup. Gefahrguttransport gemäß ADR Klasse 9.",
-      "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO."
+      "name": "Sada ULTRA-DRIVE: motor 3000 W a baterie 72 V",
+      "shortDescription": "Motor v zadním náboji 3000 W spojený s teplotně stabilní vysokoproudou baterií 72 V, programovatelným řadičem a příslušenstvím.",
+      "description": "Špičkový výkonový balíček pro vlastní přestavby. Obsahuje robustní vysoce výkonný motor 3000 W s hlídáním teploty, mohutnou trakční baterii 72 V s vysokoproudými články, programovatelný sinusový řadič 80 A s rekuperací, plnobarevný displej a laserem řezané momentové vzpěry. Čistě off-roadové provedení. Přeprava nebezpečného zboží podle ADR třídy 9.",
+      "legalNotice": "Výhradně pro použití na soukromých pozemcích a okruzích (pouze off-road). Nepovoleno v rozsahu působnosti německého StVZO."
     },
     {
       "slug": "genuine-fx-cnc-praezisions-gasgriff",
-      "name": "Genuine FX CNC Präzisions-Gasgriff (Passend für Sur-Ron / Talaria / DIY)",
-      "shortDescription": "Hochpräziser CNC-Aluminium Gasdrehgriff mit kugelgelagertem Lauf für lineare, ruckfreie Gasannahme ohne Totbereich.",
-      "description": "Verhindert ruckartiges Anfahren und Schläge im Antriebsstrang. Aus dem Vollen gefrästes 6061-T6 Flugzeug-Aluminium, kontaktlose Hall-Sensoren und langlebige Doppelkugellager machen diesen Griff zum Maßstab für Sur-Ron, Talaria und leistungsstarke Umbauten. Plug-and-Play mit wasserdichtem HiGo-Steckverbinder.",
-      "legalNotice": "Tuning- und Rennsport-Komponente für E-Motos und Offroad-Bikes."
+      "name": "Přesná CNC plynová rukojeť Genuine FX (pro Sur-Ron / Talaria / DIY)",
+      "shortDescription": "Vysoce přesná otočná plynová rukojeť z CNC hliníku s kuličkově uloženou trubkou pro lineární odezvu bez škubání a bez mrtvé zóny.",
+      "description": "Zabraňuje trhavému rozjezdu a rázům v pohonu. Frézovaná z plného leteckého hliníku 6061-T6, s bezkontaktními Hallovými senzory a odolnými dvojitými kuličkovými ložisky je tato rukojeť měřítkem pro Sur-Ron, Talaria a výkonné přestavby. Plug-and-play s vodotěsným konektorem HiGo.",
+      "legalNotice": "Tuningová a závodní součást pro e-motorky a off-roadové motorky."
     },
     {
       "slug": "250w-pedelec-umbausatz-en-15194",
@@ -489,17 +552,17 @@
     },
     {
       "slug": "72v-42ah-traktionsakku-smart-bms-adr9",
-      "name": "APEX High-Rate 72V 42Ah Traktionsakku (Smart Bluetooth BMS, 3024Wh)",
-      "shortDescription": "Hochstromfeste 72V Traktionsbatterie mit Molicel P42A Zellen und 150A Smart BMS für maximale Dauerbelastung.",
-      "description": "Speziell konzipiert für anspruchsvolle 72V E-Motos und Renneinsätze. Ausgestattet mit Molicel INR-21700-P42A Hochstromzellen, reinem Nickelblech-Laserschweißverfahren und integriertem Bluetooth Smart BMS zur Überwachung jeder Einzelzelle per iOS/Android App. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480) im geprüften Stahl-Verbundgehäuse.",
-      "legalNotice": "Gefahrguttransport gemäß ADR Klasse 9 (UN 3480). Nur für den Offroad- und Renneinsatz."
+      "name": "Trakční baterie APEX High-Rate 72 V 42 Ah (chytré BMS s Bluetooth, 3024 Wh)",
+      "shortDescription": "Vysokoproudá trakční baterie 72 V s články Molicel P42A a chytrým BMS 150 A pro maximální trvalou zátěž.",
+      "description": "Navržena speciálně pro náročné e-motorky 72 V a závodní nasazení. Osazena vysokoproudými články Molicel INR-21700-P42A, laserovým svařováním čistým niklem a integrovaným chytrým BMS s Bluetooth pro sledování každého jednotlivého článku v aplikaci pro iOS/Android. Přeprava nebezpečného zboží podle ADR třídy 9 (UN 3480) v ověřeném ocelovém kompozitním pouzdře.",
+      "legalNotice": "Přeprava nebezpečného zboží podle ADR třídy 9 (UN 3480). Pouze pro off-roadové a závodní použití."
     },
     {
       "slug": "torp-tc500-controller-sur-ron-talaria",
-      "name": "Torp TC500 Plug-and-Play Controller (bis 25kW Peak)",
-      "shortDescription": "Der führende FOC Sinuswellen-Controller für Sur-Ron Light Bee und Talaria Sting mit original Display-Unterstützung.",
-      "description": "Modernste Field-Oriented Control (FOC) Technologie. Ermöglicht extreme Leistungssteigerungen bei niedriger Motortemperatur und samtweicher Gasannahme. Erkennt automatisch Akkutyp und Motortemperatur. Smartphone-App zur Live-Abstimmung von Motorbremse, Leistungskurven und Rekuperation.",
-      "legalNotice": "Tuning-Komponente für Rennstrecken- und Offroad-Nutzung."
+      "name": "Řadič Torp TC500 plug-and-play (až 25 kW špičkově)",
+      "shortDescription": "Přední sinusový řadič FOC pro Sur-Ron Light Bee a Talaria Sting s podporou originálního displeje.",
+      "description": "Špičková technologie FOC (Field-Oriented Control). Umožňuje extrémní nárůst výkonu při nízké teplotě motoru a sametové odezvě plynu. Automaticky rozpozná typ baterie a teplotu motoru. Aplikace pro chytrý telefon pro živé ladění motorové brzdy, výkonových křivek a rekuperace.",
+      "legalNotice": "Tuningová součást pro použití na okruzích a v terénu."
     },
     {
       "slug": "sur-ron-light-bee-x",
@@ -5209,21 +5272,27 @@
   "posts": [
     {
       "slug": "stvzo-recht-e-moto-pedelec-deutschland-2026",
-      "title": "StVZO, Pedelec & E-Moto: Rechtliche Fakten für Deutschland & EU 2026",
-      "excerpt": "Wann ist ein E-Bike legal? Alles zu EN 15194, 250W Begrenzung, Daumengas-Verbot, L1e-B Typgenehmigungen und Fahren auf Privatgelände.",
-      "category": "Rechtsleitfaden"
+      "title": "StVZO, pedelec a elektromotorka: právní fakta pro Německo a EU v roce 2026",
+      "excerpt": "Kdy je elektrokolo legální? Vše o normě EN 15194, limitu 250 W, zákazu plynové rukojeti, schváleních L1e-B a jízdě na soukromém pozemku.",
+      "category": "Právní průvodce",
+      "readTime": "6 min čtení",
+      "content": "Elektrické dvoukolové stroje rostou dosud nevídaným tempem. Zároveň na trhu panuje značná nejistota ohledně právního rámce německého předpisu o schvalování provozu vozidel (StVZO), zákona o silničním provozu (StVG) a evropského nařízení o klasifikaci vozidel (EU) č. 168/2013.\n\n### Tři právní kategorie ve zkratce\n\n1. **Pedelec podle § 63a odst. 2 StVZO a EN 15194**:\n   kolo s pomocí při šlapání, jehož motor má nejvýše 250 W jmenovitého trvalého výkonu a podporu přerušuje při 25 km/h nebo po přestání šlapání. Dopravně-právně se považuje za jízdní kolo: žádná povinnost přilby (důrazně doporučena), žádná registrační značka, žádná povinnost pojištění, volné používání cyklostezek.\n\n2. **S-pedelecy a elektromotorky se schválením pro silnici (L1e-B)**:\n   vozidla do 45 km/h nebo nad 250 W se schválením typu EU (CoC). Povinná je pojistná značka, řidičský průkaz (alespoň skupiny AM) a přilba. Cyklostezky v zastavěném území nelze používat.\n\n3. **Výhradně sportovní terénní vybavení (Sur-Ron, Talaria, ETM, výkonné DIY sady)**:\n   výkony od 1000 W do 15 kW bez dokladů CoC. V rozsahu působnosti StVZO se tato vozidla NESMÍ provozovat na veřejných komunikacích, cyklostezkách ani ve veřejných lesích. Provoz je povolen výhradně na uzavřeném soukromém pozemku nebo na vyhrazených motoristických tratích."
     },
     {
       "slug": "adr-klasse-9-gefahrgutversand-lithium-batterien",
-      "title": "Lithium-Akkus & Gefahrgutlogistik nach ADR Klasse 9 (UN 3480)",
-      "excerpt": "Warum Traktionsbatterien über 100Wh strengen Gefahrgut-Vorschriften unterliegen und wie wir zertifizierten Speditionsversand sicherstellen.",
-      "category": "Gefahrgut & Technik"
+      "title": "Lithiové akumulátory a logistika nebezpečného zboží podle ADR třídy 9 (UN 3480)",
+      "excerpt": "Proč trakční akumulátory nad 100 Wh podléhají přísným předpisům o nebezpečném zboží a jak zajišťujeme certifikovanou spediční přepravu.",
+      "category": "Nebezpečné zboží a technika",
+      "readTime": "5 min čtení",
+      "content": "Trakční akumulátory moderních elektromotorek uchovávají od 1 000 do více než 3 000 watthodin chemické energie. Podle zákona jsou lithium-iontové články od 100 Wh jmenovité energie bez výjimky nebezpečným zbožím třídy 9 podle Evropské dohody o mezinárodní silniční přepravě nebezpečných věcí (ADR): UN 3480 pro samotné akumulátory, UN 3481 pro akumulátory obsažené v zařízení nebo s ním zabalené.\n\n### Balení a označení\n\nKaždá naše zásilka akumulátorů putuje v krabicích 4G s certifikací UN s nárazy pohlcující a nehořlavou vnitřní vložkou (vermikulit / speciální pěna). Všechny zásilky nesou normalizovaný štítek nebezpečného zboží třídy 9A s číslem UN a také oficiální průvodní prohlášení dopravce."
     },
     {
       "slug": "vergleich-pedelec-s-pedelec-e-moto-offroad",
-      "title": "Vergleich 2026: Pedelec vs. S-Pedelec vs. High-Torque E-Moto",
-      "excerpt": "Leistung, Rechtslage, Kosten und Einsatzzwecke: Der neutrale Leitfaden zur Wahl des richtigen Antriebssystems für Alltag oder Rennstrecke.",
-      "category": "Kaufberatung"
+      "title": "Srovnání 2026: pedelec, S-pedelec a elektromotorka s vysokým točivým momentem",
+      "excerpt": "Výkon, právní postavení, náklady a využití: neutrální průvodce výběrem správného pohonu pro každodenní jízdu nebo závodní okruh.",
+      "category": "Průvodce nákupem",
+      "readTime": "8 min čtení",
+      "content": "Správný dvoukolový stroj závisí především na tom, kde chcete jezdit. Kdo chce denně dojíždět do práce, potřebuje pedelec v souladu s EN 15194. Kdo hledá maximální zrychlení, špičky točivého momentu při 72 V a skutečný motokrosový zážitek na uzavřeném terénu, vybere elektromotorku s vysokým točivým momentem."
     }
   ],
   "searchPage": {
@@ -5242,5 +5311,287 @@
     "impressumTitle": "Právní doložka",
     "widerrufTitle": "Právo na odstoupení",
     "batteryTitle": "Informace o bateriích"
+  },
+  "seoBlock": {
+    "h2a": "Elektromotorka: koupit u E-MOTO EUROPE",
+    "pa": "Chcete koupit elektromotorku? E-MOTO EUROPE nabízí offroad elektromotorky Sur-Ron, Talaria, Stark Varg a KTM výhradně pro soukromé pozemky a závodní tratě (off-road only). U každého modelu najdete cenu, výkon, baterii a dojezd podle výrobce, prodej elektromotorky zahrnuje dopravu do Německa, EU-27 a Švýcarska.",
+    "h2b": "Elektromotorka cena: kolik stojí e-moto?",
+    "pb": "Elektromotorka cena závisí hlavně na výkonu a baterii. Naše e-moto stojí od {min} do {max}, základní modely začínají na {entry}. Na každé stránce produktu uvidíte cenu v eurech a informace o dopravě. Elektromotorka prodej a koupit elektromotorku: v katalogu vyberete model podle ceny a výkonu. Platit můžete SEPA převodem, Klarna, iDEAL, BLIK nebo kryptem se slevou 5 %."
+  },
+  "a11y": {
+    "mainNav": "Hlavní navigace",
+    "openSearch": "Otevřít vyhledávání produktů",
+    "openCart": "Otevřít košík ({n} položek)",
+    "openMenu": "Otevřít menu",
+    "closeMenu": "Zavřít menu",
+    "selectLanguage": "Vybrat jazyk",
+    "prevAnnouncement": "Předchozí oznámení",
+    "nextAnnouncement": "Další oznámení",
+    "closeCart": "Zavřít košík",
+    "close": "Zavřít",
+    "privacySettings": "Nastavení soukromí",
+    "recentReview": "Nedávné hodnocení zákazníka na Trustpilotu",
+    "closeNotification": "Zavřít oznámení o hodnocení",
+    "clearSearch": "Smazat hledaný text",
+    "closeSearch": "Zavřít vyhledávání",
+    "reviewsRegion": "Hodnocení zákazníků a recenze z Trustpilotu",
+    "prevReviews": "Předchozí hodnocení",
+    "nextReviews": "Další hodnocení",
+    "breadcrumb": "Drobečková navigace"
+  },
+  "payMethods": {
+    "sepa-vorkasse": {
+      "name": "Bankovní převod SEPA (platba předem)",
+      "note": "Okamžitá faktura s IBAN/BIC"
+    },
+    "crypto-btc": {
+      "name": "Kryptoměna (Bitcoin BTC)",
+      "note": "Okamžitá sleva 5 % v pokladně"
+    },
+    "crypto-usdt": {
+      "name": "Kryptoměna (USDT TRC20/ERC20)",
+      "note": "Okamžitá sleva 5 % v pokladně"
+    },
+    "klarna-rechnung": {
+      "name": "Klarna (na fakturu / zaplatit hned)",
+      "note": "Pohodlně s Klarna Pay Later"
+    },
+    "ideal": {
+      "name": "iDEAL (Nizozemsko)",
+      "note": "Přímé online bankovnictví pro Nizozemsko"
+    },
+    "blik": {
+      "name": "BLIK (Polsko)",
+      "note": "Okamžitá mobilní platba pro Polsko"
+    },
+    "whatsapp-concierge": {
+      "name": "WhatsApp VIP concierge",
+      "note": "Osobní kontrola naší dílnou"
+    }
+  },
+  "ui": {
+    "u0": "Podkategorie:",
+    "u1": "Odesláním souhlasíte se zpracováním svých údajů v souladu se zásadami ochrany osobních údajů.",
+    "u3": "SÍDLO NĚMECKO · VYSOKÝ VÝKON",
+    "u4": "vážený zákazníku",
+    "u5": "Vystavil:",
+    "u6": "Centrální sklad: Mnichov / Freising",
+    "u7": "Komponenty E-MOTO / hnací systém",
+    "u8": "Kompletace a balení podle objednávky",
+    "u9": "Mezisoučet (bez DPH)",
+    "u10": "Zákonné DPH (19 %)",
+    "u11": "CELKOVÁ ČÁSTKA K ÚHRADĚ",
+    "u12": "2. Platební pokyny",
+    "u13": "Zašlete slevněnou částku na jednu z níže uvedených adres. Do poznámky (memo) uveďte číslo objednávky.",
+    "u14": "Převeďte celkovou částku na náš německý firemní účet. Platby SEPA Instant se zpracují týž den.",
+    "u15": "REFERENCE PLATBY (POVINNÉ):",
+    "u16": "Přímý technický concierge",
+    "u17": "Ověřit objednávku přes WhatsApp",
+    "u18": "Pošlete číslo objednávky pro okamžité schválení.",
+    "u19": "Přeprava nebezpečného zboží podle ADR třídy 9 (UN 3480/3481) pro trakční baterie. Platí 2letá zákonná záruka.",
+    "u20": "Záruka",
+    "u21": "Vše",
+    "u22": "Točivý moment",
+    "u23": "STÁTNÍ A MUNICIPÁLNÍ DOTACE 2026",
+    "u24": "Kalkulačka dotací na e-mobilitu",
+    "u25": "Spočítejte dotace obcí, spolkových zemí a BAFA pro komerční využití a systémy pedelec EN 15194.",
+    "u26": "Nastavit parametry",
+    "u27": "Kupní cena (včetně 19 % DPH)",
+    "u28": "Typ kupujícího:",
+    "u29": "Firma / B2B",
+    "u30": "Soukromě",
+    "u31": "Kategorie vozidla:",
+    "u32": "Konverzní sada (pedelec EN 15194)",
+    "u33": "Elektrické nákladní kolo",
+    "u34": "Region / dotační oblast:",
+    "u35": "Upozornění: dotační programy se vždy týkají pedelec EN 15194 nebo komerčních nákladních kol. Čistě terénní sportovní zařízení nejsou způsobilá.",
+    "u36": "Výsledek a úspora",
+    "u37": "Cena s DPH:",
+    "u38": "Odhadovaná dotace:",
+    "u39": "Odpočet DPH (19 %):",
+    "u40": "Efektivní čisté náklady:",
+    "u41": "Úspora až {n} %",
+    "u42": "Firemní zákazníci mohou navíc využít specifické daňové výhody pro elektrokola.",
+    "u43": "Zobrazit způsobilou sadu 250 W",
+    "u44": "Dachser spedice (ADR třída 9)",
+    "u45": "Na cestě k doručení — příjemce bude telefonicky kontaktován",
+    "u46": "Trakční baterie – nebezpečné zboží UN 3480 ve speciálním obalu. Předání pouze proti podpisu.",
+    "u47": "Zásilka zpracována v balíkovém centru",
+    "u48": "Balíkové zasílání příslušenství a drobných komponent.",
+    "u49": "LOGISTIKA A SLEDOVÁNÍ SPEDICE",
+    "u50": "Sledování zásilky",
+    "u51": "Sledujte svou objednávku drobných dílů (DHL) nebo těžkých e-motorek a trakčních baterií (Dachser / DB Schenker).",
+    "u52": "Zadejte číslo zásilky nebo objednávky:",
+    "u53": "Zjistit stav",
+    "u54": "Dopravce",
+    "u55": "Stav",
+    "u56": "Expedice",
+    "u57": "V přepravě",
+    "u58": "Doručení",
+    "u59": "Poznámky k dodání spedicí",
+    "u60": "Spediční dodávky (např. kompletní e-motorky nebo baterie) se provádějí nákladním vozem s hydraulickým čelem. Dopravce vám zavolá a domluví doručení.",
+    "u62": "Chyba při odesílání.",
+    "u63": "Chyba připojení.",
+    "u64": "Bez minimální objednávky",
+    "u65": "Nákup na fakturu",
+    "u66": "Expresní zásilka nebezpečného zboží (24 h)",
+    "u67": "Přístup k datům ze zkušebny",
+    "u68": "Prioritní technická podpora",
+    "u69": "Vlastní CNC loga",
+    "u70": "Paletová logistika",
+    "u71": "Po ověření vašeho DIČ aktivujeme účet prodejce do 24 hodin.",
+    "u72": "Typ provozu",
+    "u73": "Odborná dílna",
+    "u74": "Specializovaný prodejce",
+    "u75": "Prodejce motocyklů",
+    "u76": "Závodní tým",
+    "u78": "Vaše firma",
+    "u82": "TECHNICKÁ POROVNÁVACÍ MATICE",
+    "u83": "Porovnání modelů, výkonu a předpisů",
+    "u84": "Přehledné srovnání výkonu, točivých momentů, právních požadavků a klasifikace nebezpečného zboží.",
+    "u85": "Konfigurovat",
+    "u88": "vážený zákazníku",
+    "u89": "Další kroky:",
+    "u90": "Odpověď nejpozději do 2 hodin (v pracovní době)",
+    "u91": "Technické ověření kompatibility vašeho motoru nebo baterie",
+    "u92": "Zaslání individuální nabídky na vyžádání",
+    "u94": "Magazín a právo",
+    "ordGreeting": "Dobrý den, {name}, děkujeme za koncept objednávky u {shop}. Váš požadavek byl zaregistrován a předán k technické kontrole.",
+    "inqGreeting": "Dobrý den, {name}, obdrželi jsme váš technický dotaz. Byl mu přidělen inženýr z naší mnichovské dílny.",
+    "b2bStatus": "Stav: v ověřování",
+    "b2bThanks": "Děkujeme za zájem o partnerství se společností {shop}. Žádost společnosti {company} nyní ověřuje náš tým pro obchodní partnery.",
+    "b2bVat": "Ověřujeme vaše DIČ a živnostenské oprávnění. Aktivace obvykle proběhne do 24 hodin.",
+    "b2bBenefits": "Vaše výhody B2B",
+    "b2bB1t": "Obchodní marže",
+    "b2bB1d": "Výhodné obchodní podmínky na sady a baterie",
+    "b2bB2t": "Priorita",
+    "b2bB2d": "Přednostní expedice spedicí",
+    "b2bB3d": "Přímé propojení s vaším skladovým systémem",
+    "b2bB4t": "Podpora",
+    "b2bB4d": "Exkluzivní technická podpora dílny",
+    "b2bCatalog": "Veřejný katalog",
+    "b2bDocs": "Doložit dokumenty později",
+    "footSepa": "SEPA – převod / platba předem",
+    "footCarriers": "DHL Paket · Dachser spedice (hydraulické čelo) · DB Schenker",
+    "searchNone": "Pro „{q}“ nebyly nalezeny žádné odpovídající produkty ani články.",
+    "statusPedelec": "Pedelec EN 15194",
+    "statusOffroad": "Terénní sportovní zařízení",
+    "tpVerifiedPct": "{n} % ověřených",
+    "tpVerifiedPurchases": "100 % ověřených nákupů",
+    "tpKits": "Konverzní sady pro elektrokola",
+    "tpVerified": "Ověřeno",
+    "langEurope": "Evropské jazyky",
+    "waChat": "Dobrý den, dílno {shop}, potřebuji poradit.",
+    "restDE": "Zbytek Německa",
+    "waInquiry": "Dobrý den, {shop}, právě jsem odeslal/a dotaz {ticket}.",
+    "payMethodsLabel": "Způsoby platby:",
+    "viewReviews": "Zobrazit více než {n} recenzí",
+    "tpOn": "na Trustpilotu",
+    "tpNav": "4,9 / 5,0 Trustpilot ({n}+ recenzí)",
+    "tpAnnounce": "Trustpilot: 4,9 / 5,0 Vynikající (více než {n} ověřených recenzí dílen a zákazníků)",
+    "sepaBankTitle": "SEPA PŘEVOD / OKAMŽITÁ PLATBA",
+    "searchPlaceholder": "Hledat produkt, sadu 2000 W, baterii 72 V, StVZO nebo model …",
+    "allSystems": "Všechny systémy",
+    "allCategories": "Všechny kategorie",
+    "tpTitle": "Přehled recenzí",
+    "tpOrderLinked": "Každá recenze je spojena se skutečným číslem objednávky.",
+    "tpAll": "Všechny ({n}+)",
+    "tpMotos": "E-motorky a dirt biky",
+    "tpAkkus": "Baterie 72 V a ADR 9",
+    "tpParts": "Komponenty a pohon",
+    "tpShare": "Podělte se o zkušenost z jízdy nebo si přečtěte všech {n}+ recenzí:",
+    "tpAllOn": "Všech {n}+ na Trustpilotu",
+    "inqNext": "Další kroky:",
+    "inqN1": "Odpověď nejpozději do 2 hodin (v pracovní době)",
+    "inqN2": "Technická kontrola kompatibility vašeho motoru nebo baterie",
+    "inqN3": "Zaslání individuální nabídky, pokud o ni požádáte",
+    "ticketId": "ID tiketu:",
+    "waFast": "Přímý kontakt přes WhatsApp",
+    "defCompany": "Vaše firma",
+    "defName": "Zájemce"
+  },
+  "metaPages": {
+    "about": {
+      "title": "O nás a dílna v Mnichově",
+      "description": "Poznejte {shop}: založeno 2021 ve Freisingu u Mnichova, specialista na e-motorky, konverzní sady a zasílání baterií ADR třídy 9 po celé EU."
+    },
+    "contact": {
+      "title": "Kontakt a dílna v Mnichově",
+      "description": "Technické dotazy? Náš tým dílny ve Freisingu u Mnichova poradí s e-motorkami, kompatibilitou baterií a předpisy – přes formulář nebo WhatsApp."
+    },
+    "faq": {
+      "title": "FAQ a technické poradenství",
+      "description": "Jasné odpovědi k pravidlům pedelec EN 15194, StVZO, zasílání baterií ADR třídy 9, slevě 5 % při platbě kryptem a pomoci s montáží."
+    },
+    "magazin": {
+      "title": "Magazín a právní průvodci",
+      "description": "Odborné články o pravidlech StVZO, logistice ADR třídy 9 pro trakční baterie a rozdílech mezi pedelec EN 15194 a e-motorkou."
+    },
+    "search": {
+      "title": "Hledání a katalog",
+      "description": "Najděte e-motorky, konverzní sady, baterie 72 V, CNC komponenty a průvodce pravidly pedelec a terénním provozem v celém sortimentu."
+    },
+    "shop": {
+      "title": "Koupit e-motorky, sady a díly 72 V",
+      "description": "Sady pedelec EN 15194 nebo terénní sportovní stroje pro soukromé pozemky: e-motorky, baterie a komponenty s rychlou expedicí z Německa."
+    },
+    "subsidies": {
+      "title": "Kalkulačka dotací a příspěvků",
+      "description": "Odhadněte možné dotace obcí, spolkových zemí a BAFA pro komerční využití a systémy pedelec EN 15194. Nezávazný odhad."
+    },
+    "tracking": {
+      "title": "Sledování zásilky",
+      "description": "Sledujte objednávku: drobné díly přes DHL, e-motorky a trakční baterie přes Dachser nebo DB Schenker s hydraulickým čelem."
+    },
+    "wholesale": {
+      "title": "B2B portál pro prodejce",
+      "description": "Obchodní podmínky pro dílny e-bike, prodejce a závodní týmy: žádost o účet prodejce, nákup na fakturu a spedice nebezpečného zboží po EU."
+    },
+    "compare": {
+      "title": "Porovnání modelů a výkonů",
+      "description": "Přímé technické srovnání pedelec 250 W EN 15194, sad 2000 a 3000 W a e-motorek 72 V pro terénní použití."
+    },
+    "inquiry": {
+      "title": "Dotaz potvrzen",
+      "description": ""
+    },
+    "b2bconf": {
+      "title": "Registrace B2B",
+      "description": ""
+    }
+  },
+  "compareMatrix": {
+    "rows": {
+      "feature": "Vlastnost",
+      "status": "Stav (StVZO)",
+      "power": "Špičkový / jmenovitý výkon",
+      "torque": "Točivý moment",
+      "battery": "Bateriový systém",
+      "speed": "Rychlost",
+      "license": "Řidičský průkaz",
+      "gear": "Ochranné vybavení",
+      "hazmat": "Přeprava nebezpečného zboží",
+      "crypto": "Cena v kryptu (−5 %)",
+      "use": "Doporučené využití",
+      "page": "Stránka produktu"
+    },
+    "cells": {
+      "stPedelec": "Odpovídá pedelec dle EN 15194:2017+A1:2024 (250 W, 25 km/h)",
+      "stOff": "Pouze pro soukromé pozemky a okruhy (off-road only)",
+      "licPedelec": "Žádný při klasifikaci jako pedelec dle EN 15194",
+      "licOff": "Nepřípustné v rozsahu StVZO (pokud není k dispozici CoC L1e-B)",
+      "hlmRec": "Přilba doporučena",
+      "hlmFull": "Integrální přilba důrazně doporučena",
+      "hlmEce": "Vyžadována motokrosová přilba ECE 22.06",
+      "hlmMx": "Vyžadováno ochranné vybavení MX",
+      "adr": "ADR třída 9 (UN 3480 / UN 3481)",
+      "speedCut": "25 km/h (odpojení)",
+      "speedApprox": "cca {v} km/h (terén)",
+      "use1": "Město, dojíždění, lesní cesty, každodenní použití",
+      "use2": "Singletraily, soukromé pozemky, horské trasy",
+      "use3": "Extrémní stoupání, vlastní stavby drag / trail",
+      "use4": "Motokrosové tratě, hard enduro",
+      "use5": "Freeride, singletrail, soukromé pozemky"
+    }
   }
 }

@@ -67,7 +67,7 @@ function SearchContent() {
         {/* Breadcrumb */}
         <div className="text-xs font-mono text-slate-500 flex items-center gap-1.5 mb-6">
           <Link href="/" className="hover:text-white transition-colors">
-            {locale === 'de' || locale === 'de-CH' ? 'Startseite' : 'Home'}
+            {t.nav?.home || 'Home'}
           </Link>
           <span>/</span>
           <span className="text-slate-300">{t.searchPage?.breadcrumb || 'Search'}</span>
@@ -107,7 +107,7 @@ function SearchContent() {
                   : 'bg-white/[0.03] border-white/5 text-slate-400 hover:text-white'
               }`}
             >
-              {locale.startsWith('de') ? 'Alle' : 'All'} ({matchingProducts.length})
+              {((t as any).ui?.u21 ?? 'All')} ({matchingProducts.length})
             </button>
             <button
               type="button"

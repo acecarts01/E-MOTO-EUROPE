@@ -28,7 +28,7 @@ export const TRUSTPILOT_STATS = {
   twoStarPercent: 0,
   oneStarPercent: 0,
   verifiedPurchasesPercent: 99.4,
-  trustpilotUrl: 'https://de.trustpilot.com/review/emoto-europe.de',
+  trustpilotUrl: 'https://de.trustpilot.com/review/emoto-europe.com',
   lastUpdated: 'vor 4 Minuten',
 };
 

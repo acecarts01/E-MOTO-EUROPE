@@ -7,10 +7,10 @@
       "has": [
         {
           "type": "host",
-          "value": "www.emoto-europe.de"
+          "value": "www.emoto-europe.com"
         }
       ],
-      "destination": "https://emoto-europe.de/:path*",
+      "destination": "https://emoto-europe.com/:path*",
       "permanent": true
     },
     {

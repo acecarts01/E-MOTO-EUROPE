@@ -65,7 +65,7 @@ export function ChatHub() {
               type="button"
               onClick={() => setIsOpen(false)}
               className="p-1 text-slate-400 hover:text-white rounded"
-              aria-label="Schließen"
+              aria-label={t.a11y?.close || 'Close'}
             >
               <X className="w-4 h-4" />
             </button>
@@ -86,7 +86,7 @@ export function ChatHub() {
           <div className="p-4 space-y-2">
             {/* WhatsApp */}
             <a
-              href={`https://wa.me/${CONTACT.whatsappClean}?text=${encodeURIComponent(`Hallo ${SITE.name} Werkstatt, ich benötige Beratung.`)}`}
+              href={`https://wa.me/${CONTACT.whatsappClean}?text=${encodeURIComponent((((t as any).ui?.waChat) || 'Hello {shop} workshop, I need advice.').replace('{shop}', SITE.name))}`}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-between p-3 bg-[#171920] hover:bg-[#202229] border border-white/5 rounded-xl transition-colors group"

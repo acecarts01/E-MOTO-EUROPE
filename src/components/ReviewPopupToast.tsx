@@ -1,5 +1,7 @@
 'use client';
 
+import { useI18n } from '@/src/lib/cart-context';
+
 import React, { useState, useEffect, useRef } from 'react';
 import { TRUSTPILOT_REVIEWS, TrustpilotReview } from '@/src/data/reviews';
 import { Star, CheckCircle2, X, ExternalLink, ShieldCheck, Sparkles } from 'lucide-react';
@@ -8,6 +10,7 @@ const POPUP_INTERVAL_MS = 60000; // Exactly 60 seconds
 const DISPLAY_DURATION_MS = 8500; // Visible for 8.5 seconds
 
 export function ReviewPopupToast() {
+  const { t } = useI18n();
   const [isVisible, setIsVisible] = useState<boolean>(false);
   const [currentReviewIndex, setCurrentReviewIndex] = useState<number>(0);
   const [isPaused, setIsPaused] = useState<boolean>(false);
@@ -95,7 +98,7 @@ export function ReviewPopupToast() {
 
   return (
     <aside
-      aria-label="Kürzliche Trustpilot Kundenbewertung"
+      aria-label={t.a11y?.recentReview || 'Recent Trustpilot customer review'}
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
       onClick={handleScrollToReviews}
@@ -128,7 +131,7 @@ export function ReviewPopupToast() {
             type="button"
             onClick={handleDismiss}
             className="p-1 text-slate-400 hover:text-white hover:bg-white/10 rounded-lg transition-colors"
-            aria-label="Bewertungs-Benachrichtigung schließen"
+            aria-label={t.a11y?.closeNotification || 'Close review notification'}
           >
             <X className="w-4 h-4" />
           </button>

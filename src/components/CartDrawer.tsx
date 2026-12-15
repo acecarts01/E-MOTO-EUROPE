@@ -35,8 +35,10 @@ export function CartDrawer() {
     total,
     cryptoTotal,
     clearCart,
-    t
+    t,
+    locale
   } = useCart();
+  const regionName = (code: string, fallback: string) => { try { return new Intl.DisplayNames([locale], { type: 'region' }).of(code) || fallback; } catch { return fallback; } };
 
   const [isCheckingOut, setIsCheckingOut] = useState(false);
   const [selectedPayment, setSelectedPayment] = useState('sepa-vorkasse');
@@ -61,12 +63,12 @@ export function CartDrawer() {
     setErrorMsg('');
 
     if (!formData.name || !formData.email || !formData.street || !formData.city || !formData.zip) {
-      setErrorMsg('Bitte füllen Sie alle erforderlichen Lieferdaten aus.');
+      setErrorMsg((t.cart as any).errFields || 'Please fill in all required delivery details.');
       return;
     }
 
     if (!formData.ageConfirmed) {
-      setErrorMsg('Sie müssen bestätigen, dass Sie mindestens 16 Jahre alt sind.');
+      setErrorMsg((t.cart as any).errAge || 'You must confirm that you are at least 16 years old.');
       return;
     }
 
@@ -76,8 +78,26 @@ export function CartDrawer() {
       // If WhatsApp Concierge is chosen, open WhatsApp directly with prefilled draft
       if (selectedPayment === 'whatsapp-concierge') {
         const itemSummary = items.map(i => `${i.quantity}x ${i.name} (€${(i.price * i.quantity).toFixed(2)})`).join('\n');
-        const text = `Hallo ${SITE.name} Werkstatt,\nich möchte folgende Komponenten anfragen:\n\n${itemSummary}\n\nGesamtsumme: €${total.toFixed(2)}\nName: ${formData.name}\nLieferort: ${formData.zip} ${formData.city}, ${formData.country}`;
-        window.open(`https://wa.me/${CONTACT.whatsappClean}?text=${encodeURIComponent(text)}`, '_blank');
+        const text = ((t.cart as any).waGreeting || 'Hello {shop} workshop,\nI would like to enquire about:\n\n{items}\n\nTotal: €{total}\nName: {name}\nDelivery to: {place}').replace('{shop}', SITE.name).replace('{items}', itemSummary).replace('{total}', total.toFixed(2)).replace('{name}', formData.name).replace('{place}', `${formData.zip} ${formData.city}, ${formData.country}`);
+        // Save the order to the dashboard first, so WhatsApp checkout is never a bare chat link.
+        let savedRef = '';
+        try {
+          const saved = await fetch('/api/forms/order', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              ...formData,
+              paymentMethod: selectedPayment,
+              items,
+              total: subtotal,
+              cryptoDiscount: 0,
+              finalTotal: total,
+            }),
+          }).then(r => r.json());
+          if (saved?.orderNumber) savedRef = saved.orderNumber;
+        } catch { /* WhatsApp still opens */ }
+        const waText = savedRef ? `${text}\n#${savedRef}` : text;
+        window.open(`https://wa.me/${CONTACT.whatsappClean}?text=${encodeURIComponent(waText)}`, '_blank');
         clearCart();
         closeCart();
         router.push('/order-confirmation/?order=WHATSAPP&method=whatsapp-concierge');
@@ -137,7 +157,7 @@ export function CartDrawer() {
               type="button"
               onClick={closeCart}
               className="p-1.5 text-slate-400 hover:text-white hover:bg-[#202229] rounded-md transition-colors"
-              aria-label="Warenkorb schließen"
+              aria-label={t.a11y?.closeCart || 'Close cart'}
             >
               <X className="w-5 h-5" />
             </button>
@@ -210,7 +230,7 @@ export function CartDrawer() {
                         {item.isStVZO ? (
                           <span className="text-emerald-400 font-semibold">EN 15194 Pedelec</span>
                         ) : (
-                          <span className="text-amber-400 font-semibold">Offroad Sportgerät</span>
+                          <span className="text-amber-400 font-semibold">{(t as any).ui?.statusOffroad}</span>
                         )}
                       </div>
                       <div className="text-xs font-extrabold text-[#7FA8FF] font-mono mt-1">
@@ -224,7 +244,7 @@ export function CartDrawer() {
                             type="button"
                             onClick={() => updateQuantity(item.slug, -1)}
                             className="p-1 hover:text-[#7FA8FF] transition-colors"
-                            aria-label={`Menge für ${item.name} verringern`}
+                            aria-label={((t.cart as any).qtyDec || 'Decrease quantity of {name}').replace('{name}', item.name)}
                           >
                             <Minus className="w-3 h-3" />
                           </button>
@@ -233,7 +253,7 @@ export function CartDrawer() {
                             type="button"
                             onClick={() => updateQuantity(item.slug, 1)}
                             className="p-1 hover:text-[#7FA8FF] transition-colors"
-                            aria-label={`Menge für ${item.name} erhöhen`}
+                            aria-label={((t.cart as any).qtyInc || 'Increase quantity of {name}').replace('{name}', item.name)}
                           >
                             <Plus className="w-3 h-3" />
                           </button>
@@ -257,10 +277,10 @@ export function CartDrawer() {
                 <div className="bg-[#1A1C23] border border-[#2F3138] p-3 rounded-lg text-xs space-y-1">
                   <div className="flex items-center gap-1.5 text-amber-400 font-bold">
                     <Zap className="w-3.5 h-3.5 fill-current" />
-                    <span>5% Krypto-Rabatt (Bitcoin & USDT)</span>
+                    <span>{(t.cart as any).cryptoTitle}</span>
                   </div>
                   <p className="text-[11px] text-slate-400 leading-snug">
-                    Sparen Sie €{cryptoDiscountAmount.toFixed(2)} bei Zahlung mit BTC oder USDT. Die Abrechnung erfolgt automatisch im nächsten Schritt.
+                    {((t.cart as any).cryptoText || '').replace('{amount}', cryptoDiscountAmount.toFixed(2))}
                   </p>
                 </div>
               </div>
@@ -269,14 +289,14 @@ export function CartDrawer() {
               <form onSubmit={handleCheckoutSubmit} className="space-y-4 text-xs">
                 <div className="flex items-center justify-between pb-2 border-b border-[#24262D]">
                   <span className="font-bold text-white font-mono uppercase tracking-wider">
-                    Bestellung vorbereiten
+                    {(t.cart as any).prepareOrder}
                   </span>
                   <button
                     type="button"
                     onClick={() => setIsCheckingOut(false)}
                     className="text-xs text-slate-400 hover:text-white"
                   >
-                    ← Zurück zum Warenkorb
+                    {(t.cart as any).backToCart}
                   </button>
                 </div>
 
@@ -340,7 +360,7 @@ export function CartDrawer() {
                       required
                       value={formData.street}
                       onChange={e => setFormData({ ...formData, street: e.target.value })}
-                      placeholder="Musterstraße 12"
+                      placeholder={(t.cart as any).phStreet}
                       className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3 py-2 text-white placeholder-slate-500 focus:outline-none focus:border-[#2F6BFF]"
                     />
                   </div>
@@ -368,7 +388,7 @@ export function CartDrawer() {
                         required
                         value={formData.city}
                         onChange={e => setFormData({ ...formData, city: e.target.value })}
-                        placeholder="München"
+                        placeholder={(t.cart as any).phCity}
                         className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3 py-2 text-white placeholder-slate-500 focus:outline-none focus:border-[#2F6BFF]"
                       />
                     </div>
@@ -383,21 +403,21 @@ export function CartDrawer() {
                       onChange={e => setFormData({ ...formData, country: e.target.value })}
                       className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3 py-2 text-white focus:outline-none focus:border-[#2F6BFF]"
                     >
-                      <option value="Deutschland">Deutschland</option>
-                      <option value="Österreich">Österreich</option>
-                      <option value="Schweiz">Schweiz</option>
-                      <option value="Niederlande">Niederlande</option>
-                      <option value="Polen">Polen</option>
-                      <option value="Frankreich">Frankreich</option>
-                      <option value="Italien">Italien</option>
-                      <option value="Spanien">Spanien</option>
+                      <option value="Deutschland">{regionName('DE', 'Deutschland')}</option>
+                      <option value="Österreich">{regionName('AT', 'Österreich')}</option>
+                      <option value="Schweiz">{regionName('CH', 'Schweiz')}</option>
+                      <option value="Niederlande">{regionName('NL', 'Niederlande')}</option>
+                      <option value="Polen">{regionName('PL', 'Polen')}</option>
+                      <option value="Frankreich">{regionName('FR', 'Frankreich')}</option>
+                      <option value="Italien">{regionName('IT', 'Italien')}</option>
+                      <option value="Spanien">{regionName('ES', 'Spanien')}</option>
                     </select>
                   </div>
 
                   {/* Payment Method Selector */}
                   <div className="pt-2">
                     <label className="block text-[11px] text-slate-300 font-medium mb-1.5">
-                      Zahlungsart auswählen:
+                      {(t.cart as any).choosePayment}
                     </label>
                     <div className="space-y-1.5">
                       {SHOP.paymentMethods.map(m => (
@@ -418,14 +438,14 @@ export function CartDrawer() {
                           />
                           <div className="flex-1">
                             <div className="text-xs font-bold text-white flex items-center justify-between">
-                              <span>{m.name}</span>
+                              <span>{(t as any).payMethods?.[m.id]?.name || m.name}</span>
                               {m.id.startsWith('crypto') && (
                                 <span className="text-[10px] bg-emerald-500/20 text-emerald-300 px-1.5 py-0.2 rounded font-mono">
                                   -5%
                                 </span>
                               )}
                             </div>
-                            <div className="text-[11px] text-slate-400 mt-0.5">{m.note}</div>
+                            <div className="text-[11px] text-slate-400 mt-0.5">{(t as any).payMethods?.[m.id]?.note || m.note}</div>
                           </div>
                         </label>
                       ))}
@@ -443,7 +463,7 @@ export function CartDrawer() {
                         required
                       />
                       <span className="text-[11px] text-slate-300 leading-snug">
-                        Ich bestätige hiermit verbindlich, dass ich mindestens <strong>16 Jahre alt</strong> bin und zur Kenntnis genommen habe, dass Fahrzeuge und Umbausätze &gt;250W ausschließlich auf Privatgelände/Rennstrecken betrieben werden dürfen.
+                        {(t.cart as any).ageFull || 'I confirm that I am at least 16 years old and that vehicles and kits above 250 W are for private land and race tracks only (off-road only).'}
                       </span>
                     </label>
                   </div>
@@ -477,14 +497,14 @@ export function CartDrawer() {
                 </div>
                 <div className="flex justify-between text-slate-400 text-[11px]">
                   <span>{t.cart.shipping}:</span>
-                  <span>{shippingFee === 0 ? 'Kostenlos' : `€${shippingFee.toFixed(2)}`}</span>
+                  <span>{shippingFee === 0 ? (t.cart as any).free : `€${shippingFee.toFixed(2)}`}</span>
                 </div>
                 <div className="flex justify-between text-emerald-400 text-[11px]">
-                  <span>Krypto-Rabatt (bei Krypto-Zahlung):</span>
+                  <span>{(t.cart as any).cryptoLine}</span>
                   <span>-€{cryptoDiscountAmount.toFixed(2)} (5%)</span>
                 </div>
                 <div className="border-t border-[#26282F] pt-2 flex justify-between items-baseline font-bold text-white text-sm">
-                  <span>Regulärer Gesamtbetrag:</span>
+                  <span>{(t.cart as any).regularTotal}</span>
                   <span className="text-base text-[#7FA8FF]">€{total.toFixed(2)}</span>
                 </div>
                 <div className="flex justify-between text-[11px] text-amber-300 font-bold bg-[#21232A] p-1.5 rounded">

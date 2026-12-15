@@ -15,16 +15,28 @@ export function AnnouncementBar() {
       text: t.announcements?.cryptoDiscount || '5% Sofortrabatt bei Zahlung mit Krypto (Bitcoin & USDT)'
     },
     {
+      icon: <Zap className="w-3.5 h-3.5 text-[#FFB020]" />,
+      text: t.announcements?.payments || 'Pay by SEPA, Klarna, iDEAL, BLIK or crypto: 5% off with BTC & USDT'
+    },
+    {
       icon: <Truck className="w-3.5 h-3.5 text-[#7FA8FF]" />,
       text: t.announcements?.freeShipping || `Versandkostenfrei ab ${SHOP.freeShippingThreshold} € für Zubehör & Komponenten`
+    },
+    {
+      icon: <Truck className="w-3.5 h-3.5 text-[#7FA8FF]" />,
+      text: t.announcements?.shipEU || 'Shipping to Germany, all EU-27 states and Switzerland'
     },
     {
       icon: <ShieldCheck className="w-3.5 h-3.5 text-[#7FA8FF]" />,
       text: t.announcements?.adrSafety || 'Gefahrgut-Zertifiziert: Gesetzeskonformer ADR Klasse 9 Versand für Traktionsakkus'
     },
     {
+      icon: <ShieldCheck className="w-3.5 h-3.5 text-[#7FA8FF]" />,
+      text: t.announcements?.offroad || 'E-motos for private land and race tracks only (off-road only)'
+    },
+    {
       icon: <Star className="w-3.5 h-3.5 text-[#00b67a] fill-[#00b67a]" />,
-      text: 'Trustpilot: 4.9 / 5.0 Hervorragend (487+ verifizierte Werkstatt- & Kundenbewertungen)'
+      text: (((t as any).ui?.tpAnnounce) || 'Trustpilot: 4.9 / 5.0 Excellent ({n}+ verified reviews)').replace('{n}', '487')
     },
     {
       icon: <MessageCircle className="w-3.5 h-3.5 text-[#7FA8FF]" />,
@@ -45,7 +57,7 @@ export function AnnouncementBar() {
         <button
           onClick={() => setCurrentSlide(prev => (prev - 1 + slides.length) % slides.length)}
           className="p-1 hover:text-white transition-colors"
-          aria-label="Vorherige Ankündigung"
+          aria-label={t.a11y?.prevAnnouncement || 'Previous announcement'}
         >
           <ChevronLeft className="w-3.5 h-3.5" />
         </button>
@@ -58,7 +70,7 @@ export function AnnouncementBar() {
         <button
           onClick={() => setCurrentSlide(prev => (prev + 1) % slides.length)}
           className="p-1 hover:text-white transition-colors"
-          aria-label="Nächste Ankündigung"
+          aria-label={t.a11y?.nextAnnouncement || 'Next announcement'}
         >
           <ChevronRight className="w-3.5 h-3.5" />
         </button>

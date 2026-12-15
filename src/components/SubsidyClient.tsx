@@ -8,6 +8,7 @@ import { Link } from '@/src/i18n/routing';
 
 export function SubsidyClient() {
   const { locale, t } = useCart();
+  const regionName = (code: string, fallback: string) => { try { return new Intl.DisplayNames([locale], { type: 'region' }).of(code) || fallback; } catch { return fallback; } };
   const [purchasePrice, setPurchasePrice] = useState<number>(1490);
   const [entityType, setEntityType] = useState<'private' | 'business'>('business');
   const [region, setRegion] = useState<'bayern' | 'bawue' | 'nrw' | 'other_de' | 'austria'>('bayern');
@@ -40,8 +41,8 @@ export function SubsidyClient() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         
         {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="text-xs font-mono text-slate-500 flex items-center gap-1.5">
-          <Link href="/" className="hover:text-white transition-colors">{locale === 'de' || locale === 'de-CH' ? 'Startseite' : 'Home'}</Link>
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-500 flex items-center gap-1.5">
+          <Link href="/" className="hover:text-white transition-colors">{t.nav?.home || 'Home'}</Link>
           <span>/</span>
           <span className="text-slate-300">{t.nav.subsidies}</span>
         </nav>
@@ -49,15 +50,13 @@ export function SubsidyClient() {
         {/* Title */}
         <div className="space-y-3">
           <div className="inline-block px-2.5 py-1 bg-[#191B22] border border-[#2B2D34] text-slate-300 text-xs font-mono rounded">
-            {locale.startsWith('de') ? 'STAATLICHE & KOMMUNALE ZUSCHÜSSE 2026' : 'STATE & MUNICIPAL SUBSIDIES 2026'}
+            {((t as any).ui?.u23 ?? 'STATE & MUNICIPAL SUBSIDIES 2026')}
           </div>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-white">
-            {locale.startsWith('de') ? 'E-Mobilitäts-Förderungsrechner' : 'E-Mobility Subsidy Calculator'}
+            {((t as any).ui?.u24 ?? 'E-Mobility Subsidy Calculator')}
           </h1>
           <p className="text-xs sm:text-sm text-slate-400 max-w-3xl leading-relaxed">
-            {locale.startsWith('de') 
-              ? 'Berechnen Sie staatliche Förderzuschüsse von Kommunen, Bundesländern und BAFA für den gewerblichen Einsatz und EN 15194 Pedelec-konforme Pedelec-Systeme.'
-              : 'Calculate state subsidies from municipalities, states, and BAFA for commercial use and EN 15194 pedelec systems.'}
+            {((t as any).ui?.u25 ?? 'Calculate state subsidies from municipalities, states, and BAFA for commercial use and EN 15194 pedelec systems.')}
           </p>
         </div>
 
@@ -68,12 +67,12 @@ export function SubsidyClient() {
           <div className="lg:col-span-7 space-y-5">
             <h2 className="text-sm font-bold text-white font-mono uppercase tracking-wide flex items-center gap-2">
               <Calculator className="w-4 h-4 text-[#7FA8FF]" />
-              <span>{locale.startsWith('de') ? 'Parameter konfigurieren' : 'Configure Parameters'}</span>
+              <span>{((t as any).ui?.u26 ?? 'Configure Parameters')}</span>
             </h2>
 
             <div>
               <label className="block text-xs font-mono text-slate-300 mb-1.5">
-                {locale.startsWith('de') ? 'Kaufpreis (inkl. 19% MwSt.)' : 'Purchase Price (incl. VAT)'}: €{purchasePrice}
+                {((t as any).ui?.u27 ?? 'Purchase Price (incl. VAT)')}: €{purchasePrice}
               </label>
               <input
                 type="range"
@@ -93,7 +92,7 @@ export function SubsidyClient() {
 
             <div className="grid grid-cols-2 gap-3 text-xs font-mono">
               <div>
-                <label className="block text-slate-400 mb-1">{locale.startsWith('de') ? 'Käufer-Typ:' : 'Buyer Type:'}</label>
+                <label className="block text-slate-400 mb-1">{((t as any).ui?.u28 ?? 'Buyer Type:')}</label>
                 <div className="flex rounded border border-[#2A2C33] bg-[#171920] p-1">
                   <button
                     type="button"
@@ -102,7 +101,7 @@ export function SubsidyClient() {
                       entityType === 'business' ? 'bg-[#2F6BFF] text-white font-bold' : 'text-slate-400 hover:text-white'
                     }`}
                   >
-                    {locale.startsWith('de') ? 'Gewerbe / B2B' : 'Business'}
+                    {((t as any).ui?.u29 ?? 'Business')}
                   </button>
                   <button
                     type="button"
@@ -111,28 +110,28 @@ export function SubsidyClient() {
                       entityType === 'private' ? 'bg-[#2F6BFF] text-white font-bold' : 'text-slate-400 hover:text-white'
                     }`}
                   >
-                    {locale.startsWith('de') ? 'Privat' : 'Private'}
+                    {((t as any).ui?.u30 ?? 'Private')}
                   </button>
                 </div>
               </div>
 
               <div>
-                <label className="block text-slate-400 mb-1">{locale.startsWith('de') ? 'Fahrzeugklasse:' : 'Vehicle Class:'}</label>
+                <label className="block text-slate-400 mb-1">{((t as any).ui?.u31 ?? 'Vehicle Class:')}</label>
                 <select
                   value={bikeType}
                   onChange={e => setBikeType(e.target.value as 'pedelec' | 'cargo' | 'conversion')}
                   className="w-full bg-[#171920] border border-[#2A2C33] text-slate-200 rounded px-3 py-1.5 focus:outline-none"
                 >
                   <option value="pedelec">250W StVZO Pedelec</option>
-                  <option value="conversion">{locale.startsWith('de') ? 'Umbausatz (StVZO-konform)' : 'Conversion Kit (Legal)'}</option>
-                  <option value="cargo">{locale.startsWith('de') ? 'E-Lastenrad / Cargo' : 'E-Cargo Bike'}</option>
+                  <option value="conversion">{((t as any).ui?.u32 ?? 'Conversion Kit (Legal)')}</option>
+                  <option value="cargo">{((t as any).ui?.u33 ?? 'E-Cargo Bike')}</option>
                 </select>
               </div>
             </div>
 
             <div>
               <label className="block text-xs font-mono text-slate-400 mb-1">
-                {locale.startsWith('de') ? 'Bundesland / Fördergebiet:' : 'Region / Subsidy Zone:'}
+                {((t as any).ui?.u34 ?? 'Region / Subsidy Zone:')}
               </label>
               <select
                 value={region}
@@ -142,17 +141,15 @@ export function SubsidyClient() {
                 <option value="bayern">Bayern (DE)</option>
                 <option value="bawue">Baden-Württemberg (DE)</option>
                 <option value="nrw">Nordrhein-Westfalen (DE)</option>
-                <option value="other_de">Übriges Deutschland</option>
-                <option value="austria">Österreich (AT)</option>
+                <option value="other_de">{(t as any).ui?.restDE}</option>
+                <option value="austria">{regionName('AT', 'Österreich')} (AT)</option>
               </select>
             </div>
 
             <div className="p-3 bg-[#16181F] border border-[#26282F] rounded text-[11px] text-slate-400 leading-snug flex items-start gap-2">
               <Info className="w-4 h-4 text-sky-400 shrink-0 mt-0.5" />
               <span>
-                {locale.startsWith('de') 
-                  ? 'Hinweis: Förderprogramme beziehen sich stets auf straßenzugelassene Pedelecs (EN 15194) oder gewerbliche Lastenräder. Reine Offroad-Sportgeräte sind nicht förderfähig.'
-                  : 'Note: Subsidy programs always refer to EN 15194 pedelecs or commercial cargo bikes. Pure off-road sporting gear is not eligible.'}
+                {((t as any).ui?.u35 ?? 'Note: Subsidy programs always refer to EN 15194 pedelecs or commercial cargo bikes. Pure off-road sporting gear is not eligible.')}
               </span>
             </div>
           </div>
@@ -160,27 +157,27 @@ export function SubsidyClient() {
           {/* Results Summary Box */}
           <div className="lg:col-span-5 bg-[#181A21] border border-[#2F3138] rounded-xl p-6 space-y-5">
             <h3 className="text-xs font-mono font-bold text-slate-300 uppercase tracking-wider">
-              {locale.startsWith('de') ? 'Ergebnis & Ersparnis' : 'Result & Savings'}
+              {((t as any).ui?.u36 ?? 'Result & Savings')}
             </h3>
 
             <div className="space-y-3 font-mono text-xs">
               <div className="flex justify-between text-slate-400">
-                <span>{locale.startsWith('de') ? 'Brutto-Kaufpreis:' : 'Gross Price:'}</span>
+                <span>{((t as any).ui?.u37 ?? 'Gross Price:')}</span>
                 <span>€{purchasePrice.toFixed(2)}</span>
               </div>
               <div className="flex justify-between text-emerald-400 font-bold">
-                <span>{locale.startsWith('de') ? 'Geschätzter Förderzuschuss:' : 'Estimated Subsidy:'}</span>
+                <span>{((t as any).ui?.u38 ?? 'Estimated Subsidy:')}</span>
                 <span>-€{calculatedSubsidy.toFixed(2)}</span>
               </div>
               {entityType === 'business' && (
                 <div className="flex justify-between text-sky-400 text-[11px]">
-                  <span>{locale.startsWith('de') ? 'MwSt.-Vorsteuerabzug (19%):' : 'VAT Deduction (19%):'}</span>
+                  <span>{((t as any).ui?.u39 ?? 'VAT Deduction (19%):')}</span>
                   <span>-€{vatDeduction.toFixed(2)}</span>
                 </div>
               )}
 
               <div className="pt-3 border-t border-[#2B2D34] flex justify-between items-baseline">
-                <span className="font-bold text-white text-sm">{locale.startsWith('de') ? 'Effektive Eigenkosten:' : 'Effective Net Cost:'}</span>
+                <span className="font-bold text-white text-sm">{((t as any).ui?.u40 ?? 'Effective Net Cost:')}</span>
                 <span className="text-xl font-extrabold text-[#7FA8FF]">
                   €{netEffectiveCost.toFixed(2)}
                 </span>
@@ -190,12 +187,10 @@ export function SubsidyClient() {
             <div className="p-3 bg-[#12141B] rounded border border-[#22242B] text-[11px] text-slate-400 space-y-1 font-mono">
               <div className="text-emerald-400 font-bold flex items-center gap-1">
                 <CheckCircle2 className="w-3.5 h-3.5" />
-                <span>Bis zu {Math.round(((purchasePrice - netEffectiveCost) / purchasePrice) * 100)}% {locale.startsWith('de') ? 'Gesamtersparnis' : 'Total Savings'}</span>
+                <span>{((t as any).ui?.u41 ?? 'Up to {n}% total savings').replace('{n}', String(Math.round(((purchasePrice - netEffectiveCost) / purchasePrice) * 100)))}</span>
               </div>
               <p className="font-sans leading-tight">
-                {locale.startsWith('de') 
-                  ? 'Zusätzlich können gewerbliche Kunden die 0,25%-Dienstfahrrad-Regelung nach EStG in Anspruch nehmen.'
-                  : 'Additionally, commercial customers can benefit from specific tax deductions for e-bikes.'}
+                {((t as any).ui?.u42 ?? 'Additionally, commercial customers can benefit from specific tax deductions for e-bikes.')}
               </p>
             </div>
 
@@ -203,7 +198,7 @@ export function SubsidyClient() {
               href={"/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194" as any}
               className="w-full py-3 bg-[#2F6BFF] hover:bg-[#2459E0] text-white font-mono font-bold text-xs uppercase tracking-wider rounded text-center block transition-colors"
             >
-              {locale.startsWith('de') ? 'Förderfähiges 250W Kit ansehen' : 'View Eligible 250W Kit'}
+              {((t as any).ui?.u43 ?? 'View Eligible 250W Kit')}
             </Link>
           </div>
 

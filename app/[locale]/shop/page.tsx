@@ -3,17 +3,14 @@ import { Metadata } from 'next';
 import { SITE } from '@/src/config/site';
 import { ShopIndexClient } from '@/src/components/ShopIndexClient';
 import { setRequestLocale } from 'next-intl/server';
-import { getHrefLangAlternates } from '@/src/lib/i18n';
+import { getHrefLangAlternates, pageMeta, getTranslation, type Locale } from '@/src/lib/i18n';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const alternates = getHrefLangAlternates('/shop');
   
   return {
-    title: locale === 'de' || locale === 'de-CH' 
-      ? `E-Motos, Umbausätze & 72V Komponenten kaufen | ${SITE.name}`
-      : `Buy E-Motos, Conversion Kits & 72V Components | ${SITE.name}`,
-    description: 'Wählen Sie zwischen EN-15194-konformen Pedelec-Umbausätzen und kompromisslosen Offroad-Sportgeräten. Schneller Versand aus Deutschland.',
+    ...pageMeta(locale, 'shop'),
     alternates: {
       canonical: alternates.canonical,
       languages: alternates.languages,

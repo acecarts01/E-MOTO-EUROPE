@@ -1,4 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { notifyOrder, notifyEnquiry } from '@/src/lib/reply/notify';
+import { localeFromRequest } from '@/src/lib/reply/text';
 
 function sanitize(str: unknown): string {
   if (typeof str !== 'string') return '';
@@ -65,6 +67,8 @@ export async function POST(req: NextRequest) {
         console.error('Zoho Wholesale webhook error:', err);
       }
     }
+
+    await notifyEnquiry({ id: b2bNumber, createdAt: new Date().toISOString(), locale: localeFromRequest(req), type: 'wholesale', status: 'new', name: contactPerson, email, phone, subject: company, message, extra: { Company: company, 'VAT ID': vatId, Country: country, 'Business type': businessType, Volume: estimatedVolume } });
 
     return NextResponse.json({
       success: true,

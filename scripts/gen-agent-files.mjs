@@ -20,6 +20,8 @@ function ensureDir(dirPath) {
 
 // 1. public/robots.txt
 const robotsTxt = `User-agent: *
+Disallow: /admin/
+Disallow: /order/
 Disallow: /thank-you-contact/
 Disallow: /thank-you-order/
 Disallow: /thank-you-wholesale/

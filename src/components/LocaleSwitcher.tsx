@@ -1,5 +1,7 @@
 'use client';
 
+import { useI18n } from '@/src/lib/cart-context';
+
 import React, { useState, useRef, useEffect } from 'react';
 import { useLocale } from 'next-intl';
 import { Link, usePathname } from '@/src/i18n/routing';
@@ -8,6 +10,7 @@ import { ChevronDown } from 'lucide-react';
 import { Locale } from '@/src/lib/i18n';
 
 export function LocaleSwitcher() {
+  const { t } = useI18n();
   const locale = useLocale();
   const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
@@ -31,7 +34,7 @@ export function LocaleSwitcher() {
         type="button"
         onClick={() => setIsOpen(!isOpen)}
         className="flex items-center gap-1.5 px-2.5 py-1.5 text-xs text-slate-200 bg-[#15171E] border border-[#2C2E35] hover:border-slate-500 rounded-md transition-colors"
-        aria-label="Sprache auswählen"
+        aria-label={t.a11y?.selectLanguage || 'Select language'}
         aria-expanded={isOpen}
       >
         <span>{currentLangObj.flag}</span>
@@ -42,7 +45,7 @@ export function LocaleSwitcher() {
       {isOpen && (
         <div className="absolute right-0 mt-2 w-56 bg-[#15171E] border border-[#2D2F36] rounded-lg shadow-2xl py-1.5 z-50 max-h-80 overflow-y-auto">
           <div className="px-3 py-1 text-[10px] font-mono text-slate-400 uppercase tracking-wider border-b border-[#24262D]">
-            Europäische Sprachen
+            {(t as any).ui?.langEurope}
           </div>
           {SITE.supportedLanguages.map(l => (
             <Link

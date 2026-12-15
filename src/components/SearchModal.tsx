@@ -1,7 +1,9 @@
 'use client';
 
+import { useI18n } from '@/src/lib/cart-context';
+
 import React, { useState, useEffect } from 'react';
-import Link from 'next/link';
+import { Link } from '@/src/i18n/routing';
 import { useRouter } from 'next/navigation';
 import { PRODUCTS, CATEGORIES, POSTS, Product } from '@/src/config/site';
 import { Search, X, Zap, ArrowRight, ShieldCheck, AlertTriangle } from 'lucide-react';
@@ -12,6 +14,7 @@ interface SearchModalProps {
 }
 
 export function SearchModal({ isOpen, onClose }: SearchModalProps) {
+  const { t } = useI18n();
   const router = useRouter();
   const [query, setQuery] = useState('');
   const [filterStVZO, setFilterStVZO] = useState<'all' | 'stvzo' | 'offroad'>('all');
@@ -72,7 +75,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
             autoFocus
             value={query}
             onChange={e => setQuery(e.target.value)}
-            placeholder="Produkt, 2000W Kit, 72V Akku, StVZO oder Modell suchen..."
+            placeholder={(t as any).ui?.searchPlaceholder}
             className="w-full bg-transparent text-sm text-white placeholder-slate-500 focus:outline-none"
           />
           {query && (
@@ -80,7 +83,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
               type="button"
               onClick={() => setQuery('')}
               className="p-1 text-slate-400 hover:text-white"
-              aria-label="Suchtext löschen"
+              aria-label={t.a11y?.clearSearch || 'Clear search text'}
             >
               <X className="w-4 h-4" />
             </button>
@@ -89,7 +92,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
             type="button"
             onClick={onClose}
             className="p-1 text-slate-400 hover:text-white rounded ml-1"
-            aria-label="Suche schließen"
+            aria-label={t.a11y?.closeSearch || 'Close search'}
           >
             <X className="w-5 h-5" />
           </button>
@@ -105,7 +108,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
                 filterStVZO === 'all' ? 'bg-[#2F6BFF] text-white font-bold' : 'text-slate-400 hover:text-white'
               }`}
             >
-              Alle Systeme
+              {(t as any).ui?.allSystems}
             </button>
             <button
               type="button"
@@ -134,7 +137,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
             onChange={e => setSelectedCategory(e.target.value)}
             className="bg-[#191B22] border border-[#26282F] text-slate-300 text-[11px] rounded px-2.5 py-1 focus:outline-none"
           >
-            <option value="all">Alle Kategorien</option>
+            <option value="all">{(t as any).ui?.allCategories}</option>
             {CATEGORIES.map(c => (
               <option key={c.slug} value={c.slug}>{c.name}</option>
             ))}
@@ -145,7 +148,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
         <div className="max-h-96 overflow-y-auto p-4 space-y-3">
           {filteredProducts.length === 0 && filteredPosts.length === 0 ? (
             <div className="py-10 text-center text-slate-500 text-xs">
-              Keine passenden Produkte oder Artikel gefunden für &quot;{query}&quot;.
+              {((t as any).ui?.searchNone || '').replace('{q}', query)}
             </div>
           ) : (
             <>
@@ -157,7 +160,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
                   {filteredProducts.map(p => (
                     <Link
                       key={p.slug}
-                      href={`/shop/${p.category}/${p.slug}/`}
+                      href={`/shop/${p.category}/${p.slug}` as any}
                       onClick={onClose}
                       className="flex items-center justify-between p-3 bg-[#181A21] hover:bg-[#202229] border border-[#282A31] rounded-lg transition-colors group"
                     >
@@ -166,7 +169,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
                           {p.name}
                         </div>
                         <div className="text-[11px] text-slate-400 truncate mt-0.5">
-                          {p.categoryName} · {p.isStVZO ? 'StVZO konform' : 'Offroad Sportgerät'}
+                          {p.categoryName} · {p.isStVZO ? (t as any).ui?.statusPedelec : (t as any).ui?.statusOffroad}
                         </div>
                       </div>
                       <div className="text-right shrink-0">
@@ -188,7 +191,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
                   {filteredPosts.map(post => (
                     <Link
                       key={post.slug}
-                      href={`/magazin/${post.slug}/`}
+                      href={`/magazin/${post.slug}` as any}
                       onClick={onClose}
                       className="block p-3 bg-[#181A21] hover:bg-[#202229] border border-[#282A31] rounded-lg transition-colors"
                     >
@@ -209,7 +212,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
         {/* Footer */}
         <div className="p-3 bg-[#0F1118] border-t border-[#24262D] text-center">
           <Link
-            href={`/search/?q=${encodeURIComponent(query)}`}
+            href={`/search?q=${encodeURIComponent(query)}` as any}
             onClick={onClose}
             className="text-xs text-slate-400 hover:text-white inline-flex items-center gap-1 font-mono"
           >

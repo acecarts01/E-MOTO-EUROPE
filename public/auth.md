@@ -8,14 +8,14 @@ No authentication required. All resources are publicly accessible.
 ## Public Resources
 | Resource | URL |
 |---|---|
-| Product Catalog | https://emoto-europe.de/shop/ |
-| Blog & Legal Guides | https://emoto-europe.de/magazin/ |
-| FAQ | https://emoto-europe.de/faq/ |
-| Wholesale Portal | https://emoto-europe.de/wholesale/ |
-| Products API | https://emoto-europe.de/api/products |
-| Categories API | https://emoto-europe.de/api/categories |
-| Search API | https://emoto-europe.de/api/search |
-| MCP Streamable Server | https://emoto-europe.de/api/mcp |
+| Product Catalog | https://emoto-europe.com/shop/ |
+| Blog & Legal Guides | https://emoto-europe.com/magazin/ |
+| FAQ | https://emoto-europe.com/faq/ |
+| Wholesale Portal | https://emoto-europe.com/wholesale/ |
+| Products API | https://emoto-europe.com/api/products |
+| Categories API | https://emoto-europe.com/api/categories |
+| Search API | https://emoto-europe.com/api/search |
+| MCP Streamable Server | https://emoto-europe.com/api/mcp |
 
 ## Authentication
 

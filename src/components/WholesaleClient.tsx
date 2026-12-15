@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import Link from 'next/link';
+import { Link } from '@/src/i18n/routing';
 import { useRouter } from 'next/navigation';
 import { CONTACT } from '@/src/config/site';
 import { useI18n } from '@/src/lib/cart-context';
@@ -19,6 +19,7 @@ import {
 export function WholesaleClient() {
   const router = useRouter();
   const { t, locale } = useI18n();
+  const regionName = (code: string, fallback: string) => { try { return new Intl.DisplayNames([locale], { type: 'region' }).of(code) || fallback; } catch { return fallback; } };
   const [formData, setFormData] = useState({
     company: '',
     contactPerson: '',
@@ -49,10 +50,10 @@ export function WholesaleClient() {
       if (data.success) {
         router.push(data.redirect || '/thank-you-wholesale/');
       } else {
-        setErrorMsg(data.error || (locale === 'de' ? 'Fehler beim Absenden.' : 'Submission error.'));
+        setErrorMsg(data.error || (((t as any).ui?.u62 ?? 'Submission error.')));
       }
     } catch {
-      setErrorMsg(locale === 'de' ? 'Verbindungsfehler.' : 'Connection error.');
+      setErrorMsg(((t as any).ui?.u63 ?? 'Connection error.'));
     } finally {
       setIsSubmitting(false);
     }
@@ -63,9 +64,9 @@ export function WholesaleClient() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         
         {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="text-xs font-mono text-slate-500 flex items-center gap-1.5">
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-500 flex items-center gap-1.5">
           <Link href="/" className="hover:text-white transition-colors">
-            {locale === 'de' || locale === 'de-CH' ? 'Startseite' : 'Home'}
+            {t.nav?.home || 'Home'}
           </Link>
           <span>/</span>
           <span className="text-slate-300">{t.nav?.b2b || 'Wholesale'}</span>
@@ -96,11 +97,11 @@ export function WholesaleClient() {
             <div className="pt-4 border-t border-white/5 space-y-3">
                <div className="flex items-center gap-3 text-[11px] text-slate-300 font-mono">
                  <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                 <span>{locale === 'de' ? 'Kein Mindestumsatz' : 'No min order'}</span>
+                 <span>{((t as any).ui?.u64 ?? 'No min order')}</span>
                </div>
                <div className="flex items-center gap-3 text-[11px] text-slate-300 font-mono">
                  <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                 <span>{locale === 'de' ? 'Rechnungskauf' : 'Net 14 payment'}</span>
+                 <span>{((t as any).ui?.u65 ?? 'Net 14 payment')}</span>
                </div>
             </div>
           </div>
@@ -115,15 +116,15 @@ export function WholesaleClient() {
             <div className="pt-4 border-t border-white/10 space-y-3 relative z-10">
                <div className="flex items-center gap-3 text-[11px] text-slate-200 font-mono">
                  <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                 <span>{locale === 'de' ? 'Express Gefahrgut (24h)' : '24h Hazmat dispatch'}</span>
+                 <span>{((t as any).ui?.u66 ?? '24h Hazmat dispatch')}</span>
                </div>
                <div className="flex items-center gap-3 text-[11px] text-slate-200 font-mono">
                  <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                 <span>{locale === 'de' ? 'Prüfstandsprotokolle' : 'Dyno data access'}</span>
+                 <span>{((t as any).ui?.u67 ?? 'Dyno data access')}</span>
                </div>
                <div className="flex items-center gap-3 text-[11px] text-slate-200 font-mono">
                  <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                 <span>{locale === 'de' ? 'VIP Technik-Support' : 'Priority tech support'}</span>
+                 <span>{((t as any).ui?.u68 ?? 'Priority tech support')}</span>
                </div>
             </div>
           </div>
@@ -137,11 +138,11 @@ export function WholesaleClient() {
              <div className="pt-4 border-t border-white/5 space-y-3">
                 <div className="flex items-center gap-3 text-[11px] text-slate-300 font-mono">
                   <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span>{locale === 'de' ? 'Eigene CNC-Logos' : 'Custom CNC branding'}</span>
+                  <span>{((t as any).ui?.u69 ?? 'Custom CNC branding')}</span>
                 </div>
                 <div className="flex items-center gap-3 text-[11px] text-slate-300 font-mono">
                   <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span>{locale === 'de' ? 'Rahmen-Logistik' : 'Pallet logistics'}</span>
+                  <span>{((t as any).ui?.u70 ?? 'Pallet logistics')}</span>
                 </div>
              </div>
           </div>
@@ -157,9 +158,7 @@ export function WholesaleClient() {
               {(t.b2b as any)?.formTitle || 'Händlerzugang beantragen'}
             </h2>
             <p className="text-xs text-slate-400 mt-2 max-w-2xl leading-relaxed">
-              {locale === 'de' 
-                ? 'Nach Überprüfung Ihrer USt-IdNr. schalten wir Ihr Händlerkonto innerhalb von 24 Stunden frei.'
-                : 'After verification of your VAT ID, we will activate your dealer account within 24 hours.'}
+              {((t as any).ui?.u71 ?? 'After verification of your VAT ID, we will activate your dealer account within 24 hours.')}
             </p>
           </div>
 
@@ -250,31 +249,31 @@ export function WholesaleClient() {
                   onChange={e => setFormData({ ...formData, country: e.target.value })}
                   className="w-full bg-white/[0.02] border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#2F6BFF] transition-colors"
                 >
-                  <option value="Deutschland">Deutschland</option>
-                  <option value="Österreich">Österreich</option>
-                  <option value="Schweiz">Schweiz</option>
-                  <option value="Netherlands">Netherlands</option>
-                  <option value="Poland">Poland</option>
-                  <option value="France">France</option>
-                  <option value="Italy">Italy</option>
-                  <option value="Spain">Spain</option>
+                  <option value="Deutschland">{regionName('DE', 'Deutschland')}</option>
+                  <option value="Österreich">{regionName('AT', 'Österreich')}</option>
+                  <option value="Schweiz">{regionName('CH', 'Schweiz')}</option>
+                  <option value="Netherlands">{regionName('NL', 'Netherlands')}</option>
+                  <option value="Poland">{regionName('PL', 'Poland')}</option>
+                  <option value="France">{regionName('FR', 'France')}</option>
+                  <option value="Italy">{regionName('IT', 'Italy')}</option>
+                  <option value="Spain">{regionName('ES', 'Spain')}</option>
                   <option value="Other EU">Other EU</option>
                 </select>
               </div>
 
               <div>
                 <label className="block text-[10px] text-slate-500 font-bold mb-2">
-                  {locale === 'de' ? 'Art des Betriebs' : 'Business Type'}
+                  {((t as any).ui?.u72 ?? 'Business Type')}
                 </label>
                 <select
                   value={formData.businessType}
                   onChange={e => setFormData({ ...formData, businessType: e.target.value })}
                   className="w-full bg-white/[0.02] border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#2F6BFF] transition-colors"
                 >
-                  <option value="E-Bike Fachwerkstatt">{locale === 'de' ? 'Fachwerkstatt' : 'Workshop'}</option>
-                  <option value="Fahrradfachhandel">{locale === 'de' ? 'Fachhandel' : 'Retailer'}</option>
-                  <option value="Motorrad-Händler">{locale === 'de' ? 'Motorrad-Händler' : 'Moto Dealer'}</option>
-                  <option value="Rennteam">{locale === 'de' ? 'Rennteam' : 'Race Team'}</option>
+                  <option value="E-Bike Fachwerkstatt">{((t as any).ui?.u73 ?? 'Workshop')}</option>
+                  <option value="Fahrradfachhandel">{((t as any).ui?.u74 ?? 'Retailer')}</option>
+                  <option value="Motorrad-Händler">{((t as any).ui?.u75 ?? 'Moto Dealer')}</option>
+                  <option value="Rennteam">{((t as any).ui?.u76 ?? 'Race Team')}</option>
                 </select>
               </div>
 

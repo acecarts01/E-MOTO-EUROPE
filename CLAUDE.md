@@ -22,7 +22,7 @@ Never hand-edit generated files (llms.txt, .well-known/*, vercel.json) — edit 
 - Framework Preset on Vercel must be "Next.js".
 
 ## Live placeholders & Environment
-- Domain: emoto-europe.de
+- Domain: emoto-europe.com
 - Webhooks: ZOHO_CONTACT_WEBHOOK_URL, ZOHO_ORDER_WEBHOOK_URL, ZOHO_WHOLESALE_WEBHOOK_URL
 - GSC verification: GSC-EMOTO-EU-2026-VERIFIED
 - IndexNow key: emotoeurope2026indexnowkey

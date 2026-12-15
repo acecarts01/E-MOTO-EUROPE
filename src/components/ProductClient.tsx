@@ -55,9 +55,9 @@ export function ProductClient({ slug }: { slug: string }) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Breadcrumbs */}
-        <nav aria-label="Breadcrumb" className="text-xs font-mono text-slate-500 flex items-center gap-1.5 mb-8">
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-500 flex items-center gap-1.5 mb-8">
           <Link href="/" className="hover:text-white transition-colors">
-            {locale === 'de' || locale === 'de-CH' ? 'Startseite' : 'Home'}
+            {t.nav?.home || 'Home'}
           </Link>
           <span>/</span>
           <Link href="/shop" className="hover:text-white transition-colors">{t.shopPage?.breadcrumb || 'Shop'}</Link>
@@ -205,7 +205,7 @@ export function ProductClient({ slug }: { slug: string }) {
                   </div>
                 ))}
                 <div className="py-2.5 flex justify-between gap-6">
-                  <span className="text-slate-500 uppercase tracking-tighter">{locale === 'de' || locale === 'de-CH' ? 'Gewährleistung' : 'Warranty'}:</span>
+                  <span className="text-slate-500 uppercase tracking-tighter">{((t as any).ui?.u20 ?? 'Warranty')}:</span>
                   <span className="text-white text-right font-semibold">{t.product?.warranty || '24 Monate'}</span>
                 </div>
               </div>

@@ -1,45 +1,45 @@
 {
   "linkset": [
     {
-      "anchor": "https://emoto-europe.de/",
+      "anchor": "https://emoto-europe.com/",
       "https://www.iana.org/assignments/link-relations/service-doc": [
         {
-          "href": "https://emoto-europe.de/faq/"
+          "href": "https://emoto-europe.com/faq/"
         }
       ],
       "title": "E-MOTO EUROPE — Europas Spezialist für High-Performance E-Motos, Umbausätze & Custom Upgrades"
     },
     {
-      "anchor": "https://emoto-europe.de/shop/",
+      "anchor": "https://emoto-europe.com/shop/",
       "type": "text/html",
       "title": "E-MOTO EUROPE Product Catalog"
     },
     {
-      "anchor": "https://emoto-europe.de/wholesale/",
+      "anchor": "https://emoto-europe.com/wholesale/",
       "type": "text/html",
       "title": "E-MOTO EUROPE B2B Wholesale Portal"
     },
     {
-      "anchor": "https://emoto-europe.de/api/products",
+      "anchor": "https://emoto-europe.com/api/products",
       "type": "application/json",
       "title": "E-MOTO EUROPE Products API"
     },
     {
-      "anchor": "https://emoto-europe.de/api/categories",
+      "anchor": "https://emoto-europe.com/api/categories",
       "type": "application/json",
       "title": "E-MOTO EUROPE Categories API"
     },
     {
-      "anchor": "https://emoto-europe.de/api/search",
+      "anchor": "https://emoto-europe.com/api/search",
       "type": "application/json",
       "title": "E-MOTO EUROPE Search API"
     },
     {
-      "anchor": "https://emoto-europe.de/api/mcp",
+      "anchor": "https://emoto-europe.com/api/mcp",
       "type": "application/json",
       "https://www.iana.org/assignments/link-relations/service-desc": [
         {
-          "href": "https://emoto-europe.de/.well-known/mcp/server-card.json"
+          "href": "https://emoto-europe.com/.well-known/mcp/server-card.json"
         }
       ],
       "title": "E-MOTO EUROPE MCP Server"

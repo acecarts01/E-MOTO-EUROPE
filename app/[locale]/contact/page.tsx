@@ -4,17 +4,14 @@ import { SITE, CONTACT } from '@/src/config/site';
 import { JsonLd } from '@/src/components/JsonLd';
 import { ContactClient } from '@/src/components/ContactClient';
 import { setRequestLocale } from 'next-intl/server';
-import { getHrefLangAlternates } from '@/src/lib/i18n';
+import { getHrefLangAlternates, pageMeta, getTranslation, type Locale } from '@/src/lib/i18n';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const alternates = getHrefLangAlternates('/contact');
   
   return {
-    title: locale === 'de' || locale === 'de-CH' 
-      ? `Kontakt & Meisterwerkstatt München | ${SITE.name}`
-      : `Contact & Munich Master Workshop | ${SITE.name}`,
-    description: `Haben Sie technische Fragen? Unsere Prüfingenieure in Freising bei München beraten Sie gerne zu E-Motos, Akku-Kompatibilität und StVZO-Vorschriften.`,
+    ...pageMeta(locale, 'contact'),
     alternates: {
       canonical: alternates.canonical,
       languages: alternates.languages,
@@ -35,13 +32,13 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
     '@context': 'https://schema.org',
     '@type': 'ContactPage',
     name: SITE.name,
-    description: `Kontaktieren Sie die E-MOTO EUROPE Meisterwerkstatt in Freising bei München.`,
+    description: pageMeta(locale, 'contact').description as string,
     url: `https://${SITE.domain}/${locale}/contact/`,
     mainEntity: {
       '@type': 'Organization',
       name: SITE.name,
       telephone: CONTACT.phone,
-      email: CONTACT.email,
+      email: CONTACT.emailEncoded,
       address: {
         '@type': 'PostalAddress',
         streetAddress: 'Industriepark Süd 14',

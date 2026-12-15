@@ -1,5 +1,5 @@
 {
-  "issuer": "https://emoto-europe.de",
+  "issuer": "https://emoto-europe.com",
   "authorization_endpoint": null,
   "token_endpoint": null,
   "jwks_uri": null,
@@ -8,14 +8,14 @@
   "scopes_supported": [],
   "note": "E-MOTO EUROPE has no protected APIs. All resources publicly accessible.",
   "public_resources": [
-    "https://emoto-europe.de/shop/",
-    "https://emoto-europe.de/magazin/",
-    "https://emoto-europe.de/faq/",
-    "https://emoto-europe.de/wholesale/",
-    "https://emoto-europe.de/llms.txt",
-    "https://emoto-europe.de/.well-known/api-catalog",
-    "https://emoto-europe.de/.well-known/agent-skills/index.json",
-    "https://emoto-europe.de/.well-known/mcp/server-card.json"
+    "https://emoto-europe.com/shop/",
+    "https://emoto-europe.com/magazin/",
+    "https://emoto-europe.com/faq/",
+    "https://emoto-europe.com/wholesale/",
+    "https://emoto-europe.com/llms.txt",
+    "https://emoto-europe.com/.well-known/api-catalog",
+    "https://emoto-europe.com/.well-known/agent-skills/index.json",
+    "https://emoto-europe.com/.well-known/mcp/server-card.json"
   ],
   "agent_auth": {
     "register_uri": null,
