@@ -70,6 +70,12 @@ export interface Post {
   image: string;
   author: string;
   content: string;
+  /** ISO date of the last real edit (shown as "Last updated", used as dateModified). */
+  updated?: string;
+  /** Product slugs for the "related products" block. */
+  related?: string[];
+  /** German alt text of the hero image (localized in messages). */
+  imageAlt?: string;
 }
 
 export interface FAQItem {
@@ -3808,6 +3814,132 @@ export const PRODUCTS: Product[] = [
 
 export const POSTS: Post[] = [
   {
+    slug: 'elektro-motorrad-125-ccm-kaufen',
+    title: 'Elektro Motorrad 125 ccm kaufen: Offroad-Guide 2026',
+    excerpt: 'Elektro Motorrad 125 ccm kaufen: Was die 125er-Klasse (A1, 11 kW) bedeutet, Modellvergleich mit Preisen, L1e-B und Versand per Spedition.',
+    category: 'Kaufberatung',
+    date: '2026-12-15',
+    updated: '2026-12-15',
+    readTime: '9 Min. Lesezeit',
+    image: '/images/blog/blog-elektro-motorrad-125-ccm-kaufen.webp',
+    imageAlt: 'Grafik zum Elektro Motorrad 125 ccm kaufen: Klasse A1, 11 kW, 0,1 kW/kg, ab 16 Jahren, nur Off-Road',
+    author: 'E-MOTO Europe Redaktion',
+    related: ['talaria-komodo', 'stark-varg-sm', 'stark-varg-ex', 'sur-ron-ultra-bee'],
+    content: `Wer ein **Elektro Motorrad 125 ccm kaufen** möchte, sucht in der Regel ein leichtes E-Motorrad mit der Leistung eines klassischen 125ers. Ein Elektromotor hat jedoch keinen Hubraum: Die „125er-Klasse“ wird über die Führerscheinklasse A1 und ihre Leistungsgrenzen definiert. Dieser Guide erklärt, was dahintersteckt, welche Modelle wir führen, was sie kosten und wo die rechtlichen Grenzen liegen.
+
+> **Wichtig:** Die in diesem Guide beschriebenen Offroad-Modelle sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt. Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).
+
+## Was bedeutet „125 ccm“ bei einem Elektro Motorrad? {#was-bedeutet-125-ccm}
+
+Ein Elektromotor hat keinen Hubraum, deshalb gibt es kein „125 ccm“ im technischen Sinn. Gemeint ist die Führerscheinklasse A1: Krafträder bis 125 cm³ Hubraum, bis 11 kW Motorleistung und höchstens 0,1 kW/kg Leistungsgewicht, Mindestalter 16 Jahre. Bei Elektro-Krafträdern bleiben vor allem die 11 kW und das Leistungsgewicht als Orientierung.
+
+Diese Werte stehen in der [Richtlinie 2006/126/EG über den Führerschein](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32006L0126). Wer nach „125er Elektro Motorräder“ oder „125 ccm Motorrad elektro“ sucht, meint fast immer genau diese Klasse: ein Fahrzeug, das mit A1 gefahren werden darf und sich leicht und handlich anfühlt.
+
+![Grafik: Eckdaten der Führerscheinklasse A1 für ein Elektro Motorrad 125 ccm – 125 cm³, 11 kW, 0,1 kW/kg, ab 16 Jahren](/images/blog/blog-125ccm-a1-eckdaten.webp "Die Eckdaten der Klasse A1 nach Richtlinie 2006/126/EG")
+
+Hersteller nennen bei E-Motorrädern meist zwei Werte: die Spitzenleistung (Peak), die nur kurz abgerufen wird, und die Dauerleistung. Für die rechtliche Einordnung zählt nicht der Prospektwert, sondern das, was im Fahrzeugpapier (CoC) steht. Genau deshalb sollten Sie bei jedem Modell beide Werte vergleichen und nie allein nach der Peak-Zahl entscheiden.
+
+## Elektro Motorrad 11 kW kaufen: Welche Leistung brauche ich? {#elektro-motorrad-11kw}
+
+Für den Einstieg reichen 4 bis 6 kW Dauerleistung, etwa bei der Sur-Ron Light Bee X (4 kW) oder der Ultra Bee (6 kW). Wer ein Elektro Motorrad 11 kW kaufen möchte, landet bei Modellen mit rund 10 kW Dauerleistung wie der Sur-Ron Storm Bee oder der E Ride Pro SR. Entscheidend sind Einsatzort, Gewicht und Fahrwerk.
+
+Ein paar Orientierungswerte aus unserem Sortiment (Herstellerangaben, je nach Ausführung und Baujahr können sie abweichen):
+
+- **Leicht und wendig:** Die Sur-Ron Ultra Bee wiegt 85 kg und gibt eine Reichweite von bis zu 100 km an.
+- **Mehr Reserven:** Die Talaria Komodo bringt 98 kg auf die Waage und nennt 115 km Reichweite bei 4,37 kWh Akkukapazität.
+- **Leistungsklasse darüber:** Die Stark Varg SM wiegt 110 kg, hat einen 6-kWh-Akku und 60 kW Spitzenleistung.
+
+Eine höhere Leistung ist nicht automatisch besser. Auf engen Trails und auf dem Privatgrundstück zählen Gewicht, Fahrwerk und Dosierbarkeit oft mehr als die letzte Spitzen-Kilowattstunde. Planen Sie außerdem Schutzkleidung und Zubehör ein; passende Ausrüstung finden Sie in unserem Shop.
+
+## Welche Elektro Motorräder kaufen? Der Modellvergleich {#modellvergleich}
+
+Für den Einstieg in die Klasse der leichten Offroad-E-Motos eignen sich Sur-Ron Light Bee X und Ultra Bee, für mehr Leistung die Talaria Komodo, die E Ride Pro SR oder die Sur-Ron Storm Bee. Wer nach Elektro Motorräder kaufen sucht, findet in der folgenden Tabelle die wichtigsten Eckdaten und Preise auf einen Blick.
+
+| Modell | Preis | Dauer- / Spitzenleistung | Höchstgeschwindigkeit |
+|---|---|---|---|
+| Sur-Ron Light Bee X | 4.048 € | 4 kW / 8 kW | 75 km/h |
+| Sur-Ron Ultra Bee | 5.060 € | 6 kW / 12,5 kW | 90 km/h |
+| Talaria Komodo | 5.243 € | 8,6 kW / 32 kW | 105 km/h |
+| E Ride Pro SR | 5.059 € | 10 kW / 25 kW | 112 km/h |
+| Sur-Ron Storm Bee | 7.820 € | 10 kW / 22,5 kW | 110 km/h |
+| Stark Varg EX | 12.420 € | 60 kW Spitze (80 PS) | – |
+| Stark Varg SM | 12.990 € | 60 kW Spitze (80 PS) | – |
+| Sur-Ron Light Bee L1e | 4.970 € | – | 45 km/h (L1e-B) |
+
+![Balkendiagramm: Dauerleistung in kW der Offroad-Elektro-Motorräder Light Bee X, Ultra Bee, Komodo, E Ride Pro SR und Storm Bee im Vergleich zur A1-Grenze von 11 kW](/images/blog/blog-125ccm-leistungsvergleich.webp "Dauerleistung laut Herstellerangabe im Vergleich zur 11-kW-Grenze der Klasse A1")
+
+### Sur-Ron Bike kaufen: Light Bee X, Ultra Bee und Storm Bee
+
+Wer ein Sur-Ron Bike kaufen will, entscheidet vor allem zwischen Gewicht und Leistung. Die Light Bee X ist der günstigste Einstieg, die Ultra Bee bietet mehr Reichweite und Topspeed, die Storm Bee spielt in einer anderen Leistungsliga. Einen aktuellen [Sur-Ron Ultra Bee Preis](/shop/komplette-e-motos/sur-ron-ultra-bee/) von 5.060 € finden Sie direkt im Shop; mit Bitcoin oder USDT sparen Sie 5 %, das wären hier 4.807 €.
+
+### Talaria Komodo, XXX, XXXPro und Black Edition
+
+Die Talaria Komodo bringt 32 kW Spitzenleistung und 8,6 kW Dauerleistung mit. Wer die Talaria Komodo kaufen möchte, bekommt einen Aluminium-6061-Rahmen, eine 43-mm-USD-Gabel mit 250 mm Federweg und ein 97,2-V-Akkusystem. Sie finden das Modell unter [Talaria Komodo kaufen](/shop/komplette-e-motos/talaria-komodo/) mit allen Daten.
+
+Viele Käufer suchen außerdem nach „Talaria XXX Black Edition 2024“ oder „Talaria XXXPro“. Im Shop ist die [Talaria XXX](/shop/komplette-e-motos/talaria-xxx/) für 4.299 € gelistet (60 V, 56 kg, Aluminium-6061-Rahmen, 4-Kolben-Scheibenbremse). Farb- und Ausstattungsvarianten fragen Sie bitte vor der Bestellung kurz per WhatsApp an, dann bestätigen wir Ihnen, was lieferbar ist.
+
+## Stark Varg Supermoto Preis: Was kostet ein 80-PS-Elektro-Supermoto? {#stark-varg}
+
+Die Stark Varg SM kostet bei uns 12.990 €, die Offroad-Variante Stark Varg EX 12.420 €. Beide haben 60 kW Spitzenleistung (80 PS), einen 6-kWh-Akku und ein hochwertiges Fahrwerk. Mit der 125er-Klasse haben sie nichts mehr zu tun: Sie spielen eine Liga darüber.
+
+Beim Stark Varg Supermoto Preis zahlen Sie für Chromoly-Stahlrahmen, KYB-Fahrwerk mit 290 mm Federweg und radial montierte Brembo-Bremsen (320 mm). Unter [Stark Varg SM Preis](/shop/komplette-e-motos/stark-varg-sm/) und [Stark Varg EX kaufen](/shop/komplette-e-motos/stark-varg-ex/) finden Sie die vollständigen technischen Daten. Einen ersten Eindruck vom Fahrzeug gibt der [offizielle Film des Herstellers Stark Future zur Varg SM auf YouTube](https://www.youtube.com/watch?v=-MslcQdGH_c). Bitte beachten Sie: Der Film ist Herstellerwerbung; für den Betrieb in Deutschland gelten die Regeln im nächsten Abschnitt.
+
+## Elektro Motorrad 50 km/h: Gibt es eine Variante mit L1e-B? {#l1e-b}
+
+Ja, aber nur mit Typgenehmigung. Fahrzeuge der Klasse L1e-B (Kleinkrafträder, bauartbedingt 45 km/h) brauchen eine EU-Typgenehmigung samt Übereinstimmungsbescheinigung (CoC). Bei uns ist die Sur-Ron Light Bee L1e mit 45 km/h (L1e-B) gelistet. Ohne gültiges L1e-B CoC ist ein Fahrzeug im Geltungsbereich der StVZO nicht zulässig.
+
+Auch hinter der Suche nach „Talaria Sting L1e“ steckt diese Frage. Entscheidend ist nicht der Modellname, sondern ob für genau das Fahrzeug, das Sie kaufen, ein gültiges L1e-B CoC existiert. Fragen Sie vor dem Kauf nach dem Dokument und lassen Sie es sich bestätigen.
+
+Rechtlich lohnt der Blick in die [Verordnung (EU) Nr. 168/2013](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32013R0168): Sie regelt die Fahrzeugklassen der L-Kategorie (darunter L3e mit den Unterklassen A1 bis A3) und nimmt unter anderem Fahrzeuge, die in erster Linie für die Benutzung im Gelände bestimmt sind, sowie Pedelecs mit bis zu 250 W Nenndauerleistung vom Anwendungsbereich aus. Diese Ausnahme macht ein Geländefahrzeug aber nicht zum Straßenfahrzeug. Mehr dazu lesen Sie in unserem [StVZO-Leitfaden für E-Motos und Pedelecs](/magazin/stvzo-recht-e-moto-pedelec-deutschland-2026/).
+
+Pedelec-konform nach EN 15194:2017+A1:2024 (250 W, 25 km/h) sind unsere Elektro-Motorräder nicht; wer ein straßentaugliches Fahrrad mit Motor sucht, findet im Shop die passenden Pedelec-Umbausätze. Die Unterschiede erklärt der [Vergleich Pedelec, S-Pedelec und Offroad-E-Moto](/magazin/vergleich-pedelec-s-pedelec-e-moto-offroad/).
+
+## Was kostet ein Elektro Motorrad und wie wird es geliefert? {#preis-versand}
+
+Unsere kompletten E-Motos kosten zwischen 4.048 € und 12.990 €. Geliefert wird in Deutschland per Express oder Dachser Spedition mit Hebebühne, in alle EU-27-Staaten und in die Schweiz. Bezahlen können Sie per SEPA-Vorkasse, Krypto (BTC oder USDT mit 5 % Rabatt), Klarna, iDEAL, BLIK oder über WhatsApp.
+
+Der Akku ist Gefahrgut: Lithium-Ionen-Batterien fallen unter UN 3480 beziehungsweise UN 3481 und werden gemäß ADR Klasse 9 befördert. Die [Gefahrgut-Datenbank der BAM](https://www.dgg.bam.de/dgginfo/shortinfo/adr/jqdyknsiufnaugr) führt UN 3480 als Klasse 9A. Wie Verpackung, Kennzeichnung und Spedition ablaufen, erklärt unser Artikel zum [Gefahrgutversand von Lithium-Akkus nach ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/).
+
+Das kostenlose Versandlimit von 199 € gilt für Kleinteile und Zubehör, nicht für komplette E-Motos. Die Frachtkosten richten sich nach dem Zielland; fragen Sie uns vor der Bestellung gern per WhatsApp.
+
+## Worauf sollte ich vor dem Kauf achten? {#checkliste}
+
+Prüfen Sie vor dem Kauf Einsatzort, Dauerleistung, Gewicht, Akku und Rechtslage, bevor Sie ein Elektro Motorrad 125 ccm kaufen. Diese Checkliste verhindert die häufigsten Fehlkäufe:
+
+1. **Einsatzort klären:** Privatgelände, Rennstrecke oder Trail? Für die Straße brauchen Sie ein Fahrzeug mit gültiger Typgenehmigung und L1e-B CoC.
+2. **Dauerleistung statt Spitzenleistung vergleichen:** Die Peak-Zahl klingt beeindruckend, im Alltag zählt, was das Fahrzeug dauerhaft leistet.
+3. **Gewicht beachten:** 56 kg (Talaria XXX) bis 110 kg (Stark Varg SM) machen im Gelände und beim Verladen einen großen Unterschied.
+4. **Akku und Reichweite realistisch sehen:** Herstellerangaben gelten unter Idealbedingungen; Fahrergewicht, Gelände und Fahrmodus verändern sie.
+5. **Dokumente prüfen:** Fragen Sie nach CoC und Papieren, bevor Sie bezahlen.
+6. **Ausrüstung einplanen:** Helm, Protektoren und Stiefel gehören zum Kaufpreis dazu.
+
+## Fazit: Welches Elektro Motorrad passt zu mir?
+
+Für Einsteiger auf Privatgelände sind die Sur-Ron Light Bee X und Ultra Bee die vernünftige Wahl, für mehr Leistung die Talaria Komodo oder die Storm Bee, und wer maximale Leistung sucht, schaut sich die Stark Varg an. Wer ein Elektro Motorrad 125 ccm kaufen will, prüft vorher immer Dauerleistung, Gewicht und Papiere. Alle Modelle sehen Sie in der Kategorie [Elektro Motorräder und Dirt Bikes kaufen](/shop/komplette-e-motos/). Bei Fragen schreiben wir Ihnen gern per WhatsApp.
+
+## Häufige Fragen zum Elektro Motorrad 125 ccm kaufen {#faq}
+
+### Ist ein Elektro Motorrad 125 ccm straßenzugelassen?
+
+Nicht automatisch. „125 ccm“ beschreibt bei E-Motorrädern die Leistungsklasse A1, keine Zulassung. Für die Straße brauchen Sie ein Fahrzeug mit gültiger Typgenehmigung und L1e-B CoC. Unsere Offroad-Modelle sind ausschließlich für Privatgelände und Rennstrecken bestimmt und im Geltungsbereich der StVZO nicht zulässig, sofern kein L1e-B CoC vorliegt.
+
+### Was kostet ein Stark Varg SM?
+
+Die Stark Varg SM kostet bei E-MOTO Europe 12.990 €, die Stark Varg EX 12.420 €. Beide Modelle haben 60 kW Spitzenleistung (80 PS) und einen 6-kWh-Akku. Der Versand erfolgt per Spedition mit Hebebühne; die Frachtkosten richten sich nach dem Zielland.
+
+### Wie wird ein Elektro Motorrad versendet?
+
+Per Express oder Dachser Spedition mit Hebebühne nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Der Lithium-Akku wird als Gefahrgut nach ADR Klasse 9 (UN 3480 / UN 3481) verpackt und gekennzeichnet.
+
+### Darf ich ein Elektro Motorrad auf öffentlichen Wegen fahren?
+
+Nein, nicht mit unseren Offroad-Modellen. Sie sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt. Auf öffentlichen Wegen und Straßen ist ein Fahrzeug mit gültiger Zulassung nötig; ohne L1e-B CoC ist es im Geltungsbereich der StVZO nicht zulässig.
+
+### Welches Elektro Motorrad ist das beste für Einsteiger?
+
+Für den Einstieg eignet sich die Sur-Ron Light Bee X: Sie ist mit 4.048 € das günstigste Modell in dieser Übersicht, mit 4 kW Dauerleistung gut dosierbar und im Gelände handlich. Wer mehr Reichweite und Topspeed möchte, wählt die Sur-Ron Ultra Bee mit 90 km/h.`,
+  },
+  {
     slug: 'stvzo-recht-e-moto-pedelec-deutschland-2026',
     title: 'StVZO, Pedelec & E-Moto: Rechtliche Fakten für Deutschland & EU 2026',
     excerpt: 'Wann ist ein E-Bike legal? Alles zu EN 15194, 250W Begrenzung, Daumengas-Verbot, L1e-B Typgenehmigungen und Fahren auf Privatgelände.',
@@ -4109,6 +4241,48 @@ export const SEO = {
     }
   },
   posts: {
+    'elektro-motorrad-125-ccm-kaufen': {
+      'de': {
+        title: 'Elektro Motorrad 125 ccm kaufen: Offroad-Guide 2026',
+        description: 'Elektro Motorrad 125 ccm kaufen: 125er-Klasse (A1, 11 kW) erklärt, Modelle im Preisvergleich, L1e-B-Regeln und Versand. Nur Off-Road.'
+      },
+      'de-CH': {
+        title: 'Elektro Motorrad 125 ccm kaufen: Offroad-Guide 2026',
+        description: 'Elektro Motorrad 125 ccm kaufen: 125er-Klasse (A1, 11 kW) erklärt, Modelle im Preisvergleich, L1e-B-Regeln und Versand. Nur Off-Road.'
+      },
+      'en': {
+        title: 'Buy an Electric Motorcycle 125cc: Off-Road Guide 2026',
+        description: 'Buy an electric motorcycle 125cc: the 125 class (A1, 11 kW) explained, models compared with prices, L1e-B rules and freight delivery.'
+      },
+      'fr': {
+        title: 'Acheter une moto électrique 125 cc : guide off-road 2026',
+        description: 'Acheter une moto électrique 125 cc : la classe 125 (A1, 11 kW) expliquée, modèles comparés avec prix, règles L1e-B et livraison.'
+      },
+      'it': {
+        title: 'Comprare una moto elettrica 125 cc: guida off-road 2026',
+        description: 'Comprare una moto elettrica 125 cc: la classe 125 (A1, 11 kW) spiegata, modelli a confronto con prezzi, regole L1e-B e consegna.'
+      },
+      'es': {
+        title: 'Comprar una moto eléctrica 125 cc: guía off-road 2026',
+        description: 'Comprar una moto eléctrica 125 cc: la clase 125 (A1, 11 kW) explicada, modelos comparados con precios, normas L1e-B y entrega.'
+      },
+      'pt': {
+        title: 'Comprar uma mota elétrica 125 cc: guia off-road 2026',
+        description: 'Comprar uma mota elétrica 125 cc: a classe 125 (A1, 11 kW) explicada, modelos comparados com preços, regras L1e-B e entrega.'
+      },
+      'nl': {
+        title: 'Elektrische motor 125 cc kopen: offroadgids 2026',
+        description: 'Elektrische motor 125 cc kopen: de 125-klasse (A1, 11 kW) uitgelegd, modellen vergeleken met prijzen, L1e-B-regels en levering.'
+      },
+      'pl': {
+        title: 'Kup motocykl elektryczny 125 cc: poradnik off-road 2026',
+        description: 'Kup motocykl elektryczny 125 cc: klasa 125 (A1, 11 kW) wyjaśniona, modele z cenami, zasady L1e-B i dostawa. Tylko off-road.'
+      },
+      'cs': {
+        title: 'Koupit elektrickou motorku 125 ccm: průvodce 2026',
+        description: 'Koupit elektrickou motorku 125 ccm: třída 125 (A1, 11 kW) vysvětlena, modely s cenami, pravidla L1e-B a doprava. Pouze off-road.'
+      }
+    },
     'vergleich-pedelec-s-pedelec-e-moto-offroad': {
       'de': {
         title: 'Pedelec, S-Pedelec oder E-Moto? Vergleich 2026',

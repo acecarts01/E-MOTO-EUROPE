@@ -330,7 +330,10 @@
     "disclaimerTitle": "Gesetzlicher Hinweis von E-MOTO EUROPE",
     "disclaimerText": "Alle Angaben erfolgen nach bestem Wissen auf Basis der StVZO, der EN 15194:2017+A1:2024 sowie der Vorschriften des ADR.",
     "relatedProducts": "Passende Systeme & Komponenten aus unserer Werkstatt",
-    "backToOverview": "Zurück zur Magazin-Übersicht"
+    "backToOverview": "Zurück zur Magazin-Übersicht",
+    "updatedOn": "Aktualisiert am",
+    "toc": "Inhaltsverzeichnis",
+    "moreArticles": "Weitere Beiträge"
   },
   "b2b": {
     "title": "B2B Händler- & Werkstattportal",
@@ -5295,6 +5298,14 @@
       "title": "Vergleich 2026: Pedelec vs. S-Pedelec vs. High-Torque E-Moto",
       "excerpt": "Leistung, Rechtslage, Kosten und Einsatzzwecke: Der neutrale Leitfaden zur Wahl des richtigen Antriebssystems für Alltag oder Rennstrecke.",
       "category": "Kaufberatung"
+    },
+    {
+      "slug": "elektro-motorrad-125-ccm-kaufen",
+      "title": "Elektro Motorrad 125 ccm kaufen: Offroad-Guide 2026",
+      "excerpt": "Elektro Motorrad 125 ccm kaufen: Was die 125er-Klasse (A1, 11 kW) bedeutet, Modellvergleich mit Preisen, L1e-B und Versand per Spedition.",
+      "category": "Kaufberatung",
+      "readTime": "9 Min. Lesezeit",
+      "imageAlt": "Grafik zum Elektro Motorrad 125 ccm kaufen: Klasse A1, 11 kW, 0,1 kW/kg, ab 16 Jahren, nur Off-Road"
     }
   ],
   "searchPage": {

@@ -6,6 +6,7 @@ import { POSTS, PRODUCTS, SITE, CONTACT } from '@/src/config/site';
 import { SmartImage } from '@/src/components/SmartImage';
 import { useI18n } from '@/src/lib/cart-context';
 import { Calendar, Clock, ArrowLeft, ArrowRight, ShieldCheck, Zap } from 'lucide-react';
+import { PostContent, extractHeadings } from '@/src/lib/postMarkdown';
 
 export function BlogPostClient({ slug }: { slug: string }) {
   const { t, locale } = useI18n();
@@ -26,10 +27,23 @@ export function BlogPostClient({ slug }: { slug: string }) {
     category: loc.category || basePost.category,
     readTime: loc.readTime || basePost.readTime,
     content: loc.content || basePost.content, // Fallback to base content (German)
+    imageAlt: loc.imageAlt || basePost.imageAlt || loc.title || basePost.title,
   };
 
+  const h2s = extractHeadings(post.content).filter((h) => h.level === 2);
+  const tocItems = h2s.length >= 3 ? h2s : extractHeadings(post.content).filter((h) => h.level === 3);
+  const updated = basePost.updated || basePost.date;
+  const fmt = (d: string) => new Date(d).toLocaleDateString(locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  const otherPosts = POSTS.filter((p) => p.slug !== slug).map((p) => {
+    const l = localizedPosts.find((lp: any) => lp.slug === p.slug) || ({} as any);
+    return { slug: p.slug, title: l.title || p.title };
+  });
+
   const localizedProducts = t.products || [];
-  const relatedProducts = PRODUCTS.slice(0, 3).map(rp => {
+  const relatedList = basePost.related && basePost.related.length
+    ? basePost.related.map((rs: string) => PRODUCTS.find((pp) => pp.slug === rs)).filter(Boolean) as typeof PRODUCTS
+    : PRODUCTS.slice(0, 3);
+  const relatedProducts = relatedList.map(rp => {
     const rLoc = localizedProducts.find((lp: any) => lp.slug === rp.slug) || ({} as any);
     return { ...rp, name: rLoc.name || rp.name };
   });
@@ -70,6 +84,10 @@ export function BlogPostClient({ slug }: { slug: string }) {
               <span>{t.magazine?.readTime || 'Lesezeit:'} {post.readTime}</span>
             </span>
             <span>·</span>
+            <span className="flex items-center gap-1.5">
+              <time dateTime={updated}>{t.magazine?.updatedOn || 'Aktualisiert am'} {fmt(updated)}</time>
+            </span>
+            <span>·</span>
             <Link href={'/about' as any} rel="author" className="text-slate-400 hover:text-white uppercase tracking-tighter underline-offset-2 hover:underline">{post.author}</Link>
           </div>
         </header>
@@ -79,7 +97,7 @@ export function BlogPostClient({ slug }: { slug: string }) {
           <div className="absolute top-0 right-0 w-64 h-64 bg-[#2F6BFF]/5 rounded-full blur-3xl pointer-events-none" />
           <SmartImage
             src={post.image}
-            alt={post.title}
+            alt={post.imageAlt}
             priority={true}
             aspectRatio="16/9"
           />
@@ -94,9 +112,20 @@ export function BlogPostClient({ slug }: { slug: string }) {
             {post.excerpt}
           </div>
 
-          <div className="space-y-6 whitespace-pre-line leading-relaxed relative z-10">
-            {post.content}
-          </div>
+          {tocItems.length >= 3 && (
+            <nav aria-label={t.magazine?.toc || 'Inhaltsverzeichnis'} className="p-5 bg-white/[0.02] border border-white/10 rounded-xl relative z-10">
+              <div className="text-[11px] font-mono font-bold text-white uppercase tracking-widest mb-3">{t.magazine?.toc || 'Inhaltsverzeichnis'}</div>
+              <ol className="list-decimal pl-5 space-y-1.5 text-sm">
+                {tocItems.map((h) => (
+                  <li key={h.id}>
+                    <a href={`#${h.id}`} className="text-[#7FA8FF] hover:text-white underline-offset-2 hover:underline">{h.text}</a>
+                  </li>
+                ))}
+              </ol>
+            </nav>
+          )}
+
+          <PostContent content={post.content} />
 
           {/* Compliance Reminder Box */}
           <div className="p-6 bg-white/[0.03] border border-white/10 rounded-xl space-y-3 mt-10 relative z-10 shadow-inner">
@@ -138,6 +167,20 @@ export function BlogPostClient({ slug }: { slug: string }) {
             ))}
           </div>
         </div>
+
+        {/* More articles (inbound internal links) */}
+        {otherPosts.length > 0 && (
+          <div className="mt-16 pt-10 border-t border-white/5 space-y-5">
+            <h2 className="text-lg font-bold text-white font-mono uppercase tracking-widest">{t.magazine?.moreArticles || 'Weitere Beiträge'}</h2>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              {otherPosts.map((op) => (
+                <li key={op.slug}>
+                  <Link href={`/magazin/${op.slug}/` as any} className="block bg-[#11131A] border border-white/5 rounded-xl p-4 text-sm text-slate-200 hover:border-[#2F6BFF] hover:text-white transition-all">{op.title}</Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
 
         {/* Back to Magazine */}
         <div className="mt-16 text-center">

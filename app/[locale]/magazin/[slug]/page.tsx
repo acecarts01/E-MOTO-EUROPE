@@ -7,6 +7,16 @@ import { BlogPostClient } from '@/src/components/BlogPostClient';
 
 import { setRequestLocale } from 'next-intl/server';
 import { routing } from '@/src/i18n/routing';
+import { extractFaq, countWords } from '@/src/lib/postMarkdown';
+
+async function localizedPost(locale: string, slug: string): Promise<any> {
+  try {
+    const msgs = (await import(`@/src/messages/${locale}.json`)).default as any;
+    return (msgs.posts || []).find((p: any) => p.slug === slug) || {};
+  } catch {
+    return {};
+  }
+}
 
 export async function generateStaticParams() {
   const paths = [];
@@ -23,6 +33,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = POSTS.find(p => p.slug === slug);
   if (!post) return {};
   const seo = (SEO.posts as Record<string, Record<string, { title: string; description: string }>>)[post.slug]?.[locale];
+  const lp = await localizedPost(locale, slug);
+  const ogTitle = lp.title || post.title;
+  const ogDesc = lp.excerpt || post.excerpt;
 
   return {
     title: seo?.title ?? `${post.title} | ${SITE.name}`,
@@ -30,10 +43,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     alternates: getHrefLangAlternates(`/magazin/${post.slug}`, locale),
     openGraph: {
       type: 'article',
-      title: post.title,
-      description: post.excerpt,
+      title: ogTitle,
+      description: ogDesc,
       images: [{ url: `https://${SITE.domain}${post.image}` }],
       publishedTime: post.date,
+      modifiedTime: post.updated || post.date,
     },
     other: {
       'og:updated_time': new Date().toISOString(),
@@ -50,6 +64,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     notFound();
   }
 
+  const lp = await localizedPost(locale, slug);
+  const content: string = lp.content || post.content;
+  const faq = extractFaq(content);
+  const url = localizedUrl(`/magazin/${post.slug}`, locale);
+
   // Schemas: BlogPosting
   const postSchema = {
     '@context': 'https://schema.org',
@@ -58,8 +77,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       '@type': 'WebPage',
       '@id': localizedUrl(`/magazin/${post.slug}`, locale)
     },
-    headline: post.title,
-    description: post.excerpt,
+    headline: lp.title || post.title,
+    description: lp.excerpt || post.excerpt,
+    inLanguage: locale,
+    wordCount: countWords(content),
     image: `https://${SITE.domain}${post.image}`,
     datePublished: post.date,
     author: {
@@ -72,12 +93,32 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       name: SITE.legalName,
       url: `https://${SITE.domain}/`
     },
-    dateModified: post.date
+    dateModified: post.updated || post.date
   };
+
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: SITE.name, item: localizedUrl('/', locale) },
+      { '@type': 'ListItem', position: 2, name: lp.category || post.category, item: localizedUrl('/magazin', locale) },
+      { '@type': 'ListItem', position: 3, name: lp.title || post.title, item: url },
+    ],
+  };
+
+  const faqSchema = faq.length
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      }
+    : null;
 
   return (
     <>
       <JsonLd data={postSchema} />
+      <JsonLd data={breadcrumbSchema} />
+      {faqSchema && <JsonLd data={faqSchema} />}
       <BlogPostClient slug={slug} />
     </>
   );
