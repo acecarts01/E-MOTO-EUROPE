@@ -3814,6 +3814,139 @@ export const PRODUCTS: Product[] = [
 
 export const POSTS: Post[] = [
   {
+    slug: 'e-bike-akkus-kaufen',
+    title: 'E-Bike Akkus kaufen: 52V & 72V Akkus im Vergleich',
+    excerpt: 'E-Bike Akkus kaufen: Spannung, Kapazität (Wh), Controller und Ladegerät richtig wählen. 52V- und 72V-Akkus mit Preisen, ADR-Versand und Sicherheit.',
+    category: 'Kaufberatung',
+    date: '2026-12-15',
+    updated: '2026-12-15',
+    readTime: '9 Min. Lesezeit',
+    image: '/images/blog/blog-e-bike-akkus-kaufen.webp',
+    imageAlt: 'Grafik zum E-Bike Akkus kaufen: 72V 42Ah Traktionsakku mit 3.024 Wh, ADR Klasse 9, UN 3480, nur Off-Road',
+    author: 'E-MOTO Europe Redaktion',
+    related: ['72v-42ah-traktionsakku-smart-bms-adr9', 'sur-ron-battery-oem', 'torp-tc500-controller-sur-ron-talaria', 'hyper-drive-2000w-motor-52v-akku-bundle'],
+    content: `Wer **E-Bike Akkus kaufen** möchte, sollte zuerst drei Dinge klären: Spannung (Volt), Kapazität (Wattstunden) und ob Akku, Controller und Motor zusammenpassen. Dieser Guide zeigt, wie Sie einen passenden Akku für Ihr E-Bike oder Ihr Offroad-E-Moto finden, welche 52V- und 72V-Akkus wir führen, was sie kosten und wie Gefahrgutversand, Ladegerät und Sicherheit zusammenhängen.
+
+> **Wichtig:** Die hier beschriebenen Hochleistungsakkus (52V und 72V) sind für Umbauten und E-Motos gedacht, die ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt sind. Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Pedelec-konform nach EN 15194:2017+A1:2024 (250W, 25 km/h) sind sie nicht.
+
+## Worauf kommt es beim E-Bike Akku kaufen an? {#kompatibilitaet}
+
+Ein Akku muss zu Spannung, Stromstärke und Stecksystem des Antriebs passen. Das Gehäuse allein sagt nichts über die Eignung aus. Prüfen Sie deshalb vor jedem Kauf die Nennspannung, den Dauerstrom des Akku-Managements (BMS), den Controller und den Anschluss. Ein Akku mit falscher Spannung kann Controller und Motor beschädigen.
+
+Wichtig ist die Unterscheidung zwischen zwei Welten. Pedelec-Akkus, wie sie in Serien-E-Bikes verbaut sind, gehören fest zum jeweiligen Antriebssystem des Herstellers. Wir führen solche Systemakkus nicht als einzelne Ersatzteile. Unser Sortiment bei Akkus & Ladetechnik besteht aus Hochleistungs-Traktionsakkus für Offroad-E-Motos und Umbauten. Wer ein Serien-Pedelec besitzt, wendet sich für den Originalakku an den Hersteller seines Antriebs.
+
+## Wie viel Kapazität brauche ich? Volt, Ah und Wattstunden {#kapazitaet}
+
+Die Kapazität eines Akkus in Wattstunden (Wh) ergibt sich aus Spannung mal Amperestunden: Volt × Ah = Wh. Ein 72V-Akku mit 42 Ah speichert 72 × 42 = 3.024 Wh. Je mehr Wattstunden, desto mehr Energie steht zur Verfügung. Die tatsächliche Reichweite hängt zusätzlich von Gelände, Fahrergewicht, Fahrmodus und Temperatur ab.
+
+Drei Rechenbeispiele aus unserem Sortiment (Herstellerangaben):
+
+- **52V 20Ah:** 52 × 20 = 1.040 Wh (HYPER-DRIVE Bundle).
+- **72V 28Ah:** 72 × 28 = 2.016 Wh (ULTRA-DRIVE Bundle).
+- **72V 42Ah:** 72 × 42 = 3.024 Wh (APEX Traktionsakku).
+
+Die Spannung bestimmt außerdem die Leistung, die der Controller abgeben kann. Bei gleicher Stromstärke liefert ein 72V-System deutlich mehr Leistung als ein 52V-System. Deshalb gilt: Spannung und Controller müssen zusammenpassen, bevor Sie über Kapazität nachdenken. Und mehr Kapazität bedeutet auch mehr Gewicht: Der APEX-Akku wiegt 14,8 kg.
+
+![Infografik: Akku-Kapazität berechnen – Volt mal Amperestunden ergibt Wattstunden, Beispiel 72V 42Ah gleich 3.024 Wh](/images/blog/blog-akku-kapazitaet-berechnen.webp "So berechnen Sie die Kapazität: Volt × Ah = Wh")
+
+## Welche Akkus bieten wir an? Der Vergleich {#modellvergleich}
+
+Für 72V-Offroad-Setups eignen sich der APEX Traktionsakku mit 3.024 Wh und der Sur-Ron OEM Akku; für Umbauten gibt es Bundles aus Motor und Akku mit 52V oder 72V. Die Tabelle zeigt, welcher Akku wofür gedacht ist. Preise sind die aktuellen Shop-Preise.
+
+| Produkt | Preis | Spannung / Kapazität | Gewicht | Einsatz |
+|---|---|---|---|---|
+| APEX High-Rate 72V 42Ah | 1.390 € | 72V, 42Ah (3.024 Wh) | 14,8 kg | Hochstrom-Akku für 72V E-Motos |
+| Sur-Ron Battery (OEM) | 2.420 € | 60V / 72V | – | Ersatz und Upgrade für Sur-Ron Light Bee |
+| HYPER-DRIVE 2000W Bundle | 995 € | 52V, 20Ah (1.040 Wh) | Akku 5,2 kg | Motor plus Akku für MTB-Umbau |
+| ULTRA-DRIVE 3000W Bundle | 1.590 € | 72V, 28Ah (2.016 Wh) | – | Motor plus Akku für MTB-Umbau |
+
+![Balkendiagramm: Akku-Kapazität in Wattstunden – HYPER-DRIVE 1.040 Wh, ULTRA-DRIVE 2.016 Wh, APEX 72V 42Ah 3.024 Wh](/images/blog/blog-akku-kapazitaet-vergleich.webp "Kapazität der Akkus in Wattstunden (Herstellerangaben)")
+
+### Akku für E-Bike kaufen: APEX 72V 42Ah
+
+Der APEX Traktionsakku ist die größte Kapazität in unserem Sortiment. Er arbeitet mit Molicel INR-21700-P42A Zellen (Grade A), einem 150A-Dauerstrom-BMS (300A Peak) mit Bluetooth und einer App-Überwachung jeder Einzelzelle. Wer einen [Akku für E-Bike kaufen](/shop/akkus-ladetechnik/72v-42ah-traktionsakku-smart-bms-adr9/) will, der hohe Ströme liefert, findet hier die Daten im Detail. Der Preis pro Wattstunde liegt bei rund 0,46 € (1.390 € bei 3.024 Wh). Der Akku wird als Gefahrgut gemäß ADR Klasse 9 (UN 3480) im Stahl-Verbundgehäuse geliefert.
+
+### Sur-Ron Akku kaufen: OEM-Ersatz für die Light Bee
+
+Wer einen [Sur-Ron Akku kaufen](/shop/akkus-ladetechnik/sur-ron-battery-oem/) möchte, bekommt bei uns den OEM-Akku mit 60V oder 72V für die Sur-Ron Light Bee. Er kostet 2.420 €. Die Kapazität in Ah ist in unseren Produktdaten nicht angegeben; die Angaben richten sich nach Herstellerangabe und können je nach Ausführung und Baujahr abweichen. Prüfen Sie vor der Bestellung die Spannungsvariante Ihres Fahrzeugs.
+
+### Akku im Umbau-Bundle: 52V oder 72V
+
+Die beiden Bundles kombinieren Motor, Akku und Zubehör. Das [HYPER-DRIVE 2000W Bundle](/shop/e-bike-umbausaetze/hyper-drive-2000w-motor-52v-akku-bundle/) kostet 995 € und enthält einen 52V-20Ah-Akku mit 50A Smart-BMS; es nennt bis zu 75 km Reichweite je nach Fahrmodus. Das [ULTRA-DRIVE 3000W Bundle](/shop/e-bike-umbausaetze/ultra-drive-3000w-motor-72v-batterie-bundle/) kostet 1.590 € und bringt einen 72V-28Ah-Akku mit 80A Dauerentladung mit. Beide sind reine Offroad-Setups.
+
+## Welcher Controller passt zum Akku? {#controller}
+
+Der Controller muss den Spannungsbereich des Akkus abdecken und den Strom liefern können, den Motor und Akku vertragen. Wer einen Sur-Ron oder Talaria nachrüsten will, findet mit dem Torp TC500 einen Plug-and-Play Controller für 48V bis 84V Nennspannung, der bis zu 25 kW Peak mit einer 72V-Batterie abgibt und über Bluetooth 5.0 per App abgestimmt wird.
+
+Den [Sur-Ron Controller](/shop/akkus-ladetechnik/torp-tc500-controller-sur-ron-talaria/) bekommen Sie für 799 €. Er wiegt 1,1 kg und erlaubt bis zu 500A Phasenstrom. Da ein 72V-Akku mit 84V Ladeschluss geladen wird, deckt der Spannungsbereich bis 84V ihn ab. Wichtig: Der Controller ist eine Tuning-Komponente für Rennstrecken- und Offroad-Nutzung. Einen separaten Gasgriff führen wir nicht als eigenes Produkt; das HYPER-DRIVE Bundle bringt einen CNC-Gasgriff mit.
+
+## Ladegerät für E-Bike: Welches ist das richtige? {#ladegeraet}
+
+Das Ladegerät muss zur Zellenzahl und zur Ladeschlussspannung des Akkus passen, nicht nur zur Nennspannung. Lithium-Ionen-Zellen werden typischerweise bis 4,2 V pro Zelle geladen. Ein 72V-Akku mit 20 Zellen in Reihe hat deshalb 84V Ladeschluss, wie es in den Produktdaten des APEX-Akkus steht. Ein Ladegerät für 72V-Akkus muss genau diese 84V liefern.
+
+Ladegeräte führen wir derzeit nicht als eigene Produkte. Verwenden Sie nur das Ladegerät, das der Akkuhersteller für den jeweiligen Akku vorsieht, und laden Sie nie mit einem Gerät unbekannter Spezifikation. Das BMS schützt die Zellen, ersetzt aber kein passendes Ladegerät.
+
+### Wann lohnt sich eine E-Bike Ladestation?
+
+Eine feste Ladestation lohnt sich, wenn Sie mehrere Akkus regelmäßig laden oder den Akku nicht in der Wohnung laden wollen. Wer eine **E-Bike Ladestation kaufen** möchte, sollte auf einen nicht brennbaren Untergrund, ausreichend Abstand zu brennbaren Materialien und Rauchmelder in der Nähe achten. Laden Sie nie unbeaufsichtigt und nie über Nacht in Schlafräumen.
+
+## Wie wird ein Akku versendet? Gefahrgut nach ADR Klasse 9 {#versand}
+
+Lithium-Ionen-Akkus sind Gefahrgut. Wir verschicken sie gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition mit Gefahrgutkennzeichnung nach Deutschland, in alle EU-27-Staaten und in die Schweiz. UN 3480 gilt für Lithium-Ionen-Batterien einzeln, UN 3481 für Batterien in oder mit Ausrüstung. Die Bundesanstalt für Materialforschung und -prüfung führt UN 3480 als Gefahrzettel der Klasse 9A.
+
+Details zu Verpackung und Kennzeichnung erklärt unser Artikel zum [Gefahrgutversand von Lithium-Akkus nach ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Die [Kurzinfo der BAM zu UN 3480](https://www.dgg.bam.de/dgginfo/shortinfo/adr/2jk48rcn) fasst die Einstufung zusammen. Die Frei-Haus-Grenze von 199 € gilt für Kleinteile und Zubehör, nicht für Akkus. Bezahlen können Sie per SEPA-Vorkasse, Krypto (BTC oder USDT mit 5 % Rabatt), Klarna, iDEAL, BLIK oder WhatsApp. Auf die Transportkosten hat das Zielland Einfluss; fragen Sie uns vor der Bestellung gerne per WhatsApp.
+
+## Was sagt die EU-Batterieverordnung zu E-Bike Akkus? {#batterieverordnung}
+
+Die Verordnung (EU) 2023/1542 über Batterien und Altbatterien führt für E-Bike-Akkus eine eigene Kategorie ein: die Batterie für leichte Verkehrsmittel (LV-Batterie). Das ist eine gekapselte Batterie mit höchstens 25 kg Gewicht, die speziell für die Traktion von Radfahrzeugen ausgelegt ist. Dazu zählen auch typgenehmigte Fahrzeuge der Klasse L.
+
+Die Verordnung nennt E-Bikes und E-Scooter ausdrücklich. Sie ersetzt die frühere Richtlinie 2006/66/EG, die diese Akkus noch nicht als eigene Kategorie kannte. Den vollständigen Wortlaut finden Sie auf [EUR-Lex](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32023R1542). Welche Pflichten im Einzelfall gelten, hängt von der Art der Batterie und des Fahrzeugs ab; wir geben dazu keine Rechtsberatung.
+
+## Wie gehe ich sicher mit dem Akku um? {#sicherheit}
+
+Laden Sie Hochleistungsakkus nur mit dem passenden Ladegerät, unter Aufsicht und nicht in Schlafräumen. Beschädigte, aufgeblähte oder nach einem Sturz verformte Akkus dürfen nicht weiter genutzt werden. Lagern Sie den Akku kühl, trocken und nach Herstellerangabe teilgeladen, besonders über den Winter.
+
+Zum Thema Akkubrand gibt es Material von Fachleuten: DEKRA hat auf YouTube ein Video zum [E-Bike Akkubrand](https://www.youtube.com/watch?v=ZVTiSyrOT90) veröffentlicht, und die Feuerwehr München erklärt in einem Video die [Brandbekämpfung bei Lithium-Ionen-Akkus](https://www.youtube.com/watch?v=j-nzZjU8mEs). Beide stammen von den jeweiligen offiziellen Kanälen. Sie ersetzen die Anleitung des Akkuherstellers nicht.
+
+## Checkliste: Das sollten Sie vor dem Kauf prüfen {#checkliste}
+
+Prüfen Sie vor dem Akkukauf Spannung, Kapazität, Dauerstrom, Controller, Ladegerät und Versandweg. Diese Liste verhindert die häufigsten Fehlkäufe:
+
+1. **Spannung klären:** 52V, 60V oder 72V? Die Nennspannung des Akkus muss zum Controller und Motor passen.
+2. **Kapazität berechnen:** Volt × Ah = Wh. Vergleichen Sie Wattstunden, nicht nur Amperestunden.
+3. **Dauerstrom des BMS prüfen:** Der Akku muss den Strom des Controllers dauerhaft liefern können.
+4. **Ladegerät festlegen:** Ladeschlussspannung und Zellenzahl müssen stimmen.
+5. **Gewicht und Einbauraum:** Der APEX-Akku wiegt 14,8 kg; das beeinflusst Fahrverhalten und Montage.
+6. **Gefahrgutversand beachten:** Akkus kommen per Spedition mit Gefahrgutkennzeichnung; planen Sie die Annahme ein.
+7. **Einsatzort beachten:** Hochleistungsakkus sind für Privatgelände und Rennstrecken gedacht, nicht für den öffentlichen Straßenverkehr.
+
+## Fazit: Welcher Akku passt zu mir?
+
+Für 72V-Offroad-Setups ist der APEX 72V 42Ah die größte Kapazität im Sortiment, für die Sur-Ron Light Bee der OEM-Akku, und für Umbauten bieten die Bundles Motor und Akku aus einer Hand. Wer E-Bike Akkus kaufen will, prüft immer zuerst Spannung, Controller und Ladegerät. Alle Produkte sehen Sie in der Kategorie [Akkus und Ladetechnik kaufen](/shop/akkus-ladetechnik/). Bei Fragen antworten wir gerne per WhatsApp.
+
+## Häufige Fragen zum E-Bike Akkus kaufen {#faq}
+
+### Passt jeder Akku an jedes E-Bike?
+
+Nein. Ein Akku muss zu Spannung, Dauerstrom und Anschluss des Antriebs passen. Serien-Pedelecs nutzen herstellerspezifische Akkus. Unsere 52V- und 72V-Akkus sind für Offroad-Umbauten und E-Motos gedacht und nicht für Serien-Pedelecs nach EN 15194 geeignet.
+
+### Wie berechne ich die Kapazität eines E-Bike Akkus?
+
+Multiplizieren Sie die Nennspannung mit den Amperestunden: Volt × Ah = Wattstunden. Ein 72V-Akku mit 42 Ah hat 3.024 Wh. Die Reichweite hängt zusätzlich von Gelände, Fahrergewicht, Fahrmodus und Temperatur ab.
+
+### Wie wird ein Akku versendet?
+
+Per Spedition mit Gefahrgutkennzeichnung nach ADR Klasse 9 (UN 3480 / UN 3481), nach Deutschland, in alle EU-27-Staaten und in die Schweiz. Die Frei-Haus-Grenze von 199 € gilt für Kleinteile und Zubehör, nicht für Akkus.
+
+### Passt jedes Ladegerät zu meinem Akku?
+
+Nein. Das Ladegerät muss die Ladeschlussspannung des Akkus liefern, bei einem 72V-Akku mit 20 Zellen sind das 84V. Verwenden Sie nur das vom Akkuhersteller vorgesehene Ladegerät und laden Sie nie unbeaufsichtigt.
+
+### Darf ich einen 72V-Akku im Straßenverkehr nutzen?
+
+Nein, nicht mit unseren Offroad-Setups. Sie sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und nicht zulässig im Geltungsbereich der StVZO, sofern kein L1e-B CoC vorliegt.`,
+  },
+  {
     slug: 'elektro-motorrad-125-ccm-kaufen',
     title: 'Elektro Motorrad 125 ccm kaufen: Offroad-Guide 2026',
     excerpt: 'Elektro Motorrad 125 ccm kaufen: Was die 125er-Klasse (A1, 11 kW) bedeutet, Modellvergleich mit Preisen, L1e-B und Versand per Spedition.',
@@ -4241,6 +4374,48 @@ export const SEO = {
     }
   },
   posts: {
+    'e-bike-akkus-kaufen': {
+      'de': {
+        title: 'E-Bike Akkus kaufen: 52V & 72V Akkus im Vergleich',
+        description: 'E-Bike Akkus kaufen: Spannung, Wattstunden, Controller und Ladegerät richtig wählen. 52V- und 72V-Akkus im Preisvergleich, mit ADR-Versand.'
+      },
+      'de-CH': {
+        title: 'E-Bike Akkus kaufen: 52V & 72V Akkus im Vergleich',
+        description: 'E-Bike Akkus kaufen: Spannung, Wattstunden, Controller und Ladegerät richtig wählen. 52V- und 72V-Akkus im Preisvergleich, mit ADR-Versand.'
+      },
+      'en': {
+        title: 'Buy E-Bike Batteries: 52V & 72V Compared',
+        description: 'Buy e-bike batteries: choose voltage, watt-hours, controller and charger correctly. 52V and 72V batteries compared with prices and ADR shipping.'
+      },
+      'fr': {
+        title: 'Acheter batteries vélo électrique : 52 V et 72 V',
+        description: 'Acheter des batteries de vélo électrique : tension, wattheures, contrôleur et chargeur bien choisis. Batteries 52 V et 72 V, prix, expédition ADR.'
+      },
+      'it': {
+        title: 'Comprare batterie e-bike: 52 V e 72 V a confronto',
+        description: 'Comprare batterie per e-bike: tensione, wattora, controller e caricabatterie scelti bene. Batterie 52 V e 72 V a confronto, prezzi e spedizione ADR.'
+      },
+      'es': {
+        title: 'Comprar baterías e-bike: 52 V y 72 V comparadas',
+        description: 'Comprar baterías para e-bike: tensión, vatios-hora, controlador y cargador bien elegidos. Baterías de 52 V y 72 V, precios y envío ADR.'
+      },
+      'pt': {
+        title: 'Comprar baterias e-bike: 52 V e 72 V comparadas',
+        description: 'Comprar baterias para e-bike: tensão, watts-hora, controlador e carregador bem escolhidos. Baterias de 52 V e 72 V, preços e envio ADR.'
+      },
+      'nl': {
+        title: 'E-bike accu\'s kopen: 52V en 72V vergeleken',
+        description: 'E-bike accu\'s kopen: spanning, wattuur, controller en lader juist kiezen. 52V- en 72V-accu\'s vergeleken met prijzen en ADR-verzending.'
+      },
+      'pl': {
+        title: 'Kup akumulatory do e-roweru: 52 V i 72 V',
+        description: 'Kup akumulatory do e-roweru: napięcie, watogodziny, kontroler i ładowarka dobrane właściwie. Akumulatory 52 V i 72 V, ceny i wysyłka ADR.'
+      },
+      'cs': {
+        title: 'Koupit akumulátory pro elektrokolo: 52 V a 72 V',
+        description: 'Koupit akumulátory pro elektrokolo: napětí, watthodiny, řídicí jednotka a nabíječka správně zvolené. Akumulátory 52 V a 72 V, ceny a doprava ADR.'
+      }
+    },
     'elektro-motorrad-125-ccm-kaufen': {
       'de': {
         title: 'Elektro Motorrad 125 ccm kaufen: Offroad-Guide 2026',
