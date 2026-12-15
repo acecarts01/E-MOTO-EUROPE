@@ -1,4 +1,5 @@
 import React from 'react';
+import { getHrefLangAlternates } from '@/src/lib/i18n';
 import { notFound } from 'next/navigation';
 import { CATEGORIES, SITE, SEO } from '@/src/config/site';
 import { JsonLd } from '@/src/components/JsonLd';
@@ -26,9 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
   return {
     title: seo?.title ?? `${category.name} | ${SITE.name}`,
     description: seo?.description ?? `${category.description}`,
-    alternates: {
-      canonical: `https://${SITE.domain}/${locale}/shop/${category.slug}/`,
-    },
+    alternates: getHrefLangAlternates(`/shop/${category.slug}`, locale),
     other: {
       'og:updated_time': new Date().toISOString(),
     },

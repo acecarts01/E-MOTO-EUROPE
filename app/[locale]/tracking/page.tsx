@@ -7,7 +7,7 @@ import { getHrefLangAlternates, pageMeta, getTranslation, type Locale } from '@/
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const alternates = getHrefLangAlternates('/tracking');
+  const alternates = getHrefLangAlternates('/tracking', locale);
   
   return {
     ...pageMeta(locale, 'tracking'),

@@ -10,6 +10,7 @@ import nl from '@/src/messages/nl.json';
 import pl from '@/src/messages/pl.json';
 import cs from '@/src/messages/cs.json';
 import { SITE } from '@/src/config/site';
+import { routing } from '@/src/i18n/routing';
 
 export type Locale = 'de' | 'en' | 'fr' | 'it' | 'es' | 'pt' | 'nl' | 'pl' | 'cs' | 'de-CH';
 
@@ -33,28 +34,29 @@ export function getTranslation(locale: Locale): Translations {
 }
 
 /**
- * Returns dynamic hreflang alternate links for SEO metadata
+ * Real, locale-aware URL for a route key (e.g. '/about', '/shop/<cat>/<slug>').
+ * Index-style pages use the translated path from routing.pathnames; everything else
+ * (categories, products, posts) shares one path across locales. The default locale (de)
+ * is unprefixed, every other locale is /<locale>/..., always with a trailing slash.
  */
-export function getHrefLangAlternates(path: string = '') {
-  const cleanPath = path.startsWith('/') ? path : `/${path}`;
-  const base = `https://${SITE.domain}`;
-  
-  return {
-    canonical: `${base}${cleanPath}`,
-    languages: {
-      'de-DE': `${base}${cleanPath}`,
-      'de-CH': `${base}${cleanPath}?lang=de-CH`,
-      'en-EU': `${base}${cleanPath}?lang=en`,
-      'fr-FR': `${base}${cleanPath}?lang=fr`,
-      'it-IT': `${base}${cleanPath}?lang=it`,
-      'es-ES': `${base}${cleanPath}?lang=es`,
-      'pt-PT': `${base}${cleanPath}?lang=pt`,
-      'nl-NL': `${base}${cleanPath}?lang=nl`,
-      'pl-PL': `${base}${cleanPath}?lang=pl`,
-      'cs-CZ': `${base}${cleanPath}?lang=cs`,
-      'x-default': `${base}${cleanPath}`,
-    }
-  };
+export function localizedUrl(path: string = '/', locale: string = routing.defaultLocale): string {
+  const key = path.startsWith('/') ? path : `/${path}`;
+  const loc = (routing.locales as readonly string[]).includes(locale) ? locale : routing.defaultLocale;
+  const entry = (routing.pathnames as Record<string, string | Record<string, string>>)[key];
+  const translated = !entry ? key : typeof entry === 'string' ? entry : entry[loc] || entry[routing.defaultLocale] || key;
+  const prefix = loc === routing.defaultLocale ? '' : `/${loc}`;
+  const full = `${prefix}${translated === '/' ? '/' : translated}`;
+  return `https://${SITE.domain}${full.endsWith('/') ? full : full + '/'}`;
+}
+
+/**
+ * Self-referencing canonical + hreflang alternates (real URLs, one per locale, plus x-default).
+ */
+export function getHrefLangAlternates(path: string = '/', locale: string = routing.defaultLocale) {
+  const languages: Record<string, string> = {};
+  for (const l of routing.locales as readonly string[]) languages[l] = localizedUrl(path, l);
+  languages['x-default'] = languages[routing.defaultLocale];
+  return { canonical: localizedUrl(path, locale), languages };
 }
 
 /**

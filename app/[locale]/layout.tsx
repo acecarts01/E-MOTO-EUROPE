@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import Script from 'next/script';
 import '../globals.css';
 import { SITE } from '@/src/config/site';
-import { getHrefLangAlternates } from '@/src/lib/i18n';
 import { SiteShell } from '@/src/components/SiteShell';
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages, setRequestLocale } from 'next-intl/server';
@@ -15,7 +14,6 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const alternates = getHrefLangAlternates('/');
   
   return {
     title: `${SITE.name} | High-Performance E-Motos & Umbausätze`,
@@ -33,10 +31,6 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       title: `${SITE.name} | E-Motos & Powertrains`,
       description: 'Europas Spezialist für E-Motos, 72V Traktionsbatterien und StVZO Umbausätze.',
       images: [`https://${SITE.domain}/images/products/hyper-drive-2000w-bundle.webp`],
-    },
-    alternates: {
-      canonical: alternates.canonical,
-      languages: alternates.languages,
     },
     robots: {
       index: true,

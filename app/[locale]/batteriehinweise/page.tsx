@@ -7,7 +7,7 @@ import { getHrefLangAlternates } from '@/src/lib/i18n';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const alternates = getHrefLangAlternates('/batteriehinweise');
+  const alternates = getHrefLangAlternates('/batteriehinweise', locale);
   
   return {
     title: `Batteriehinweise | ${SITE.name}`,

@@ -4,11 +4,11 @@ import { SITE } from '@/src/config/site';
 import { JsonLd } from '@/src/components/JsonLd';
 import { MagazineIndexClient } from '@/src/components/MagazineIndexClient';
 import { setRequestLocale } from 'next-intl/server';
-import { getHrefLangAlternates, pageMeta, getTranslation, type Locale } from '@/src/lib/i18n';
+import { getHrefLangAlternates, localizedUrl, pageMeta, getTranslation, type Locale } from '@/src/lib/i18n';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const alternates = getHrefLangAlternates('/magazin');
+  const alternates = getHrefLangAlternates('/magazin', locale);
   
   return {
     ...pageMeta(locale, 'magazin'),
@@ -40,7 +40,7 @@ export default async function MagazineIndexPage({ params }: { params: Promise<{ 
         '@type': 'ListItem',
         position: 2,
         name: ((getTranslation(locale as Locale)?.ui?.u94) ?? 'Magazine & Law'),
-        item: `https://${SITE.domain}/${locale}/magazin/`
+        item: localizedUrl('/magazin', locale)
       }
     ]
   };

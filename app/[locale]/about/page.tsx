@@ -4,11 +4,11 @@ import { SITE, BRAND } from '@/src/config/site';
 import { JsonLd } from '@/src/components/JsonLd';
 import { AboutClient } from '@/src/components/AboutClient';
 import { setRequestLocale } from 'next-intl/server';
-import { getHrefLangAlternates, pageMeta, getTranslation, type Locale } from '@/src/lib/i18n';
+import { getHrefLangAlternates, localizedUrl, pageMeta, getTranslation, type Locale } from '@/src/lib/i18n';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const alternates = getHrefLangAlternates('/about');
+  const alternates = getHrefLangAlternates('/about', locale);
   
   return {
     ...pageMeta(locale, 'about'),
@@ -46,7 +46,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
       addressLocality: 'Freising / München',
       addressCountry: 'DE'
     },
-    url: `https://${SITE.domain}/${locale}/about/`,
+    url: localizedUrl('/about', locale),
     sameAs: BRAND.sameAs
   };
 

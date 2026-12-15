@@ -1,4 +1,5 @@
 import React from 'react';
+import { getHrefLangAlternates, localizedUrl } from '@/src/lib/i18n';
 import { notFound } from 'next/navigation';
 import { PRODUCTS, SITE } from '@/src/config/site';
 import { JsonLd } from '@/src/components/JsonLd';
@@ -39,9 +40,7 @@ export async function generateMetadata({
     title: `${heading} | ${SITE.name}`,
     description: desc,
     ...(kw.length ? { keywords: kw } : {}),
-    alternates: {
-      canonical: `https://${SITE.domain}/${locale}/shop/${product.category}/${product.slug}/`,
-    },
+    alternates: getHrefLangAlternates(`/shop/${product.category}/${product.slug}`, locale),
     openGraph: {
       title: `${heading} | ${SITE.name}`,
       description: desc,
@@ -80,7 +79,7 @@ export default async function ProductDetailPage({
     },
     offers: {
       '@type': 'Offer',
-      url: `https://${SITE.domain}/${locale}/shop/${product.category}/${product.slug}/`,
+      url: localizedUrl(`/shop/${product.category}/${product.slug}`, locale),
       priceCurrency: SITE.currency,
       price: product.price.toFixed(2),
       availability: 'https://schema.org/InStock',

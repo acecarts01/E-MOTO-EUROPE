@@ -8,7 +8,7 @@ import { Link } from '@/src/i18n/routing';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const alternates = getHrefLangAlternates('/compare');
+  const alternates = getHrefLangAlternates('/compare', locale);
 
   return {
     ...pageMeta(locale, 'compare'),

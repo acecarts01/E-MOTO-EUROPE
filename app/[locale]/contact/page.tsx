@@ -4,11 +4,11 @@ import { SITE, CONTACT } from '@/src/config/site';
 import { JsonLd } from '@/src/components/JsonLd';
 import { ContactClient } from '@/src/components/ContactClient';
 import { setRequestLocale } from 'next-intl/server';
-import { getHrefLangAlternates, pageMeta, getTranslation, type Locale } from '@/src/lib/i18n';
+import { getHrefLangAlternates, localizedUrl, pageMeta, getTranslation, type Locale } from '@/src/lib/i18n';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const alternates = getHrefLangAlternates('/contact');
+  const alternates = getHrefLangAlternates('/contact', locale);
   
   return {
     ...pageMeta(locale, 'contact'),
@@ -33,7 +33,7 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
     '@type': 'ContactPage',
     name: SITE.name,
     description: pageMeta(locale, 'contact').description as string,
-    url: `https://${SITE.domain}/${locale}/contact/`,
+    url: localizedUrl('/contact', locale),
     mainEntity: {
       '@type': 'Organization',
       name: SITE.name,

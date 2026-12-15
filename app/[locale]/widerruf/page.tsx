@@ -7,7 +7,7 @@ import { getHrefLangAlternates } from '@/src/lib/i18n';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const alternates = getHrefLangAlternates('/widerruf');
+  const alternates = getHrefLangAlternates('/widerruf', locale);
   
   return {
     title: `Widerrufsbelehrung | ${SITE.name}`,

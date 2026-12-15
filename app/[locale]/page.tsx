@@ -8,7 +8,6 @@ import { setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/src/i18n/routing';
 
-const alternates = getHrefLangAlternates('/');
 const PRICES = PRODUCTS.map(p => p.price);
 const MIN_PRICE = Math.min(...PRICES);
 const MAX_PRICE = Math.max(...PRICES);
@@ -30,10 +29,6 @@ const baseMetadata: Metadata = {
     description: 'Europas Spezialist für E-Motos, 72V Traktionsbatterien und StVZO Umbausätze.',
     images: [`https://${SITE.domain}/images/og-home.jpg`],
   },
-  alternates: {
-    canonical: alternates.canonical,
-    languages: alternates.languages,
-  },
   other: {
     'og:updated_time': new Date().toISOString(),
   }
@@ -41,10 +36,12 @@ const baseMetadata: Metadata = {
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
+  const alt = getHrefLangAlternates('/', locale);
+  const withAlt = { ...baseMetadata, alternates: { canonical: alt.canonical, languages: alt.languages } };
   const seo = (SEO.home as Record<string, { title: string; description: string }>)[locale];
-  if (!seo) return baseMetadata;
+  if (!seo) return withAlt;
   return {
-    ...baseMetadata,
+    ...withAlt,
     title: seo.title,
     description: seo.description,
     openGraph: { ...baseMetadata.openGraph, title: seo.title, description: seo.description },

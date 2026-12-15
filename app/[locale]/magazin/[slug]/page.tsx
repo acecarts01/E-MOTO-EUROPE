@@ -1,4 +1,5 @@
 import React from 'react';
+import { getHrefLangAlternates, localizedUrl } from '@/src/lib/i18n';
 import { notFound } from 'next/navigation';
 import { POSTS, SITE, SEO } from '@/src/config/site';
 import { JsonLd } from '@/src/components/JsonLd';
@@ -26,9 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: seo?.title ?? `${post.title} | ${SITE.name}`,
     description: seo?.description ?? post.excerpt,
-    alternates: {
-      canonical: `https://${SITE.domain}/${locale}/magazin/${post.slug}/`,
-    },
+    alternates: getHrefLangAlternates(`/magazin/${post.slug}`, locale),
     openGraph: {
       type: 'article',
       title: post.title,
@@ -57,7 +56,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     '@type': 'BlogPosting',
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': `https://${SITE.domain}/${locale}/magazin/${post.slug}/`
+      '@id': localizedUrl(`/magazin/${post.slug}`, locale)
     },
     headline: post.title,
     description: post.excerpt,
@@ -66,7 +65,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     author: {
       '@type': 'Organization',
       name: 'E-MOTO Europe Redaktion',
-      url: `https://${SITE.domain}/${locale}/about/`
+      url: localizedUrl('/about', locale)
     },
     publisher: {
       '@type': 'Organization',
