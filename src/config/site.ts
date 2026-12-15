@@ -3814,6 +3814,145 @@ export const PRODUCTS: Product[] = [
 
 export const POSTS: Post[] = [
   {
+    slug: 'e-bike-auf-raten-kaufen',
+    title: 'E-Bike auf Raten kaufen: Klarna, Rechte & Alternativen',
+    excerpt: 'E-Bike auf Raten kaufen: Zahlarten im Shop, Klarna, Widerrufsrecht, Rechenbeispiele ohne Zinsen und 5 % Krypto-Rabatt auf reale Katalogpreise.',
+    category: 'Kaufberatung',
+    date: '2026-12-15',
+    updated: '2026-12-15',
+    readTime: '9 Min. Lesezeit',
+    image: '/images/blog/blog-e-bike-auf-raten-kaufen.webp',
+    imageAlt: 'Grafik zum E-Bike auf Raten kaufen: Zahlarten SEPA, Klarna, BTC und USDT mit 5 % Rabatt, iDEAL, BLIK und WhatsApp',
+    author: 'E-MOTO Europe Redaktion',
+    related: ['cube-stereo-hybrid', 'cube-reaction-hybrid', 'cube-kathmandu-hybrid', 'ktm-macina'],
+    content: `Wer ein **E-Bike auf Raten kaufen** möchte, sollte vorab wissen, was ein Shop tatsächlich anbietet. Wir haben keinen eigenen Ratenkredit und vermitteln keine Kredite. Bei uns bezahlen Sie per SEPA-Vorkasse, Kryptowährung (BTC oder USDT mit 5 % Rabatt), Klarna, iDEAL, BLIK oder über WhatsApp. Dieser Ratgeber erklärt, was das für Ihr Budget heißt, welche Rechte beim Widerruf gelten und wie Sie Ratenangebote sauber vergleichen.
+
+> **Hinweis:** Dieser Beitrag ist keine Finanz- oder Rechtsberatung. Alle Rechenbeispiele sind reine Arithmetik ohne Zinsen und Gebühren und kein Finanzierungsangebot. Die E-Bikes im Beitrag sind Pedelecs: Pedelec-konform nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).
+
+## E-Bike auf Raten kaufen: Welche Optionen gibt es bei uns? {#optionen}
+
+Bei uns gibt es keinen eigenen Ratenkauf. In der Kasse können Sie „Klarna Rechnungskauf / Sofort“ (Pay Later) wählen; ob Klarna für Ihre Bestellung eine Teilzahlung anbietet, entscheidet Klarna und nicht wir. Alternativ zahlen Sie per SEPA-Vorkasse oder mit BTC oder USDT und sparen 5 %.
+
+Wichtig für Ihre Planung: Wir nennen hier bewusst keine Zinssätze, Laufzeiten oder Monatsraten von Klarna. Diese Konditionen legt Klarna fest, sie können sich ändern und hängen von Ihrer Bonität ab. Lesen Sie die Bedingungen deshalb immer direkt bei Klarna, bevor Sie zustimmen. Wie die Zahlung bei der gewählten Zahlart im Einzelnen abläuft, erhalten Sie nach der Bestellung mit der Zahlungsanweisung.
+
+## Welche Zahlarten bieten wir an und welche nicht? {#zahlarten}
+
+Wir bieten sieben Wege an: SEPA-Vorkasse, Bitcoin, USDT, Klarna, iDEAL, BLIK und WhatsApp. Für keine dieser Zahlarten berechnen wir eine Gebühr. PayPal und die direkte Eingabe einer Kreditkarte bieten wir nicht an, auch keine Zahlung per Kartengateway.
+
+| Zahlart | Gebühr | Hinweis |
+|---|---|---|
+| SEPA-Vorkasse | 0 € | Banküberweisung, Rechnung mit IBAN und BIC |
+| Bitcoin (BTC) | 0 € | 5 % Direktrabatt an der Kasse |
+| USDT (TRC20/ERC20) | 0 € | 5 % Direktrabatt an der Kasse |
+| Klarna Rechnungskauf / Sofort | 0 € | Pay Later; Bedingungen und Freigabe durch Klarna |
+| iDEAL | 0 € | Direktes Online-Banking für die Niederlande |
+| BLIK | 0 € | Mobile Banking für Polen |
+| WhatsApp Concierge | 0 € | Persönliche Prüfung durch unsere Werkstatt |
+
+## E-Bike in Raten kaufen: Wie funktioniert Ratenzahlung grundsätzlich? {#raten}
+
+Bei einer Ratenzahlung zahlen Sie den Kaufpreis nicht auf einmal, sondern in mehreren Teilbeträgen. Das kann über einen Händlerkredit, einen Bankkredit oder ein „Jetzt kaufen, später zahlen“-Angebot laufen. Entscheidend ist nicht die Monatsrate, sondern sind die Gesamtkosten und der effektive Jahreszins.
+
+Eine einfache Faustregel: Gesamtkosten = Summe aller Raten plus Gebühren. Wer nur auf die kleine Monatsrate schaut, übersieht schnell, dass eine lange Laufzeit das E-Bike teurer macht. Die folgende Tabelle zeigt rein rechnerisch, wie sich der Preis bei gleichen Raten ohne Zinsen und Gebühren aufteilt. Das ist kein Angebot, echte Raten sind wegen Zinsen und Gebühren höher.
+
+| Modell | Preis | 12 Raten | 24 Raten | 36 Raten |
+|---|---|---|---|---|
+| Cube Stereo Hybrid | 3.099 € | 258,25 € | 129,13 € | 86,08 € |
+| Cube Kathmandu Hybrid | 3.599 € | 299,92 € | 149,96 € | 99,97 € |
+| KTM Macina | 4.599 € | 383,25 € | 191,63 € | 127,75 € |
+
+![Balkendiagramm: Rechenbeispiel ohne Zinsen – Monatsrate für ein E-Bike auf Raten bei 12, 24 und 36 Raten](/images/blog/blog-e-bike-raten-rechenbeispiel.webp "Rechenbeispiel ohne Zinsen: Cube Stereo Hybrid, 3.099 €")
+
+Vergleichen Sie Angebote immer nach dem effektiven Jahreszins und der Summe aller Zahlungen, nicht nach der Monatsrate. Nur so sehen Sie, was das E-Bike am Ende wirklich kostet.
+
+## E-Bike kaufen auf Raten: Was gilt bei Kosten, Zinsen und Widerruf? {#recht}
+
+Bei einem Online-Kauf haben Sie in der Regel 14 Tage Widerrufsrecht. Für einen Verbraucherkredit gilt meist ebenfalls eine Frist von 14 Tagen ohne Begründung. Ab dem 20. November 2026 gilt für neue Kreditverträge ein erweitertes Recht, das auch zinsfreie Finanzierungen und bestimmte „Buy now, pay later“-Modelle erfasst.
+
+Die folgenden Hinweise beziehen sich auf Deutschland; in anderen EU-Staaten können Fristen und Regeln abweichen. Die Verbraucherzentrale erklärt diese Punkte auf ihrer Seite [Kredit widerrufen: Fristen, Folgen und das neue Recht ab 20. November 2026](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/kredit-widerrufen-fristen-folgen-und-das-neue-recht-ab-20-november-2026-46743) (Stand 11. November 2026). Daraus ergibt sich Folgendes:
+
+- Die 14-tägige Widerrufsfrist beginnt erst, wenn die Vertragsunterlagen vollständig vorliegen.
+- Bei Verträgen ab dem 20. November 2026 erlischt das Widerrufsrecht bei ordnungsgemäßer Widerrufsinformation spätestens nach zwölf Monaten und 14 Tagen.
+- Nach einem Widerruf müssen Sie den Kredit binnen 30 Tagen zurückzahlen, gegebenenfalls plus Sollzins.
+- Bei einer Finanzierung über den Verkäufer kann der Widerruf auch den Kaufvertrag erfassen; die Verbraucherzentrale nennt als Beispiel das Autohaus.
+
+Für den Kauf selbst gilt: Wer im Internet bestellt, kann den Vertrag in vielen Fällen widerrufen. Wie das genau funktioniert, beschreibt die Verbraucherzentrale unter [Von Widerruf bis Umtausch](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/von-widerruf-bis-umtausch-wenn-sie-mit-der-ware-nicht-zufrieden-sind-5117) (Stand 13. August 2026). Unsere eigene Belehrung finden Sie auf der Seite [Widerrufsbelehrung](/widerruf/): Die Widerrufsfrist beträgt dort vierzehn Tage ab dem Tag, an dem Sie die Ware in Besitz genommen haben.
+
+Einen kurzen Überblick im Video bietet der Beitrag [„0-Prozent-Finanzierung – wo der Kauf auf Raten noch möglich ist“](https://www.youtube.com/watch?v=JZ9K26kAaOU) des Kanals Hessischer Rundfunk. Wir beschreiben ihn nur nach Titel und Kanal; prüfen Sie dort selbst, wie aktuell die genannten Angebote sind.
+
+## Ratenzahlung oder Vorkasse mit Krypto-Rabatt: Was lohnt sich? {#krypto}
+
+Wenn Sie das Geld verfügbar haben, ist die Zahlung mit BTC oder USDT die günstigste Variante: Sie sparen 5 % direkt an der Kasse. Bei einem E-Bike für rund 3.100 € sind das etwa 155 € weniger. Eine Ratenzahlung kann das Budget schonen, kostet aber im Zweifel Zinsen.
+
+Die folgende Tabelle zeigt den Rabatt von 5 % auf den Produktpreis (ohne Versand gerechnet). Den genauen Abzug zeigt Ihnen der Warenkorb, dort wird der Krypto-Rabatt automatisch angewendet.
+
+| Modell | Preis | Ersparnis bei 5 % | Preis mit Krypto-Rabatt |
+|---|---|---|---|
+| Cube Stereo Hybrid | 3.099 € | 154,95 € | 2.944,05 € |
+| Cube Reaction Hybrid | 3.300 € | 165,00 € | 3.135,00 € |
+| Cube Kathmandu Hybrid | 3.599 € | 179,95 € | 3.419,05 € |
+| KTM Macina | 4.599 € | 229,95 € | 4.369,05 € |
+
+![Balkendiagramm: Preis und Ersparnis mit 5 % Krypto-Rabatt bei vier E-Bikes im Shop](/images/blog/blog-e-bike-krypto-rabatt-vergleich.webp "Ersparnis mit 5 % Krypto-Rabatt auf den Produktpreis")
+
+## E-Bike kaufen auf Raten: Welche Modelle kommen infrage? {#modelle}
+
+Alle vier Beispiele sind Bosch-Performance-Line-CX-Modelle mit 250 W (Katalogdaten nach Herstellerangabe):
+
+- [Cube Stereo Hybrid kaufen](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) für 3.099 € – E-MTB Fully, 85 Nm, 625 bis 750 Wh.
+- [Cube Reaction Hybrid kaufen](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) für 3.300 € – E-MTB Hardtail, 85 Nm, 600 bis 800 Wh.
+- [Cube Kathmandu Hybrid kaufen](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/) für 3.599 € – Trekking-E-Bike mit 800 Wh.
+- [KTM Macina Preis](/shop/e-bikes-pedelecs/ktm-macina/): 4.599 € laut Katalog, 500 bis 800 Wh.
+
+Alle weiteren Modelle sehen Sie in der Kategorie [E-Bikes und Pedelecs kaufen](/shop/e-bikes-pedelecs/). Wenn Sie ein Orbea Modell vergleichen möchten, hilft unser Beitrag [E-Bike Orbea kaufen](/magazin/e-bike-orbea-kaufen/).
+
+Alle Preise sind Shop-Preise inklusive 19 % MwSt., zuzüglich Versand. Je nach Ausführung und Baujahr können die Herstellerwerte abweichen.
+
+## Wie wird das E-Bike geliefert? {#versand}
+
+Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz, in Deutschland per Express oder per Dachser Spedition mit Hebebühne. Die Frei-Haus-Grenze von 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes. Die Transportkosten hängen vom Zielland ab.
+
+Der Akku ist Gefahrgut: Lithium-Ionen-Akkus werden gemäß ADR Klasse 9 (UN 3480 / UN 3481) transportiert. Was das für Verpackung und Spedition bedeutet, erklärt unser Artikel zum [Gefahrgutversand von Lithium-Akkus nach ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/).
+
+## Checkliste: Das sollten Sie vor dem Ratenkauf prüfen {#checkliste}
+
+Prüfen Sie vor jedem Ratenkauf Gesamtkosten, Zinsen, Laufzeit, Widerrufsrecht und Ihr Budget. Diese Liste hilft, Fehlentscheidungen zu vermeiden:
+
+1. **Gesamtpreis rechnen:** Summe aller Raten plus Gebühren, nicht die Monatsrate.
+2. **Effektiven Jahreszins vergleichen:** Er enthält alle Kosten des Kredits.
+3. **Bedingungen selbst lesen:** Bei Klarna zählen die Konditionen von Klarna, nicht unsere Beschreibung.
+4. **Budget prüfen:** Planen Sie Raten so, dass sie auch bei Änderungen Ihres Einkommens tragbar bleiben.
+5. **Widerrufsinformation aufbewahren:** Datum der Unterlagen und Widerrufsbelehrung notieren.
+6. **Krypto-Rabatt prüfen:** Wer die Summe verfügbar hat, spart mit BTC oder USDT 5 %.
+7. **Lieferung planen:** E-Bikes kommen per Spedition mit Hebebühne; planen Sie die Annahme.
+
+## Fazit: E-Bike auf Raten kaufen oder sofort zahlen?
+
+Wer ein E-Bike auf Raten kaufen will, sollte Klarna und alle anderen Angebote nach Gesamtkosten und effektivem Jahreszins vergleichen. Wer die Summe verfügbar hat, spart mit dem Krypto-Rabatt am meisten. Alle Modelle finden Sie in der Kategorie [E-Bikes und Pedelecs kaufen](/shop/e-bikes-pedelecs/). Bei Fragen zur Zahlung antworten wir gerne per WhatsApp.
+
+## Häufige Fragen zum E-Bike auf Raten kaufen {#faq}
+
+### Kann ich ein E-Bike in Raten kaufen?
+
+Wir haben keinen eigenen Ratenkauf. In der Kasse können Sie Klarna Rechnungskauf / Sofort wählen; ob Klarna für Ihre Bestellung eine Teilzahlung anbietet, entscheidet Klarna. Wir nennen deshalb keine Zinsen oder Raten und empfehlen, die Bedingungen direkt bei Klarna zu lesen.
+
+### Gibt es einen Krypto-Rabatt?
+
+Ja. Bei Zahlung mit Bitcoin (BTC) oder USDT erhalten Sie 5 % Direktrabatt. Er wird im Warenkorb automatisch abgezogen. Bei einem E-Bike für 3.099 € sind das 154,95 € Ersparnis auf den Produktpreis.
+
+### Welche Zahlarten sind nicht möglich?
+
+Nicht möglich sind PayPal und die direkte Eingabe einer Kreditkarte. Möglich sind SEPA-Vorkasse, Bitcoin, USDT, Klarna, iDEAL, BLIK und die Abwicklung über WhatsApp. Für keine dieser Zahlarten berechnen wir eine Gebühr.
+
+### Wie funktioniert das Widerrufsrecht?
+
+Bei Online-Käufen haben Sie in der Regel 14 Tage Widerrufsrecht. Die Frist beginnt mit Erhalt der Ware. Für einen Kredit gilt meist ebenfalls eine 14-tägige Widerrufsfrist. Details nennt die Verbraucherzentrale; unsere Belehrung steht auf der Seite Widerrufsbelehrung.
+
+### Bieten Sie Zinsen oder einen eigenen Ratenkredit an?
+
+Nein. Wir vermitteln keine Kredite und berechnen bei keiner unserer Zahlarten eine Gebühr. Wenn Sie ein E-Bike in Raten kaufen möchten, entscheidet der jeweilige Anbieter über Konditionen und Freigabe; vergleichen Sie Angebote nach dem effektiven Jahreszins.`,
+  },
+  {
     slug: 'e-bike-orbea-kaufen',
     title: 'E-Bike Orbea kaufen: Rise, Wild & Kemen im Überblick',
     excerpt: 'E-Bike Orbea kaufen: Rise, Wild und Kemen im Vergleich mit Preisen, Motor, Akku und Pedelec-Einstufung. Dazu Alternativen von Cube und KTM.',
@@ -4507,6 +4646,48 @@ export const SEO = {
     }
   },
   posts: {
+    'e-bike-auf-raten-kaufen': {
+      'de': {
+        title: 'E-Bike auf Raten kaufen: Klarna, Rechte & Alternativen',
+        description: 'E-Bike auf Raten kaufen: Zahlarten, Klarna, Widerruf und Rechenbeispiele ohne Zinsen. Mit 5 % Krypto-Rabatt auf Cube- und KTM-Modelle im Shop.'
+      },
+      'de-CH': {
+        title: 'E-Bike auf Raten kaufen: Klarna, Rechte & Alternativen',
+        description: 'E-Bike auf Raten kaufen: Zahlarten, Klarna, Widerruf und Rechenbeispiele ohne Zinsen. Mit 5 % Krypto-Rabatt auf Cube- und KTM-Modelle im Shop.'
+      },
+      'en': {
+        title: 'Buy an E-Bike on Instalments: Klarna, Rights & Options',
+        description: 'Buy an e-bike on instalments: payment methods, Klarna, withdrawal rights and interest-free examples. With 5% crypto discount on Cube and KTM models.'
+      },
+      'fr': {
+        title: 'Acheter un vélo électrique en plusieurs fois : Klarna',
+        description: 'Acheter un vélo électrique en plusieurs fois : modes de paiement, Klarna, rétractation et exemples sans intérêts. Remise crypto de 5 % sur Cube et KTM.'
+      },
+      'it': {
+        title: 'Comprare e-bike a rate: Klarna, diritti e alternative',
+        description: 'Comprare una e-bike a rate: metodi di pagamento, Klarna, recesso ed esempi senza interessi. Con sconto cripto del 5 % sui modelli Cube e KTM.'
+      },
+      'es': {
+        title: 'Comprar e-bike a plazos: Klarna, derechos y opciones',
+        description: 'Comprar una e-bike a plazos: formas de pago, Klarna, desistimiento y ejemplos sin intereses. Con 5 % de descuento cripto en modelos Cube y KTM.'
+      },
+      'pt': {
+        title: 'Comprar e-bike em prestações: Klarna, direitos',
+        description: 'Comprar uma e-bike em prestações: formas de pagamento, Klarna, livre resolução e exemplos sem juros. Com 5 % de desconto cripto em Cube e KTM.'
+      },
+      'nl': {
+        title: 'E-bike op afbetaling kopen: Klarna, rechten en opties',
+        description: 'E-bike op afbetaling kopen: betaalmethoden, Klarna, herroeping en rekenvoorbeelden zonder rente. Met 5% cryptokorting op Cube- en KTM-modellen.'
+      },
+      'pl': {
+        title: 'Kup e-bike na raty: Klarna, prawa i alternatywy',
+        description: 'Kup e-bike na raty: metody płatności, Klarna, odstąpienie i przykłady bez odsetek. Z 5% rabatem krypto na modele Cube i KTM w sklepie.'
+      },
+      'cs': {
+        title: 'Koupit elektrokolo na splátky: Klarna, práva, možnosti',
+        description: 'Koupit elektrokolo na splátky: platební metody, Klarna, odstoupení a příklady bez úroků. S 5% slevou za krypto na modely Cube a KTM v obchodě.'
+      }
+    },
     'e-bike-orbea-kaufen': {
       'de': {
         title: 'E-Bike Orbea kaufen: Rise, Wild & Kemen im Überblick',
