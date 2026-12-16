@@ -195,7 +195,7 @@ export const CATEGORIES = [
     "slug": "e-bikes-pedelecs",
     "name": "E-Bikes & Pedelecs",
     "nameEn": "E-Bikes & Pedelecs",
-    "description": "Elektrofahrräder, E-Mountainbikes, Lasten- und Falträder europäischer und internationaler Hersteller – lieferbar in die EU , die Schweiz und das Vereinigte Königreich.",
+    "description": "Elektrofahrräder, E-Mountainbikes, Lasten- und Falträder europäischer und internationaler Hersteller – lieferbar in EU, Schweiz und UK.",
     "legalStatus": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die jeweilige EU-Ausführung",
     "icon": "Bike",
     "image": "/images/cat-ebikes.webp",
