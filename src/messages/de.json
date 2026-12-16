@@ -5354,6 +5354,30 @@
       "category": "Kaufberatung",
       "readTime": "11 Min. Lesezeit",
       "imageAlt": "Grafik zum E-Bike Fully kaufen: Hardtail ab 1.800 €, Fully ab 2.300 €, Light-Fully ab 3.520 €, Drehmoment, Akku und 5 % Krypto-Rabatt"
+    },
+    {
+      "slug": "trekking-e-bike-kaufen",
+      "title": "Trekking E-Bike kaufen: Gravel & Trekking im Vergleich",
+      "excerpt": "Trekking E-Bike kaufen: 11 Trekking-Modelle und ein Gravel-E-Bike aus dem Katalog nach Preis, Motor, Akku und Gewicht, mit Bosch-Daten, StVZO-Licht und 5 % Krypto-Rabatt.",
+      "category": "Kaufberatung",
+      "readTime": "10 Min. Lesezeit",
+      "imageAlt": "Grafik zum Trekking E-Bike kaufen: Trekking 849–4.000 €, Gravel ab 1.699 €, Gewicht 15,7–29,1 kg, Akku 320–800 Wh und 5 % Krypto-Rabatt"
+    },
+    {
+      "slug": "klapp-e-bike-kaufen",
+      "title": "Klapp E-Bike kaufen: Klapprad & Fatbike im Vergleich",
+      "excerpt": "Klapp E-Bike kaufen: elektrische Klappräder und Fatbikes aus dem Katalog nach Preis, Gewicht, Akku und Reichweite, mit Prüfkriterien, StVZO-Licht und 5 % Krypto-Rabatt.",
+      "category": "Kaufberatung",
+      "readTime": "10 Min. Lesezeit",
+      "imageAlt": "Grafik zum Klapp E-Bike kaufen: Faltrad ab 582 €, Fatbike ab 1.049 €, Gewicht 17,6–41,5 kg, Akku 292–960 Wh und 5 % Krypto-Rabatt"
+    },
+    {
+      "slug": "kinder-elektro-motorrad-kaufen",
+      "title": "Kinder Elektro Motorrad kaufen: Kaufberatung & Preise",
+      "excerpt": "Kinder Elektro Motorrad kaufen: Sur-Ron Hyper Bee Kids im Datencheck mit Gewicht, Akku, Sicherheitsfragen, Off-Road-Hinweis und Vergleich mit Erwachsenen-Modellen.",
+      "category": "Kaufberatung",
+      "readTime": "9 Min. Lesezeit",
+      "imageAlt": "Grafik zum Kinder Elektro Motorrad kaufen: Kids-Modell 3.568 €, 39 kg, 8 kW Spitze, 64 km/h, nur Privatgelände und 5 % Krypto-Rabatt"
     }
   ],
   "searchPage": {

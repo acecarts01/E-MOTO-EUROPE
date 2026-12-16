@@ -3814,6 +3814,441 @@ export const PRODUCTS: Product[] = [
 
 export const POSTS: Post[] = [
   {
+    slug: 'kinder-elektro-motorrad-kaufen',
+    title: 'Kinder Elektro Motorrad kaufen: Kaufberatung & Preise',
+    excerpt: 'Kinder Elektro Motorrad kaufen: Sur-Ron Hyper Bee Kids im Datencheck mit Gewicht, Akku, Sicherheitsfragen, Off-Road-Hinweis und Vergleich mit Erwachsenen-Modellen.',
+    category: 'Kaufberatung',
+    date: '2026-12-16',
+    updated: '2026-12-16',
+    readTime: '9 Min. Lesezeit',
+    image: '/images/blog/blog-kinder-elektro-motorrad-kaufen.webp',
+    imageAlt: 'Grafik zum Kinder Elektro Motorrad kaufen: Kids-Modell 3.568 €, 39 kg, 8 kW Spitze, 64 km/h, nur Privatgelände und 5 % Krypto-Rabatt',
+    author: 'E-MOTO Europe Redaktion',
+    related: ['sur-ron-hyper-bee-kids', 'sur-ron-light-bee-x', 'sur-ron-ultra-bee', 'talaria-komodo'],
+    content: `Ein **Kinder Elektro Motorrad** ist kein Spielzeug und kein Kinderfahrrad: Im Katalog ist das Sur-Ron Hyper Bee (Kids) das einzige Modell, das so geführt wird. Es kostet 3.568 €, wiegt 39 kg, leistet 8 kW Spitze und erreicht laut Katalog 64 km/h. Ein Kinder Elektro Motorrad kaufst du deshalb mit Aufsicht, Schutzausrüstung und einem geeigneten Gelände im Kopf. Dieser Ratgeber zeigt die Katalogdaten, erklärt, was fehlt (ein Mindestalter nennt der Katalog nicht), und stellt die Erwachsenen-Modelle als Warnung daneben.
+
+> **Hinweis:** Die Fahrzeuge in diesem Beitrag sind Elektro-Motorräder, keine Pedelecs. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller und können je nach Ausführung abweichen.
+
+## Kinder Elektro Motorrad kaufen: Was ist das, und was nicht? {#kinder}
+
+Ein Kinder Elektro Motorrad ist ein kleines Elektro-Motorrad für den Einsatz abseits der Straße. Es ist kein Elektrofahrrad: Electrek schreibt für Eltern, ein Sur-Ron sei kein E-Bike, sondern ein leichtes Elektromotorrad. Das gilt auch für die Kids-Variante mit 8 kW Spitzenleistung und 2 kW Dauerleistung.
+
+Drei Punkte, die du vor dem Kauf wissen musst:
+
+- **Kein Pedelec:** Die Dauerleistung beträgt laut Katalog 2 kW, ein Pedelec hat 250 W. Das Fahrzeug ist ausschließlich für Privatgelände und Rennstrecken bestimmt.
+- **Echte Fahrleistung:** Der Katalog nennt 64 km/h und 56 km Reichweite für das Modell Hyper Bee (Kids). Das sind Herstellerangaben und keine Werte für ein Kinderrad.
+- **Aufsicht gehört dazu:** Die Quelle von Electrek nennt als Voraussetzungen Aufsicht, Schutzausrüstung und einen geeigneten Ort zum Fahren.
+
+## Sur-Ron Hyper Bee Kids im Datencheck {#hyper-bee}
+
+Das Sur-Ron Hyper Bee (Kids) kostet 3.568 €, hat 14 Zoll vorn und 12 Zoll hinten und wiegt 39 kg. Zum Vergleich: Das Sur-Ron Light Bee X wiegt 57 kg, also 18 kg mehr, und kostet 480 € mehr. Der Katalog nennt das Light Bee X aber nicht als Kinder-Modell.
+
+| Modell | Preis | Leistung (Spitze / Dauer) | Akku | Höchstgeschw. | Gewicht |
+|---|---|---|---|---|---|
+| [Sur-Ron Hyper Bee (Kids)](/shop/komplette-e-motos/sur-ron-hyper-bee-kids/) | 3.568 € | 8 kW / 2 kW | 58 V / 1,28 kWh | 64 km/h | 39 kg |
+| [Sur-Ron Light Bee X](/shop/komplette-e-motos/sur-ron-light-bee-x/) | 4.048 € | 8 kW / 4 kW | 60 V / 2,4 kWh | 75 km/h | 57 kg |
+
+„k. A." bedeutet: Der Katalog nennt diesen Wert nicht. Rahmen: geschmiedetes Aluminium. Die Tabelle nennt Spitzenleistung und Dauerleistung getrennt; für die Fahrbarkeit zählen beide.
+
+![Balkendiagramm: Gewichtsvergleich Kinder Elektro Motorrad Sur-Ron Hyper Bee Kids mit Erwachsenen-Modellen von 39 kg bis 110 kg](/images/blog/blog-kinder-elektro-motorrad-gewichtsvergleich.webp "Gewicht in kg nach Herstellerangabe: Kids-Modell und Erwachsenen-Motorräder")
+
+Der Preis von 3.568 € liegt über dem vieler Pedelecs; dafür bekommst du ein Motorrad mit Akku von 1,28 kWh. Die Reichweite von 56 km ist eine Herstellerangabe und hängt von Gelände, Gewicht des Fahrers und Fahrstil ab.
+
+## Elektro Motorrad für Kinder ab 8 Jahren: Was sagt der Katalog? {#alter}
+
+Der Katalog nennt kein Mindestalter und keine Altersempfehlung des Herstellers; deshalb nennen wir auch keins. Ab wann ein Kind ein Elektro Motorrad für Kinder fahren kann, hängt von Körpergröße, Fahrerfahrung und Aufsicht ab. Frag vor dem Kauf nach der Herstellerempfehlung für die Kids-Variante.
+
+Diese Fragen helfen bei der Entscheidung:
+
+1. **Körpergröße:** Erreicht das Kind den Boden, die Bremshebel und die Fußrasten sicher? Der Katalog nennt keine Sitzhöhe.
+2. **Erfahrung:** Fährt das Kind schon sicher Fahrrad und kann es das Rad im Notfall abstellen? 39 kg sind viel Gewicht.
+3. **Leistungsstufen:** Lässt sich die Leistung begrenzen? Der Katalog nennt das für die Kids-Variante nicht.
+4. **Gelände:** Gibt es einen Platz, auf dem das Kind ohne Verkehr üben kann und auf dem der Eigentümer das Fahren erlaubt?
+5. **Aufsicht:** Ist ein Erwachsener dabei, der notfalls eingreifen kann?
+
+## Sicherheit, Schutzausrüstung und Gelände {#sicherheit}
+
+Für ein Kinder Elektro Motorrad brauchst du Aufsicht, Schutzausrüstung und Privatgelände mit Erlaubnis des Eigentümers. Eine gesetzliche Ausrüstungspflicht auf Privatgelände behaupten wir nicht; Streckenbetreiber legen eigene Regeln fest. Fragen zu Haftung und Versicherung klärst du vor dem Kauf selbst; wir geben keine Rechtsberatung.
+
+Das Magazin [Cycle News](https://www.cyclenews.com/2025/05/article/2025-surron-hyper-bee-review/) beschreibt in seinem Test des Standard-Modells Hyper Bee eine Bluetooth-Fernbedienung, mit der Eltern zwischen drei Leistungsstufen wechseln, die Leistung abschalten oder mit dem Fahrer sprechen können, außerdem einen magnetischen Killswitch. Der Katalog nennt diese Ausstattung für die Kids-Variante nicht; frag vor der Bestellung, ob sie enthalten ist. Die Hinweise für Eltern von [Electrek](https://electrek.co/2025/11/26/parents-heres-what-to-know-if-your-kid-wants-a-sur-ron-or-high-power-e-bike/) beziehen sich auf die Rechtslage in den USA, die sich von der in der EU unterscheidet.
+
+Sinnvolle Schutzausrüstung für das Fahren im Gelände: Helm, Handschuhe, Protektoren und feste Schuhe. Was Streckenbetreiber im Einzelfall verlangen, fragst du dort direkt.
+
+## Talaria Komodo, Stark Varg, Sur-Ron Ultra Bee: Nicht für Kinder {#erwachsene}
+
+Die Modelle in diesem Abschnitt sind keine Kinder-Motorräder. Sie wiegen 85 bis 110 kg und leisten 12,5 bis 60 kW Spitze; das Hyper Bee (Kids) hat 8 kW und wiegt 39 kg. Wir zeigen sie nur, damit du die Größenordnung einordnen kannst, falls du bei einer Suche auf diese Namen stößt.
+
+| Modell | Preis | Leistung (Spitze / Dauer) | Akku | Höchstgeschw. | Gewicht |
+|---|---|---|---|---|---|
+| [Sur-Ron Ultra Bee](/shop/komplette-e-motos/sur-ron-ultra-bee/) | 5.060 € | 12,5 kW / 6 kW | 74 V / 4,07 kWh | 90 km/h | 85 kg |
+| [Talaria Komodo](/shop/komplette-e-motos/talaria-komodo/) | 5.243 € | 32 kW / 8,6 kW | 97,2 V / 4,37 kWh | 105 km/h | 98 kg |
+| [Stark Varg EX](/shop/komplette-e-motos/stark-varg-ex/) | 12.420 € | 60 kW | 6 kWh | k. A. | 110 kg |
+| [Stark Varg SM](/shop/komplette-e-motos/stark-varg-sm/) | 12.990 € | 60 kW | 6 kWh | k. A. | 110 kg |
+
+![Balkendiagramm: Spitzenleistung in kW von Kinder Elektro Motorrad Hyper Bee Kids (8 kW) bis Stark Varg (60 kW)](/images/blog/blog-kinder-elektro-motorrad-leistung.webp "Spitzenleistung in kW nach Herstellerangabe: vom Kids-Modell bis zum Wettbewerbs-Motorrad")
+
+- [Talaria Komodo kaufen](/shop/komplette-e-motos/talaria-komodo/): 5.243 €, 32 kW Spitze, 98 kg, 105 km/h. Ein Erwachsenen-Motorrad.
+- [Stark Varg SM Preis](/shop/komplette-e-motos/stark-varg-sm/): 12.990 €, 60 kW Spitze (80 PS), 110 kg. Ein Wettbewerbs-Motorrad für Erwachsene.
+- [Stark Varg EX kaufen](/shop/komplette-e-motos/stark-varg-ex/): 12.420 €, 60 kW Spitze (80 PS), 110 kg. Ein Wettbewerbs-Motorrad für Erwachsene.
+- [Sur-Ron Ultra Bee Preis](/shop/komplette-e-motos/sur-ron-ultra-bee/): 5.060 €, 12,5 kW Spitze, 85 kg, 90 km/h. Ein Erwachsenen-Motorrad.
+
+Alle Modelle findest du in der Kategorie [komplette E-Motos kaufen](/shop/komplette-e-motos/). Diese Fahrzeuge sind für Kinder nicht gedacht; wir empfehlen sie nicht für Kinder.
+
+## Was kostet ein Kinder Elektro Motorrad, und wie viel sparst du mit Krypto? {#preis}
+
+Das Kids-Modell des Katalogs kostet 3.568 €. Wenn du mit Bitcoin oder USDT zahlst, erhältst du 5 % Rabatt direkt im Warenkorb. Das spart 178,40 €, sodass 3.389,60 € bleiben. Die Tabelle zeigt die Rechnung auch für das Light Bee X.
+
+| Modell | Preis | Ersparnis bei 5 % | Preis mit Krypto-Rabatt |
+|---|---|---|---|
+| Sur-Ron Hyper Bee (Kids) | 3.568 € | 178,40 € | 3.389,60 € |
+| Sur-Ron Light Bee X | 4.048 € | 202,40 € | 3.845,60 € |
+
+Eine Übersicht aller Zahlungswege findest du in unserem Ratgeber [E-Bike auf Raten kaufen](/magazin/e-bike-auf-raten-kaufen/). Eine eigene Ratenzahlung bieten wir nicht an.
+
+## Akku, Versand und Rückgabe {#service}
+
+Der Akku des Hyper Bee (Kids) hat 58 V und 1,28 kWh, also mehr als 100 Wh. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481). Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Spedition mit Hebebühne.
+
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+
+## Fazit: Passt ein Kinder Elektro Motorrad zu euch?
+
+Ein Kinder Elektro Motorrad passt nur, wenn ein Erwachsener dabei ist, Schutzausrüstung bereitliegt und ihr ein Gelände habt, auf dem Fahren erlaubt ist. Das Sur-Ron Hyper Bee (Kids) kostet 3.568 €, wiegt 39 kg und leistet 8 kW Spitze. Klärt vor dem Kauf Herstellerempfehlung, Leistungsstufen und Sitzhöhe. Die Erwachsenen-Modelle des Katalogs sind für Kinder nicht gedacht.
+
+## Häufige Fragen zum Kinder Elektro Motorrad {#faq}
+
+### Was kostet ein Kinder Elektro Motorrad?
+
+Das Kids-Modell des Katalogs, das Sur-Ron Hyper Bee (Kids), kostet 3.568 €. Mit Bitcoin oder USDT zahlst du 5 % weniger, also 3.389,60 €. Der Preis ist ein Shop-Preis inklusive 19 % deutscher MwSt; der Versand erfolgt per Spedition.
+
+### Ab welchem Alter ist ein Elektro Motorrad für Kinder geeignet?
+
+Der Katalog nennt kein Mindestalter, und wir geben keine Altersempfehlung. Entscheidend sind Körpergröße, Fahrerfahrung und Aufsicht. Frag vor dem Kauf nach der Herstellerempfehlung für die Kids-Variante und nach der Sitzhöhe.
+
+### Darf mein Kind damit auf der Straße fahren?
+
+Nein. Das Fahrzeug ist ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt). Fahren darf dein Kind nur auf Gelände, auf dem der Eigentümer es erlaubt.
+
+### Wie schwer und wie schnell ist das Hyper Bee Kids?
+
+Laut Katalog wiegt es 39 kg und erreicht 64 km/h; die Reichweite beträgt 56 km. Der Akku hat 58 V und 1,28 kWh. Das sind Herstellerangaben, die von Gelände und Gewicht des Fahrers abhängen.
+
+### Wie wird ein Kinder Elektro Motorrad versandt?
+
+In Deutschland liefern wir per Spedition mit Hebebühne. Der Akku hat mehr als 100 Wh und gilt als Gefahrgut; der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481). Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör.`,
+  },
+  {
+    slug: 'klapp-e-bike-kaufen',
+    title: 'Klapp E-Bike kaufen: Klapprad & Fatbike im Vergleich',
+    excerpt: 'Klapp E-Bike kaufen: elektrische Klappräder und Fatbikes aus dem Katalog nach Preis, Gewicht, Akku und Reichweite, mit Prüfkriterien, StVZO-Licht und 5 % Krypto-Rabatt.',
+    category: 'Kaufberatung',
+    date: '2026-12-16',
+    updated: '2026-12-16',
+    readTime: '10 Min. Lesezeit',
+    image: '/images/blog/blog-klapp-e-bike-kaufen.webp',
+    imageAlt: 'Grafik zum Klapp E-Bike kaufen: Faltrad ab 582 €, Fatbike ab 1.049 €, Gewicht 17,6–41,5 kg, Akku 292–960 Wh und 5 % Krypto-Rabatt',
+    author: 'E-MOTO Europe Redaktion',
+    related: ['brompton-electric', 'gocycle-g4', 'fiido-d11', 'engwe-ep-2-pro'],
+    content: `Wer ein **Klapp E-Bike kaufen** will, entscheidet zwischen leichtem Faltrad und kräftigem Fatbike. Im Katalog beginnt ein elektrisches Klapprad bei 582 € (ENGWE T14, 22,7 kg), vier Falträder wiegen unter 20 kg, das leichteste ist das Brompton Electric mit 17,6 kg für 4.249 €. Fatbikes mit 250 W kosten ab 1.049 € und wiegen 26,8 bis 41,5 kg. Dieser Ratgeber vergleicht beides nach Preis, Gewicht, Akku, Drehmoment und Reichweite, jeweils nach Herstellerangabe. Faltmaße, Radgrößen und Dreiräder nennt der Katalog nicht; das sagen wir offen und nennen die Fragen für die Bestellung.
+
+> **Hinweis:** Alle Modelle in diesem Beitrag sind Pedelecs. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller und können je nach Ausführung und Modelljahr abweichen.
+
+## Klapp E-Bike kaufen: Was du wissen musst {#klapp}
+
+Ein Klapp E-Bike lohnt sich, wenn du wenig Platz hast, Bahn oder Auto mitnutzt oder das Rad in die Wohnung tragen willst. Nach Angabe von Brompton sind elektrische Falträder schwerer als nicht elektrische Modelle, weil Motor, Elektronik und Akku dazukommen. Im Katalog wiegen die Falträder mit Angabe 17,6 bis 24,5 kg.
+
+Die Entscheidung in vier Punkten:
+
+- **Gewicht:** Du trägst das Rad die Treppe hoch und in den Zug. Jedes Kilo zählt mehr als die Motorleistung.
+- **Akku und Reichweite:** Kleine Akkus (292 bis 345 Wh) sind leichter, große (bis 614 Wh) fahren weiter. Reichweiten sind Herstellerangaben und gelten als Obergrenze.
+- **Preis:** Die Spanne reicht von 582 € bis 4.249 €. Ein niedriger Preis bedeutet im Katalog nicht automatisch ein leichtes Rad.
+- **Faltmaß:** Der Katalog nennt kein Packmaß. Frag danach, wenn Kofferraum, Spind oder Zugablage entscheiden.
+
+## Klapprad elektro leicht: Gewicht und Faltmaß im Vergleich {#leicht}
+
+Ein elektrisches Klapprad ist leicht, wenn es unter 20 kg wiegt. Im Katalog schaffen das vier Modelle: Brompton Electric (17,6 kg, 4.249 €), ADO Air 20 (18 kg, 1.249 €), Fiido D11 (19,5 kg, 969 €) und Fiido X (19,8 kg, 1.499 €). Das günstigste Modell, das ENGWE T14, wiegt 22,7 kg, also 5,1 kg mehr als das Brompton.
+
+| Modell | Preis | Drehmoment | Akku | Gewicht | Reichweite |
+|---|---|---|---|---|---|
+| [ENGWE T14](/shop/e-bikes-pedelecs/engwe-t14/) | 582 € | 30 Nm | 480 Wh | 22,7 kg | k. A. |
+| [ADO A20](/shop/e-bikes-pedelecs/ado-a20/) | 829 € | k. A. | 36 V / 10,4 Ah | k. A. | bis 100 km |
+| [Fiido D11](/shop/e-bikes-pedelecs/fiido-d11/) | 969 € | 32 Nm | 417–614 Wh | 19,5 kg | bis 86 km |
+| [Fiido C11](/shop/e-bikes-pedelecs/fiido-c11/) | 969 € | 55 Nm | 499–500 Wh | 24,5 kg | bis 104 km |
+| [Eleglide C1](/shop/e-bikes-pedelecs/eleglide-c1/) | 990 € | k. A. | 522 Wh | k. A. | k. A. |
+| [ADO Air 20](/shop/e-bikes-pedelecs/ado-air-20/) | 1.249 € | 50 Nm | 346 Wh | 18 kg | bis 100 km |
+| [Fiido X](/shop/e-bikes-pedelecs/fiido-x/) | 1.499 € | 32 Nm | 370–614 Wh | 19,8 kg | bis 130 km |
+| [Gocycle G4](/shop/e-bikes-pedelecs/gocycle-g4/) | 3.799 € | k. A. | 292–502 Wh | 23 kg | bis 65 km |
+| [Brompton Electric](/shop/e-bikes-pedelecs/brompton-electric/) | 4.249 € | k. A. | 345 Wh | 17,6 kg | 30–70 km |
+
+„k. A." bedeutet: Der Katalog nennt diesen Wert nicht. Beim ADO A20 steht der Akku als 36 V / 10,4 Ah im Katalog; eine Wh-Angabe nennt er nicht.
+
+Das Brompton Electric kostet 3.667 € mehr als das ENGWE T14. Dafür wiegt es 5,1 kg weniger und hat nur einen kleinen Akku mit 345 Wh; beim Gocycle G4 liegt er bei 292–502 Wh.
+
+![Balkendiagramm: Klapprad elektro leicht, Preisvergleich von neun elektrischen Klapprädern aus dem Katalog von 582 € bis 4.249 €](/images/blog/blog-klapp-e-bike-preisvergleich.webp "Neun elektrische Falträder aus dem Katalog nach Preis")
+
+## Elektro Klapprad Test: Welche Kriterien zählen? {#test}
+
+Einen eigenen Test führen wir nicht durch; die Kriterien unten helfen dir, Herstellerangaben zu prüfen. Ein gutes Klapp E-Bike erkennst du daran, dass Gewicht, Akku, Faltmaß und Ausstattung zu deinem Alltag passen und jede Angabe überprüfbar ist.
+
+1. **Gewicht:** Kannst du das Rad tragen? Im Katalog reicht es von 17,6 bis 24,5 kg.
+2. **Faltmaß und Faltzeit:** Nicht im Katalog; frag vor der Bestellung.
+3. **Akku:** Lässt er sich entnehmen und in der Wohnung laden? Nach dem [ADFC](https://www.adfc.de/artikel/elektrorad-kaufberatung) ist der Akku das teuerste Verschleißteil.
+4. **Beleuchtung:** Nach [§ 67 StVZO](https://www.gesetze-im-internet.de/stvzo_2012/__67.html) brauchst du für den Straßenverkehr vorgeschriebene und bauartgenehmigte Beleuchtung. Der Katalog nennt sie nicht; frag danach.
+5. **Radgröße:** Der Katalog nennt Radgrößen nicht; nur der Name des ADO Air 20 deutet auf 20 Zoll hin.
+6. **Reichweite:** Herstellerangaben (30 bis 130 km im Katalog) sind Obergrenzen.
+
+Mehr zu Akkus und Ersatz findest du in unserem Ratgeber [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/). Einen Einblick in die Konstruktion von Brompton gibt der Film [„Brompton Bikes: Engineered in Britain"](https://www.youtube.com/watch?v=fNZR4zqC450) (Kanal der Institution of Mechanical Engineers; wir beschreiben ihn nur nach Titel und Kanal und können nicht sagen, ob er das elektrische Modell zeigt).
+
+## Fatbike E-Bike Testsieger: Wofür taugt ein Fatbike? {#fat}
+
+Ein Testsieger wird bei uns nicht gekürt, weil wir keine eigenen Tests machen. Ein Fatbike taugt für Sand, Schnee, Schotter und Komfort auf schlechten Wegen: dicke Reifen dämpfen und tragen. Der Preis dafür ist Gewicht: Fatbikes mit 250 W wiegen im Katalog 26,8 bis 41,5 kg, also mindestens 9,2 kg mehr als das Brompton Electric.
+
+| Modell | Preis | Drehmoment | Akku | Gewicht | Reichweite |
+|---|---|---|---|---|---|
+| [ENGWE EP-2 Pro](/shop/e-bikes-pedelecs/engwe-ep-2-pro/) | 1.049 € | 55 Nm | 624 Wh | 29,5 kg | bis 120 km |
+| [ENGWE EP-2 Boost](/shop/e-bikes-pedelecs/engwe-ep-2-boost/) | 1.079 € | 55 Nm | 624 Wh | 30 kg | bis 120 km |
+| [ENGWE M20](/shop/e-bikes-pedelecs/engwe-m20/) | 1.199 € | 55 Nm | 624 Wh | 34,8 kg | bis 150 km |
+| [Fiido M1 Pro](/shop/e-bikes-pedelecs/fiido-m1-pro/) | 1.199 € | 50 Nm | 500–624 Wh | 26,8 kg | bis 68 km |
+| [ENGWE Engine X](/shop/e-bikes-pedelecs/engwe-engine-x/) | 1.299 € | 55 Nm | 624 Wh | 31,6 kg | bis 100 km |
+| [ENGWE L20](/shop/e-bikes-pedelecs/engwe-l20/) | 1.306 € | 50 Nm | 624–720 Wh | 34 kg | bis 140 km |
+| [ENGWE LE20](/shop/e-bikes-pedelecs/engwe-le20/) | 1.306 € | 100 Nm | 625–922 Wh | 41,5 kg | bis 180 km |
+| [ENGWE E26](/shop/e-bikes-pedelecs/engwe-e26/) | 1.549 € | 70 Nm | 768 Wh | 34,5 kg | bis 140 km |
+| [ENGWE Engine Pro](/shop/e-bikes-pedelecs/engwe-engine-pro/) | 1.699 € | 75 Nm | 720–832 Wh | 31,6 kg | bis 130 km |
+| [Fiido Titan](/shop/e-bikes-pedelecs/fiido-titan/) | 1.699 € | 55 Nm | 696 Wh | 38 kg | bis 80 km |
+| [Himiway Cruiser](/shop/e-bikes-pedelecs/himiway-cruiser/) | 1.799 € | 80 Nm | 840 Wh | 32 kg | 56–96 km |
+| [Himiway D5](/shop/e-bikes-pedelecs/himiway-d5/) | 2.099 € | 86 Nm | 960 Wh | 36 kg | bis 81 km |
+
+Einige Fatbike-Modelle im Katalog haben mehr als 250 W Nennleistung (zum Beispiel 1.200 W oder 2.000 W) und sind keine Pedelecs; sie sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt. Die Tabelle zeigt nur Modelle mit 250 W.
+
+![Balkendiagramm: Gewichtsvergleich Klapp E-Bike und Fatbike E-Bike, zehn Modelle aus dem Katalog von 17,6 kg bis 34,8 kg](/images/blog/blog-klapp-e-bike-gewichtsvergleich.webp "Gewicht in kg nach Herstellerangabe: Falträder und Fatbikes")
+
+Wer beides will, findet mit ENGWE EP-2 Pro, EP-2 Boost, Engine X und Engine Pro Fatbikes zum Zusammenklappen. Sie wiegen 29,5 bis 31,6 kg und lassen sich zusammenklappen; das Packmaß nennt der Katalog nicht. Zum Tragen in den Zug sind sie schwer.
+
+## E-Bike Liegerad und Dreirad kaufen: Komfort und Kosten {#dreirad}
+
+Ein Liegerad oder Dreirad führt der Katalog derzeit nicht. Wenn du ein E-Bike Liegerad oder Dreirad kaufen willst, brauchst du Beratung statt Tabelle: Frag nach Sitzhöhe, Einstieg, Wendekreis und Zuladung, und prüfe, ob du es sicher fahren und abstellen kannst. Wir nennen keine Preise und Daten für Modelle, die wir nicht führen.
+
+## 20 Zoll Klappräder elektro und Fatbike mit 20 Zoll im Überblick {#zoll}
+
+Der Katalog nennt Radgrößen nicht. Aus dem Namen ADO Air 20 lässt sich ableiten, dass es ein 20-Zoll-Modell ist; bei den übrigen Falträdern und Fatbikes musst du die Größe erfragen. Das ist wichtig: 20-Zoll-Räder sind kompakter, Fatbike-Reifen brauchen meist mehr Platz.
+
+Was du für Klappräder mit 20 Zoll prüfen solltest:
+
+- **Reifen und Federung:** Der Katalog nennt keine Federung.
+- **Rahmenhöhe und Sattelstütze:** Wichtig für große Fahrer.
+- **Zuladung:** Der Katalog nennt keine zulässige Zuladung.
+
+## Was kostet ein Klapp E-Bike, und wie viel sparst du mit Krypto? {#preis}
+
+Im Katalog beginnt ein Klapp E-Bike bei 582 € (ENGWE T14) und reicht bis 4.249 € (Brompton Electric). Zwei Gruppen lassen sich erkennen: 582 bis 1.499 € für die günstigeren Falträder mit 346 bis 614 Wh, und 3.799 bis 4.249 € für Gocycle G4 und Brompton Electric mit kleinerem Akku und geringem Gewicht.
+
+Wenn du mit Bitcoin oder USDT zahlst, erhältst du 5 % Rabatt direkt im Warenkorb. Die Tabelle zeigt die Ersparnis auf den Produktpreis, ohne Versand.
+
+| Modell | Preis | Ersparnis bei 5 % | Preis mit Krypto-Rabatt |
+|---|---|---|---|
+| ENGWE T14 | 582 € | 29,10 € | 552,90 € |
+| Fiido D11 | 969 € | 48,45 € | 920,55 € |
+| Gocycle G4 | 3.799 € | 189,95 € | 3.609,05 € |
+| Brompton Electric | 4.249 € | 212,45 € | 4.036,55 € |
+
+Eine Übersicht aller Zahlungswege findest du in unserem Ratgeber [E-Bike auf Raten kaufen](/magazin/e-bike-auf-raten-kaufen/). Eine eigene Ratenzahlung bieten wir nicht an.
+
+## Brompton, Gocycle und leichte Falträder im Überblick {#premium}
+
+Wenn Gewicht und Verarbeitung für dich zählen, lohnt der Blick auf die beiden Premium-Modelle des Katalogs. Dazu zwei günstigere Leichtbau-Alternativen:
+
+- [Brompton Electric kaufen](/shop/e-bikes-pedelecs/brompton-electric/): 4.249 €, 17,6 kg, 345 Wh und 30 bis 70 km Reichweite nach Herstellerangabe.
+- [Gocycle G4 kaufen](/shop/e-bikes-pedelecs/gocycle-g4/): 3.799 €, 23 kg, 292–502 Wh und bis 65 km Reichweite.
+- [Fiido D11 kaufen](/shop/e-bikes-pedelecs/fiido-d11/): 969 €, 19,5 kg, 417–614 Wh und bis 86 km Reichweite.
+- [ENGWE EP-2 Pro kaufen](/shop/e-bikes-pedelecs/engwe-ep-2-pro/): 1.049 €, Fatbike-Faltrad mit 624 Wh und 29,5 kg.
+
+Einen Kaufratgeber für elektrische Falträder bietet [Brompton](https://www.brompton.com/stories/guides/a-buyers-guide-to-electric-folding-bikes). Alle Modelle siehst du in der Kategorie [Falt- und Fatbike E-Bikes kaufen](/shop/e-bikes-pedelecs/). Wer ein klassisches Rad sucht, findet im Ratgeber [Trekking E-Bike kaufen](/magazin/trekking-e-bike-kaufen/) die Alternative.
+
+## Versand, Gewährleistung und Rückgabe {#service}
+
+Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes.
+
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast.
+
+## Fazit: Welches Klapp E-Bike passt zu dir?
+
+Wer ein Klapp E-Bike kaufen will, entscheidet zuerst über Gewicht und Platz, dann über den Preis. Für Bahn und Treppe sind Falträder unter 20 kg ab 969 € (Fiido D11) sinnvoll, für höchste Verarbeitung und kleinstes Gewicht das Brompton Electric, und wer Komfort auf schlechten Wegen sucht, findet Fatbikes ab 1.049 €. Kläre vorher Faltmaß, Radgröße und Beleuchtung; wir antworten gern per WhatsApp.
+
+## Häufige Fragen zum Klapp E-Bike {#faq}
+
+### Wie leicht ist ein elektrisches Klapprad?
+
+Im Katalog wiegen die Falträder mit Angabe 17,6 bis 24,5 kg. Vier Modelle liegen unter 20 kg: Brompton Electric (17,6 kg), ADO Air 20 (18 kg), Fiido D11 (19,5 kg) und Fiido X (19,8 kg). Das günstigste Modell, das ENGWE T14, wiegt 22,7 kg.
+
+### Lohnt sich ein Fatbike im Alltag?
+
+Ein Fatbike lohnt sich auf Sand, Schnee, Schotter und schlechten Wegen, weil die dicken Reifen dämpfen. Im Katalog wiegen Fatbikes mit 250 W 26,8 bis 41,5 kg, deutlich mehr als ein Faltrad. Für Treppen und Bahn ist das oft zu schwer.
+
+### Welche Reichweite haben Klappräder?
+
+Herstellerangaben im Katalog reichen von 30 bis 70 km (Brompton Electric) bis 130 km (Fiido X). Das sind Obergrenzen, die von Gewicht, Gelände und Unterstützung abhängen. Kleine Akkus wie 292 bis 345 Wh bringen weniger Reichweite als 500 bis 600 Wh.
+
+### Ist ein Klapp E-Bike pedelec-konform nach EN 15194?
+
+Alle Falträder und Fatbikes in der Tabelle nennen 250 W und 25 km/h. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt).
+
+### Wie wird ein Klapp E-Bike versandt?
+
+In Deutschland liefern wir per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut und werden gemäß ADR Klasse 9 (UN 3480 / UN 3481) transportiert. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör.`,
+  },
+  {
+    slug: 'trekking-e-bike-kaufen',
+    title: 'Trekking E-Bike kaufen: Gravel & Trekking im Vergleich',
+    excerpt: 'Trekking E-Bike kaufen: 11 Trekking-Modelle und ein Gravel-E-Bike aus dem Katalog nach Preis, Motor, Akku und Gewicht, mit Bosch-Daten, StVZO-Licht und 5 % Krypto-Rabatt.',
+    category: 'Kaufberatung',
+    date: '2026-12-16',
+    updated: '2026-12-16',
+    readTime: '10 Min. Lesezeit',
+    image: '/images/blog/blog-trekking-e-bike-kaufen.webp',
+    imageAlt: 'Grafik zum Trekking E-Bike kaufen: Trekking 849–4.000 €, Gravel ab 1.699 €, Gewicht 15,7–29,1 kg, Akku 320–800 Wh und 5 % Krypto-Rabatt',
+    author: 'E-MOTO Europe Redaktion',
+    related: ['cube-kathmandu-hybrid', 'cube-touring-hybrid', 'haibike-trekking', 'rose-backroad'],
+    content: `Wer ein **Trekking E-Bike kaufen** will, entscheidet zwischen Trekking-Rad und Gravel-Bike. Im Katalog kostet ein Trekking-E-Bike zwischen 849 € und 4.000 € und wiegt 25,3 bis 29,1 kg, das einzige Gravel-E-Bike (Rose Backroad+) kostet 1.699 € und wiegt 15,7 kg. Dieser Ratgeber vergleicht alle Trekking-Modelle des Katalogs nach Preis, Motor, Drehmoment, Akku und Gewicht, jeweils nach Herstellerangabe. Wo der Katalog etwas nicht nennt (Beleuchtung, Gepäckträger, Rahmengrößen), sagen wir es offen und nennen die Fragen, die du vor der Bestellung stellen solltest.
+
+> **Hinweis:** Alle Modelle in diesem Beitrag sind Pedelecs. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller und können je nach Ausführung und Modelljahr abweichen.
+
+## Trekking E-Bike kaufen: Was zählt auf Tour? {#trekking}
+
+Auf Tour zählen Akku, Gewicht und Ausstattung mehr als Höchstleistung: Ein Trekking-E-Bike muss Gepäck tragen, lange Etappen durchhalten und im Straßenverkehr ausgestattet sein. Im Katalog liegen die Akkus der Trekking-Modelle zwischen 320 und 800 Wh, die Gewichte zwischen 25,3 und 29,1 kg.
+
+Die Entscheidung in vier Punkten:
+
+- **Akku:** Der Akku bestimmt die Etappenlänge. Nach Angabe des ADFC ist er das teuerste Verschleißteil, daher lohnt sich ein Blick auf Ersatzverfügbarkeit.
+- **Gewicht:** 25 bis 29 kg wollen getragen, verladen und die Kellertreppe hochgebracht werden. Prüfe das vor dem Kauf.
+- **Motor:** Sechs der elf Trekking-Modelle in der Tabelle nennen einen Bosch-Mittelmotor, eines einen Shimano-Motor. Bei vier Modellen nennt der Katalog keinen Motor.
+- **Preis:** Die Spanne ist groß: Das günstigste Modell, das Eleglide T1, kostet 849 €, das teuerste der Tabelle, das Giant Explore E+, 4.000 €.
+
+Welche Strecke du wirklich fährst, entscheidet stärker als der Preis. Wer überwiegend Radwege und Feldwege fährt, braucht selten mehr als ein solides Trekking-Rad mit mittlerem Akku.
+
+## Trekking E-Bike im Vergleich: Die Tabelle {#vergleich}
+
+Die Tabelle zeigt alle elf Trekking-E-Bikes aus dem Katalog mit Daten des Herstellers, nach Preis sortiert. Es ist eine Auswahl nach verfügbaren Daten, kein Ranking: Ein hoher Preis ist kein Qualitätsurteil, und ein hohes Drehmoment sagt allein nichts über den Fahrkomfort.
+
+| Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
+|---|---|---|---|---|---|
+| [Eleglide T1](/shop/e-bikes-pedelecs/eleglide-t1/) | 849 € | k. A. | 45 Nm | 468 Wh | 29 kg |
+| [ENGWE P275](/shop/e-bikes-pedelecs/engwe-p275/) | 999 € | k. A. | 65 Nm | 468–691 Wh | 25,3 kg |
+| [Cube Touring Hybrid](/shop/e-bikes-pedelecs/cube-touring-hybrid/) | 2.399 € | Bosch Performance Line | 90 Nm | 800 Wh | 26,1 kg |
+| [Cube Kathmandu Hybrid One](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid-one/) | 2.729 € | Bosch Performance Line CX | 85 Nm | 600–800 Wh | 27,5 kg |
+| [Specialized Turbo Vado](/shop/e-bikes-pedelecs/specialized-turbo-vado/) | 2.745 € | k. A. | 70 Nm | 320–710 Wh | 28,6 kg |
+| [Kalkhoff Endeavour](/shop/e-bikes-pedelecs/kalkhoff-endeavour/) | 2.810 € | Bosch Performance Line CX | 45 Nm | 540–600 Wh | 26,7 kg |
+| [Orbea Kemen](/shop/e-bikes-pedelecs/orbea-kemen/) | 3.350 € | Shimano EP600 | 85 Nm | 630 Wh | k. A. |
+| [Haibike Trekking](/shop/e-bikes-pedelecs/haibike-trekking/) | 3.539 € | Bosch Performance Line CX | 85 Nm | 630–800 Wh | 27,4 kg |
+| [Cube Kathmandu Hybrid](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/) | 3.599 € | Bosch Performance Line CX | 85 Nm | 800 Wh | 27,5 kg |
+| [Gazelle Ultimate C380](/shop/e-bikes-pedelecs/gazelle-ultimate-c380/) | 3.900 € | Bosch Performance Line | 85 Nm | 540–800 Wh | 27 kg |
+| [Giant Explore E+](/shop/e-bikes-pedelecs/giant-explore-e/) | 4.000 € | k. A. | 85 Nm | 625–800 Wh | 29,1 kg |
+
+„k. A." bedeutet: Der Katalog nennt diesen Wert nicht. Beim Kalkhoff Endeavour nennt der Katalog 45 Nm zum Bosch Performance Line CX, was für diese Motorfamilie ungewöhnlich niedrig ist; frag vor der Bestellung nach der genauen Motorvariante.
+
+Was die Tabelle zeigt:
+
+- **Gewicht:** Das leichteste Trekking-Modell mit Angabe wiegt 25,3 kg (ENGWE P275), das schwerste 29,1 kg (Giant Explore E+).
+- **Akku:** Akkus bis 800 Wh gibt es bei Cube, Haibike, Gazelle und Giant; die Turbo Vado startet bei 320 Wh.
+- **Preis und Leistung:** Das günstigste Modell wiegt 29 kg. Ein niedriger Preis bedeutet im Katalog also nicht automatisch ein leichteres Rad.
+
+![Balkendiagramm: Trekking E-Bike kaufen, Preisvergleich von elf Trekking-E-Bikes aus dem Katalog von 849 € bis 4.000 €](/images/blog/blog-trekking-e-bike-preisvergleich.webp "Elf Trekking-E-Bikes aus dem Katalog nach Preis")
+
+## Gravel E-Bike kaufen: Für wen eignet es sich? {#gravel}
+
+Ein Gravel-E-Bike eignet sich, wenn du schnell auf Asphalt und Schotter unterwegs sein willst und wenig Gewicht schätzt. Im Katalog ist das Rose Backroad+ das einzige Gravel-E-Bike: 1.699 €, 15,7 kg, Shimano-EP8-Motor mit 85 Nm und ein 360-Wh-Akku. Es wiegt damit 9,6 kg weniger als das leichteste Trekking-Modell.
+
+Der Preis dafür ist die Reichweite: 360 Wh sind 440 Wh weniger als beim Cube Touring Hybrid mit 800 Wh. Außerdem nennt der Katalog bei keinem Modell Gepäckträger oder Schutzbleche; frag danach, wenn du Gepäck mitnehmen willst.
+
+| Modell | Typ | Preis | Gewicht | Akku | Drehmoment |
+|---|---|---|---|---|---|
+| [Rose Backroad+](/shop/e-bikes-pedelecs/rose-backroad/) | Gravel | 1.699 € | 15,7 kg | 360 Wh | 85 Nm |
+| [ENGWE P275](/shop/e-bikes-pedelecs/engwe-p275/) | Trekking | 999 € | 25,3 kg | 468–691 Wh | 65 Nm |
+| [Cube Touring Hybrid](/shop/e-bikes-pedelecs/cube-touring-hybrid/) | Trekking | 2.399 € | 26,1 kg | 800 Wh | 90 Nm |
+| [Eleglide T1](/shop/e-bikes-pedelecs/eleglide-t1/) | Trekking | 849 € | 29 kg | 468 Wh | 45 Nm |
+
+![Balkendiagramm: Gewichtsvergleich Gravel E-Bike und Trekking E-Bike, vier Modelle aus dem Katalog von 15,7 kg bis 29 kg](/images/blog/blog-trekking-e-bike-gewichtsvergleich.webp "Gewicht in kg nach Herstellerangabe: Gravel gegen Trekking")
+
+Das Rose Backroad+ kostet 700 € weniger als das Cube Touring Hybrid. Ob es für dich taugt, hängt von der Tour ab: Für Tagesausflüge reicht ein kleiner Akku, für mehrtägige Reisen mit Gepäck ist ein Trekking-Rad mit 800 Wh die sichere Wahl.
+
+## Akku, Reichweite und Zuladung: Worauf du achten solltest {#akku}
+
+Mehr Akku bedeutet mehr Reichweite, kostet aber Gewicht und Geld. Realistische Reichweiten hängen von Gewicht, Gelände, Unterstützungsstufe und Wind ab; der Katalog nennt nur bei wenigen Modellen eine Herstellerreichweite (etwa „bis 100 km" beim Eleglide T1 oder „bis 200 km" beim Giant Explore E+), die du als Obergrenze verstehen solltest.
+
+- **Motor-Daten prüfen:** Für die aktuelle Generation des Bosch Performance Line CX nennt Bosch auf der [Herstellerseite](https://www.bosch-ebike.com/de/produkte/performance-line-cx) bis zu 120 Nm als maximal mögliches Antriebsdrehmoment; im Auslieferungszustand können die Werte niedriger liegen. Als maximal unterstützte Geschwindigkeit nennt Bosch 25 km/h bei 250 W Nenn-Dauerleistung.
+- **Akku-Ersatz:** Der [ADFC](https://www.adfc.de/artikel/elektrorad-kaufberatung) nennt den Akku das teuerste Verschleißteil. Für E-Bikes, die ab Februar 2027 in Verkehr kommen, soll er fünf Jahre lang verfügbar bleiben.
+- **Zuladung:** Der Katalog nennt keine zulässige Zuladung oder Gepäckträgerlast. Frag vor der Bestellung nach dem zulässigen Gesamtgewicht.
+
+Wie sich der Bosch-Motor anfühlt, zeigt der Film [„Performance Line CX | Power meets Control" von Bosch eBike Systems](https://www.youtube.com/watch?v=oZDiPHsHXMY) (offizieller Herstellerkanal, rund zwei Minuten; wir beschreiben ihn nur nach Titel, Kanal und Länge). Wie du Kapazität und Reichweite einschätzt, erklärt unser Ratgeber [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/).
+
+## Welche Beleuchtung ist nach StVZO Pflicht? {#licht}
+
+Für den öffentlichen Straßenverkehr brauchst du vorgeschriebene und bauartgenehmigte Beleuchtung. Nach [§ 67 StVZO](https://www.gesetze-im-internet.de/stvzo_2012/__67.html) dürfen Fahrräder nur dann im öffentlichen Straßenverkehr in Betrieb genommen werden, wenn sie mit den vorgeschriebenen und bauartgenehmigten lichttechnischen Einrichtungen ausgerüstet sind; Scheinwerfer und Schlussleuchte dürfen aus Lichtmaschine, Batterie oder wiederaufladbarem Energiespeicher gespeist werden.
+
+Der Katalog nennt die Beleuchtung bei keinem Modell. Frag deshalb vor der Bestellung nach Scheinwerfer, Rücklicht und Reflektoren und lass dir bestätigen, dass sie für die deutsche Straßenverkehrs-Zulassungs-Ordnung ausgelegt sind. Bei Modellen mit mehr als 250 W Nennleistung gilt: ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only).
+
+## Was kostet ein Trekking E-Bike, und wie viel sparst du mit Krypto? {#preis}
+
+Im Katalog beginnt ein Trekking-E-Bike bei 849 € (Eleglide T1) und reicht bis 4.000 € (Giant Explore E+). Zwei Gruppen lassen sich erkennen: 849 bis 999 € für Einsteiger-Modelle ohne genannten Mittelmotor, und 2.399 bis 4.000 € für überwiegend Modelle mit Bosch- oder Shimano-Motor (nur Turbo Vado und Giant Explore E+ nennen keinen Motor).
+
+- **Bis 1.000 €:** Eleglide T1 (849 €) und ENGWE P275 (999 €).
+- **2.000 bis 3.000 €:** Cube Touring Hybrid (2.399 €), [Cube Kathmandu Hybrid One](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid-one/) (2.729 €), Specialized Turbo Vado (2.745 €) und Kalkhoff Endeavour (2.810 €).
+- **Ab 3.000 €:** Orbea Kemen, Haibike Trekking, Gazelle Ultimate C380, Giant Explore E+ und das Cube Kathmandu Hybrid.
+
+Wenn du mit Bitcoin oder USDT zahlst, erhältst du 5 % Rabatt direkt im Warenkorb. Die Tabelle zeigt die Ersparnis auf den Produktpreis, ohne Versand.
+
+| Modell | Preis | Ersparnis bei 5 % | Preis mit Krypto-Rabatt |
+|---|---|---|---|
+| Eleglide T1 | 849 € | 42,45 € | 806,55 € |
+| Cube Touring Hybrid | 2.399 € | 119,95 € | 2.279,05 € |
+| Cube Kathmandu Hybrid | 3.599 € | 179,95 € | 3.419,05 € |
+| Rose Backroad+ | 1.699 € | 84,95 € | 1.614,05 € |
+
+Eine Übersicht aller Zahlungswege findest du in unserem Ratgeber [E-Bike auf Raten kaufen](/magazin/e-bike-auf-raten-kaufen/). Eine eigene Ratenzahlung bieten wir nicht an.
+
+## Wenn es auch ins Gelände gehen soll: Hardtail, Fully und KTM {#premium}
+
+Wer mit dem Trekking-Rad auch Waldwege und Trails fahren will, findet im Katalog Modelle mit Bosch Performance Line CX, die geländetauglicher gebaut sind. Vier Beispiele mit Herstellerdaten:
+
+- [Cube Kathmandu Hybrid kaufen](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/): 3.599 €, Trekking-E-Bike mit Bosch Performance Line CX, 800 Wh und 27,5 kg.
+- [Cube Reaction Hybrid kaufen](/shop/e-bikes-pedelecs/cube-reaction-hybrid/): 3.300 €, E-MTB-Hardtail mit Bosch Performance Line CX, 600–800 Wh und 26,9 kg.
+- [Cube Stereo Hybrid kaufen](/shop/e-bikes-pedelecs/cube-stereo-hybrid/): 3.099 €, E-MTB-Fully mit Bosch Performance Line CX und 625–750 Wh. Ein Gewicht nennt der Katalog nicht.
+- [KTM Macina Preis](/shop/e-bikes-pedelecs/ktm-macina/): 4.599 €, 23,4 kg, 500–800 Wh und Bosch Performance Line CX. Der Katalog führt es als E-Bike, ohne Rahmentyp.
+
+Alle Modelle siehst du in der Kategorie [E-Bikes und Pedelecs kaufen](/shop/e-bikes-pedelecs/). Wer ein reines E-MTB sucht, findet im Ratgeber [E-Bike Fully kaufen](/magazin/e-bike-fully-kaufen/) den Vergleich von Hardtail und Fully.
+
+## Versand, Gewährleistung und Rückgabe {#service}
+
+Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes.
+
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast.
+
+## Fazit: Welches E-Bike passt zu deiner Tour?
+
+Wer ein Trekking E-Bike kaufen will, wählt zuerst die Tour und dann den Preis. Für Alltag und Tagesausflüge reichen Modelle ab 849 €, für Radreisen mit Gepäck sind 800 Wh und ein Bosch-Mittelmotor wie beim Cube Touring Hybrid ab 2.399 € die sichere Wahl, und wer Tempo auf Schotter sucht, findet mit dem Rose Backroad+ ab 1.699 € das leichteste Rad. Kläre vorher Beleuchtung, Gepäckträger und Zuladung; wir antworten gern per WhatsApp.
+
+## Häufige Fragen zum Trekking E-Bike {#faq}
+
+### Was ist der Unterschied zwischen Trekking und Gravel?
+
+Ein Trekking-E-Bike ist für Gepäck und lange Touren ausgelegt und wiegt im Katalog 25,3 bis 29,1 kg. Ein Gravel-E-Bike ist leichter und sportlicher: Das Rose Backroad+ wiegt 15,7 kg, hat aber nur einen 360-Wh-Akku. Trekking passt zu Reisen, Gravel zu schnellen Tagestouren.
+
+### Welche Reichweite ist beim Trekking E-Bike realistisch?
+
+Das hängt von Akku, Gewicht, Gelände und Unterstützungsstufe ab. Der Katalog nennt nur bei einigen Modellen eine Herstellerreichweite, etwa „bis 100 km" beim Eleglide T1; das ist eine Obergrenze. Je größer der Akku (bis 800 Wh), desto länger die Etappe.
+
+### Welche Beleuchtung ist beim Trekking E-Bike Pflicht?
+
+Nach § 67 StVZO brauchst du für den öffentlichen Straßenverkehr vorgeschriebene und bauartgenehmigte lichttechnische Einrichtungen. Der Katalog nennt die Beleuchtung nicht; frag vor der Bestellung nach Scheinwerfer, Rücklicht und Reflektoren.
+
+### Ist ein Trekking E-Bike pedelec-konform nach EN 15194?
+
+Alle Trekking-Modelle im Katalog nennen 250 W und 25 km/h. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt).
+
+### Wie wird ein Trekking E-Bike versandt?
+
+In Deutschland liefern wir per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut und werden gemäß ADR Klasse 9 (UN 3480 / UN 3481) transportiert. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör.`,
+  },
+  {
     slug: 'e-bike-fully-kaufen',
     title: 'E-Bike Fully kaufen: E-MTB Fully oder Hardtail?',
     excerpt: 'E-Bike Fully kaufen: E-MTB Fully, Hardtail und Light E-MTB aus dem Katalog nach Preis, Gewicht, Akku und Drehmoment, mit Bosch-Daten, Testkriterien und 5 % Krypto-Rabatt.',
@@ -5131,6 +5566,132 @@ export const SEO = {
     }
   },
   posts: {
+    'kinder-elektro-motorrad-kaufen': {
+      'de': {
+        title: 'Kinder Elektro Motorrad kaufen: Kaufberatung & Preise',
+        description: 'Kinder Elektro Motorrad kaufen: Sur-Ron Hyper Bee Kids für 3.568 € im Datencheck, mit Gewicht, Akku, Sicherheitsfragen, Off-Road-Hinweis und 5 % Krypto-Rabatt.'
+      },
+      'de-CH': {
+        title: 'Kinder Elektro Motorrad kaufen: Kaufberatung & Preise',
+        description: 'Kinder Elektro Motorrad kaufen: Sur-Ron Hyper Bee Kids für 3.568 € im Datencheck, mit Gewicht, Akku, Sicherheitsfragen, Off-Road-Hinweis und 5 % Krypto-Rabatt.'
+      },
+      'en': {
+        title: 'Buy a Kids Electric Motorcycle: Guide and Prices',
+        description: 'Buy a kids electric motorcycle: Sur-Ron Hyper Bee Kids for €3,568 in a data check, with weight, battery, safety questions, off-road notice and 5% crypto discount.'
+      },
+      'fr': {
+        title: 'Acheter une moto électrique enfant : guide et prix',
+        description: 'Acheter une moto électrique pour enfant : la Sur-Ron Hyper Bee Kids à 3 568 € en détail, avec poids, batterie, sécurité, mention off-road et remise crypto de 5 %.'
+      },
+      'it': {
+        title: 'Comprare moto elettrica per bambini: guida e prezzi',
+        description: 'Comprare una moto elettrica per bambini: la Sur-Ron Hyper Bee Kids a 3.568 € nel dettaglio, con peso, batteria, sicurezza, avviso off-road e sconto cripto del 5 %.'
+      },
+      'es': {
+        title: 'Comprar moto eléctrica para niños: guía y precios',
+        description: 'Comprar una moto eléctrica para niños: la Sur-Ron Hyper Bee Kids por 3.568 € al detalle, con peso, batería, seguridad, aviso off-road y 5 % de descuento cripto.'
+      },
+      'pt': {
+        title: 'Comprar mota elétrica para crianças: guia e preços',
+        description: 'Comprar uma mota elétrica para crianças: a Sur-Ron Hyper Bee Kids por 3.568 € em detalhe, com peso, bateria, segurança, aviso off-road e desconto cripto de 5 %.'
+      },
+      'nl': {
+        title: 'Elektrische motor voor kinderen kopen: gids en prijzen',
+        description: 'Elektrische motor voor kinderen kopen: de Sur-Ron Hyper Bee Kids voor € 3.568 onder de loep, met gewicht, accu, veiligheid, off-roadvermelding en 5% cryptokorting.'
+      },
+      'pl': {
+        title: 'Elektryczny motocykl dla dzieci: poradnik i ceny',
+        description: 'Kup elektryczny motocykl dla dzieci: Sur-Ron Hyper Bee Kids za 3.568 € w szczegółach, z wagą, baterią, bezpieczeństwem, uwagą off-road i 5% rabatu krypto.'
+      },
+      'cs': {
+        title: 'Dětská elektrická motorka koupit: průvodce a ceny',
+        description: 'Koupit dětskou elektrickou motorku: Sur-Ron Hyper Bee Kids za 3.568 € podrobně, s hmotností, baterií, bezpečností, upozorněním off-road a 5% slevou za krypto.'
+      }
+    },
+    'klapp-e-bike-kaufen': {
+      'de': {
+        title: 'Klapp E-Bike kaufen: Klapprad & Fatbike im Vergleich',
+        description: 'Klapp E-Bike kaufen: Klappräder ab 582 € und Fatbikes ab 1.049 € im Vergleich, mit Gewicht, Akku, Reichweite, StVZO-Licht und 5 % Krypto-Rabatt.'
+      },
+      'de-CH': {
+        title: 'Klapp E-Bike kaufen: Klapprad & Fatbike im Vergleich',
+        description: 'Klapp E-Bike kaufen: Klappräder ab 582 € und Fatbikes ab 1.049 € im Vergleich, mit Gewicht, Akku, Reichweite, StVZO-Licht und 5 % Krypto-Rabatt.'
+      },
+      'en': {
+        title: 'Buy a Folding E-Bike: Folding Bike vs Fatbike',
+        description: 'Buy a folding e-bike: folding bikes from €582 and fatbikes from €1,049 compared, with weight, battery, range, StVZO lighting and a 5% crypto discount.'
+      },
+      'fr': {
+        title: 'Acheter un vélo électrique pliant : pliant ou fatbike',
+        description: 'Acheter un vélo électrique pliant : pliants dès 582 € et fatbikes dès 1 049 € comparés, avec poids, batterie, autonomie, éclairage StVZO et remise crypto de 5 %.'
+      },
+      'it': {
+        title: 'Comprare e-bike pieghevole: pieghevole o fatbike?',
+        description: 'Comprare una e-bike pieghevole: pieghevoli da 582 € e fatbike da 1.049 € a confronto, con peso, batteria, autonomia, luci StVZO e sconto cripto del 5 %.'
+      },
+      'es': {
+        title: 'Comprar e-bike plegable: plegable o fatbike',
+        description: 'Comprar una e-bike plegable: plegables desde 582 € y fatbikes desde 1.049 € comparadas, con peso, batería, autonomía, luces StVZO y 5 % de descuento cripto.'
+      },
+      'pt': {
+        title: 'Comprar e-bike dobrável: dobrável ou fatbike',
+        description: 'Comprar uma e-bike dobrável: dobráveis desde 582 € e fatbikes desde 1.049 € em comparação, com peso, bateria, autonomia, luzes StVZO e desconto cripto de 5 %.'
+      },
+      'nl': {
+        title: 'Vouw e-bike kopen: vouwfiets of fatbike vergeleken',
+        description: 'Vouw e-bike kopen: vouwfietsen vanaf € 582 en fatbikes vanaf € 1.049 vergeleken, met gewicht, accu, actieradius, StVZO-verlichting en 5% cryptokorting.'
+      },
+      'pl': {
+        title: 'Składany rower elektryczny: składak czy fatbike?',
+        description: 'Kup składany rower elektryczny: składaki od 582 € i fatbiki od 1 049 € w porównaniu, z wagą, baterią, zasięgiem, oświetleniem StVZO i 5% rabatu krypto.'
+      },
+      'cs': {
+        title: 'Skládací elektrokolo koupit: skládací, nebo fatbike?',
+        description: 'Koupit skládací elektrokolo: skládací kola od 582 € a fatbiky od 1 049 € v porovnání, s hmotností, baterií, dojezdem, osvětlením StVZO a 5% slevou za krypto.'
+      }
+    },
+    'trekking-e-bike-kaufen': {
+      'de': {
+        title: 'Trekking E-Bike kaufen: Gravel & Trekking im Vergleich',
+        description: 'Trekking E-Bike kaufen: Trekking und Gravel im Vergleich, ab 849 €, mit Gewicht, Akku, Bosch-Motor, StVZO-Licht und 5 % Krypto-Rabatt im Überblick.'
+      },
+      'de-CH': {
+        title: 'Trekking E-Bike kaufen: Gravel & Trekking im Vergleich',
+        description: 'Trekking E-Bike kaufen: Trekking und Gravel im Vergleich, ab 849 €, mit Gewicht, Akku, Bosch-Motor, StVZO-Licht und 5 % Krypto-Rabatt im Überblick.'
+      },
+      'en': {
+        title: 'Buy a Trekking E-Bike: Gravel vs Trekking Compared',
+        description: 'Buy a trekking e-bike: trekking and gravel compared, from €849, with weight, battery, Bosch motor, StVZO lighting and a 5% crypto discount at a glance.'
+      },
+      'fr': {
+        title: 'Acheter un vélo électrique trekking : gravel ou trekking',
+        description: 'Acheter un vélo électrique trekking : trekking et gravel comparés, dès 849 €, avec poids, batterie, moteur Bosch, éclairage StVZO et remise crypto de 5 %.'
+      },
+      'it': {
+        title: 'Comprare e-bike da trekking: gravel o trekking?',
+        description: 'Comprare una e-bike da trekking: trekking e gravel a confronto, da 849 €, con peso, batteria, motore Bosch, luci StVZO e sconto cripto del 5 %.'
+      },
+      'es': {
+        title: 'Comprar e-bike de trekking: gravel o trekking',
+        description: 'Comprar una e-bike de trekking: trekking y gravel comparadas, desde 849 €, con peso, batería, motor Bosch, luces StVZO y 5 % de descuento cripto.'
+      },
+      'pt': {
+        title: 'Comprar e-bike de trekking: gravel ou trekking',
+        description: 'Comprar uma e-bike de trekking: trekking e gravel em comparação, desde 849 €, com peso, bateria, motor Bosch, luzes StVZO e desconto cripto de 5 %.'
+      },
+      'nl': {
+        title: 'Trekking e-bike kopen: gravel of trekking vergeleken',
+        description: 'Trekking e-bike kopen: trekking en gravel vergeleken, vanaf € 849, met gewicht, accu, Bosch-motor, StVZO-verlichting en 5% cryptokorting in een overzicht.'
+      },
+      'pl': {
+        title: 'Rower elektryczny trekkingowy: gravel czy trekking?',
+        description: 'Kup rower elektryczny trekkingowy: trekking i gravel w porównaniu, od 849 €, z wagą, baterią, silnikiem Bosch, oświetleniem StVZO i 5% rabatu krypto.'
+      },
+      'cs': {
+        title: 'Trekingové elektrokolo koupit: gravel, nebo treking?',
+        description: 'Koupit trekingové elektrokolo: treking a gravel v porovnání, od 849 €, s hmotností, baterií, motorem Bosch, osvětlením StVZO a 5% slevou za krypto.'
+      }
+    },
     'e-bike-fully-kaufen': {
       'de': {
         title: 'E-Bike Fully kaufen: E-MTB Fully oder Hardtail?',
