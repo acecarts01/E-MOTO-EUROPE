@@ -257,6 +257,7 @@ export function WholesaleClient() {
                   <option value="France">{regionName('FR', 'France')}</option>
                   <option value="Italy">{regionName('IT', 'Italy')}</option>
                   <option value="Spain">{regionName('ES', 'Spain')}</option>
+                  <option value="United Kingdom">{regionName('GB', 'United Kingdom')}</option>
                   <option value="Other EU">Other EU</option>
                 </select>
               </div>

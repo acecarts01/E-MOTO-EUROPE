@@ -30,6 +30,6 @@ Never hand-edit generated files (llms.txt, .well-known/*, vercel.json) — edit 
 ## Brand facts (only these are true — never invent more)
 - Founded: 2021 in Freising / München, Deutschland.
 - Legal entity: E-MOTO Europe Mobility Systems GmbH i.Gr. (Amtsgericht München HRB 289412, USt-IdNr.: DE 368 491 825, WEEE DE 94182736, BattG DE 83910247, LUCID DE4829104829104).
-- Ships: Germany (Express / Dachser Spedition mit Hebebühne), all EU-27 states, and Switzerland.
+- Ships: Germany (Express / Dachser Spedition mit Hebebühne), all EU-27 states, Switzerland, and the United Kingdom.
 - Free shipping: €199 (small parts/accessories). 5% instant crypto discount on BTC and USDT.
 No invented statistics, awards, press, or named clients. Ever.

@@ -411,6 +411,7 @@ export function CartDrawer() {
                       <option value="Frankreich">{regionName('FR', 'Frankreich')}</option>
                       <option value="Italien">{regionName('IT', 'Italien')}</option>
                       <option value="Spanien">{regionName('ES', 'Spanien')}</option>
+                      <option value="Vereinigtes Königreich">{regionName('GB', 'Vereinigtes Königreich')}</option>
                     </select>
                   </div>
 

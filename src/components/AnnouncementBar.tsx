@@ -24,7 +24,7 @@ export function AnnouncementBar() {
     },
     {
       icon: <Truck className="w-3.5 h-3.5 text-[#7FA8FF]" />,
-      text: t.announcements?.shipEU || 'Shipping to Germany, all EU-27 states and Switzerland'
+      text: t.announcements?.shipEU || 'Shipping to Germany, all EU-27 states, Switzerland and the United Kingdom'
     },
     {
       icon: <ShieldCheck className="w-3.5 h-3.5 text-[#7FA8FF]" />,
