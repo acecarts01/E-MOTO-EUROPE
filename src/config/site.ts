@@ -3814,6 +3814,166 @@ export const PRODUCTS: Product[] = [
 
 export const POSTS: Post[] = [
   {
+    slug: 'herren-e-bike-guenstig-kaufen',
+    title: 'Herren E-Bike günstig kaufen: Deals & Kaufberatung',
+    excerpt: 'Herren E-Bike günstig kaufen: Katalogmodelle nach Preis, Akku und Drehmoment, Mittelmotor ab 1.699 €, Akku-Tipps nach Bosch und ADFC sowie 5 % Krypto-Rabatt.',
+    category: 'Kaufberatung',
+    date: '2026-12-15',
+    updated: '2026-12-15',
+    readTime: '10 Min. Lesezeit',
+    image: '/images/blog/blog-herren-e-bike-guenstig-kaufen.webp',
+    imageAlt: 'Grafik zum Herren E-Bike günstig kaufen: Preis, Mittelmotor, Drehmoment, Akku, Gewicht und 5 % Krypto-Rabatt',
+    author: 'E-MOTO Europe Redaktion',
+    related: ['cube-reaction-hybrid-pro', 'cube-touring-hybrid', 'haibike-hardseven', 'rose-backroad'],
+    content: `Wer ein **Herren E-Bike günstig kaufen** will, muss drei Dinge auseinanderhalten: Was kostet ein solides Rad wirklich, was bekommt man für das Geld und woran erkennt man ein gutes Angebot? In unserem Katalog liegen die günstigsten E-Bikes bei rund 580 €, Modelle mit Mittelmotor beginnen bei etwa 1.700 €. Eine Zuordnung nach Herren und Damen führt der Katalog nicht, und auch die Rahmenform (Diamant oder Tiefeinstieg) ist kein eigenes Datenfeld. Dieser Ratgeber vergleicht deshalb nach Preis, Gewicht, Akku und Drehmoment, jeweils nach Herstellerangabe.
+
+> **Hinweis:** Alle Modelle in diesem Artikel sind Pedelecs. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inkl. 19 % deutscher MwSt.; technische Daten stammen vom Hersteller und können je nach Ausführung abweichen.
+
+## Herren E-Bike günstig kaufen: Was ist realistisch? {#realistisch}
+
+Realistisch sind im Katalog drei Preisstufen: Einstiegsmodelle ab rund 580 €, Mittelmotor-Modelle ab etwa 1.700 € und Modelle mit Bosch Performance Line ab etwa 2.300 €. Je niedriger der Preis, desto wichtiger werden Gewicht, Akku und Ausstattung, und desto öfter fehlen Angaben, die du vor der Bestellung erfragen solltest.
+
+Die drei Stufen im Überblick:
+
+- **Ab rund 580 €:** Das günstigste E-Bike im Katalog ist das [ENGWE T14](/shop/e-bikes-pedelecs/engwe-t14/) (Faltrad, 22,7 kg, 480 Wh, 30 Nm). Dazu kommen Trekking-Modelle wie das [Eleglide T1](/shop/e-bikes-pedelecs/eleglide-t1/) für 849 €.
+- **Ab etwa 1.700 €:** Mittelmotor gibt es hier mit dem [Rose Backroad+](/shop/e-bikes-pedelecs/rose-backroad/) (Shimano EP8, 85 Nm) und dem [Haibike Hardseven](/shop/e-bikes-pedelecs/haibike-hardseven/) (Yamaha PW-ST, 70 Nm).
+- **Ab etwa 2.300 €:** Bosch Performance Line mit großem Akku, zum Beispiel beim [Haibike AllTrack](/shop/e-bikes-pedelecs/haibike-alltrack/) oder beim [Cube Reaction Hybrid Pro](/shop/e-bikes-pedelecs/cube-reaction-hybrid-pro/).
+
+Wer ein günstiges Herren E-Bike mit klassischem Diamantrahmen sucht, prüft die Rahmenform auf der Produktseite des Modells. Steht dort nichts, schreibe uns vor der Bestellung per WhatsApp, welche Rahmenform und Rahmengröße du brauchst.
+
+## Günstige Herren E-Bikes im Vergleich {#vergleich}
+
+Die Tabelle zeigt günstige Herren E-Bikes aus dem Katalog nach Preisklasse. Sie ist eine Auswahl, keine Rangliste: Ein niedriger Preis sagt nichts über Rahmenform, Verarbeitung oder Ausstattung, und das Drehmoment allein sagt nichts über die Fahrqualität. Alle Werte sind Herstellerangaben.
+
+| Preisklasse | Modell | Preis | Typ | Gewicht | Akku | Drehmoment |
+|---|---|---|---|---|---|---|
+| bis 1.000 € | [ENGWE T14](/shop/e-bikes-pedelecs/engwe-t14/) | 582 € | Faltrad | 22,7 kg | 480 Wh | 30 Nm |
+| bis 1.000 € | [Eleglide T1](/shop/e-bikes-pedelecs/eleglide-t1/) | 849 € | Trekking | 29 kg | 468 Wh | 45 Nm |
+| bis 1.000 € | [ENGWE P275](/shop/e-bikes-pedelecs/engwe-p275/) | 999 € | Trekking | 25,3 kg | 468–691 Wh | 65 Nm |
+| 1.000–2.000 € | [Rose Backroad+](/shop/e-bikes-pedelecs/rose-backroad/) | 1.699 € | Gravel, Mittelmotor | 15,7 kg | 360 Wh | 85 Nm |
+| 1.000–2.000 € | [Haibike Hardseven](/shop/e-bikes-pedelecs/haibike-hardseven/) | 1.800 € | E-MTB Hardtail, Mittelmotor | k. A. | 630–750 Wh | 70 Nm |
+| 2.000–2.500 € | [Gazelle Arroyo](/shop/e-bikes-pedelecs/gazelle-arroyo/) | 2.299 € | City, Mittelmotor | 27,6 kg | 500–600 Wh | 50 Nm |
+| 2.000–2.500 € | [Cube Reaction Hybrid Pro](/shop/e-bikes-pedelecs/cube-reaction-hybrid-pro/) | 2.379 € | E-MTB Hardtail, Mittelmotor | 26,9 kg | 800 Wh | 85 Nm |
+| 2.000–2.500 € | [Cube Touring Hybrid](/shop/e-bikes-pedelecs/cube-touring-hybrid/) | 2.399 € | Trekking, Mittelmotor | 26,1 kg | 800 Wh | 90 Nm |
+
+„k. A." heißt: Der Katalog enthält für dieses Modell keine Gewichtsangabe. Frag sie bei Interesse vorher an, denn das Gewicht entscheidet, ob du das Rad die Kellertreppe hochtragen kannst.
+
+![Balkendiagramm: günstige Herren E-Bikes im Preisvergleich, acht Katalogmodelle von 582 € bis 2.399 €](/images/blog/blog-herren-e-bike-guenstig-preisvergleich.webp "Acht Katalogmodelle nach Preis sortiert")
+
+## E-Bike Mittelmotor Herren: Wann lohnt der Aufpreis? {#mittelmotor}
+
+Ein Mittelmotor lohnt sich, wenn du Steigungen fährst, viel Gepäck mitnimmst oder oft anfährst: Er sitzt tief, unterstützt kräftig beim Anfahren und bringt bis zu 120 Nm. Für kurze, flache Alltagsstrecken reicht oft ein günstigerer Antrieb. Das beschreibt der ADFC in seiner Kaufberatung zum Elektrorad.
+
+Der ADFC beschreibt die Unterschiede so: Mittelmotoren sind am weitesten verbreitet und bieten einen tiefen Schwerpunkt und eine starke Anfahrunterstützung, verursachen aber mehr Verschleiß am Antrieb und sind meist schwerer und teurer. Hinterradnabenmotoren liegen bei etwa 40 Nm, sind in der Regel leiser, oft günstiger und ermöglichen leichtere Räder, unterstützen aber beim Anfahren schwächer. Mountainbikes haben laut ADFC deutlich mehr Drehmoment, was für den Alltag überdimensioniert ist.
+
+Mittelmotor laut Katalog haben diese Modelle aus der Tabelle:
+
+- [Rose Backroad+](/shop/e-bikes-pedelecs/rose-backroad/): Shimano EP8 mit 85 Nm, aber nur 360 Wh und 15,7 kg.
+- [Haibike Hardseven](/shop/e-bikes-pedelecs/haibike-hardseven/): Yamaha PW-ST mit 70 Nm und 630–750 Wh.
+- [Gazelle Arroyo](/shop/e-bikes-pedelecs/gazelle-arroyo/): Bosch Active Line Plus mit 50 Nm und 500–600 Wh, ein City-Modell.
+- [Cube Touring Hybrid](/shop/e-bikes-pedelecs/cube-touring-hybrid/): Bosch Performance Line mit 90 Nm und 800 Wh.
+
+Bei den Modellen bis rund 1.200 € liegt das angegebene Drehmoment zwischen 30 und 65 Nm. Welche Motorbauart dort verbaut ist, steht im Katalog nicht. Frag das bei Interesse nach, denn sie entscheidet über Anfahrverhalten und Geräusch.
+
+![Balkendiagramm: Drehmoment in Newtonmeter von neun Katalogmodellen, von 30 Nm beim ENGWE T14 bis 90 Nm beim Cube Touring Hybrid](/images/blog/blog-herren-e-bike-drehmoment-vergleich.webp "Drehmoment laut Herstellerangabe, Mittelmotor-Modelle in Gold")
+
+## Qualitätsmerkmale: Worauf kommt es bei Rahmen, Akku und Bremsen an? {#qualitaet}
+
+Bei einem günstigen Herren E-Bike entscheiden vier Dinge über die Qualität im Alltag: Gewicht und Rahmentyp, die Akkukapazität, die Ausstattung bei Bremsen und Schaltung und die Ersatzteilsituation. Der Katalog nennt Gewicht, Akku und Drehmoment. Bremsen und Schaltung sind nicht als Datenfeld erfasst und gehören auf deine Fragenliste.
+
+- **Rahmen und Gewicht:** Der ADFC warnt: Je leistungsfähiger der Akku, desto schwerer das Rad, und ein 30-kg-Rad trägt man nicht mal eben. Probiere das Tragen aus, wenn du Treppen vor der Tür hast.
+- **Akku:** Der ADFC nennt 350 bis 500 Wh als oft ausreichend für Stadt und Pendeln. Größere Akkus wie die 800 Wh beim Cube Reaction Hybrid Pro bringen mehr Reserve für Berge und Touren, kosten aber Gewicht.
+- **Bremsen und Schaltung:** Sie stehen nicht im Katalog. Die [ADFC-Tipps zur Probefahrt](https://www.adfc.de/artikel/kein-fahrradkauf-ohne-probefahrt) nennen Bremsen, Gänge und Unterstützungsstufen als Prüfpunkte; bei einem Versandkauf gehst du sie direkt nach der Lieferung durch.
+- **Ersatzteile:** Laut ADFC ist der Akku das teuerste Verschleißteil. Für E-Bikes, die ab Februar 2027 in Verkehr gebracht werden, muss er fünf Jahre lang verfügbar bleiben.
+
+### Wie lange hält ein E-Bike-Akku?
+
+Eine feste Lebensdauer gibt es nicht. Bosch eBike Systems erklärt, dass sich die Lebensdauer eines eBike-Akkus nicht genau vorhersagen lässt: Akkus sind Verschleißteile, altern auch ungenutzt und leiden unter Hitze sowie unter Lagerung bei hohem oder niedrigem Ladestand. Die Angaben beziehen sich auf Bosch-Akkus; bei anderen Herstellern gelten deren eigene Vorgaben.
+
+Die Praxisregeln aus dem Bosch-Interview: Lagere den Akku bei längerer Pause mit 30 bis 60 % Ladung und bei 0 bis 20 °C, lade ihn nur dann ganz voll, wenn du die Reichweite wirklich brauchst, und lass ihn bei Frost vor der Fahrt auf Zimmertemperatur kommen. Das [Bosch-Interview zum eBike-Akku](https://www.bosch-ebike.com/de/news/12-fragen-rund-um-den-ebike-akku) erklärt das ausführlich. Zusätzlich zeigt das Video [„Akku-Nutzung" von Bosch eBike Systems](https://www.youtube.com/watch?v=HPbt3d520xc) die Themen Laden, Lagern, Transportieren und Pflege (auf Deutsch, wir beschreiben es nur nach Titel, Kanal und Kapitelübersicht). Wie du Kapazität und Reichweite einschätzt, steht in unserem Ratgeber [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/).
+
+## Günstiges E-Bike Herren: Woran erkenne ich ein gutes Angebot? {#angebot}
+
+Ein gutes Angebot erkennst du daran, dass Preis, Akku, Gewicht und Ausstattung zusammenpassen und alle Angaben prüfbar sind. Bei einem sehr niedrigen Preis ist das Risiko höher, dass wichtige Angaben fehlen. Preis allein reicht als Maßstab nicht.
+
+Eine Hilfskennzahl ist der Katalogpreis geteilt durch die Nennkapazität des Akkus. Sie sagt nichts über Qualität, zeigt aber, wofür du bezahlst:
+
+- [ENGWE T14](/shop/e-bikes-pedelecs/engwe-t14/): 582 € bei 480 Wh, rund 1,21 € pro Wh.
+- [ENGWE EP-2 Pro](/shop/e-bikes-pedelecs/engwe-ep-2-pro/): 1.049 € bei 624 Wh, rund 1,68 € pro Wh.
+- [Eleglide T1](/shop/e-bikes-pedelecs/eleglide-t1/): 849 € bei 468 Wh, rund 1,81 € pro Wh.
+- [Cube Reaction Hybrid Pro](/shop/e-bikes-pedelecs/cube-reaction-hybrid-pro/): 2.379 € bei 800 Wh, rund 2,97 € pro Wh.
+- [Cube Touring Hybrid](/shop/e-bikes-pedelecs/cube-touring-hybrid/): 2.399 € bei 800 Wh, rund 3,00 € pro Wh.
+
+Bei den teureren Modellen steckt der Aufpreis nicht nur im Akku, sondern auch in Motor und Ausstattung. Die Kennzahl hilft bei der Frage, ob der Aufpreis zu deinem Einsatz passt, mehr nicht.
+
+Diese Fragen solltest du vor jeder Bestellung klären:
+
+1. **Rahmenform und Rahmengröße:** Diamant oder Tiefeinstieg, und welche Größe passt zu deiner Schrittlänge?
+2. **Motorbauart:** Mittelmotor oder Nabenmotor, und welches Drehmoment?
+3. **Akku:** Welche Kapazität, und wie lange ist er als Ersatzteil verfügbar?
+4. **Gewicht:** Kannst du das Rad tragen, wenn du es musst?
+5. **Bremsen und Schaltung:** Welche Ausstattung hat genau diese Ausführung?
+6. **Lieferung:** Wie wird geliefert, und wer nimmt das Rad an?
+7. **Rückgabe:** Welche Fristen gelten, wenn es nicht passt?
+
+## Günstiges Herren E-Bike und 5 % Krypto-Rabatt: So sparst du zusätzlich {#krypto}
+
+Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Das senkt auch den Preis eines günstigen Herren E-Bikes spürbar. Die Tabelle zeigt die Ersparnis auf den Produktpreis, ohne Versand.
+
+| Modell | Preis | Ersparnis bei 5 % | Preis mit Krypto-Rabatt |
+|---|---|---|---|
+| ENGWE T14 | 582 € | 29,10 € | 552,90 € |
+| Rose Backroad+ | 1.699 € | 84,95 € | 1.614,05 € |
+| Haibike Hardseven | 1.800 € | 90,00 € | 1.710,00 € |
+| Cube Reaction Hybrid Pro | 2.379 € | 118,95 € | 2.260,05 € |
+| Cube Touring Hybrid | 2.399 € | 119,95 € | 2.279,05 € |
+
+Eine Übersicht aller Zahlungswege findest du in unserem Ratgeber [E-Bike auf Raten kaufen](/magazin/e-bike-auf-raten-kaufen/). Einen eigenen Ratenkauf bieten wir nicht an.
+
+## Wenn das Budget wächst: Mittelmotor-Modelle ab 3.000 € {#premium}
+
+Wer mehr als 3.000 € ausgeben kann, bekommt im Katalog Mittelmotor-Modelle mit Bosch Performance Line CX und großem Akku. Sie sind für Berge, Gelände und längere Touren gedacht und wiegen meist 23 bis 28 kg. Hier vier Beispiele mit Herstellerangaben:
+
+- [Cube Stereo Hybrid kaufen](/shop/e-bikes-pedelecs/cube-stereo-hybrid/): 3.099 €, Fully-E-MTB mit 625–750 Wh. Ein Gewicht nennt der Katalog nicht.
+- [Cube Reaction Hybrid kaufen](/shop/e-bikes-pedelecs/cube-reaction-hybrid/): 3.300 €, Hardtail mit 600–800 Wh und 26,9 kg.
+- [Cube Kathmandu Hybrid kaufen](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/): 3.599 €, Trekking mit 800 Wh und 27,5 kg.
+- [KTM Macina Preis](/shop/e-bikes-pedelecs/ktm-macina/): 4.599 €, 23,4 kg und 500–800 Wh.
+
+Alle Modelle findest du in der Kategorie [E-Bikes und Pedelecs kaufen](/shop/e-bikes-pedelecs/). Wer ein ähnliches Budget für ein Rad mit Tiefeinstieg plant, findet Hinweise zu Gewicht und Passform in unserem Ratgeber [Damen E-Bike kaufen](/magazin/damen-e-bike-kaufen/).
+
+## Versand, Gewährleistung und Rückgabe {#service}
+
+Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Die Versandkostenfreiheit ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes.
+
+Was bei der Spedition zu beachten ist, erklärt unser Artikel zum [Gefahrgutversand von Lithium-Akkus nach ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche zweijährige Gewährleistung nach deutschem BGB. Die Rückgabe regelt unsere Seite [Widerruf](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Teste das Rad nach der Lieferung gründlich anhand der Tipps des ADFC. Die Details stehen im ADFC-Artikel [Elektrorad kaufen: So geht's](https://www.adfc.de/artikel/elektrorad-kaufberatung).
+
+## Fazit: Welches Herren E-Bike passt zu dir?
+
+Beim Kauf eines Herren E-Bikes zählen Einsatz, Akku und Drehmoment mehr als der Preis allein. Für kurze Strecken reichen die günstigen Modelle ab rund 580 € wie das ENGWE T14, für Steigungen und Gepäck ist ein Mittelmotor wie beim Haibike Hardseven, Rose Backroad+ oder Cube Touring Hybrid die bessere Wahl. Klär Rahmenform, Größe und Ausstattung vorab, wir antworten gern per WhatsApp.
+
+## Häufige Fragen zum günstigen Herren E-Bike {#faq}
+
+### Was kostet ein gutes günstiges Herren E-Bike?
+
+Im Katalog beginnen günstige Herren E-Bikes bei rund 580 €. Modelle mit Mittelmotor starten bei etwa 1.700 €, etwa das Rose Backroad+ mit 1.699 €, und Modelle mit Bosch Performance Line bei etwa 2.300 €. Mit Bitcoin oder USDT sparst du zusätzlich 5 %.
+
+### Worauf achte ich beim Akku?
+
+Achte auf Kapazität in Wh, Gewicht und Ersatzteilverfügbarkeit. Der ADFC hält 350 bis 500 Wh für Stadt und Pendeln oft für ausreichend. Größere Akkus bringen mehr Reserve, machen das Rad aber schwerer. Der Akku ist laut ADFC das teuerste Verschleißteil.
+
+### Wie lange hält der Akku?
+
+Eine feste Lebensdauer lässt sich laut Bosch eBike Systems nicht vorhersagen. Akkus sind Verschleißteile und altern auch ungenutzt. Hitze sowie Lagerung bei hohem oder niedrigem Ladestand verkürzen die Lebensdauer. Bosch empfiehlt für die Lagerung 30 bis 60 % Ladung.
+
+### Wie funktioniert der Versand per Spedition?
+
+In Deutschland liefern wir per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh gelten als Gefahrgut und werden gemäß ADR Klasse 9 transportiert. Die Versandkostenfreiheit ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes.
+
+### Lohnt sich ein Mittelmotor beim günstigen Herren E-Bike?
+
+Ja, wenn du Steigungen fährst, Gepäck mitnimmst oder oft anfährst. Der ADFC beschreibt Mittelmotoren als stark beim Anfahren, aber schwerer und teurer mit mehr Antriebsverschleiß. Für kurze, flache Strecken reicht oft ein günstigerer Antrieb.`,
+  },
+  {
     slug: 'damen-e-bike-kaufen',
     title: 'Damen E-Bike kaufen: Modelle, Preise & Größe im Check',
     excerpt: 'Damen E-Bike kaufen: Katalogmodelle nach Gewicht, Akku und Preis, Tipps zu Rahmengröße und Probefahrt nach ADFC sowie 5 % Krypto-Rabatt.',
@@ -4799,6 +4959,48 @@ export const SEO = {
     }
   },
   posts: {
+    'herren-e-bike-guenstig-kaufen': {
+      'de': {
+        title: 'Herren E-Bike günstig kaufen: Deals & Kaufberatung',
+        description: 'Herren E-Bike günstig kaufen: Preise ab 582 €, Mittelmotor ab 1.699 €, Akku-Tipps nach Bosch und ADFC sowie 5 % Krypto-Rabatt im Vergleich.'
+      },
+      'de-CH': {
+        title: 'Herren E-Bike günstig kaufen: Deals & Kaufberatung',
+        description: 'Herren E-Bike günstig kaufen: Preise ab 582 €, Mittelmotor ab 1.699 €, Akku-Tipps nach Bosch und ADFC sowie 5 % Krypto-Rabatt im Vergleich.'
+      },
+      'en': {
+        title: 'Buy a Cheap Men\'s E-Bike: Deals & Buying Guide',
+        description: 'Buy a cheap men\'s e-bike: prices from €582, mid motor from €1,699, battery tips from Bosch and ADFC, and a 5% crypto discount compared.'
+      },
+      'fr': {
+        title: 'Vélo électrique homme pas cher : offres et conseils',
+        description: 'Acheter un vélo électrique homme pas cher : prix dès 582 €, moteur central dès 1 699 €, conseils batterie Bosch et ADFC et remise crypto de 5 %.'
+      },
+      'it': {
+        title: 'E-bike uomo economica: offerte e guida all’acquisto',
+        description: 'Comprare una e-bike da uomo economica: prezzi da 582 €, motore centrale da 1.699 €, consigli sulla batteria Bosch e ADFC e sconto cripto del 5 %.'
+      },
+      'es': {
+        title: 'Comprar e-bike de hombre barata: ofertas y guía',
+        description: 'Comprar una e-bike de hombre barata: precios desde 582 €, motor central desde 1.699 €, consejos de batería de Bosch y ADFC y 5 % de descuento cripto.'
+      },
+      'pt': {
+        title: 'Comprar e-bike de homem barata: ofertas e guia',
+        description: 'Comprar uma e-bike de homem barata: preços desde 582 €, motor central desde 1.699 €, dicas de bateria da Bosch e da ADFC e desconto cripto de 5 %.'
+      },
+      'nl': {
+        title: 'Goedkope heren e-bike kopen: deals en koopgids',
+        description: 'Goedkope heren e-bike kopen: prijzen vanaf € 582, middenmotor vanaf € 1.699, accutips van Bosch en ADFC en 5% cryptokorting in een overzicht.'
+      },
+      'pl': {
+        title: 'Tani rower elektryczny męski: oferty i poradnik',
+        description: 'Kup tani rower elektryczny męski: ceny od 582 €, silnik centralny od 1 699 €, porady o baterii Bosch i ADFC oraz 5% rabatu krypto w porównaniu.'
+      },
+      'cs': {
+        title: 'Levné pánské elektrokolo: nabídky a průvodce',
+        description: 'Koupit levné pánské elektrokolo: ceny od 582 €, středový motor od 1 699 €, tipy k baterii od Bosch a ADFC a 5% sleva za krypto v přehledu.'
+      }
+    },
     'damen-e-bike-kaufen': {
       'de': {
         title: 'Damen E-Bike kaufen: Modelle, Preise & Größe im Check',
