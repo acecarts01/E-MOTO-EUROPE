@@ -3814,6 +3814,1024 @@ export const PRODUCTS: Product[] = [
 
 export const POSTS: Post[] = [
   {
+    slug: 'best-ebike-conversion-kit',
+    title: 'Best Ebike Conversion Kit: Umbausatz richtig wählen',
+    excerpt: 'Best Ebike Conversion Kit finden: Nabenmotor oder Mittelmotor, 250 W oder Offroad, Kits ab 482 €, Regeln in EU und UK und Lieferumfang im Vergleich.',
+    category: 'Kaufberatung',
+    date: '2026-12-16',
+    updated: '2026-12-16',
+    readTime: '10 Min. Lesezeit',
+    image: '/images/blog/blog-best-ebike-conversion-kit.webp',
+    imageAlt: 'Grafik zum Best Ebike Conversion Kit: Nabenmotor 482 €, BBS01 549 €, 250W-Kit 689 € laut Katalog',
+    author: 'E-MOTO Europe Redaktion',
+    related: ['bafang-bbs01-mid-drive-kit','bafang-hub-motor-kit','bafang-bbs02-mid-drive-kit','bafang-e-bike-display'],
+    content: `Das **Best Ebike Conversion Kit**, also der beste Umbausatz, ist der, der zu deinem Rahmen, deinem Einsatz und dem Recht an deinem Fahrort passt. Im Katalog reichen die Kits von 482 € (Bafang-Nabenmotor) bis 1.590 € (3.000-W-Bundle). Für die Straße kommt nur eine Ausführung mit 250 W und Abschaltung bei 25 km/h infrage, im Vereinigten Königreich 15,5 mph. Dieser Ratgeber vergleicht die Kits, den Lieferumfang und die Prüfpunkte vor der Bestellung.
+
+> **Hinweis:** Die Modelle in diesem Beitrag sind Pedelecs. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller und können je nach Ausführung und Modelljahr abweichen.
+
+## Best Ebike Conversion Kit: So wählst du richtig {#choose}
+
+Wähle das Best Ebike Conversion Kit in vier Schritten: Einsatzort festlegen, Passform zu Rahmen und Rad prüfen, zwischen Nabe und Mittelmotor entscheiden und den Lieferumfang bestätigen. Ein Kit, das nicht passt oder die gesetzliche Grenze überschreitet, ist nie das beste, egal wie stark es ist.
+
+- **Einsatzort:** Straße oder Privatgrund bestimmt, welche Kits passen.
+- **Rahmen:** Tretlagertyp beim Mittelmotor, Einbaubreite beim Nabenmotor.
+- **Akku:** Spannung und Kapazität müssen zum Controller passen.
+- **Bremsen:** Mehr Tempo und Gewicht brauchen mehr Bremsleistung.
+- **Umfang:** Motor, Controller, Display, Sensoren und Akku sind nicht immer alle dabei.
+
+| Modell | Preis | Leistung | Drehmoment | Bauart |
+|---|---|---|---|---|
+| [Bafang Hub Motor Kit](/shop/e-bike-umbausaetze/bafang-hub-motor-kit/) | 482 € | 250 W | k. A. | Nabenmotor |
+| [Bafang BBS01](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) | 549 € | 250 W | 80 Nm | Mittelmotor |
+| [250W Pedelec Kit (EN 15194)](/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194/) | 689 € | 250 W | 55 Nm | Bundle |
+
+„k. A.“ heißt: Der Katalog nennt den Wert nicht. Nur der 250W-Pedelec-Umbausatz wird mit EN 15194, Abschaltung bei 25 km/h und Drehmomentsensor geführt. Ob beim Bafang BBS01 oder beim Nabenmotor-Kit ein Akku dabei ist, sagt der Katalog nicht; frag vor der Bestellung. Die Preise sind Shop-Preise inklusive deutscher MwSt.
+
+## Nabenmotor oder Mittelmotor-Kit? {#hub-mid}
+
+Ein Nabenmotor-Kit ersetzt ein Laufrad und ist einfacher zu montieren, ein Mittelmotor-Kit sitzt am Tretlager und nutzt deine Gänge. Nabenmotoren passen zu flachen Pendelstrecken und wenig Bastelaufwand. Mittelmotoren klettern besser und halten das Gewicht mittig, belasten aber die Kette stärker.
+
+Wer einen [Bafang Nabenmotor kaufen](/shop/e-bike-umbausaetze/bafang-hub-motor-kit/) will, zahlt 482 € für 250 W bei 36 oder 48 V. Das [Bafang BBS01 Kit](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) ist der 250-W-Mittelmotor für 549 € mit 80 Nm. Wie Mittelmotoren im Vergleich zu fertigen Rädern abschneiden, steht im Ratgeber [E-Bike Motor kaufen](/magazin/e-bike-motor-kaufen-mittelmotor/).
+
+## 250-W-Pedelec-Kit oder Offroad-Kit: der rechtliche Unterschied {#legal}
+
+In der EU und in Deutschland liegt die Pedelec-Klasse bei 250 W Nenndauerleistung und 25 km/h nach EN 15194. Ein Rad, das diese Grenzen überschreitet, ist kein Pedelec mehr. Das gilt für das fertige Rad, egal welches Kit du verbaust.
+
+Im Vereinigten Königreich darf ein Elektrorad höchstens 250 Watt Dauerleistung haben, und die Unterstützung muss bei 15,5 mph enden; sonst gilt es als Motorrad oder Moped mit Genehmigung, Versicherung und Führerschein. GOV.UK erklärt das: [Electric bikes: licensing, tax and insurance](https://www.gov.uk/electric-bike-rules) (englisch). Die stärkeren Kits sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt). Den deutschen Wortlaut zur 250-W-Grenze findest du in [§ 1 StVG](https://www.gesetze-im-internet.de/stvg/__1.html).
+
+| Modell | Preis | Leistung | Drehmoment | Bauart |
+|---|---|---|---|---|
+| [Bafang BBSHD](/shop/e-bike-umbausaetze/bafang-bbshd-mid-drive-kit/) | 601 € | 1000 W | 160 Nm | Mittelmotor |
+| [Bafang BBS02](/shop/e-bike-umbausaetze/bafang-bbs02-mid-drive-kit/) | 659 € | 750 W | 120 Nm | Mittelmotor |
+| [Bafang M620 Ultra](/shop/e-bike-umbausaetze/bafang-m620-ultra-mid-drive-motor/) | 989 € | 1000 W | 160 Nm | Mittelmotor |
+| [Hyper Drive 2000W](/shop/e-bike-umbausaetze/hyper-drive-2000w-motor-52v-akku-bundle/) | 995 € | 2000 W | 125 Nm | Bundle |
+| [Ultra Drive 3000W](/shop/e-bike-umbausaetze/ultra-drive-3000w-motor-72v-batterie-bundle/) | 1.590 € | 3000 W | 165 Nm | Bundle |
+
+Wer das [Bafang BBS02 kaufen](/shop/e-bike-umbausaetze/bafang-bbs02-mid-drive-kit/) will, zahlt 659 € für 750 W und 120 Nm; das liegt weit über 250 W, also ist es ein Offroad-Kit. Der Katalog führt das BBSHD (1.000 W) mit 601 € günstiger als das BBS02; bestätige Preis und Inhalt vor der Bestellung.
+
+## Lieferumfang und Kosten {#cost}
+
+Die Kit-Preise beginnen bei 482 € und steigen mit Leistung und Akku. Der 250W-Pedelec-Umbausatz für 689 € nennt 504 Wh Akku, Drehmomentsensor und OLED-Display. Die reinen Bafang-Motorkits nennen im Katalog keinen Akku, plane also einen passenden Akku samt Ladegerät ein.
+
+Ein separates [Bafang Display](/shop/e-bike-umbausaetze/bafang-e-bike-display/) kostet 111 € und zeigt an Bafang-Mittel- und Nabenmotoren Tempo, Akku und Unterstützungsstufe. Prüfe vorher, ob dein Kit nicht schon eines enthält. Traktionsakkus über 100 Wh sind Gefahrgut: Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition.
+
+Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Die Tabelle zeigt die Ersparnis auf den Produktpreis, ohne Versand. Alle Zahlungswege erklärt unser Ratgeber [E-Bike auf Raten kaufen](/magazin/e-bike-auf-raten-kaufen/); eine eigene Ratenzahlung bieten wir nicht an.
+
+| Modell | Preis | Ersparnis bei 5 % | Preis mit Krypto-Rabatt |
+|---|---|---|---|
+| Bafang Hub Motor Kit | 482 € | 24,10 € | 457,90 € |
+| Bafang BBS01 | 549 € | 27,45 € | 521,55 € |
+| Bafang BBS02 | 659 € | 32,95 € | 626,05 € |
+| 250W Pedelec Kit | 689 € | 34,45 € | 654,55 € |
+| Bafang Display | 111 € | 5,55 € | 105,45 € |
+
+![Balkendiagramm: Preise von Bafang-Nabenmotor, BBS01, BBS02 und 250W-Umbausatz in Euro](/images/blog/blog-best-ebike-conversion-kit-preisvergleich.webp "Kit-Preise in € laut Katalog")
+
+## Einbau und häufige Fehler {#install}
+
+Montiere das Kit an einem sauberen, intakten Rahmen und arbeite in dieser Reihenfolge: alte Teile entfernen, Motor montieren, Kabel verlegen, Akku befestigen, dann Bremsen und Unterstützung testen. Ohne Erfahrung fragst du eine Werkstatt. Lockere Motoren und gequetschte Kabel verursachen viele frühe Probleme.
+
+- **Falsche Passform:** Bestellen ohne Tretlager oder Ausfallenden zu messen.
+- **Schwache Bremsen:** alte Felgenbremsen am schwereren, schnelleren Rad.
+- **Kabelführung:** gequetschte oder scheuernde Kabel an der Lenkung.
+- **Wasser:** offene Stecker im Regen.
+- **Grenzen:** Controller so einstellen, dass das Rad auf der Straße mehr als 250 W oder 25 km/h erreicht.
+
+Mehr zu den Bauarten steht im Ratgeber [E-Bike Umbausätze](/magazin/e-bike-umbausaetze/), zum Akku im Ratgeber [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/). Alle Kits stehen in der [Kategorie Umbausätze](/shop/e-bike-umbausaetze/).
+
+## Umbausatz oder neues E-Bike? {#kit-or-new}
+
+Ein Kit lohnt sich, wenn dein Rad gut ist und du gern daran arbeitest. Ein neues E-Bike lohnt sich, wenn du eine Garantie, einen Servicepartner und eine fertige Pedelec-Einstufung willst. Vergleiche die Gesamtkosten aus Kit, Akku, Ladegerät, Bremsen und Montagezeit mit dem Preis eines Komplettrads.
+
+## Versand, Gewährleistung und Rückgabe {#service}
+
+Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
+
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+
+## Fazit: So findest du das Best Ebike Conversion Kit
+
+Wer das Best Ebike Conversion Kit sucht, beginnt beim Einsatzort. Für die Straße eine 250-W-Ausführung wählen und die Regeln prüfen, für Privatgrund sind stärkere Kits möglich. Danach Passform, Akku und Lieferumfang bestätigen.
+
+## Häufige Fragen: Best Ebike Conversion Kit {#faq}
+
+### Was ist das Best Ebike Conversion Kit?
+
+Ein pauschales Best Ebike Conversion Kit gibt es nicht. Für die Pedelec-Klasse ist der 250W-Umbausatz mit EN 15194 für 689 € die geführte Option; Nabenmotor und BBS01 haben ebenfalls 250 W, frag nach der Konformität.
+
+### Passt ein Kit an jedes Fahrrad?
+
+Nein. Mittelmotoren brauchen ein passendes Tretlager, Nabenmotoren die passende Einbaubreite und Radgröße. Miss zuerst oder frag eine Werkstatt.
+
+### Ist ein 250-W-Kit straßenzugelassen?
+
+Nur wenn das fertige Rad die Pedelec-Regeln erfüllt: 250 W Nenndauerleistung und Abschaltung bei 25 km/h. Die Motorangabe allein garantiert das nicht.
+
+### Ist ein Akku dabei?
+
+Der 250W-Pedelec-Umbausatz nennt einen. Bei den reinen Bafang-Kits nennt der Katalog keinen, also frag nach.
+
+### Ist das Modell pedelec-konform nach EN 15194?
+
+Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt).`,
+  },
+  {
+    slug: 'electric-dirt-bikes-for-sale',
+    title: 'Electric Dirt Bikes for sale: Modelle & Preise',
+    excerpt: 'Electric Dirt Bikes for sale: elektrische Dirtbikes von 3.350 € bis 7.820 €, Leistung, Akku und Gewicht im Vergleich. Nur für Privatgelände.',
+    category: 'Kaufberatung',
+    date: '2026-12-16',
+    updated: '2026-12-16',
+    readTime: '10 Min. Lesezeit',
+    image: '/images/blog/blog-electric-dirt-bikes-for-sale.webp',
+    imageAlt: 'Grafik zu Electric Dirt Bikes for sale: Preise 3.350 € bis 7.820 €, bis 32 kW Spitzenleistung, 39 bis 127 kg, nur Off-Road',
+    author: 'E-MOTO Europe Redaktion',
+    related: ['talaria-komodo','sur-ron-ultra-bee','talaria-mx5','e-ride-pro-sr'],
+    content: `Wer **Electric Dirt Bikes for sale** sucht, also elektrische Dirtbikes zum Kauf, findet im Katalog Modelle von 3.350 € (Talaria X3) bis 7.820 € (Sur-Ron Storm Bee). Sie sind für Privatgelände und Rennstrecken gebaut, nicht für öffentliche Straßen. Dieser Ratgeber vergleicht Leistung, Akku, Fahrwerk und Gewicht, erklärt, was Käufer im Vereinigten Königreich wissen sollten, und zeigt, welches Modell zu wem passt.
+
+> **Hinweis:** Die Fahrzeuge in diesem Beitrag sind Elektro-Motorräder, keine Pedelecs. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller und können je nach Ausführung abweichen.
+
+## Electric Dirt Bikes for sale: Worauf du achten solltest {#look}
+
+Prüfe vor dem Kauf fünf Dinge: Spitzen- und Dauerleistung, Akkukapazität, Gewicht, Federweg und Radgröße. Ein Dirtbike, das für den Fahrer zu schwer oder zu stark ist, lässt sich schlechter kontrollieren als ein kleineres. Wo der Katalog keinen Wert nennt, frag ihn vor der Zahlung schriftlich ab.
+
+- **Leistung:** Die Spitzenleistung ist kurzzeitig, die Dauerleistung hält der Motor.
+- **Akku:** Die Kapazität in kWh bestimmt, wie lange eine Session dauert.
+- **Gewicht:** 39 kg und 127 kg sind zwei verschiedene Sportarten.
+- **Federung:** Auf rauem Boden zählt der Federweg mehr als die Höchstgeschwindigkeit.
+- **Radgröße:** Größere Felgen rollen leichter über Hindernisse, kleine passen zu jungen Fahrern.
+
+## Bestes elektrisches Dirtbike: Leistung, Akku, Fahrwerk {#best}
+
+Das beste elektrische Dirtbike ist das, das zu Fahrer und Gelände passt, nicht das mit der größten Zahl. Einsteiger kommen meist mit einem leichten Rad und mäßiger Leistung besser zurecht; erfahrene Fahrer können im offenen Gelände eine schwerere Maschine mit größerem Akku nutzen.
+
+| Modell | Preis | Spitzenleistung | Akku | Höchsttempo | Gewicht |
+|---|---|---|---|---|---|
+| [Talaria MX5](/shop/komplette-e-motos/talaria-mx5/) | 5.336 € | 13,4 kW | 2,88 kWh | 95 km/h | 72 kg |
+| [E Ride Pro SR](/shop/komplette-e-motos/e-ride-pro-sr/) | 5.059 € | 25 kW | 3,6 kWh | 112 km/h | 83 kg |
+| [Sur-Ron Ultra Bee](/shop/komplette-e-motos/sur-ron-ultra-bee/) | 5.060 € | 12,5 kW | 4,07 kWh | 90 km/h | 85 kg |
+| [Talaria Komodo](/shop/komplette-e-motos/talaria-komodo/) | 5.243 € | 32 kW | 4,37 kWh | 105 km/h | 98 kg |
+| [Sur-Ron Storm Bee](/shop/komplette-e-motos/sur-ron-storm-bee/) | 7.820 € | 22,5 kW | 5,7 kWh | 110 km/h | 127 kg |
+
+„k. A.“ heißt: Der Katalog nennt den Wert nicht. Angegebene Reichweiten sind Höchstwerte, nicht das, was du auf steilem oder schlammigem Boden erreichst. Der [Talaria Komodo Preis](/shop/komplette-e-motos/talaria-komodo/) liegt bei 5.243 € mit 32 kW Spitze und 4,37 kWh, der [Sur-Ron Ultra Bee Preis](/shop/komplette-e-motos/sur-ron-ultra-bee/) bei 5.060 € mit 12,5 kW Spitze und 4,07 kWh.
+
+## Elektrische Dirtbikes im Vergleich {#compared}
+
+Wir testen die Modelle nicht selbst und veröffentlichen keine Bewertungen, deshalb vergleichen wir nach Katalogdaten. Schau, was jedes Rad für dein Gelände bietet: Die schwereren Modelle tragen größere Akkus, die leichteren lassen sich nach einem Sturz leichter aufrichten.
+
+Wer das [Talaria MX5 kaufen](/shop/komplette-e-motos/talaria-mx5/) will, findet im Katalog 5.336 €, 13,4 kW Spitze, 72 kg und 19-Zoll-Räder. Wer das [E Ride Pro SR kaufen](/shop/komplette-e-motos/e-ride-pro-sr/) will, zahlt 5.059 € bei 25 kW Spitze, 83 kg und 100 km angegebener Reichweite. Frag nach aktuellen Datenblättern, weil Modelljahre wechseln.
+
+![Balkendiagramm: Gewicht von Sur-Ron Hyper Bee, Light Bee X, Talaria MX5, Talaria Komodo und Sur-Ron Storm Bee in Kilogramm](/images/blog/blog-electric-dirt-bikes-for-sale-gewichtsvergleich.webp "Gewicht in kg laut Katalog")
+
+## Günstige elektrische Dirtbikes für Erwachsene: Was du wirklich bekommst {#cheap}
+
+Am unteren Ende steht die Talaria X3 für 3.350 €; die Sur-Ron Hyper Bee für 3.568 € ist ein Kindermodell mit 14- und 12-Zoll-Rädern und damit kein Rad für Erwachsene. Für Erwachsene ist die Sur-Ron Light Bee X mit 4.048 € die günstigste Option mit vollständigen Daten in diesem Vergleich.
+
+| Modell | Preis | Spitzenleistung | Akku | Höchsttempo | Gewicht |
+|---|---|---|---|---|---|
+| [Talaria X3](/shop/komplette-e-motos/talaria-x3/) | 3.350 € | k. A. | 60 V / 40 Ah | k. A. | k. A. |
+| [Sur-Ron Hyper Bee (Kids)](/shop/komplette-e-motos/sur-ron-hyper-bee-kids/) | 3.568 € | 8 kW | 1,28 kWh | 64 km/h | 39 kg |
+| [Sur-Ron Light Bee X](/shop/komplette-e-motos/sur-ron-light-bee-x/) | 4.048 € | 8 kW | 2,4 kWh | 75 km/h | 57 kg |
+
+Günstiger heißt nicht schlechter, aber weniger veröffentlichte Werte bedeuten mehr Fragen an den Verkäufer. Bei der Talaria X3 nennt der Katalog nur den Akku; frag nach Leistung, Gewicht und Bremsen, bevor du bestellst.
+
+## Regeln für Privatgelände und Rennstrecken {#rules}
+
+Diese Maschinen werden ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) verkauft. Sie sind nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Auf Privatgrund brauchst du trotzdem die Erlaubnis des Eigentümers, und Strecken setzen eigene Regeln zu Alter, Helm und Lautstärke.
+
+Für das Vereinigte Königreich gilt: Ein Elektrorad, das die EAPC-Regeln (250 Watt Dauerleistung, 15,5 mph) nicht erfüllt, wird als Motorrad oder Moped eingestuft; für die Straße braucht es Genehmigung, Zulassung, Versicherung und Führerschein. Die Regeln erklärt GOV.UK: [Electric bikes: licensing, tax and insurance](https://www.gov.uk/electric-bike-rules) (englisch). Zu Führerschein und Mindestalter siehe [GOV.UK: Motorrad oder Moped fahren](https://www.gov.uk/ride-motorcycle-moped) (englisch).
+
+## Welcher Fahrer, welches Bike? {#rider}
+
+Passe das Rad zuerst an den Menschen an und dann ans Budget. Ein junger Fahrer braucht eine kleine Maschine und Aufsicht, ein erwachsener Einsteiger ein beherrschbares Gewicht, ein Könner kann ein schweres Rad mit mehr Federweg wählen. Sitzhöhe und Reichweite zum Lenker zählen, frag nach den Maßen.
+
+- **Junge Fahrer:** Sur-Ron Hyper Bee (39 kg, 56 km angegeben), nur unter Aufsicht.
+- **Erwachsene Einsteiger:** Sur-Ron Light Bee X (57 kg, 76 km angegeben).
+- **Trail und Strecke:** Talaria MX5 oder Sur-Ron Ultra Bee.
+- **Könner, offenes Gelände:** Talaria Komodo oder Sur-Ron Storm Bee (bis 127 kg).
+
+Zu Aufsicht und Größen liest du den Ratgeber [Kinder-Elektromotorrad kaufen](/magazin/kinder-elektro-motorrad-kaufen/), zur straßenzugelassenen Klasse den Ratgeber [Elektro-Motorrad 125 ccm kaufen](/magazin/elektro-motorrad-125-ccm-kaufen/). Alle Modelle stehen in der [Kategorie Elektro-Motorräder](/shop/komplette-e-motos/).
+
+## Versand und Akkus als Gefahrgut ADR Klasse 9 {#shipping}
+
+Traktionsakkus über 100 Wh sind Gefahrgut: Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481) mit den passenden Gefahrzetteln per Spedition. Wir liefern nach Deutschland, in alle EU-27-Staaten, die Schweiz und das Vereinigte Königreich. Plane jemanden für die Annahme ein und prüfe die Verpackung, bevor du unterschreibst.
+
+Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Die Tabelle zeigt die Ersparnis auf den Produktpreis, ohne Versand. Alle Zahlungswege erklärt unser Ratgeber [E-Bike auf Raten kaufen](/magazin/e-bike-auf-raten-kaufen/); eine eigene Ratenzahlung bieten wir nicht an.
+
+| Modell | Preis | Ersparnis bei 5 % | Preis mit Krypto-Rabatt |
+|---|---|---|---|
+| Talaria X3 | 3.350 € | 167,50 € | 3.182,50 € |
+| Sur-Ron Light Bee X | 4.048 € | 202,40 € | 3.845,60 € |
+| E Ride Pro SR | 5.059 € | 252,95 € | 4.806,05 € |
+| Talaria MX5 | 5.336 € | 266,80 € | 5.069,20 € |
+| Sur-Ron Storm Bee | 7.820 € | 391 € | 7.429 € |
+
+## Laden, Lagern und Pflege {#care}
+
+Nutze nur das mitgelieferte oder für den Akku freigegebene Ladegerät, lade auf hartem, trockenem, nicht brennbarem Untergrund und lade keinen beschädigten Akku. Nach einem Sturz prüfst du Gehäuse, Kabel und Bremsen, bevor du weiterfährst. Bei längerer Pause lagerst du den Akku teilgeladen kühl und trocken, wie es der Hersteller vorgibt.
+
+Kontrolliere Reifen, Kette und Bremsbeläge regelmäßig. Ein Ersatzakku ist schwer und ebenfalls Gefahrgut; verschicke ihn nicht mit der normalen Post.
+
+## Versand, Gewährleistung und Rückgabe {#service}
+
+Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
+
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+
+## Fazit: Electric Dirt Bikes for sale richtig vergleichen
+
+Wer Electric Dirt Bikes for sale vergleicht, klärt zuerst, wer fährt, wo und wie lange, und vergleicht dann Leistung, Gewicht und Akku. Prüfe die Regeln für Gelände und Straße vor der Bestellung.
+
+## Häufige Fragen: Electric Dirt Bikes for sale {#faq}
+
+### Welches elektrische Dirtbike ist das beste für Erwachsene?
+
+Ein pauschal bestes gibt es nicht. Einsteiger bevorzugen oft ein leichtes Rad wie die Sur-Ron Light Bee X; Geübte wählen die Talaria MX5, die Sur-Ron Ultra Bee oder eine schwerere Maschine.
+
+### Sind sie im Vereinigten Königreich straßenzugelassen?
+
+So, wie sie hier verkauft werden, nicht. Ein Rad außerhalb der EAPC-Regeln gilt als Motorrad oder Moped und braucht Genehmigung, Zulassung, Versicherung und Führerschein, bevor es auf die Straße darf.
+
+### Wie werden die Akkus verschickt?
+
+Akkus über 100 Wh reisen als Gefahrgut ADR Klasse 9 per Spedition mit den vorgeschriebenen Gefahrzetteln.
+
+### Was kosten elektrische Dirtbikes?
+
+Im Katalog ab 3.350 € bis 7.820 €. Das sind Shop-Preise inklusive deutscher MwSt; frag vor der Bestellung nach den Kosten für dein Zielland.
+
+### Darf ich das Fahrzeug auf öffentlichen Straßen fahren?
+
+Nein. Die Fahrzeuge sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt). Fahren darfst du nur auf Gelände, auf dem der Eigentümer es erlaubt.`,
+  },
+  {
+    slug: 'e-bikes-online-kaufen',
+    title: 'E-Bikes online kaufen: Günstig & sicher bestellen',
+    excerpt: 'E-Bikes online kaufen: Preise ab 582 €, Akku, Lieferung per Spedition, Widerruf und Zahlarten erklärt, mit 5 % Krypto-Rabatt und Kaufcheck.',
+    category: 'Kaufberatung',
+    date: '2026-12-16',
+    updated: '2026-12-16',
+    readTime: '10 Min. Lesezeit',
+    image: '/images/blog/blog-e-bikes-online-kaufen.webp',
+    imageAlt: 'Grafik zu E-Bikes online kaufen: Preise von 582 € bis 4.599 €, 14 Tage Widerruf und Lieferung in EU, Schweiz und Vereinigtes Königreich',
+    author: 'E-MOTO Europe Redaktion',
+    related: ['cube-kathmandu-hybrid','cube-reaction-hybrid','cube-stereo-hybrid','ktm-macina'],
+    content: `Wer **E-Bikes online kaufen** will, sollte vor dem Klick auf „Bestellen“ Preis, Akku, Lieferung und Widerruf prüfen. Im Katalog beginnen Pedelecs bei 582 € (ENGWE T14) und reichen bis über 4.500 € (KTM Macina). Dieser Ratgeber zeigt, woran du ein gutes Angebot erkennst, welche Modelle zu welchem Einsatz passen und wie Lieferung, Rückgabe und Zahlung bei uns laufen.
+
+> **Hinweis:** Die Modelle in diesem Beitrag sind Pedelecs. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller und können je nach Ausführung und Modelljahr abweichen.
+
+## E-Bikes online kaufen: Worauf musst du achten? {#worauf}
+
+Beim Online-Kauf eines E-Bikes zählen fünf Angaben: Motorleistung und Abschaltung, Akkugröße, Gewicht, Lieferweg und Widerrufsrecht. Fehlt eine davon im Angebot, frag nach, bevor du zahlst. Ein günstiger Preis ohne diese Angaben ist kein gutes Angebot, sondern ein Risiko, das du erst nach der Lieferung bemerkst.
+
+- **Leistung:** 250 W und Abschaltung bei 25 km/h für die Pedelec-Klasse.
+- **Akku:** Kapazität in Wh, abnehmbar oder fest, Ladegerät dabei.
+- **Gewicht:** Wichtig, wenn du das Rad tragen oder in den Zug heben musst.
+- **Lieferung:** Paketdienst oder Spedition, wer trägt das Paket ins Haus?
+- **Widerruf:** Frist, Rücksendeweg und Kosten vor dem Kauf lesen.
+
+## Günstige gute E-Bikes: Wo liegen die Mindeststandards? {#guenstig}
+
+Ein günstiges gutes E-Bike hat eine 250-W-Ausführung mit 25 km/h, einen Akku, dessen Größe zu deiner Strecke passt, und Bremsen, die du selbst geprüft hast. Günstiger ist nicht automatisch schlechter, aber bei niedrigen Preisen fehlen oft Angaben wie Drehmoment oder Gewicht. Vergleiche die Datenblätter Zeile für Zeile.
+
+| Modell | Preis | Drehmoment | Akku | Gewicht |
+|---|---|---|---|---|
+| [ENGWE T14](/shop/e-bikes-pedelecs/engwe-t14/) | 582 € | 30 Nm | 480 Wh | 22,7 kg |
+| [Eleglide M1 Plus](/shop/e-bikes-pedelecs/eleglide-m1-plus/) | 643 € | k. A. | 450 Wh | k. A. |
+| [ADO A20](/shop/e-bikes-pedelecs/ado-a20/) | 829 € | k. A. | 36 V / 10,4 Ah | k. A. |
+| [Eleglide T1](/shop/e-bikes-pedelecs/eleglide-t1/) | 849 € | 45 Nm | 468 Wh | 29 kg |
+| [Fiido C21](/shop/e-bikes-pedelecs/fiido-c21/) | 864 € | 40 Nm | 360 Wh | 17,5 kg |
+
+„k. A.“ bedeutet: Der Katalog nennt den Wert nicht. Beim ENGWE T14 (582 €) stehen 30 Nm, 480 Wh und 22,7 kg in den Daten, beim Eleglide M1 Plus (643 €) 450 Wh. Wer einen günstigen Einstieg sucht, vergleicht also nicht nur den Preis. Ein günstiger E-Bike-Kauf lohnt sich erst, wenn Reichweite und Gewicht zu deinem Alltag passen.
+
+![Balkendiagramm: Preise von ENGWE T14, Eleglide M1 Plus, ADO A20, Eleglide T1 und Fiido C21 in Euro laut Katalog](/images/blog/blog-e-bikes-online-kaufen-preisvergleich.webp "Günstige Einstiege: Preise in € laut Katalog")
+
+## 28 Zoll, Fully oder Mountainbike: Die richtige Wahl {#typ}
+
+Für Asphalt und Alltag passt ein Trekking- oder City-E-Bike, für Wald und Trails ein E-MTB, als Hardtail oder Fully. Ein E-Bike in 28 Zoll ist typisch für Touren auf der Straße. Der Katalog nennt die Radgröße bei vielen Modellen nicht, deshalb solltest du sie vor der Bestellung schriftlich bestätigen lassen.
+
+| Modell | Preis | Drehmoment | Akku | Gewicht |
+|---|---|---|---|---|
+| [Eleglide M1 Plus](/shop/e-bikes-pedelecs/eleglide-m1-plus/) | 643 € | k. A. | 450 Wh | k. A. |
+| [Cube Stereo Hybrid](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) | 3.099 € | 85 Nm | 625–750 Wh | k. A. |
+| [Cube Reaction Hybrid](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) | 3.300 € | 85 Nm | 600–800 Wh | 26,9 kg |
+| [Cube Kathmandu Hybrid](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/) | 3.599 € | 85 Nm | 800 Wh | 27,5 kg |
+| [KTM Macina](/shop/e-bikes-pedelecs/ktm-macina/) | 4.599 € | k. A. | 500–800 Wh | 23,4 kg |
+
+Für Straße und Touren eignet sich das [Cube Kathmandu Hybrid kaufen](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/) (3.599 €, Bosch Performance Line CX, 800 Wh). Fürs Gelände gibt es das [Cube Reaction Hybrid kaufen](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) als Hardtail (3.300 €) und das [Cube Stereo Hybrid kaufen](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) als Fully (3.099 €). Ein günstiges E-Bike Fully im unteren Preisbereich führt der Katalog nicht; wer ein günstiges E-Mountainbike sucht, sieht sich das Eleglide M1 Plus als Hardtail an.
+
+Die Unterschiede der Bauarten erklären die Ratgeber [E-Bike Fully kaufen](/magazin/e-bike-fully-kaufen/) und [Trekking-E-Bike kaufen](/magazin/trekking-e-bike-kaufen/).
+
+## Günstige E-Bikes im Test: Was Tests wirklich aussagen {#test}
+
+Tests zeigen, wie ein geprüftes Modell unter bestimmten Bedingungen abschneidet; sie gelten nicht automatisch für andere Ausführungen oder Modelljahre. Wir testen die Räder nicht selbst und nennen keine Testnoten. Lies bei einem Test, welche Ausführung geprüft wurde, wann er erschien und ob Bremsen und Akku bewertet wurden.
+
+Der ADFC beschreibt, worauf Käufer bei Elektrorädern achten sollten, und empfiehlt eine Probefahrt: [ADFC-Ratgeber zum Elektrorad-Kauf](https://www.adfc.de/artikel/elektrorad-kaufberatung). Beim Online-Kauf ersetzt du die Probefahrt im Laden durch eine gründliche Prüfung nach der Lieferung.
+
+## Bestes günstiges E-Bike: Entscheidung nach Einsatz {#entscheidung}
+
+Das beste günstige E-Bike gibt es nicht pauschal, sondern je nach Einsatz. Für kurze Wege mit Zugfahrt zählt Gewicht und Faltbarkeit, für lange Touren der Akku, für das Gelände Motor und Bremsen. Lege zuerst den Einsatz fest und vergleiche dann nur Modelle, die dafür gebaut sind.
+
+- **Pendeln mit Bahn:** Faltrad, geringes Gewicht.
+- **Lange Touren:** großer Akku, bequeme Sitzposition.
+- **Gelände:** E-MTB mit kräftigem Motor und Federung.
+- **Last und Familie:** Lastenrad, Zuladung beachten.
+
+Mehr zu Falträdern steht im Ratgeber [Klapp-E-Bike kaufen](/magazin/klapp-e-bike-kaufen/). Alle Modelle findest du in der [Kategorie E-Bikes und Pedelecs](/shop/e-bikes-pedelecs/). Wer ein Rad mit starkem Mittelmotor sucht, schaut auf den [KTM Macina Preis](/shop/e-bikes-pedelecs/ktm-macina/) von 4.599 €.
+
+## Lieferung, Rückgabe und Garantie beim Online-Kauf {#lieferung}
+
+Wir liefern per Express oder Dachser-Spedition mit Hebebühne nach Deutschland, in alle EU-27-Staaten, die Schweiz und das Vereinigte Königreich. Für den Widerruf gilt eine Frist von vierzehn Tagen ab dem Tag, an dem du die Ware in Besitz genommen hast. Die Details stehen in unserer [Widerrufsbelehrung](/widerruf/).
+
+Unabhängig vom Widerruf besteht die gesetzliche Gewährleistung. Was beim Widerruf, beim Umtausch und bei Mängeln gilt, erklärt die Verbraucherzentrale: [Von Widerruf bis Umtausch](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/von-widerruf-bis-umtausch-wenn-sie-mit-der-ware-nicht-zufrieden-sind-5117). Bei der Anlieferung solltest du die Verpackung prüfen und Schäden direkt dokumentieren.
+
+## Nach der Lieferung: Was prüfst du zuerst? {#nach-lieferung}
+
+Prüfe nach der Lieferung zuerst Verpackung, Rahmen, Akku, Bremsen und Licht, bevor du losfährst. Wer E-Bikes online kaufen will, plant diese Kontrolle fest ein, weil sie die Probefahrt im Laden ersetzt. Fotografiere Schäden, solange die Verpackung noch da ist, und melde sie direkt.
+
+Zieh Lenker, Sattel und Pedale nach Anleitung fest und lade den Akku nur mit dem mitgelieferten Ladegerät. Kontrolliere, ob das Rad die bestellte Ausführung ist: Modell, Akkugröße und Rahmen. Wenn etwas abweicht, schreib uns, bevor du das Rad im Alltag nutzt.
+
+## Sicher bezahlen beim Online-Kauf {#zahlen}
+
+Zahlen kannst du per SEPA-Vorkasse, Klarna, iDEAL, BLIK, Kryptowährung (BTC, USDT) oder WhatsApp. Bei Kryptozahlung erhältst du 5 % Rabatt. Prüfe vor der Zahlung Modell, Ausführung und Gesamtpreis in der Bestellbestätigung. Wie Kauf auf Raten funktioniert, steht im Ratgeber [E-Bike auf Raten kaufen](/magazin/e-bike-auf-raten-kaufen/).
+
+Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Die Tabelle zeigt die Ersparnis auf den Produktpreis, ohne Versand. Alle Zahlungswege erklärt unser Ratgeber [E-Bike auf Raten kaufen](/magazin/e-bike-auf-raten-kaufen/); eine eigene Ratenzahlung bieten wir nicht an.
+
+| Modell | Preis | Ersparnis bei 5 % | Preis mit Krypto-Rabatt |
+|---|---|---|---|
+| ENGWE T14 | 582 € | 29,10 € | 552,90 € |
+| Cube Stereo Hybrid | 3.099 € | 154,95 € | 2.944,05 € |
+| Cube Reaction Hybrid | 3.300 € | 165 € | 3.135 € |
+| Cube Kathmandu Hybrid | 3.599 € | 179,95 € | 3.419,05 € |
+| KTM Macina | 4.599 € | 229,95 € | 4.369,05 € |
+
+## Versand, Gewährleistung und Rückgabe {#service}
+
+Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
+
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+
+## Fazit: So bestellst du sicher
+
+Wer E-Bikes online kaufen will, prüft zuerst Einsatz und Daten, dann Lieferung und Widerruf und erst zuletzt den Preis. Ein klarer Kaufcheck spart dir Rücksendungen, Ärger bei der Annahme und ein Rad, das nicht zu deiner Strecke passt. So wird aus dem günstigen Angebot ein Rad, das zu dir passt.
+
+## Häufige Fragen: E-Bikes online kaufen {#faq}
+
+### Ist es sicher, E-Bikes online zu kaufen?
+
+Ja, E-Bikes online kaufen ist sicher, wenn Anbieter, Daten, Zahlungsweg und Widerrufsrecht klar sind. Prüfe Leistung, Akku und Lieferweg vorab und lies die Widerrufsbelehrung, bevor du bestellst.
+
+### Wie funktioniert die Lieferung?
+
+Je nach Größe per Express oder Dachser-Spedition mit Hebebühne. Prüfe bei der Annahme die Verpackung und dokumentiere Schäden sofort.
+
+### Welche Zahlarten gibt es?
+
+Wer bei uns E-Bikes online kaufen will, zahlt per SEPA-Vorkasse, Klarna, iDEAL, BLIK, Kryptowährung mit 5 % Rabatt oder WhatsApp. PayPal und Kreditkarte bieten wir nicht an.
+
+### Kann ich das E-Bike zurückgeben?
+
+Ja, im Rahmen des Widerrufs: vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Die Bedingungen stehen in der Widerrufsbelehrung.
+
+### Ist das Modell pedelec-konform nach EN 15194?
+
+Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt).`,
+  },
+  {
+    slug: 'e-bike-motor-kaufen-mittelmotor',
+    title: 'E-Bike Motor kaufen: Mittelmotor-Guide mit Preisen',
+    excerpt: 'E-Bike Motor kaufen: Mittelmotor, Nabenmotor oder Umbausatz? Bafang-Kits ab 482 €, Pedelec-Regeln und fertige E-Bikes mit Bosch CX im Vergleich.',
+    category: 'Kaufberatung',
+    date: '2026-12-16',
+    updated: '2026-12-16',
+    readTime: '10 Min. Lesezeit',
+    image: '/images/blog/blog-e-bike-motor-kaufen-mittelmotor.webp',
+    imageAlt: 'Grafik zu E-Bike Motor kaufen: Nabenmotor 482 €, Bafang BBS01 549 € und BBS02 659 € laut Katalog',
+    author: 'E-MOTO Europe Redaktion',
+    related: ['bafang-bbs01-mid-drive-kit','250w-pedelec-umbausatz-en-15194','cube-reaction-hybrid','cube-stereo-hybrid'],
+    content: `Wer einen **E-Bike Motor kaufen** will, entscheidet zuerst zwischen Mittelmotor, Nabenmotor und Umbausatz. Im Katalog stehen Bafang-Kits ab 482 €: der Nabenmotor für 482 €, der Mittelmotor BBS01 mit 250 W und 80 Nm für 549 € und der BBS02 mit 750 W und 120 Nm für 659 €. Dieser Ratgeber zeigt, was jede Bauart kann, welche Kits Pedelec-Leistung haben und wann ein fertiges E-Bike mit Mittelmotor die bessere Wahl ist.
+
+> **Hinweis:** Die Modelle in diesem Beitrag sind Pedelecs. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller und können je nach Ausführung und Modelljahr abweichen.
+
+## E-Bike Motor kaufen: Mittelmotor, Nabenmotor oder Umbausatz? {#bauarten}
+
+Ein Mittelmotor sitzt am Tretlager und treibt die Kette an, ein Nabenmotor sitzt in der Radnabe, ein Umbausatz rüstet ein vorhandenes Fahrrad nach. Mittelmotoren nutzen die Gänge des Rads; Nabenmotoren sind einfacher aufgebaut und im Katalog günstiger. Für welche Bauart du dich entscheidest, hängt von Strecke, Budget und Ausgangsrad ab.
+
+| Modell | Preis | Leistung | Drehmoment | Bauart |
+|---|---|---|---|---|
+| [Bafang BBS01](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) | 549 € | 250 W | 80 Nm | Mittelmotor |
+| [Bafang BBS02](/shop/e-bike-umbausaetze/bafang-bbs02-mid-drive-kit/) | 659 € | 750 W | 120 Nm | Mittelmotor |
+| [Bafang BBSHD](/shop/e-bike-umbausaetze/bafang-bbshd-mid-drive-kit/) | 601 € | 1000 W | 160 Nm | Mittelmotor |
+| [Bafang M620 Ultra](/shop/e-bike-umbausaetze/bafang-m620-ultra-mid-drive-motor/) | 989 € | 1000 W | 160 Nm | Mittelmotor |
+| [Bafang Nabenmotor-Kit](/shop/e-bike-umbausaetze/bafang-hub-motor-kit/) | 482 € | 250 W | k. A. | Nabenmotor |
+| [250W Pedelec Umbausatz](/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194/) | 689 € | 250 W | 55 Nm | Nabenmotor |
+
+Laut Katalog nennt nur der 250W-Pedelec-Umbausatz EN 15194 und die Abschaltung bei 25 km/h. Beim Bafang BBS01 (250 W) und dem Nabenmotor-Kit (250 W) fehlt eine solche Angabe im Katalog; frag vor dem Kauf nach der Konformität. Die Kits mit 750 bis 1.000 W liegen weit über der Pedelec-Grenze von 250 W. Sie sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) gedacht und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt).
+
+> **Hinweis:** Die Fahrzeuge in diesem Beitrag sind Elektro-Motorräder, keine Pedelecs. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller und können je nach Ausführung abweichen.
+
+Der Katalog weist auch eine Auffälligkeit aus: Der Bafang BBSHD (1.000 W, 160 Nm) steht mit 601 € günstiger als der BBS02 (750 W, 120 Nm) mit 659 €. Wir erklären das nicht, sondern empfehlen, vor der Bestellung Lieferumfang und Preis zu bestätigen.
+
+## E-Bike mit Mittelmotor kaufen: Vorteile gegenüber dem Nabenmotor {#vorteile}
+
+Ein E-Bike mit Mittelmotor nutzt die Gangschaltung als Übersetzung und liegt mit dem Gewicht mittig im Rad. Das hilft am Berg und auf Trails. Ein Nabenmotor ist einfacher aufgebaut und nutzt die Gänge nicht. Für flache Strecken reicht er oft aus.
+
+Bei fertigen Rädern ist der Mittelmotor im Katalog Standard bei den teureren Modellen: Das [Cube Reaction Hybrid kaufen](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) bringt Bosch Performance Line CX mit 85 Nm bei 3.300 €, das [Cube Stereo Hybrid kaufen](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) kostet 3.099 €. Mehr zur Bosch-Technik erklärt der Hersteller: [Bosch Performance Line CX](https://www.bosch-ebike.com/en/products/performance-line-cx) (Herstellerseite, englisch), und als Video [Performance Line CX | Power meets Control](https://www.youtube.com/watch?v=oZDiPHsHXMY) vom Kanal Bosch eBike Systems.
+
+| Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
+|---|---|---|---|---|---|
+| [Cube Stereo Hybrid](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) | 3.099 € | Bosch Performance Line CX | 85 Nm | 625–750 Wh | k. A. |
+| [Cube Reaction Hybrid](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) | 3.300 € | Bosch Performance Line CX | 85 Nm | 600–800 Wh | 26,9 kg |
+| [Cube Kathmandu Hybrid](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/) | 3.599 € | Bosch Performance Line CX | 85 Nm | 800 Wh | 27,5 kg |
+| [KTM Macina](/shop/e-bikes-pedelecs/ktm-macina/) | 4.599 € | Bosch Performance Line CX | k. A. | 500–800 Wh | 23,4 kg |
+
+## 120 Nm Drehmoment: Wann ist das sinnvoll? {#drehmoment}
+
+120 Nm Drehmoment sind für steile, lose Anstiege im Gelände sinnvoll, im Alltag meist mehr als nötig. Im Katalog liefert der Bafang BBS02 120 Nm bei 750 W, die Bosch-Räder im Katalog 85 Nm bei 250 W. Mehr Drehmoment bedeutet mehr Kettenbelastung und Verschleiß.
+
+Wer 120 Nm Drehmoment kaufen will, sollte zwei Dinge klären: Dürfen die 750 W auf der geplanten Strecke gefahren werden, und hält die Kette das aus? Auf öffentlichen Straßen gilt die Pedelec-Grenze. Unter den 250-W-Modellen im Katalog zeigt das ENGWE LE20 100 Nm (1.306 €); das ist die Pedelec-Antwort auf den Wunsch nach viel Drehmoment.
+
+![Balkendiagramm: Drehmoment von Bafang BBS01, 250W-Umbausatz, Bosch CX, ENGWE LE20, BBS02 und BBSHD in Newtonmetern](/images/blog/blog-e-bike-motor-kaufen-drehmomentvergleich.webp "Drehmoment in Nm laut Katalog")
+
+## E-Bike mit Rücktrittbremse und Mittelmotor {#ruecktritt}
+
+Ein E-Bike mit Rücktrittbremse und Mittelmotor führt der Katalog nicht als Merkmal. Bei keinem Modell steht Rücktrittbremse in den Daten. Wer diese Kombination sucht, fragt vorab nach, ob ein Modell sie bietet, statt sie anzunehmen.
+
+Wer Wert auf eine Rücktrittbremse legt, nennt das bei der Anfrage als Muss-Kriterium und lässt sich die Ausstattung schriftlich bestätigen.
+
+## Pinion-Getriebe und Mittelmotor: Kombination und Kosten {#pinion}
+
+Ein Pinion-Getriebe führt der Katalog bei keinem E-Bike. Wir nennen deshalb weder Preis noch Aufpreis. Pinion ist ein Getriebe im Tretlagerbereich; wer ein Rad mit Pinion und Mittelmotor sucht, fragt das Modell beim Hersteller ab. In unserem Sortiment ist die Kombination nicht belegt.
+
+## Was kostet ein E-Bike mit Mittelmotor? Günstig bis Premium {#kosten}
+
+Ein günstiger Einstieg ist ein Bafang-Kit ab 549 € (BBS01), ein 250W-Pedelec-Umbausatz mit Akku kostet 689 €, ein fertiges E-Bike mit Bosch CX liegt im Katalog zwischen 3.099 € und 4.599 €. Der Unterschied liegt in Akku, Rahmen, Garantie und Einbauaufwand.
+
+Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Die Tabelle zeigt die Ersparnis auf den Produktpreis, ohne Versand. Alle Zahlungswege erklärt unser Ratgeber [E-Bike auf Raten kaufen](/magazin/e-bike-auf-raten-kaufen/); eine eigene Ratenzahlung bieten wir nicht an.
+
+| Modell | Preis | Ersparnis bei 5 % | Preis mit Krypto-Rabatt |
+|---|---|---|---|
+| Bafang BBS01 | 549 € | 27,45 € | 521,55 € |
+| Bafang BBS02 | 659 € | 32,95 € | 626,05 € |
+| 250W Pedelec Umbausatz | 689 € | 34,45 € | 654,55 € |
+| Cube Stereo Hybrid | 3.099 € | 154,95 € | 2.944,05 € |
+| Cube Reaction Hybrid | 3.300 € | 165 € | 3.135 € |
+
+## Umbausatz oder neues E-Bike? Entscheidungshilfe {#umbau}
+
+Ein Umbausatz lohnt sich, wenn dein Rahmen gut ist und du selbst schrauben kannst. Ein neues E-Bike lohnt sich, wenn du Garantie, Service und eine fertige Pedelec-Einstufung willst. Vor dem E-Bike Motor kaufen hilft die Frage, wie viel du selbst montieren möchtest.
+
+Der Einstieg ist das [Bafang BBS01 kaufen](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) für 549 €; wer die Pedelec-Klasse mit Akku will, nimmt den [250W Pedelec Umbausatz kaufen](/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194/) für 689 €. Der Umbau ist günstiger, bringt aber Arbeit, Kompatibilitätsfragen und die Pflicht, 250 W und 25 km/h selbst einzuhalten. Mehr zum Thema steht im Ratgeber [E-Bike Umbausätze](/magazin/e-bike-umbausaetze/).
+
+- **Rahmen:** Passt das Tretlager zum Kit? Frag nach den Maßen.
+- **Akku:** Nennt der Katalog bei den Bafang-Kits keinen Akku, ist er nicht automatisch enthalten. Das klärst du schriftlich.
+- **Leistung:** Nur 250 W und 25 km/h bleiben im Pedelec-Bereich.
+- **Bremsen:** Plane stärkere Bremsen, wenn du mehr Drehmoment nutzt.
+- **Garantie:** Ein Umbau kann Herstellergarantie des Rads berühren; frag den Rahmenhersteller.
+
+Der Ratgeber zum passenden Akku steht unter [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/). Wer ein Damenrad umbauen oder neu kaufen möchte, liest [Damen E-Bike kaufen](/magazin/damen-e-bike-kaufen/). Alle Kits findest du in der Kategorie [E-Bike Umbausätze](/shop/e-bike-umbausaetze/).
+
+## Versand, Gewährleistung und Rückgabe {#service}
+
+Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
+
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+
+## Fazit: Welcher Motor passt zu dir?
+
+Für Alltag und Pedelec-Klasse passen der 250W-Pedelec-Umbausatz oder ein fertiges Rad mit Bosch CX. Für Gelände auf Privatgrund passen die starken Bafang-Kits. Wer einen E-Bike Motor kaufen will, prüft immer Leistung, Akku und Konformität, bevor die Bestellung rausgeht.
+
+## Häufige Fragen zum E-Bike Motor kaufen {#faq}
+
+### Welcher Motor ist besser: Mittelmotor oder Nabenmotor?
+
+Beim E-Bike Motor kaufen gilt: Der Mittelmotor nutzt die Gänge und hilft am Berg, der Nabenmotor ist einfacher und günstiger. Für Trails und Steigungen ist der Mittelmotor meist besser, für flache Strecken reicht ein Nabenmotor.
+
+### Gibt es günstige E-Bikes mit Mittelmotor?
+
+Ja. Wer günstig einen E-Bike Motor kaufen will, findet im Katalog den Mittelmotor ab 549 € als Bafang-Kit; fertige Räder mit Bosch CX liegen ab 3.099 €. Günstiger ist der Umbau, teurer das fertige Rad.
+
+### Kann ich ein Fahrrad mit Mittelmotor nachrüsten?
+
+Ja, mit einem Umbausatz, wenn das Tretlager passt. Für den Straßenverkehr musst du bei 250 W und 25 km/h bleiben; die starken Kits sind nur für Privatgelände.
+
+### Ist das Pedelec-konform nach EN 15194?
+
+Nur Modelle mit 250 W und Abschaltung bei 25 km/h. Im Katalog nennt der 250W-Pedelec-Umbausatz EN 15194; bei anderen Kits frag nach der Konformität.
+
+### Ist das Modell pedelec-konform nach EN 15194?
+
+Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt).`,
+  },
+  {
+    slug: 'pedelec-s-kaufen-s-pedelec-45-kmh',
+    title: 'Pedelec S kaufen: S-Pedelec 45 km/h Regeln & Tipps',
+    excerpt: 'Pedelec S kaufen: Was für ein S-Pedelec mit 45 km/h gilt, welche Kosten dazukommen und welche kräftigen 25-km/h-Pedelecs im Katalog die Alternative sind.',
+    category: 'Kaufberatung',
+    date: '2026-12-16',
+    updated: '2026-12-16',
+    readTime: '10 Min. Lesezeit',
+    image: '/images/blog/blog-pedelec-s-kaufen-s-pedelec-45-kmh.webp',
+    imageAlt: 'Grafik zu Pedelec S kaufen: S-Pedelec 45 km/h mit Klasse AM und Versicherungskennzeichen, Pedelec 25 km/h mit 250 W im Vergleich',
+    author: 'E-MOTO Europe Redaktion',
+    related: ['cube-reaction-hybrid','cube-stereo-hybrid','ktm-macina','cube-kathmandu-hybrid'],
+    content: `Wer ein **Pedelec S kaufen** will, kauft kein Fahrrad, sondern ein Kraftfahrzeug: S-Pedelecs mit Tretunterstützung bis 45 km/h brauchen ein Versicherungskennzeichen und mindestens die Fahrerlaubnisklasse AM. Unser Katalog führt aktuell kein S-Pedelec. Dieser Ratgeber erklärt, wie sich S-Pedelec, Pedelec und E-Motorrad unterscheiden, welche Kosten dazukommen und welche kräftigen 25-km/h-Pedelecs im Katalog die Alternative sind.
+
+> **Hinweis:** Die Modelle in diesem Beitrag sind Pedelecs. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller und können je nach Ausführung und Modelljahr abweichen.
+
+## Pedelec S kaufen: Was ist ein S-Pedelec? {#was-ist}
+
+Ein S-Pedelec ist ein schnelles Pedelec, dessen Motor beim Treten bis 45 km/h unterstützt. Rechtlich ist es ein Kraftfahrzeug, kein Fahrrad. Ein normales Pedelec endet dagegen bei 25 km/h und 250 W Nenndauerleistung und ist nach § 1 Abs. 3 StVG kein Kraftfahrzeug ([StVG § 1 im Wortlaut](https://www.gesetze-im-internet.de/stvg/__1.html)).
+
+Der Unterschied liegt also nicht im Aussehen, sondern in der Einstufung. Ein S-Pedelec ist nur mit L1e-B-Typgenehmigung (CoC) für den Straßenverkehr zulässig. Ohne L1e-B CoC ist ein Rad mit 45 km/h im Geltungsbereich der StVZO nicht zulässig. Wer ein Rad mit angeblich „abschaltbarer Drossel“ angeboten bekommt, lässt die Finger davon.
+
+## S-Pedelec 45 km/h kaufen: Führerschein, Kennzeichen, Helm {#regeln}
+
+Für ein S-Pedelec brauchst du mindestens die Fahrerlaubnisklasse AM und ein Versicherungskennzeichen. Fahren darfst du grundsätzlich nur auf der Fahrbahn, Radwege sind tabu, außer ein Bundesland gibt sie frei. Ein geeigneter Helm ist wie beim Motorradfahren vorgeschrieben. So fasst es der ADAC zusammen: [ADAC zu Pedelec, E-Bike und S-Pedelec](https://www.adac.de/rund-ums-fahrzeug/zweirad/fahrrad-ebike-pedelec/vorschriften-verhalten/pedelec-ebike).
+
+- **Fahrerlaubnis:** mindestens Klasse AM, kein Fahrrad-Status.
+- **Kennzeichen:** eigenes Versicherungskennzeichen, die Haftpflicht läuft darüber.
+- **Wege:** Fahrbahn; Radwege nur, wo das Bundesland sie freigibt. Laut ADAC ist das in Baden-Württemberg und Nordrhein-Westfalen möglich.
+- **Helm:** geeigneter Helm wie beim Motorrad.
+
+Die Angaben zu Mindestalter und Einzelheiten wechseln je nach Quelle. Prüfe sie vor dem Kauf bei der Straßenverkehrsbehörde.
+
+## S-Pedelec, Pedelec oder E-Motorrad: Welche Klasse passt? {#vergleich}
+
+Das normale Pedelec bis 25 km/h ist die einfachste Wahl: kein Kennzeichen, kein Führerschein. Das S-Pedelec ist schneller, bringt aber Kennzeichen, Führerschein und Helm mit. Das E-Motorrad ist keine Radklasse mehr und ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) gedacht.
+
+- **Pedelec (25 km/h):** 250 W, Fahrradvorschriften, größte Auswahl im Katalog.
+- **S-Pedelec (45 km/h):** Kraftfahrzeug, nur mit L1e-B CoC, Versicherungskennzeichen, Klasse AM, Helm.
+- **E-Motorrad:** Beispiel im Katalog ist das Sur-Ron Light Bee X (4.048 €, 4 kW Dauerleistung, 75 km/h). Es ist nicht für den Straßenverkehr bestimmt.
+
+> **Hinweis:** Die Fahrzeuge in diesem Beitrag sind Elektro-Motorräder, keine Pedelecs. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller und können je nach Ausführung abweichen.
+
+Wer mehr Tempo will, sollte also nicht ein 250-W-Pedelec „freischalten“. Das gehört zu den Eingriffen, die ein Rad aus der Fahrradklasse nehmen. Wer schnell fahren will, wählt bewusst ein genehmigtes S-Pedelec oder bleibt bei 25 km/h.
+
+## Für wen lohnt es sich, ein Pedelec S zu kaufen? {#fuer-wen}
+
+Ein Pedelec S lohnt sich für Pendler, die lange Strecken auf der Fahrbahn fahren und dabei Tempo brauchen. Wer überwiegend auf Radwegen, in der Stadt oder im Gelände fährt, ist mit einem 25-km/h-Pedelec besser bedient. Rechne ehrlich: Je kürzer die Strecke, desto weniger bringen zusätzliche 20 km/h.
+
+Dazu kommt der Alltag. Ein S-Pedelec fährst du nicht wie ein Fahrrad: Du brauchst Kennzeichen und Versicherung, und du trägst einen Helm. Wer das akzeptiert, bekommt ein schnelles Fahrzeug mit Tretunterstützung; wer es nicht will, bleibt beim Pedelec.
+
+## Was kostet ein S-Pedelec inklusive Versicherung? {#kosten}
+
+Zum Kaufpreis kommen beim S-Pedelec drei Posten: das Versicherungskennzeichen mit Haftpflicht, ein geeigneter Helm und gegebenenfalls die Fahrerlaubnis Klasse AM. Beitragshöhen nennen wir nicht, weil sie vom Versicherer abhängen. Rechne also nicht nur den Rahmenpreis, sondern die Summe aller laufenden Kosten.
+
+Zum Vergleich der Rahmenpreise: Die kräftigen 25-km/h-Pedelecs im Katalog liegen zwischen 3.099 € und 4.599 €.
+
+| Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
+|---|---|---|---|---|---|
+| [Cube Stereo Hybrid](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) | 3.099 € | Bosch Performance Line CX | 85 Nm | 625–750 Wh | k. A. |
+| [Cube Reaction Hybrid](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) | 3.300 € | Bosch Performance Line CX | 85 Nm | 600–800 Wh | 26,9 kg |
+| [Cube Kathmandu Hybrid](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/) | 3.599 € | Bosch Performance Line CX | 85 Nm | 800 Wh | 27,5 kg |
+| [KTM Macina](/shop/e-bikes-pedelecs/ktm-macina/) | 4.599 € | Bosch Performance Line CX | k. A. | 500–800 Wh | 23,4 kg |
+
+Wer die Leistung eines starken Mittelmotors will, aber kein Kennzeichen, schaut hier. Das [Cube Reaction Hybrid kaufen](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) bringt 85 Nm und bis 800 Wh bei 26,9 kg, das [Cube Stereo Hybrid kaufen](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) ist als Fully ausgelegt. Alle vier sind laut Katalog 25-km/h-Pedelecs mit 250 W.
+
+## S-Pedelec 45 km/h Test: Worauf es ankommt {#test}
+
+Bei einem S-Pedelec-Test zählen Bremsen, Reifen, Beleuchtung und die Typgenehmigung mehr als der Spitzenwert. Ein höheres Tempo verlängert den Bremsweg. Achte darauf, dass das Rad die L1e-B-Papiere hat, dass der Händler Service anbietet und dass der Akku zur Reichweite passt.
+
+Wer ein bestimmtes Modell testen will, vereinbart eine Probefahrt. Ein Datenblatt allein reicht nicht. Auch die Reichweitenangabe ist ein Höchstwert: Bei 45 km/h verbraucht der Motor mehr Energie als bei 25 km/h, und der Akku leert sich schneller. Mehr zur Akkuwahl steht im Ratgeber [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/).
+
+![Balkendiagramm: Preise von Cube Stereo Hybrid, Cube Reaction Hybrid, Cube Kathmandu Hybrid und KTM Macina in Euro laut Katalog](/images/blog/blog-pedelec-s-kaufen-preisvergleich.webp "Preise in € laut Katalog: kräftige 25-km/h-Pedelecs")
+
+## Alternativen im Katalog: Starke Pedelecs ohne Kennzeichen {#alternativen}
+
+Wer einen kräftigen Antrieb sucht, findet im [Bereich E-Bikes und Pedelecs](/shop/e-bikes-pedelecs/) Modelle mit Bosch Performance Line CX. Das [KTM Macina Preis](/shop/e-bikes-pedelecs/ktm-macina/) liegt bei 4.599 €, das Cube Kathmandu Hybrid kostet 3.599 € bei 85 Nm und 800 Wh. Beide sind 25-km/h-Pedelecs und brauchen kein Kennzeichen.
+
+Für lange Strecken zählt die Gesamtlösung: Rahmen, Akku, Service. Der Vergleich der Trekking-Klasse steht im Ratgeber [Trekking-E-Bike kaufen](/magazin/trekking-e-bike-kaufen/), und wer ein Mountainbike sucht, liest [E-Bike Fully kaufen](/magazin/e-bike-fully-kaufen/).
+
+Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Die Tabelle zeigt die Ersparnis auf den Produktpreis, ohne Versand. Alle Zahlungswege erklärt unser Ratgeber [E-Bike auf Raten kaufen](/magazin/e-bike-auf-raten-kaufen/); eine eigene Ratenzahlung bieten wir nicht an.
+
+| Modell | Preis | Ersparnis bei 5 % | Preis mit Krypto-Rabatt |
+|---|---|---|---|
+| Cube Stereo Hybrid | 3.099 € | 154,95 € | 2.944,05 € |
+| Cube Reaction Hybrid | 3.300 € | 165 € | 3.135 € |
+| Cube Kathmandu Hybrid | 3.599 € | 179,95 € | 3.419,05 € |
+| KTM Macina | 4.599 € | 229,95 € | 4.369,05 € |
+| Sur-Ron Light Bee X | 4.048 € | 202,40 € | 3.845,60 € |
+
+## Fehlkäufe vermeiden: Fünf Prüfpunkte {#fehlkaeufe}
+
+Die meisten Fehlkäufe entstehen, weil Käufer die Rechtsklasse nicht prüfen und erst nach dem Kauf merken, dass Kennzeichen, Führerschein und Helm fehlen. Wer ein Pedelec S kaufen will, sollte deshalb vor der Bestellung vor dem Kauf fünf Punkte schriftlich:
+
+- **Klasse:** Pedelec (25 km/h) oder S-Pedelec (45 km/h)? Beim S-Pedelec L1e-B CoC verlangen.
+- **Papiere:** Typgenehmigung und Versicherungskennzeichen vor der ersten Fahrt.
+- **Fahrerlaubnis:** mindestens Klasse AM.
+- **Helm:** geeigneter Helm, nicht nur ein Fahrradhelm ohne Prüfung.
+- **Service:** Wer wartet das Rad in deiner Nähe?
+
+## Versand, Gewährleistung und Rückgabe {#service}
+
+Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
+
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+
+## Fazit: Pedelec S kaufen oder beim Pedelec bleiben?
+
+Ein S-Pedelec lohnt nur, wenn du die Fahrerlaubnis, das Kennzeichen und die Fahrbahnpflicht bewusst in Kauf nimmst. Wer ein Pedelec S kaufen möchte, weil er täglich lange Strecken auf der Fahrbahn fährt, ist richtig. Wer das nicht will, fährt mit einem kräftigen 25-km/h-Pedelec einfacher.
+
+## Häufige Fragen zum Pedelec S kaufen {#faq}
+
+### Brauche ich einen Führerschein für ein S-Pedelec?
+
+Ja, wenn du ein Pedelec S kaufen willst. Laut ADAC brauchst du mindestens die Fahrerlaubnisklasse AM und ein Versicherungskennzeichen. Für ein normales Pedelec bis 25 km/h und 250 W brauchst du weder Führerschein noch Kennzeichen.
+
+### Darf ich mit dem S-Pedelec Radwege nutzen?
+
+Grundsätzlich nicht. Der ADAC nennt die Fahrbahn als Regel; einzelne Bundesländer können Radwege freigeben, bisher Baden-Württemberg und Nordrhein-Westfalen unter Bedingungen.
+
+### Was kostet die Versicherung?
+
+Das hängt vom Versicherer ab, deshalb nennen wir keinen Betrag. Rechne Kennzeichen, Haftpflicht und Helm zum Kaufpreis dazu.
+
+### Ist ein S-Pedelec ein Pedelec nach EN 15194?
+
+Nein. Die Pedelec-Klasse nach EN 15194:2017+A1:2024 endet bei 250 W und 25 km/h. Ein S-Pedelec mit 45 km/h ist ein Kraftfahrzeug und braucht die L1e-B-Typgenehmigung.
+
+### Ist das Modell pedelec-konform nach EN 15194?
+
+Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt).`,
+  },
+  {
+    slug: 'fiido-c11-strassenzulassung',
+    title: 'Fiido C11 Straßenzulassung: Fakten vor dem Kauf',
+    excerpt: 'Fiido C11 Straßenzulassung: Was das Pedelec-Recht verlangt, wie du 250 W und 25 km/h prüfst und wo Fiido und ENGWE im Katalog stehen.',
+    category: 'Kaufberatung',
+    date: '2026-12-16',
+    updated: '2026-12-16',
+    readTime: '10 Min. Lesezeit',
+    image: '/images/blog/blog-fiido-c11-strassenzulassung.webp',
+    imageAlt: 'Grafik zur Fiido C11 Straßenzulassung: Fiido C11 für 969 €, 250 W, 25 km/h, 55 Nm und 24,5 kg laut Katalog',
+    author: 'E-MOTO Europe Redaktion',
+    related: ['fiido-c11', 'fiido-c21', 'engwe-ep-2-pro', 'vanmoof-s3'],
+    content: `Die **Fiido C11 Straßenzulassung** hängt nicht vom Modellnamen ab, sondern von den Daten des gelieferten Rads: Das Fiido C11 steht im Katalog für 969 € als Falt-Pedelec mit 250 W, 25 km/h, 55 Nm und 499 bis 500 Wh. Ein Rad mit diesen Werten ist nach dem Straßenverkehrsgesetz kein Kraftfahrzeug, und es gelten die Vorschriften für Fahrräder. Dieser Ratgeber zeigt, was du dafür prüfst, wo Fiido und ENGWE im Katalog stehen und welche Modelle nicht in diese Klasse fallen.
+
+> **Hinweis:** Die Modelle in diesem Beitrag sind Pedelecs. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller und können je nach Ausführung und Modelljahr abweichen.
+
+## Fiido C11 Straßenzulassung: Was gilt in Deutschland? {#recht}
+
+Ein Elektrorad ist in Deutschland kein Kraftfahrzeug, wenn der Motor höchstens 0,25 kW Nenndauerleistung hat und die Unterstützung bei 25 km/h oder beim Aufhören des Tretens endet. Dann gelten die Vorschriften für Fahrräder. So steht es in § 1 Abs. 3 des Straßenverkehrsgesetzes ([StVG § 1 im Wortlaut](https://www.gesetze-im-internet.de/stvg/__1.html)).
+
+Für das Fiido C11 nennt der Katalog 250 W und 25 km/h. Das ist die Pedelec-Klasse nach EN 15194:2017+A1:2024 (250 W, 25 km/h), und zwar für die EU-Ausführung. Eine Zusage „Straßenzulassung für jedes Fiido“ geben wir nicht, weil Ausführung und Modelljahr abweichen können. Verlange vor dem Kauf die Daten der Ausführung, die du bekommst.
+
+## Pedelec nach EN 15194 oder Offroad-Gerät: So prüfst du es {#pedelec-pruefen}
+
+Für die Fiido C11 Straßenzulassung und jedes ähnliche Rad prüfst du vier Punkte: Nenndauerleistung höchstens 250 W, Unterstützung nur beim Treten, Abregelung bei 25 km/h und eine Anfahr- oder Schiebehilfe nur bis 6 km/h. Steht eine dieser Angaben nicht im Datenblatt, frag den Händler schriftlich nach.
+
+- **Leistung:** Das Typenschild am Motor nennt die Nenndauerleistung. Spitzenleistungen in Prospekten sagen darüber nichts.
+- **Abregelung:** Die Unterstützung endet bei 25 km/h. Wer sie per Tuning umgeht, verlässt die Fahrradklasse.
+- **Dokumente:** Frag nach der Konformitätserklärung für die EU-Ausführung.
+- **Eingriffe:** Ein Leistungs- oder Geschwindigkeits-Tuning kann das Rad aus der Fahrradklasse nehmen, mit Folgen für Kennzeichen, Versicherung und Fahrerlaubnis.
+
+| Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
+|---|---|---|---|---|---|
+| [Fiido C11](/shop/e-bikes-pedelecs/fiido-c11/) | 969 € | 250 W | 55 Nm | 499–500 Wh | 24,5 kg |
+| [Fiido C21](/shop/e-bikes-pedelecs/fiido-c21/) | 864 € | 250 W | 40 Nm | 360 Wh | 17,5 kg |
+| [Fiido D11](/shop/e-bikes-pedelecs/fiido-d11/) | 969 € | 250 W | 32 Nm | 417–614 Wh | 19,5 kg |
+| [Fiido X](/shop/e-bikes-pedelecs/fiido-x/) | 1.499 € | 250 W | 32 Nm | 370–614 Wh | 19,8 kg |
+
+Im Katalog haben alle vier Fiido-Modelle dieselben Eckdaten: 250 W und 25 km/h. Das [Fiido C11 kaufen](/shop/e-bikes-pedelecs/fiido-c11/) liegt mit 969 € gleichauf mit dem Fiido D11, ist aber mit 24,5 kg schwerer und hat mehr Drehmoment (55 Nm gegenüber 32 Nm). Wer es leichter will, schaut zum [Fiido C21 kaufen](/shop/e-bikes-pedelecs/fiido-c21/): 864 €, 17,5 kg, 40 Nm, aber nur 360 Wh.
+
+## Fiido X 2025 und ENGWE EP-2 Pro: Was unterscheidet die Modelle? {#vergleich}
+
+Das ENGWE EP-2 Pro (1.049 €) ist ein Fatbike-Faltrad mit 55 Nm und 624 Wh, das Fiido X (1.499 €) ein leichtes Faltrad mit 19,8 kg und 32 Nm. Ein Modell „Fiido X 2025“ führt der Katalog nicht; nur das Fiido X ohne Jahresangabe. Frag nach dem Modelljahr, bevor du bestellst.
+
+| Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
+|---|---|---|---|---|---|
+| [ENGWE T14](/shop/e-bikes-pedelecs/engwe-t14/) | 582 € | 250 W | 30 Nm | 480 Wh | 22,7 kg |
+| [ENGWE EP-2 Pro](/shop/e-bikes-pedelecs/engwe-ep-2-pro/) | 1.049 € | 250 W | 55 Nm | 624 Wh | 29,5 kg |
+| [ENGWE EP-2 Boost](/shop/e-bikes-pedelecs/engwe-ep-2-boost/) | 1.079 € | 250 W | 55 Nm | 624 Wh | 30 kg |
+| [ENGWE X26](/shop/e-bikes-pedelecs/engwe-x26/) | 1.799 € | 1200 W | 70 Nm | 960 Wh | k. A. |
+
+Eine Ausnahme sticht heraus: Das ENGWE X26 nennt im Katalog 1.200 W und keine Höchstgeschwindigkeit. Mit 1.200 W liegt es weit über 250 W und fällt nicht in die Pedelec-Klasse; ein solches Rad ist ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) gedacht. Prüfe also nicht nur den Markennamen, sondern die Leistungsangabe jedes einzelnen Modells.
+
+Wer das [ENGWE EP-2 Pro kaufen](/shop/e-bikes-pedelecs/engwe-ep-2-pro/) will, bekommt laut Katalog 29,5 kg Gewicht und bis 120 km Reichweite. Das ENGWE EP-2 Boost (1.079 €) hat dieselben Eckdaten bei 30 kg. Der Vergleich der Klapprad-Klasse steht im Ratgeber [Klapp-E-Bike kaufen](/magazin/klapp-e-bike-kaufen/).
+
+## ENGWE Zip kaufen: Warum es im Katalog fehlt {#zip}
+
+Ein ENGWE Zip führt der Katalog nicht, deshalb nennen wir weder Preis noch Daten. Aus der ENGWE-Reihe stehen unter anderem EP-2 Pro, EP-2 Boost, T14, L20 und E26 im Katalog. Wer ein bestimmtes ENGWE-Modell sucht, fragt vorab per Anfrage, ob es lieferbar ist, statt auf ein ähnliches Rad auszuweichen.
+
+Das günstigste ENGWE im Katalog ist das T14 für 582 €: 250 W, 30 Nm, 480 Wh, 22,7 kg, ein Faltrad. Preis und Gewicht wirken verlockend; bei 30 Nm solltest du aber Steigungen im Blick haben. Wer unsicher ist, wählt das [VanMoof S3 kaufen](/shop/e-bikes-pedelecs/vanmoof-s3/) als City-Alternative: 1.699 €, 59 Nm, 504 Wh.
+
+![Balkendiagramm: Preise von ENGWE T14, Fiido C21, Fiido C11, ENGWE EP-2 Pro und VanMoof S3 in Euro laut Katalog](/images/blog/blog-fiido-c11-strassenzulassung-preisvergleich.webp "Preise in € laut Katalog: Falträder und City-Pedelecs im Vergleich")
+
+## ENGWE Shop Deutschland: Lieferung, Garantie, Service {#shop}
+
+Wir liefern nach Deutschland per Express oder Dachser-Spedition mit Hebebühne, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Zahlen kannst du per SEPA-Vorkasse, Klarna, Kryptowährung (BTC, USDT mit 5 % Rabatt), iDEAL, BLIK oder WhatsApp. Ersatzteile und Garantiefälle klärst du vor dem Kauf schriftlich.
+
+Zum Widerruf stehen die Bedingungen unter [Widerrufsbelehrung](/widerruf/). Bei schweren Rädern wie dem Fiido Titan (38 kg) oder dem ENGWE LE20 (41,5 kg) planst du beim Auspacken eine zweite Person ein. Ersatzakkus anderer Hersteller passen nicht ohne Freigabe; mehr dazu im Ratgeber [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/).
+
+Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Die Tabelle zeigt die Ersparnis auf den Produktpreis, ohne Versand. Alle Zahlungswege erklärt unser Ratgeber [E-Bike auf Raten kaufen](/magazin/e-bike-auf-raten-kaufen/); eine eigene Ratenzahlung bieten wir nicht an.
+
+| Modell | Preis | Ersparnis bei 5 % | Preis mit Krypto-Rabatt |
+|---|---|---|---|
+| Fiido C11 | 969 € | 48,45 € | 920,55 € |
+| Fiido C21 | 864 € | 43,20 € | 820,80 € |
+| ENGWE EP-2 Pro | 1.049 € | 52,45 € | 996,55 € |
+| ENGWE T14 | 582 € | 29,10 € | 552,90 € |
+| VanMoof S3 | 1.699 € | 84,95 € | 1.614,05 € |
+
+## Kaufcheck für asiatische E-Bike-Marken {#kaufcheck}
+
+Die Fiido C11 Straßenzulassung ist nur ein Punkt im Kaufcheck. Bei Marken wie Fiido und ENGWE lohnt ein fester Ablauf: Daten der Ausführung, Konformität, Lieferweg, Widerruf, Ersatzteile. Ein günstiger Preis ersetzt keine dieser Angaben. Der ADFC beschreibt, worauf Käufer bei Elektrorädern achten sollten: [ADFC-Ratgeber zum Elektrorad-Kauf](https://www.adfc.de/artikel/elektrorad-kaufberatung).
+
+- **Ausführung:** Modellname, Modelljahr und Akkugröße schriftlich bestätigen lassen.
+- **Leistung:** 250 W Nenndauerleistung und Abregelung bei 25 km/h für die EU-Ausführung.
+- **Gewicht:** Der Katalog nennt 24,5 kg für das Fiido C11; Aufstieg in die Wohnung oder in den Zug einplanen.
+- **Reichweite:** „bis 104 km“ ist ein Höchstwert unter Idealbedingungen, kein Alltagswert.
+- **Rückgabe:** Widerrufsfrist und Rücksendeweg vor dem Kauf lesen.
+
+## Versand, Gewährleistung und Rückgabe {#service}
+
+Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
+
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+
+## Fazit: Welches Falt-Pedelec passt zu dir?
+
+Das Fiido C11 (969 €) passt, wenn du ein Falt-Pedelec mit 55 Nm und gut 24 kg suchst; das Fiido C21 (864 €), wenn Gewicht zählt. Die Fiido C11 Straßenzulassung belegst du mit den Daten der gelieferten Ausführung, nie nur mit dem Namen.
+
+## Häufige Fragen zur Fiido C11 Straßenzulassung {#faq}
+
+### Ist das Fiido C11 straßenzugelassen?
+
+Der Katalog nennt für das Fiido C11 250 W und 25 km/h, also die Pedelec-Klasse nach EN 15194. Ein Pedelec dieser Klasse ist nach § 1 Abs. 3 StVG kein Kraftfahrzeug und braucht keine Zulassung. Für die Fiido C11 Straßenzulassung zählt nur die gelieferte EU-Ausführung; frag nach der Konformitätserklärung.
+
+### Brauche ich ein Versicherungskennzeichen?
+
+Für ein Pedelec mit höchstens 250 W Nenndauerleistung und 25 km/h Abregelung nicht. Für schnellere oder stärkere Modelle schon, sofern sie als Kraftfahrzeug gelten. Das ENGWE X26 mit 1.200 W gehört nicht zur Pedelec-Klasse.
+
+### Was bedeutet 250 W Nenndauerleistung?
+
+Es ist die Leistung, die der Motor dauerhaft abgeben darf, nicht die kurzzeitige Spitze. Das Typenschild am Motor nennt den Wert. Prospektangaben zur Spitzenleistung sind kein Beleg für die Klasse.
+
+### Wie läuft Garantie und Ersatzteilversorgung?
+
+Garantie und Ersatzteile klärst du vor dem Kauf schriftlich mit uns. Wir nennen keine pauschalen Fristen, weil sie je Modell und Hersteller verschieden sein können. Die Widerrufsbedingungen stehen in der Widerrufsbelehrung des Shops.
+
+### Ist das Modell pedelec-konform nach EN 15194?
+
+Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt).`,
+  },
+  {
+    slug: 'specialized-turbo-levo-alloy-kaufen',
+    title: 'Specialized Turbo Levo Alloy kaufen: Preise & Tipps',
+    excerpt: 'Specialized Turbo Levo Alloy kaufen: Turbo Levo und Levo SL im Katalog mit Preisen, Gewicht und Akku, dazu Alternativen von Trek, Canyon und Cube und 5 % Krypto-Rabatt.',
+    category: 'Kaufberatung',
+    date: '2026-12-16',
+    updated: '2026-12-16',
+    readTime: '10 Min. Lesezeit',
+    image: '/images/blog/blog-specialized-turbo-levo-alloy-kaufen.webp',
+    imageAlt: 'Grafik zum Specialized Turbo Levo Alloy kaufen: Turbo Levo für 4.500 €, bis 111 Nm, 700 bis 840 Wh und 24,72 kg im Katalog',
+    author: 'E-MOTO Europe Redaktion',
+    related: ['specialized-turbo-levo', 'specialized-turbo-levo-sl', 'cube-stereo-hybrid', 'cube-reaction-hybrid'],
+    content: `Wer ein **Specialized Turbo Levo Alloy kaufen** will, findet im Katalog das Specialized Turbo Levo für 4.500 €: E-MTB Fully, bis 111 Nm, 700 bis 840 Wh, 24,72 kg. Der Katalog nennt das Rahmenmaterial nicht. Auf der Herstellerseite führt Specialized dagegen eine Turbo Levo 4 Alloy mit M5-Alloy-Rahmen. Dieser Ratgeber trennt, was im Katalog steht und was nur der Hersteller sagt, und zeigt Alternativen mit Preisen.
+
+> **Hinweis:** Die Modelle in diesem Beitrag sind Pedelecs. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller und können je nach Ausführung und Modelljahr abweichen.
+
+## Specialized Turbo Levo Alloy kaufen: Für wen lohnt es sich? {#alloy}
+
+Das Turbo Levo Alloy lohnt sich für Fahrer, die ein vollwertiges Trail-E-MTB mit Fully-Fahrwerk wollen und keinen Carbon-Aufpreis zahlen möchten. Im Katalog heißt das Modell Specialized Turbo Levo (4.500 €). Ob genau die Alloy-Ausführung geliefert wird, klärst du vor der Bestellung schriftlich.
+
+| Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
+|---|---|---|---|---|---|
+| [Specialized Turbo Vado](/shop/e-bikes-pedelecs/specialized-turbo-vado/) | 2.745 € | k. A. | 70 Nm | 320–710 Wh | 28,6 kg |
+| [Specialized Turbo Levo](/shop/e-bikes-pedelecs/specialized-turbo-levo/) | 4.500 € | Specialized Full-Power | bis 111 Nm | 700–840 Wh | 24,72 kg |
+| [Specialized Turbo Levo SL](/shop/e-bikes-pedelecs/specialized-turbo-levo-sl/) | 5.919 € | Specialized SL 1.2 | 50 Nm | 320–360 Wh | 18,9 kg |
+
+„k. A.“ heißt: Der Katalog nennt den Wert nicht. Wer das [Specialized Turbo Levo kaufen](/shop/e-bikes-pedelecs/specialized-turbo-levo/) will, bekommt laut Katalog einen Motor „Specialized Full-Power“ mit bis zu 111 Nm. Das Turbo Levo SL ist mit 18,9 kg deutlich leichter, hat aber nur 50 Nm und 320 bis 360 Wh. Der Preis steigt dafür auf 5.919 €.
+
+Auf der Herstellerseite nennt Specialized für die Turbo Levo 4 Alloy 105 Nm, 810 W und 840 Wh, dazu einen Premium-M5-Alloy-Rahmen und 150 mm Federweg hinten. Der Katalog nennt für das Turbo Levo 250 W; die 810 W des Herstellers beschreiben vermutlich die Spitzenleistung. Frag deshalb nach der EU-Ausführung und der Einstufung nach EN 15194. Quelle: [Specialized Turbo Levo 4 Alloy](https://www.specialized.com/us/en/turbo-levo-4-alloy/p/4221347) (Herstellerseite, Preise dort in US-Dollar).
+
+## Turbo Levo oder Kenevo: Welcher Einsatz, welcher Federweg? {#kenevo}
+
+Das Specialized Turbo Kenevo führen wir nicht, deshalb nennen wir weder Preis noch Federweg. Das Turbo Levo ist im Katalog ein Trail-E-MTB mit Fully-Rahmen, das Turbo Levo SL die leichte Variante. Wer ein Kenevo sucht, fragt den Hersteller nach Federweg und Einsatzbereich.
+
+Als Faustregel gilt für den Kauf: Erst den Einsatz klären (Touren, Trail, Bikepark), dann Motor und Akku wählen. Mehr zur Fully-Frage steht im Ratgeber [E-Bike Fully kaufen](/magazin/e-bike-fully-kaufen/). Das [Specialized Turbo Levo SL kaufen](/shop/e-bikes-pedelecs/specialized-turbo-levo-sl/) lohnt sich, wenn dir Gewicht wichtiger ist als Drehmoment und Akkugröße.
+
+## Turbo Tero X6 und Turbo Levo 4 Pro: Was der Katalog nicht führt {#tero}
+
+Weder das Specialized Turbo Tero X6 noch ein Specialized Turbo Levo 4 Pro stehen im Katalog. Wir geben keine Preise, Gewichte oder Ausstattungen an, die wir nicht belegen können. Das einzige Specialized-Trekkingrad im Katalog ist das Turbo Vado (2.745 €, 28,6 kg, 70 Nm).
+
+Auf der Herstellerseite führt Specialized mehrere Levo-4-Ausführungen, darunter Alloy-, Comp- und S-Works-Modelle. Wer eine bestimmte Ausführung sucht, fragt vor der Bestellung an, ob sie lieferbar ist. Ein Aufpreis für „Pro“-Ausstattung lässt sich nur am Hersteller-Datenblatt belegen, nicht an unserem Katalog.
+
+## Premium-E-MTB im Preisvergleich: Alternativen zum Turbo Levo {#alternativen}
+
+Als Alternativen zum Turbo Levo kommen Trek, Canyon, Scott, Giant und Cube infrage. Das Trek Rail kostet 5.499 € und wiegt 24,3 kg; das Canyon Spectral:ON kostet 3.449 € und nennt Shimano EP801 mit 85 Nm und 800 Wh. Das Specialized Turbo Levo (4.500 €) liegt zwischen beiden.
+
+| Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
+|---|---|---|---|---|---|
+| [Canyon Spectral:ON](/shop/e-bikes-pedelecs/canyon-spectral-on/) | 3.449 € | Shimano EP801 | 85 Nm | 800 Wh | k. A. |
+| [Giant Trance E+](/shop/e-bikes-pedelecs/giant-trance-e/) | 3.439 € | Yamaha SyncDrive Pro | 85 Nm | k. A. | k. A. |
+| [Scott Patron](/shop/e-bikes-pedelecs/scott-patron/) | 4.121 € | Bosch Performance Line CX | 85 Nm | 800 Wh | 25,3 kg |
+| [Trek Rail](/shop/e-bikes-pedelecs/trek-rail/) | 5.499 € | Bosch Performance Line CX | 85 Nm | 625–800 Wh | 24,3 kg |
+
+Wer günstiger fahren will, schaut auf Cube: Das [Cube Stereo Hybrid kaufen](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) kostet 3.099 €, und das [Cube Reaction Hybrid kaufen](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) als Hardtail 3.300 €. Beide nennen Bosch Performance Line CX mit 85 Nm. Der Vergleich der Cube-Serien steht im Ratgeber [Cube Light E-MTB kaufen](/magazin/cube-light-e-mtb-kaufen/).
+
+Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Die Tabelle zeigt die Ersparnis auf den Produktpreis, ohne Versand. Alle Zahlungswege erklärt unser Ratgeber [E-Bike auf Raten kaufen](/magazin/e-bike-auf-raten-kaufen/); eine eigene Ratenzahlung bieten wir nicht an.
+
+| Modell | Preis | Ersparnis bei 5 % | Preis mit Krypto-Rabatt |
+|---|---|---|---|
+| Specialized Turbo Levo | 4.500 € | 225 € | 4.275 € |
+| Specialized Turbo Levo SL | 5.919 € | 295,95 € | 5.623,05 € |
+| Cube Stereo Hybrid | 3.099 € | 154,95 € | 2.944,05 € |
+| Cube Reaction Hybrid | 3.300 € | 165 € | 3.135 € |
+| Trek Rail | 5.499 € | 274,95 € | 5.224,05 € |
+
+![Balkendiagramm: Gewicht von Specialized Turbo Levo SL, Cube Stereo Hybrid 160, Trek Rail, Specialized Turbo Levo und Turbo Vado in Kilogramm](/images/blog/blog-specialized-turbo-levo-alloy-gewichtsvergleich.webp "Gewicht in kg laut Katalog: Specialized und Alternativen")
+
+## Rahmengröße, Akku und Service {#service-akku}
+
+Die Rahmengröße hängt von Körpergröße, Schrittlänge und Fahrstil ab. Der Katalog nennt keine Rahmengrößen. Frag beim Händler oder Hersteller nach der Größentabelle und mach eine Probefahrt, bevor du ein Rad für über 4.000 € bestellst. Der ADFC rät bei Elektrorädern dazu: [ADFC-Ratgeber zum Elektrorad-Kauf](https://www.adfc.de/artikel/elektrorad-kaufberatung).
+
+Beim Akku zählt die Kapazität: Das Turbo Levo nennt 700 bis 840 Wh, das Levo SL 320 bis 360 Wh. Ladegeräte und Ersatzakkus von Specialized führen wir nicht; ein Ersatzgerät muss der Hersteller für dein System freigeben. Mehr im Ratgeber [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/).
+
+## Wie testest du ein E-MTB-Fully vor dem Kauf? {#probefahrt}
+
+Teste ein E-MTB-Fully an einer Steigung, auf losem Untergrund und im Abstieg, und achte auf Sitzposition, Federungsansprache und Motorverhalten. Eine Probefahrt von 30 bis 45 Minuten zeigt mehr als jedes Datenblatt. Notiere dir, ob der Motor beim Antreten ruckt und ob die Reichweitenanzeige zur Akkugröße passt.
+
+Drei Dinge prüfst du am Rad selbst: Wie viel Gewicht du beim Anheben spürst (24,72 kg beim Turbo Levo, 18,9 kg beim Levo SL laut Katalog), ob die Rahmengröße zu Schrittlänge und Oberkörper passt und wie leicht sich der Akku entnehmen lässt. Frag außerdem, welche Garantie der Hersteller auf Motor und Akku gibt und wer sie abwickelt.
+
+## Häufige Fehler beim Kauf eines Premium-E-MTB {#fehler}
+
+Die häufigsten Fehler sind ein ungeklärtes Modelljahr, eine falsche Rahmengröße und fehlende Servicepartner, und sie kosten bei einem Rad über 4.000 € schnell mehrere Hundert Euro. Das lässt sich vermeiden, wenn du vor der Bestellung fünf Punkte klärst:
+
+- **Ausführung:** Alloy oder Carbon, Modelljahr, genaue Ausstattung schriftlich bestätigen lassen.
+- **Leistung:** Katalog 250 W, Hersteller 810 W: die EU-Ausführung nach EN 15194 erfragen.
+- **Gewicht:** Der Katalog nennt 24,72 kg für das Turbo Levo; die Ausführung bestimmt das Gewicht.
+- **Service:** Wer wartet Motor und Fahrwerk in deiner Nähe?
+- **Lieferung:** Per Spedition mit Termin; plane jemanden zum Abladen ein.
+
+## Versand, Gewährleistung und Rückgabe {#service}
+
+Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
+
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+
+## Fazit: Welches Specialized passt zu dir?
+
+Das Specialized Turbo Levo Alloy ist im Katalog als Turbo Levo (4.500 €) zu finden; die Alloy-Ausführung bestätigst du schriftlich. Wer Gewicht spart, schaut zum Levo SL (5.919 €). Wer sparen will, vergleicht mit Cube oder Canyon.
+
+## Häufige Fragen zum Specialized Turbo Levo Alloy {#faq}
+
+### Was kostet ein Specialized Turbo Levo Alloy?
+
+Im Katalog kostet das Specialized Turbo Levo 4.500 €. Das Rahmenmaterial nennt der Katalog nicht; frag nach der Alloy-Ausführung. Mit Krypto-Zahlung (BTC oder USDT) sparst du 5 %.
+
+### Ist das Kenevo für Einsteiger geeignet?
+
+Das Specialized Turbo Kenevo führen wir nicht, deshalb beurteilen wir es nicht. Einsteiger vergleichen Federweg, Gewicht und Servicepartner und fahren das Rad Probe.
+
+### Welche Akkugröße brauche ich?
+
+Das hängt von Strecke und Gelände ab. Das Turbo Levo nennt 700 bis 840 Wh, das Levo SL 320 bis 360 Wh. Wer lange Touren fährt, wählt die größere Kapazität; wer Gewicht spart, das SL.
+
+### Ist es ein Pedelec nach EN 15194?
+
+Der Katalog nennt für das Turbo Levo 250 W und 25 km/h; die Herstellerseite nennt 810 W. Frag nach der EU-Ausführung nach EN 15194:2017+A1:2024 (250 W, 25 km/h).
+
+### Ist das Modell pedelec-konform nach EN 15194?
+
+Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt).`,
+  },
+  {
+    slug: 'ktm-e-bikes-kaufen',
+    title: 'KTM E-Bikes kaufen: Modelle, Preise & Alternativen',
+    excerpt: 'KTM E-Bikes kaufen: das KTM Macina im Katalog, dazu Kalkhoff, Giant und Cube als Alternativen mit Preisen, Gewicht, Akku-Hinweisen und 5 % Krypto-Rabatt.',
+    category: 'Kaufberatung',
+    date: '2026-12-16',
+    updated: '2026-12-16',
+    readTime: '10 Min. Lesezeit',
+    image: '/images/blog/blog-ktm-e-bikes-kaufen.webp',
+    imageAlt: 'Grafik zu KTM E-Bikes kaufen: KTM Macina für 4.599 € mit Bosch Performance Line CX, 23,4 kg, 25 km/h und 5 % Krypto-Rabatt',
+    author: 'E-MOTO Europe Redaktion',
+    related: ['ktm-macina', 'cube-reaction-hybrid', 'cube-stereo-hybrid', 'cube-kathmandu-hybrid'],
+    content: `Wer **KTM E-Bikes kaufen** will, findet im Katalog genau ein KTM-Fahrrad: das KTM Macina für 4.599 € mit Bosch Performance Line CX, 23,4 kg und 500 bis 800 Wh. Ein KTM E-MTB führen wir nicht, wer ein KTM E-Bike kaufen will, hat im Katalog also eine klare Auswahl. Dieser Ratgeber zeigt, was KTM im Katalog heißt, wie Kalkhoff und Giant dagegen aussehen, welche Cube-Modelle sich als MTB-Alternative anbieten und wie du bei Akku und Ladegerät keinen Fehlkauf machst.
+
+> **Hinweis:** Die Modelle in diesem Beitrag sind Pedelecs. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller und können je nach Ausführung und Modelljahr abweichen.
+
+## KTM E-Bikes kaufen: Welche Modellreihe passt? {#modelle}
+
+Im Katalog steht ein KTM-Fahrrad: das KTM Macina, ein Trekking-E-Bike mit Bosch Performance Line CX, 250 W und 25 km/h. Es wiegt 23,4 kg und kostet 4.599 €. Das KTM Freeride E ist dagegen kein Fahrrad, sondern ein E-Offroad-Motorrad.
+
+| Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
+|---|---|---|---|---|---|
+| [Giant Talon E+](/shop/e-bikes-pedelecs/giant-talon-e/) | 2.599 € | k. A. | 75 Nm | 430 Wh | k. A. |
+| [Kalkhoff Endeavour](/shop/e-bikes-pedelecs/kalkhoff-endeavour/) | 2.810 € | Bosch Performance Line CX | 45 Nm | 540–600 Wh | 26,7 kg |
+| [Giant Trance E+](/shop/e-bikes-pedelecs/giant-trance-e/) | 3.439 € | Yamaha SyncDrive Pro | 85 Nm | k. A. | k. A. |
+| [Giant Explore E+](/shop/e-bikes-pedelecs/giant-explore-e/) | 4.000 € | k. A. | 85 Nm | 625–800 Wh | 29,1 kg |
+| [KTM Macina](/shop/e-bikes-pedelecs/ktm-macina/) | 4.599 € | Bosch Performance Line CX | k. A. | 500–800 Wh | 23,4 kg |
+
+„k. A.“ heißt: Der Katalog nennt den Wert nicht. Das gilt auch für das Drehmoment des Macina; frag es vor der Bestellung ab. Wer den [KTM Macina Preis](/shop/e-bikes-pedelecs/ktm-macina/) mit den Trekking-Rädern von Kalkhoff und Giant vergleicht, sieht: Das Macina ist das teuerste, aber auch das leichteste Rad der Tabelle.
+
+Das KTM Freeride E (9.999 €, 111 kg, 80 km/h, 3,9 kWh) gehört in die Kategorie der [kompletten E-Motos](/shop/komplette-e-motos/ktm-freeride-e/).
+
+> **Hinweis:** Die Fahrzeuge in diesem Beitrag sind Elektro-Motorräder, keine Pedelecs. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller und können je nach Ausführung abweichen.
+
+## KTM E-MTB: Gibt es das im Katalog? {#ktm-emtb}
+
+Ein KTM E-MTB gibt es im Katalog nicht. Wer ein KTM E-Bike kaufen will, findet dort nur das Macina als Trekking-Modell. Wer ein KTM E-MTB Bike sucht, bekommt im Katalog stattdessen E-Mountainbikes anderer Marken mit Bosch- oder Yamaha-Antrieb. Wir erfinden keine KTM-Modelle, die wir nicht führen.
+
+| Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
+|---|---|---|---|---|---|
+| [Haibike Hardseven](/shop/e-bikes-pedelecs/haibike-hardseven/) | 1.800 € | Yamaha PW-ST | 70 Nm | 630–750 Wh | k. A. |
+| [Trek Powerfly](/shop/e-bikes-pedelecs/trek-powerfly/) | 3.295 € | Bosch Performance Line CX | 85 Nm | 500–800 Wh | 24,7 kg |
+| [Focus JAM²](/shop/e-bikes-pedelecs/focus-jam/) | 3.499 € | Bosch Performance Line CX | 85 Nm | 600–800 Wh | 24,4 kg |
+| [Scott Patron](/shop/e-bikes-pedelecs/scott-patron/) | 4.121 € | Bosch Performance Line CX | 85 Nm | 800 Wh | 25,3 kg |
+
+Wer ein KTM E-MTB sucht, vergleicht am besten nach Motor, Drehmoment und Akku statt nach dem Markennamen. Mehr Hintergründe liefert unser Ratgeber [E-Bike Fully kaufen](/magazin/e-bike-fully-kaufen/).
+
+## Cube als MTB-Alternative zu KTM {#cube}
+
+Als Alternative zum KTM E-MTB bieten sich Cube-Modelle mit Bosch Performance Line CX und 85 Nm an. Wer das [Cube Reaction Hybrid kaufen](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) will, zahlt 3.300 € für ein Hardtail mit 26,9 kg. Das [Cube Stereo Hybrid kaufen](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) kostet 3.099 € als Fully. Fürs Touren gibt es das [Cube Kathmandu Hybrid kaufen](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/) für 3.599 € mit 800 Wh.
+
+Den Vergleich der Cube-Serien findest du im Ratgeber [Cube Light E-MTB kaufen](/magazin/cube-light-e-mtb-kaufen/).
+
+Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Die Tabelle zeigt die Ersparnis auf den Produktpreis, ohne Versand. Alle Zahlungswege erklärt unser Ratgeber [E-Bike auf Raten kaufen](/magazin/e-bike-auf-raten-kaufen/); eine eigene Ratenzahlung bieten wir nicht an.
+
+| Modell | Preis | Ersparnis bei 5 % | Preis mit Krypto-Rabatt |
+|---|---|---|---|
+| KTM Macina | 4.599 € | 229,95 € | 4.369,05 € |
+| Kalkhoff Endeavour | 2.810 € | 140,50 € | 2.669,50 € |
+| Cube Reaction Hybrid | 3.300 € | 165 € | 3.135 € |
+| Cube Stereo Hybrid | 3.099 € | 154,95 € | 2.944,05 € |
+| Cube Kathmandu Hybrid | 3.599 € | 179,95 € | 3.419,05 € |
+
+## Kalkhoff E-Bike kaufen: Endeavour im Vergleich {#kalkhoff}
+
+Ein Kalkhoff E-Bike im Katalog ist das Endeavour, ein Trekking-E-Bike für 2.810 € mit 26,7 kg und 540 bis 600 Wh. Der Katalog nennt als Motor Bosch Performance Line CX, daneben aber nur 45 Nm. Das passt nicht zusammen: Bosch gibt für die CX-Reihe selbst deutlich mehr an. Wir korrigieren den Wert nicht, sondern raten: Frag vor dem Kauf nach der exakten Antriebsvariante.
+
+Wer ein [Kalkhoff E-Bike kaufen](/shop/e-bikes-pedelecs/kalkhoff-endeavour/) will, bekommt für 2.810 € ein Rad, das 1.789 € weniger kostet als das KTM Macina. Dafür wiegt es 3,3 kg mehr. Willst du ein E-Bike Kalkhoff kaufen, das du auch im Alltag nutzt, passt das Endeavour in dieses Profil. Ob es zu deinem Einsatz passt, entscheidest du an Ausstattung und Probefahrt.
+
+## Akku für E-Bike Kalkhoff und Giant Ladegerät: Was passt wirklich? {#akku}
+
+Ein Akku für ein E-Bike von Kalkhoff muss zum Antriebssystem des Rads passen, nicht nur zur Marke. Beim Endeavour nennt der Katalog 540 bis 600 Wh. Akkus und Ladegeräte einzelner Fahrradmarken führen wir nicht; wir geben deshalb keine Kompatibilitätsliste an.
+
+Dasselbe gilt für ein Giant Ladegerät fürs E-Bike: Das Ladegerät gehört zum Akkusystem des jeweiligen Modells. Giant Talon E+ (430 Wh), Trance E+ und Explore E+ (625 bis 800 Wh) nennen im Katalog unterschiedliche Kapazitäten. Prüfe vier Punkte:
+
+1. **Akkusystem und Modelljahr:** exakte Bezeichnung beim Hersteller erfragen.
+2. **Originalgerät:** Ein Ersatzgerät muss der Hersteller für dein System freigeben.
+3. **Ladestrom:** Er bestimmt die Ladezeit; die Herstellerangabe zählt.
+4. **Lagerung:** Lithium-Akkus trocken und bei moderater Temperatur laden und lagern.
+
+Mehr dazu steht im Ratgeber [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/). Zum Antrieb gibt es das Video [Performance Line CX | Power meets Control](https://www.youtube.com/watch?v=oZDiPHsHXMY) vom Kanal Bosch eBike Systems.
+
+## Giant, Haibike & Co.: Alternativen im Preisvergleich {#alternativen}
+
+Als Alternativen zu KTM bieten sich Giant, Haibike, Trek und Focus an. Das günstigste Rad der beiden Tabellen ist das Haibike Hardseven für 1.800 € (Yamaha PW-ST, 70 Nm). Das Giant Talon E+ kostet 2.599 € bei 75 Nm und 430 Wh; das Giant Explore E+ kostet 4.000 € und gibt eine Reichweite bis 200 km an.
+
+Der Preisabstand zum Macina ist groß: Das Haibike Hardseven kostet 2.799 € weniger, bietet aber 5 Nm weniger Drehmoment als das Giant Talon E+. Die Reichweitenangabe des Giant Explore E+ ist eine Herstellerangabe aus dem Katalog; die reale Reichweite hängt von Fahrer, Gelände und Unterstützungsstufe ab. Mehr Trekking-Modelle zeigt der Ratgeber [Trekking E-Bike kaufen](/magazin/trekking-e-bike-kaufen/).
+
+![Balkendiagramm: Katalogpreise von KTM Macina, Kalkhoff Endeavour, Giant Talon E+, Haibike Hardseven und Cube Reaction Hybrid in Euro](/images/blog/blog-ktm-e-bikes-preisvergleich.webp "Preise in Euro laut Katalog: KTM Macina und Alternativen")
+
+## Kaufcheck: Garantie, Service und Lieferung {#kaufcheck}
+
+Vor dem Kauf eines KTM E-Bikes oder eines Alternativmodells klärst du fünf Punkte. Der Katalog nennt sie nicht überall, und ein Fehlkauf lässt sich so vermeiden:
+
+- **Variante:** Welche Ausstattung und welches Modelljahr bekommst du genau? Schriftlich bestätigen lassen.
+- **Drehmoment:** Beim KTM Macina fehlt die Angabe, beim Kalkhoff Endeavour passt sie nicht zum Motor.
+- **Rahmengröße:** Der Katalog nennt keine Größen; frag beim Hersteller oder Händler nach.
+- **Service:** Wer repariert das Rad und den Antrieb in deiner Nähe? Das klärst du vor dem Kauf.
+- **Lieferung:** Per Spedition mit Termin; plane jemanden zum Abladen ein.
+
+Die Hersteller informieren auf ihren Seiten über ihre Modelle: [KTM Bikes](https://www.ktm-bikes.at/ktm-bike/macina-style-610.html) zeigt ein Macina-Modell, [Kalkhoff](https://www.kalkhoff-bikes.com/de_de) die aktuelle Reihe. Der ADFC rät bei Elektrorädern zur Probefahrt: [ADFC-Ratgeber zum Elektrorad-Kauf](https://www.adfc.de/artikel/elektrorad-kaufberatung).
+
+## Versand, Gewährleistung und Rückgabe {#service}
+
+Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
+
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+
+## Fazit: Welches Rad passt zu dir?
+
+KTM E-Bikes kaufen heißt im Katalog: das Macina für 4.599 €. Das KTM E-Bike kaufen ist damit eine klare Entscheidung für ein Trekking-Rad. Wer ein KTM E-MTB sucht, vergleicht mit Cube, Trek oder Focus. Wer günstiger fahren will, schaut zum Kalkhoff Endeavour oder zum Giant Talon E+. Bei Akku und Ladegerät gilt: nur Originalteile für dein System.
+
+## Häufige Fragen zu KTM E-Bikes {#faq}
+
+### Was kostet ein KTM E-MTB?
+
+Ein KTM E-MTB führen wir nicht. Das einzige KTM-Fahrrad im Katalog ist das Macina für 4.599 €. Wer KTM E-Bikes kaufen will, klärt Drehmoment und Ausstattung vorher. Mit Krypto-Zahlung (BTC oder USDT) sparst du 5 %.
+
+### Ist Kalkhoff günstiger als KTM?
+
+Im Katalog ja: Das Kalkhoff Endeavour kostet 2.810 €, das KTM Macina 4.599 €. Das Macina wiegt mit 23,4 kg weniger als das Endeavour mit 26,7 kg. Wer ein Kalkhoff E-Bike kaufen will, fragt die genaue Antriebsvariante ab.
+
+### Wie lange hält der Akku?
+
+Das hängt von Kapazität, Gelände und Unterstützungsstufe ab. Der Katalog nennt Kapazitäten, aber keine Garantiewerte pro Akku. Beim Akku für ein E-Bike von Kalkhoff oder KTM zählt die Herstellerangabe zu Ladezyklen und Pflege.
+
+### Gibt es Ladegeräte einzeln zu kaufen?
+
+Ladegeräte für einzelne Marken führen wir nicht, auch kein Giant Ladegerät fürs E-Bike. Das Ladegerät muss zum Akkusystem des Modells passen; frag den Hersteller nach der freigegebenen Variante.
+
+### Ist das Modell pedelec-konform nach EN 15194?
+
+Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt).`,
+  },
+  {
     slug: 'cube-light-e-mtb-kaufen',
     title: 'Cube Light E-MTB kaufen: Modelle, Preise, Ladegerät',
     excerpt: 'Cube Light E-MTB kaufen: Reaction und Stereo mit Bosch CX im Katalogvergleich, dazu Preise, Gewicht, Ladegerät-Hinweise und leichte Alternativen mit 5 % Krypto-Rabatt.',
@@ -5836,6 +6854,342 @@ export const SEO = {
     }
   },
   posts: {
+    'best-ebike-conversion-kit': {
+      'de': {
+        title: 'Best Ebike Conversion Kit: Umbausatz richtig wählen',
+        description: 'Best Ebike Conversion Kit finden: Nabenmotor oder Mittelmotor, 250 W oder Offroad, Kits ab 482 €, Regeln in EU und UK und Lieferumfang im Vergleich.'
+      },
+      'de-CH': {
+        title: 'Best Ebike Conversion Kit: Umbausatz richtig wählen',
+        description: 'Best Ebike Conversion Kit finden: Nabenmotor oder Mittelmotor, 250 W oder Offroad, Kits ab 482 €, Regeln in EU und UK und Lieferumfang im Vergleich.'
+      },
+      'en': {
+        title: 'Best Ebike Conversion Kit: Buy the Right Kit',
+        description: 'Best ebike conversion kit: hub or mid-drive, 250 W or off-road, kits from €482, UK and EU rules and what is in the box, compared before you buy.'
+      },
+      'fr': {
+        title: 'Meilleur kit de conversion vélo électrique',
+        description: 'Meilleur kit de conversion pour vélo électrique : moyeu ou central, 250 W ou tout-terrain, kits dès 482 €, règles UE et Royaume-Uni et contenu.'
+      },
+      'it': {
+        title: 'Miglior kit di conversione e-bike: guida',
+        description: 'Miglior kit di conversione per e-bike: mozzo o centrale, 250 W o off-road, kit da 482 €, regole UE e Regno Unito e contenuto a confronto.'
+      },
+      'es': {
+        title: 'Mejor kit de conversión para e-bike: guía',
+        description: 'Mejor kit de conversión para e-bike: buje o central, 250 W o todoterreno, kits desde 482 €, normas UE y Reino Unido y contenido comparado.'
+      },
+      'pt': {
+        title: 'Melhor kit de conversão para e-bike: guia',
+        description: 'Melhor kit de conversão para e-bike: cubo ou central, 250 W ou todo-o-terreno, kits desde 482 €, regras UE e Reino Unido e conteúdo comparado.'
+      },
+      'nl': {
+        title: 'Beste e-bike ombouwset: zo kies je goed',
+        description: 'Beste e-bike ombouwset: naaf of middenmotor, 250 W of offroad, sets vanaf € 482, regels in EU en VK en de inhoud vergeleken voor je koopt.'
+      },
+      'pl': {
+        title: 'Najlepszy zestaw do przebudowy roweru',
+        description: 'Najlepszy zestaw do przebudowy roweru: piasta czy centralny, 250 W czy off-road, zestawy od 482 €, zasady UE i UK oraz zawartość zestawu.'
+      },
+      'cs': {
+        title: 'Nejlepší sada k přestavbě elektrokola',
+        description: 'Nejlepší sada k přestavbě elektrokola: náboj nebo středový motor, 250 W či off-road, sady od 482 €, pravidla EU a UK a obsah balení.'
+      }
+    },
+    'electric-dirt-bikes-for-sale': {
+      'de': {
+        title: 'Electric Dirt Bikes for sale: Modelle & Preise',
+        description: 'Electric Dirt Bikes for sale: elektrische Dirtbikes von 3.350 € bis 7.820 €, Leistung, Akku und Gewicht im Vergleich. Nur für Privatgelände.'
+      },
+      'de-CH': {
+        title: 'Electric Dirt Bikes for sale: Modelle & Preise',
+        description: 'Electric Dirt Bikes for sale: elektrische Dirtbikes von 3.350 € bis 7.820 €, Leistung, Akku und Gewicht im Vergleich. Nur für Privatgelände.'
+      },
+      'en': {
+        title: 'Electric Dirt Bikes for Sale: Best Picks & Prices',
+        description: 'Electric dirt bikes for sale from €3,350 to €7,820: power, battery and weight compared, UK rules and ADR 9 shipping. Off-road use only.'
+      },
+      'fr': {
+        title: 'Motos cross électriques à vendre : prix et choix',
+        description: 'Motos cross électriques à vendre de 3 350 € à 7 820 € : puissance, batterie et poids comparés, règles UK et transport ADR 9. Tout-terrain seulement.'
+      },
+      'it': {
+        title: 'Moto da cross elettriche in vendita: prezzi',
+        description: 'Moto da cross elettriche in vendita da 3.350 € a 7.820 €: potenza, batteria e peso a confronto, regole UK e spedizione ADR 9. Solo fuoristrada.'
+      },
+      'es': {
+        title: 'Motos de cross eléctricas en venta: precios',
+        description: 'Motos de cross eléctricas en venta de 3.350 € a 7.820 €: potencia, batería y peso comparados, normas UK y envío ADR 9. Solo todoterreno.'
+      },
+      'pt': {
+        title: 'Motos de cross elétricas à venda: preços',
+        description: 'Motos de cross elétricas à venda de 3.350 € a 7.820 €: potência, bateria e peso comparados, regras UK e envio ADR 9. Só todo-o-terreno.'
+      },
+      'nl': {
+        title: 'Elektrische crossmotoren te koop: prijzen',
+        description: 'Elektrische crossmotoren te koop van € 3.350 tot € 7.820: vermogen, accu en gewicht vergeleken, UK-regels en ADR 9-verzending. Alleen offroad.'
+      },
+      'pl': {
+        title: 'Elektryczne motocrossy na sprzedaż: ceny',
+        description: 'Elektryczne motocrossy na sprzedaż od 3 350 € do 7 820 €: moc, bateria i waga w porównaniu, zasady UK i transport ADR 9. Tylko off-road.'
+      },
+      'cs': {
+        title: 'Elektrické motokrosy na prodej: ceny a modely',
+        description: 'Elektrické motokrosy na prodej od 3 350 € do 7 820 €: výkon, baterie a hmotnost ve srovnání, pravidla UK a přeprava ADR 9. Jen off-road.'
+      }
+    },
+    'e-bikes-online-kaufen': {
+      'de': {
+        title: 'E-Bikes online kaufen: Günstig & sicher bestellen',
+        description: 'E-Bikes online kaufen: Preise ab 582 €, Akku, Lieferung per Spedition, Widerruf und Zahlarten erklärt, mit 5 % Krypto-Rabatt und Kaufcheck.'
+      },
+      'de-CH': {
+        title: 'E-Bikes online kaufen: Günstig & sicher bestellen',
+        description: 'E-Bikes online kaufen: Preise ab 582 €, Akku, Lieferung per Spedition, Widerruf und Zahlarten erklärt, mit 5 % Krypto-Rabatt und Kaufcheck.'
+      },
+      'en': {
+        title: 'Buy E-Bikes Online: Order Cheaply and Safely',
+        description: 'Buy e-bikes online: prices from €582, battery, freight delivery, withdrawal and payment methods explained, with a 5% crypto discount and a buying check.'
+      },
+      'fr': {
+        title: 'Acheter des vélos électriques en ligne : le guide',
+        description: 'Acheter des vélos électriques en ligne : prix dès 582 €, batterie, livraison, rétractation et paiements expliqués, avec 5 % de remise crypto.'
+      },
+      'it': {
+        title: 'Comprare e-bike online: ordinare bene e sicuri',
+        description: 'Comprare e-bike online: prezzi da 582 €, batteria, consegna, recesso e pagamenti spiegati, con 5 % di sconto cripto e controllo acquisto.'
+      },
+      'es': {
+        title: 'Comprar e-bikes online: barato y con seguridad',
+        description: 'Comprar e-bikes online: precios desde 582 €, batería, entrega, desistimiento y pagos explicados, con 5 % de descuento cripto y lista de comprobación.'
+      },
+      'pt': {
+        title: 'Comprar e-bikes online: barato e com segurança',
+        description: 'Comprar e-bikes online: preços desde 582 €, bateria, entrega, livre resolução e pagamentos explicados, com 5 % de desconto cripto e lista de verificação.'
+      },
+      'nl': {
+        title: 'E-bikes online kopen: goedkoop en veilig bestellen',
+        description: 'E-bikes online kopen: prijzen vanaf € 582, accu, levering, herroeping en betaalmethoden uitgelegd, met 5% cryptokorting en aankoopcheck.'
+      },
+      'pl': {
+        title: 'Kupić rowery elektryczne online: tanio i pewnie',
+        description: 'Kupić rowery elektryczne online: ceny od 582 €, bateria, dostawa, odstąpienie i płatności wyjaśnione, z 5 % rabatu krypto i kontrolą zakupu.'
+      },
+      'cs': {
+        title: 'Koupit elektrokola online: levně a bezpečně',
+        description: 'Koupit elektrokola online: ceny od 582 €, baterie, doručení, odstoupení a platby vysvětleny, se slevou 5 % za krypto a kontrolou koupě.'
+      }
+    },
+    'e-bike-motor-kaufen-mittelmotor': {
+      'de': {
+        title: 'E-Bike Motor kaufen: Mittelmotor-Guide mit Preisen',
+        description: 'E-Bike Motor kaufen: Mittelmotor, Nabenmotor oder Umbausatz? Bafang-Kits ab 482 €, Pedelec-Regeln und fertige E-Bikes mit Bosch CX im Vergleich.'
+      },
+      'de-CH': {
+        title: 'E-Bike Motor kaufen: Mittelmotor-Guide mit Preisen',
+        description: 'E-Bike Motor kaufen: Mittelmotor, Nabenmotor oder Umbausatz? Bafang-Kits ab 482 €, Pedelec-Regeln und fertige E-Bikes mit Bosch CX im Vergleich.'
+      },
+      'en': {
+        title: 'Buy an E-Bike Motor: Mid-Drive Guide with Prices',
+        description: 'Buy an e-bike motor: mid-drive, hub motor or conversion kit? Bafang kits from €482, pedelec rules and ready-made e-bikes with Bosch CX compared.'
+      },
+      'fr': {
+        title: 'Acheter un moteur de vélo électrique : guide et prix',
+        description: 'Acheter un moteur de vélo électrique : central, moyeu ou kit ? Kits Bafang dès 482 €, règles pedelec et vélos complets avec Bosch CX comparés.'
+      },
+      'it': {
+        title: 'Comprare un motore per e-bike: guida e prezzi',
+        description: 'Comprare un motore per e-bike: centrale, al mozzo o kit? Kit Bafang da 482 €, regole pedelec e bici complete con Bosch CX a confronto.'
+      },
+      'es': {
+        title: 'Comprar un motor de e-bike: guía y precios',
+        description: 'Comprar un motor de e-bike: ¿central, de buje o kit? Kits Bafang desde 482 €, normas pedelec y bicis completas con Bosch CX comparadas.'
+      },
+      'pt': {
+        title: 'Comprar um motor de e-bike: guia e preços',
+        description: 'Comprar um motor de e-bike: central, de cubo ou kit? Kits Bafang desde 482 €, regras pedelec e bicicletas completas com Bosch CX comparadas.'
+      },
+      'nl': {
+        title: 'E-bike motor kopen: middenmotorgids met prijzen',
+        description: 'E-bike motor kopen: middenmotor, naafmotor of ombouwset? Bafang-sets vanaf € 482, pedelecregels en complete e-bikes met Bosch CX vergeleken.'
+      },
+      'pl': {
+        title: 'Kup silnik do e-bike: centralny, piasta i ceny',
+        description: 'Kup silnik do roweru elektrycznego: centralny, w piaście czy zestaw? Zestawy Bafang od 482 €, zasady pedelec i gotowe rowery z Bosch CX.'
+      },
+      'cs': {
+        title: 'Koupit motor na elektrokolo: průvodce a ceny',
+        description: 'Koupit motor na elektrokolo: středový, v náboji, nebo sada? Sady Bafang od 482 €, pravidla pedelec a hotová elektrokola s Bosch CX.'
+      }
+    },
+    'pedelec-s-kaufen-s-pedelec-45-kmh': {
+      'de': {
+        title: 'Pedelec S kaufen: S-Pedelec 45 km/h Regeln & Tipps',
+        description: 'Pedelec S kaufen: Was für ein S-Pedelec mit 45 km/h gilt, welche Kosten dazukommen und welche kräftigen 25-km/h-Pedelecs im Katalog die Alternative sind.'
+      },
+      'de-CH': {
+        title: 'Pedelec S kaufen: S-Pedelec 45 km/h Regeln & Tipps',
+        description: 'Pedelec S kaufen: Was für ein S-Pedelec mit 45 km/h gilt, welche Kosten dazukommen und welche kräftigen 25-km/h-Pedelecs im Katalog die Alternative sind.'
+      },
+      'en': {
+        title: 'Buy a Pedelec S: S-Pedelec 45 km/h Rules and Tips',
+        description: 'Buy a Pedelec S: what applies to an S-pedelec at 45 km/h, which costs come on top and which powerful 25 km/h pedelecs in the catalogue are the alternative.'
+      },
+      'fr': {
+        title: 'Acheter un Pedelec S : S-Pedelec 45 km/h, règles',
+        description: 'Acheter un Pedelec S : ce qui vaut pour un S-Pedelec à 45 km/h, quels coûts s\'ajoutent et quels pedelecs puissants à 25 km/h du catalogue sont l\'alternative.'
+      },
+      'it': {
+        title: 'Comprare un Pedelec S: S-Pedelec 45 km/h, regole',
+        description: 'Comprare un Pedelec S: cosa vale per un S-Pedelec a 45 km/h, quali costi si aggiungono e quali pedelec potenti a 25 km/h del catalogo sono l\'alternativa.'
+      },
+      'es': {
+        title: 'Comprar Pedelec S: S-Pedelec 45 km/h y normas',
+        description: 'Comprar un Pedelec S: qué rige para un S-Pedelec de 45 km/h, qué costes se suman y qué pedelecs potentes de 25 km/h del catálogo son la alternativa.'
+      },
+      'pt': {
+        title: 'Comprar Pedelec S: S-Pedelec 45 km/h e regras',
+        description: 'Comprar uma Pedelec S: o que vale para uma S-Pedelec de 45 km/h, que custos se somam e que pedelecs potentes de 25 km/h do catálogo são a alternativa.'
+      },
+      'nl': {
+        title: 'Pedelec S kopen: S-pedelec 45 km/h, regels en tips',
+        description: 'Een Pedelec S kopen: wat geldt voor een S-pedelec van 45 km/h, welke kosten erbij komen en welke krachtige 25 km/h-pedelecs in de catalogus het alternatief zijn.'
+      },
+      'pl': {
+        title: 'Kup Pedelec S: S-pedelec 45 km/h, zasady i porady',
+        description: 'Kup Pedelec S: co obowiązuje S-pedelec 45 km/h, jakie koszty dochodzą i które mocne pedelece 25 km/h z katalogu są alternatywą.'
+      },
+      'cs': {
+        title: 'Koupit Pedelec S: S-pedelec 45 km/h, pravidla',
+        description: 'Koupit Pedelec S: co platí pro S-pedelec na 45 km/h, jaké náklady přibydou a které silné pedelecy 25 km/h z katalogu jsou alternativou.'
+      }
+    },
+    'fiido-c11-strassenzulassung': {
+      'de': {
+        title: 'Fiido C11 Straßenzulassung: Fakten vor dem Kauf',
+        description: 'Fiido C11 Straßenzulassung: Was das Pedelec-Recht verlangt, wie du 250 W und 25 km/h prüfst und wo Fiido und ENGWE im Katalog stehen.'
+      },
+      'de-CH': {
+        title: 'Fiido C11 Strassenzulassung: Fakten vor dem Kauf',
+        description: 'Fiido C11 Strassenzulassung: Was das Pedelec-Recht verlangt, wie du 250 W und 25 km/h prüfst und wo Fiido und ENGWE im Katalog stehen.'
+      },
+      'en': {
+        title: 'Fiido C11 Road Legality: Facts Before You Buy',
+        description: 'Fiido C11 road legality in Germany: what pedelec law requires, how to check 250 W and 25 km/h, and where Fiido and ENGWE stand in the catalogue.'
+      },
+      'fr': {
+        title: 'Fiido C11 homologation routière : faits avant achat',
+        description: 'Fiido C11 homologation routière : ce que exige le droit des pedelecs, comment vérifier 250 W et 25 km/h et où se situent Fiido et ENGWE au catalogue.'
+      },
+      'it': {
+        title: 'Fiido C11 omologazione stradale: fatti prima di comprare',
+        description: 'Fiido C11 omologazione stradale: cosa richiede il diritto dei pedelec, come verificare 250 W e 25 km/h e dove stanno Fiido ed ENGWE nel catalogo.'
+      },
+      'es': {
+        title: 'Fiido C11 homologación vial: datos antes de comprar',
+        description: 'Fiido C11 homologación vial: qué exige el derecho de los pedelec, cómo comprobar 250 W y 25 km/h y dónde están Fiido y ENGWE en el catálogo.'
+      },
+      'pt': {
+        title: 'Fiido C11 homologação rodoviária: factos antes de comprar',
+        description: 'Fiido C11 homologação rodoviária: o que exige o direito dos pedelec, como verificar 250 W e 25 km/h e onde estão Fiido e ENGWE no catálogo.'
+      },
+      'nl': {
+        title: 'Fiido C11 wegtoelating: feiten voor je koopt',
+        description: 'Fiido C11 wegtoelating: wat het pedelecrecht eist, hoe je 250 W en 25 km/h controleert en waar Fiido en ENGWE in de catalogus staan.'
+      },
+      'pl': {
+        title: 'Fiido C11 homologacja drogowa: fakty przed zakupem',
+        description: 'Fiido C11 homologacja drogowa: czego wymaga prawo o pedelecach, jak sprawdzić 250 W i 25 km/h i gdzie w katalogu stoją Fiido i ENGWE.'
+      },
+      'cs': {
+        title: 'Fiido C11 silniční homologace: fakta před koupí',
+        description: 'Fiido C11 silniční homologace: co vyžaduje právo pro pedelecy, jak ověřit 250 W a 25 km/h a kde jsou Fiido a ENGWE v katalogu.'
+      }
+    },
+    'specialized-turbo-levo-alloy-kaufen': {
+      'de': {
+        title: 'Specialized Turbo Levo Alloy kaufen: Preise & Tipps',
+        description: 'Specialized Turbo Levo Alloy kaufen: Turbo Levo ab 4.500 € im Katalog, dazu Levo SL, Alternativen von Trek, Canyon und Cube sowie 5 % Krypto-Rabatt.'
+      },
+      'de-CH': {
+        title: 'Specialized Turbo Levo Alloy kaufen: Preise & Tipps',
+        description: 'Specialized Turbo Levo Alloy kaufen: Turbo Levo ab 4.500 € im Katalog, dazu Levo SL, Alternativen von Trek, Canyon und Cube sowie 5 % Krypto-Rabatt.'
+      },
+      'en': {
+        title: 'Buy Specialized Turbo Levo Alloy: Prices and Tips',
+        description: 'Buy a Specialized Turbo Levo Alloy: Turbo Levo from €4,500 in the catalogue, plus Levo SL, alternatives from Trek, Canyon and Cube and a 5% crypto discount.'
+      },
+      'fr': {
+        title: 'Acheter Specialized Turbo Levo Alloy : prix et conseils',
+        description: 'Acheter un Specialized Turbo Levo Alloy : Turbo Levo dès 4 500 € au catalogue, plus Levo SL, alternatives Trek, Canyon et Cube et remise crypto de 5 %.'
+      },
+      'it': {
+        title: 'Comprare Specialized Turbo Levo Alloy: prezzi e consigli',
+        description: 'Comprare una Specialized Turbo Levo Alloy: Turbo Levo da 4.500 € nel catalogo, più Levo SL, alternative Trek, Canyon e Cube e sconto cripto del 5 %.'
+      },
+      'es': {
+        title: 'Comprar Specialized Turbo Levo Alloy: precios y consejos',
+        description: 'Comprar una Specialized Turbo Levo Alloy: Turbo Levo desde 4.500 € en el catálogo, más Levo SL, alternativas Trek, Canyon y Cube y 5 % de descuento cripto.'
+      },
+      'pt': {
+        title: 'Comprar Specialized Turbo Levo Alloy: preços e dicas',
+        description: 'Comprar uma Specialized Turbo Levo Alloy: Turbo Levo desde 4.500 € no catálogo, mais Levo SL, alternativas Trek, Canyon e Cube e desconto cripto de 5 %.'
+      },
+      'nl': {
+        title: 'Specialized Turbo Levo Alloy kopen: prijzen en tips',
+        description: 'Een Specialized Turbo Levo Alloy kopen: Turbo Levo vanaf € 4.500 in de catalogus, plus Levo SL, alternatieven van Trek, Canyon en Cube en 5% cryptokorting.'
+      },
+      'pl': {
+        title: 'Kup Specialized Turbo Levo Alloy: ceny i porady',
+        description: 'Kup Specialized Turbo Levo Alloy: Turbo Levo od 4 500 € w katalogu, plus Levo SL, alternatywy Trek, Canyon i Cube oraz 5% rabatu krypto.'
+      },
+      'cs': {
+        title: 'Koupit Specialized Turbo Levo Alloy: ceny a tipy',
+        description: 'Koupit Specialized Turbo Levo Alloy: Turbo Levo od 4 500 € v katalogu, plus Levo SL, alternativy Trek, Canyon a Cube a 5% sleva za krypto.'
+      }
+    },
+    'ktm-e-bikes-kaufen': {
+      'de': {
+        title: 'KTM E-Bikes kaufen: Modelle, Preise & Alternativen',
+        description: 'KTM E-Bikes kaufen: das KTM Macina für 4.599 € im Katalog, dazu Kalkhoff, Giant und Cube im Preisvergleich mit Akku-Tipps und 5 % Krypto-Rabatt.'
+      },
+      'de-CH': {
+        title: 'KTM E-Bikes kaufen: Modelle, Preise & Alternativen',
+        description: 'KTM E-Bikes kaufen: das KTM Macina für 4.599 € im Katalog, dazu Kalkhoff, Giant und Cube im Preisvergleich mit Akku-Tipps und 5 % Krypto-Rabatt.'
+      },
+      'en': {
+        title: 'Buy KTM E-Bikes: Models, Prices and Alternatives',
+        description: 'Buy KTM e-bikes: the KTM Macina at €4,599 in the catalogue, plus Kalkhoff, Giant and Cube compared by price, with battery tips and a 5% crypto discount.'
+      },
+      'fr': {
+        title: 'Acheter des vélos électriques KTM : prix et alternatives',
+        description: 'Acheter des vélos électriques KTM : le KTM Macina à 4 599 € au catalogue, plus Kalkhoff, Giant et Cube comparés, avec conseils batterie et remise crypto de 5 %.'
+      },
+      'it': {
+        title: 'Comprare e-bike KTM: modelli, prezzi e alternative',
+        description: 'Comprare e-bike KTM: la KTM Macina a 4.599 € nel catalogo, più Kalkhoff, Giant e Cube a confronto di prezzo, con consigli sulla batteria e sconto cripto del 5 %.'
+      },
+      'es': {
+        title: 'Comprar e-bikes KTM: modelos, precios y alternativas',
+        description: 'Comprar e-bikes KTM: la KTM Macina por 4.599 € en el catálogo, más Kalkhoff, Giant y Cube comparadas por precio, con consejos de batería y 5 % de descuento cripto.'
+      },
+      'pt': {
+        title: 'Comprar e-bikes KTM: modelos, preços e alternativas',
+        description: 'Comprar e-bikes KTM: a KTM Macina por 4.599 € no catálogo, mais Kalkhoff, Giant e Cube comparadas por preço, com dicas de bateria e desconto cripto de 5 %.'
+      },
+      'nl': {
+        title: 'KTM e-bikes kopen: modellen, prijzen en alternatieven',
+        description: 'KTM e-bikes kopen: de KTM Macina voor € 4.599 in de catalogus, plus Kalkhoff, Giant en Cube vergeleken op prijs, met accu-tips en 5% cryptokorting.'
+      },
+      'pl': {
+        title: 'Kup rowery elektryczne KTM: modele, ceny, alternatywy',
+        description: 'Kup rowery elektryczne KTM: KTM Macina za 4 599 € w katalogu, plus Kalkhoff, Giant i Cube w porównaniu cen, z poradami o baterii i 5% rabatu krypto.'
+      },
+      'cs': {
+        title: 'Koupit elektrokola KTM: modely, ceny a alternativy',
+        description: 'Koupit elektrokola KTM: KTM Macina za 4 599 € v katalogu, plus Kalkhoff, Giant a Cube ve srovnání cen, s tipy k baterii a 5% slevou za krypto.'
+      }
+    },
     'cube-light-e-mtb-kaufen': {
       'de': {
         title: 'Cube Light E-MTB kaufen: Modelle, Preise, Ladegerät',
