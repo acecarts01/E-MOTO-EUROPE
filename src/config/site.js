@@ -3719,6 +3719,276 @@ export const PRODUCTS = [
 
 export const POSTS = [
   {
+    slug: 'cube-light-e-mtb-kaufen',
+    title: 'Cube Light E-MTB kaufen: Modelle, Preise, Ladegerät',
+    excerpt: 'Cube Light E-MTB kaufen: Reaction und Stereo mit Bosch CX im Katalogvergleich, dazu Preise, Gewicht, Ladegerät-Hinweise und leichte Alternativen mit 5 % Krypto-Rabatt.',
+    category: 'Kaufberatung',
+    date: '2026-12-16',
+    updated: '2026-12-16',
+    readTime: '10 Min. Lesezeit',
+    image: '/images/blog/blog-cube-light-e-mtb-kaufen.webp',
+    imageAlt: 'Grafik zum Cube Light E-MTB kaufen: vier Cube E-MTBs ab 2.379 €, leichtestes Modell 23,9 kg, Bosch Performance Line CX mit 85 Nm',
+    author: 'E-MOTO Europe Redaktion',
+    related: ['cube-stereo-hybrid', 'cube-reaction-hybrid', 'cube-kathmandu-hybrid', 'ktm-macina'],
+    content: `Wer ein **Cube Light E-MTB kaufen** will, stößt im Katalog auf eine Lücke: Eine Cube-Serie namens „Light“ führen wir nicht. Vier Cube-E-MTBs stehen im Katalog, vom Reaction Hybrid Pro für 2.379 € bis zum Stereo Hybrid 160 für 4.200 €; das leichteste davon wiegt 23,9 kg. Dieser Ratgeber ordnet die Cube-Serien, nennt Preise, erklärt die Ladegerät-Frage und zeigt, welche Modelle im Katalog wirklich leicht sind.
+
+> **Hinweis:** Die Modelle in diesem Beitrag sind Pedelecs. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller und können je nach Ausführung und Modelljahr abweichen.
+
+## Cube Light E-MTB kaufen: Welche Serie ist das richtige Modell? {#serie}
+
+Ein Cube Light E-MTB gibt es im Katalog nicht als eigene Serie. Cube-E-MTBs sind dort Reaction (Hardtail), Stereo und Stereo 160 (Fully), alle mit Bosch Performance Line CX und 85 Nm. Das leichteste Modell ist das Stereo Hybrid 160 mit 23,9 kg. Ein Hardtail wie das Reaction Hybrid wiegt 26,9 kg.
+
+| Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
+|---|---|---|---|---|---|
+| [Cube Reaction Hybrid Pro](/shop/e-bikes-pedelecs/cube-reaction-hybrid-pro/) | 2.379 € | Bosch Performance Line CX | 85 Nm | 800 Wh | 26,9 kg |
+| [Cube Stereo Hybrid](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) | 3.099 € | Bosch Performance Line CX | 85 Nm | 625–750 Wh | k. A. |
+| [Cube Reaction Hybrid](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) | 3.300 € | Bosch Performance Line CX | 85 Nm | 600–800 Wh | 26,9 kg |
+| [Cube Stereo Hybrid 160](/shop/e-bikes-pedelecs/cube-stereo-hybrid-160/) | 4.200 € | Bosch Performance Line CX | 85 Nm | 750 Wh | 23,9 kg |
+
+„k. A.“ bedeutet: Der Katalog nennt diesen Wert nicht. Die Preise sind Shop-Preise inklusive 19 % MwSt. Wer das [Cube Stereo Hybrid kaufen](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) will, muss wissen: Der Katalog nennt dafür kein Gewicht; frag es vor der Bestellung ab.
+
+Die Wahl zwischen Hardtail und Fully hängt vom Gelände ab: Das Hardtail ist einfacher und im Katalog günstiger, das Fully bietet mehr Komfort auf ruppigen Trails. Eine ausführliche Entscheidungshilfe findest du in unserem Ratgeber [E-Bike Fully kaufen](/magazin/e-bike-fully-kaufen/).
+
+## Cube E-Bike günstig kaufen: Worauf du bei Rabatten achtest {#preis}
+
+Ein Cube E-Bike günstig kaufen heißt: Preise vergleichen und nicht auf Rabattversprechen vertrauen. Das günstigste Cube-E-MTB im Katalog ist das Reaction Hybrid Pro für 2.379 €. Auffällig: Das normale Reaction Hybrid kostet 3.300 €, also 921 € mehr, obwohl beide 26,9 kg wiegen und denselben Motor nennen.
+
+Das ist ein Datenpunkt, den du vor dem Kauf klärst: Frag nach der genauen Ausstattung (Akkugröße, Federgabel, Bremsen) beider Varianten. Der Katalog nennt für das Pro 800 Wh, für das Reaction Hybrid 600 bis 800 Wh. Wir erfinden keine Rabatte und keine Streichpreise.
+
+Sparen kannst du bei der Zahlung: Mit BTC oder USDT erhältst du 5 %.
+
+Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Die Tabelle zeigt die Ersparnis auf den Produktpreis, ohne Versand. Alle Zahlungswege erklärt unser Ratgeber [E-Bike auf Raten kaufen](/magazin/e-bike-auf-raten-kaufen/); eine eigene Ratenzahlung bieten wir nicht an.
+
+| Modell | Preis | Ersparnis bei 5 % | Preis mit Krypto-Rabatt |
+|---|---|---|---|
+| Cube Reaction Hybrid Pro | 2.379 € | 118,95 € | 2.260,05 € |
+| Cube Stereo Hybrid | 3.099 € | 154,95 € | 2.944,05 € |
+| Cube Reaction Hybrid | 3.300 € | 165 € | 3.135 € |
+| Cube Stereo Hybrid 160 | 4.200 € | 210 € | 3.990 € |
+
+## Cube E-Bikes MTB und Trekking: Stereo, Reaction und Kathmandu im Überblick {#reihen}
+
+Cube E-Bikes MTB gibt es als Hardtail (Reaction) und Fully (Stereo); die Trekking-Reihen heißen Kathmandu, Touring, Nuride und Supreme. Wer ein [Cube Reaction Hybrid kaufen](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) will, bekommt ein Hardtail mit 26,9 kg. Wer ein E-Bike Cube kaufen will, das auch Alltag und Tour kann, schaut zu den Trekking-Modellen.
+
+| Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
+|---|---|---|---|---|---|
+| [Cube Touring Hybrid](/shop/e-bikes-pedelecs/cube-touring-hybrid/) | 2.399 € | Bosch Performance Line | 90 Nm | 800 Wh | 26,1 kg |
+| [Cube Supreme Hybrid](/shop/e-bikes-pedelecs/cube-supreme-hybrid/) | 2.509 € | Bosch Performance Line | 75 Nm | 500–625 Wh | 27,9 kg |
+| [Cube Nuride Hybrid](/shop/e-bikes-pedelecs/cube-nuride-hybrid/) | 2.729 € | Bosch Performance Line | 85 Nm | 600–800 Wh | k. A. |
+| [Cube Kathmandu Hybrid](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/) | 3.599 € | Bosch Performance Line CX | 85 Nm | 800 Wh | 27,5 kg |
+
+Wer das [Cube Kathmandu Hybrid kaufen](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/) will, zahlt 3.599 €; es wiegt 27,5 kg und hat 800 Wh. Das Cube Touring Hybrid ist mit 2.399 € das günstigste Trekking-Modell und nennt als einziges 90 Nm. Das Cube Nuride Hybrid steht ohne Gewichtsangabe im Katalog. Mehr zu Trekking-Rädern findest du im Ratgeber [Trekking E-Bike kaufen](/magazin/trekking-e-bike-kaufen/).
+
+Zum Vergleich mit einer anderen Marke: Der [KTM Macina Preis](/shop/e-bikes-pedelecs/ktm-macina/) liegt bei 4.599 €, das Gewicht bei 23,4 kg, ebenfalls mit Bosch Performance Line CX. Es ist leichter als jedes Cube-Hardtail im Katalog, kostet aber auch mehr als das Cube Stereo Hybrid 160.
+
+## Echtes Leichtgewicht: Light E-MTB ohne Cube {#leicht}
+
+Wer ein wirklich leichtes E-MTB sucht, findet im Katalog zwei Modelle jenseits von Cube: Das Orbea Rise wiegt 16,3 kg und kostet 3.520 €, das Specialized Turbo Levo SL wiegt 18,9 kg und kostet 5.919 €. Der Preis des geringen Gewichts ist der kleinere Motor: Das Rise nennt 60 Nm und 420 Wh, das Levo SL 50 Nm und 320 bis 360 Wh.
+
+![Balkendiagramm: Gewicht von Orbea Rise, Specialized Turbo Levo SL, Cube Stereo Hybrid 160, KTM Macina und Cube Reaction Hybrid in Kilogramm](/images/blog/blog-cube-light-e-mtb-gewichtsvergleich.webp "Gewicht in kg nach Katalogangabe: leichte E-MTBs im Vergleich")
+
+Ein Cube Stereo Hybrid 160 mit 23,9 kg und 750 Wh bietet dagegen den Bosch-CX-Motor mit 85 Nm; das ist ein anderer Kompromiss. Mehr zum Orbea findest du im Beitrag [E-Bike Orbea kaufen](/magazin/e-bike-orbea-kaufen/).
+
+## Cube E-Bike Ladegerät: Welches passt zu welchem Akku? {#ladegeraet}
+
+Ein Cube E-Bike Ladegerät muss zum Akkusystem passen, nicht zur Marke des Rahmens. Alle Cube-E-MTBs im Katalog nutzen Bosch-Antriebe; das Ladegerät richtet sich nach dem Bosch-System des konkreten Modells. Welches Gerät zu deinem Modell gehört, steht in der Herstellerangabe. Ein Ladegerät führen wir nicht im Katalog, deshalb gibt es hier keine Kompatibilitätsliste.
+
+Beim Kauf prüfst du vier Dinge:
+
+1. **Akkusystem und Modelljahr:** Frag nach der genauen Bezeichnung von Akku und Antrieb.
+2. **Originalgerät oder Ersatz:** Ein Ersatzgerät muss der Hersteller für dein System freigeben.
+3. **Ladestrom:** Er bestimmt die Ladezeit; die Herstellerangabe zählt, nicht ein Händlerversprechen.
+4. **Lagerung:** Lithium-Akkus lädst und lagerst du nach Herstellerangabe trocken und bei moderater Temperatur.
+
+Mehr zu Akkus und Laden steht in unserem Ratgeber [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/). Zum Antrieb gibt es das Video [Performance Line CX | Power meets Control](https://www.youtube.com/watch?v=oZDiPHsHXMY) vom Kanal Bosch eBike Systems; die Herstellerseite zur [Performance Line CX](https://www.bosch-ebike.com/en/products/performance-line-cx) ergänzt die Eckdaten.
+
+## Wie finde ich die richtige Rahmengröße? {#rahmen}
+
+Die richtige Rahmengröße hängt von Körpergröße, Schrittlänge und Fahrstil ab. Der Katalog nennt keine Rahmengrößen, Sitzrohrlängen oder Reach-Werte. Größenangaben je Modell holst du beim Hersteller [Cube](https://www.cube.eu/de/) oder beim Händler; Größe und Ausstattung fragst du vor der Bestellung schriftlich ab.
+
+Der ADFC rät bei Elektrorädern zur Probefahrt: Passt die Sitzposition, reicht die Federung, fährt es sich bequem? Das gilt für ein Fully noch mehr als für ein Hardtail. Quelle: [ADFC-Ratgeber zum Elektrorad-Kauf](https://www.adfc.de/artikel/elektrorad-kaufberatung).
+
+## Cube E-Bike kaufen: Checkliste vor der Bestellung {#checkliste}
+
+Bevor du ein Cube E-Bike kaufen willst, klärst du fünf Punkte, weil der Katalog sie nicht überall nennt:
+
+- **Modell und Variante:** Hardtail oder Fully, Standard oder Pro; die genaue Ausstattung schriftlich bestätigen lassen.
+- **Gewicht:** Fürs Stereo Hybrid fehlt die Angabe im Katalog.
+- **Akku:** Kapazität, Ausführung, Ladegerät.
+- **Rahmengröße:** Nach Körpergröße und Schrittlänge.
+- **Lieferung:** Per Spedition mit Termin; plane jemanden zum Abladen ein.
+
+## Versand, Gewährleistung und Rückgabe {#service}
+
+Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
+
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+
+## Fazit: Welches Cube-E-MTB passt zu dir?
+
+Ein Cube Light E-MTB gibt es bei uns nicht, aber vier Cube-E-MTBs mit Bosch-CX-Motor. Für den Einstieg ist das Reaction Hybrid Pro (2.379 €) der günstigste Weg, für Trails das Stereo Hybrid 160. Wer wirklich leicht fahren will, vergleicht mit Orbea Rise oder Specialized Turbo Levo SL.
+
+## Häufige Fragen zum Cube Light E-MTB {#faq}
+
+### Welches Cube E-MTB ist leicht?
+
+Im Katalog ist das Cube Stereo Hybrid 160 mit 23,9 kg das leichteste Cube-E-MTB. Ein Cube Light E-MTB als eigene Serie führen wir nicht. Wirklich leicht sind das Orbea Rise (16,3 kg) und das Specialized Turbo Levo SL (18,9 kg).
+
+### Was kostet ein Cube Stereo Hybrid?
+
+Das Cube Stereo Hybrid kostet im Katalog 3.099 €, das Stereo Hybrid 160 kostet 4.200 €. Beide haben Bosch Performance Line CX mit 85 Nm. Mit Krypto-Zahlung (BTC oder USDT) sparst du 5 %. Wer ein Cube E-Bike kaufen will, klärt Ausstattung und Rahmengröße vorher.
+
+### Passt jedes Ladegerät zu meinem Cube-Akku?
+
+Nein. Ein Cube E-Bike Ladegerät muss zum Akkusystem deines Modells passen. Der Katalog führt kein Ladegerät, deshalb nennen wir keine Kompatibilitätsliste. Frag nach der genauen Bezeichnung von Akku und Antrieb und nutze nur vom Hersteller freigegebene Geräte.
+
+### Wie lange ist die Garantie?
+
+Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Eine zusätzliche Herstellergarantie nennt der Katalog nicht; frag danach, bevor du bestellst.
+
+### Ist das Modell pedelec-konform nach EN 15194?
+
+Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt).`,
+  },
+  {
+    slug: 'e-bike-lastenraeder-kaufen',
+    title: 'E-Bike Lastenräder kaufen: Modelle & Preise im Vergleich',
+    excerpt: 'E-Bike Lastenräder kaufen: Tern GSD, Tern HSD, Urban Arrow Family, Babboe Curve und Fiido Titan im Katalogvergleich mit Preisen, Gewicht, Motor und Krypto-Rabatt.',
+    category: 'Kaufberatung',
+    date: '2026-12-16',
+    updated: '2026-12-16',
+    readTime: '10 Min. Lesezeit',
+    image: '/images/blog/blog-e-bike-lastenraeder-kaufen.webp',
+    imageAlt: 'Grafik zu E-Bike Lastenräder kaufen: fünf Modelle von 1.699 € bis 4.974 €, Motor Bosch oder Yamaha, 25 km/h und 5 % Krypto-Rabatt',
+    author: 'E-MOTO Europe Redaktion',
+    related: ['tern-gsd', 'urban-arrow-family', 'babboe-curve', 'tern-hsd'],
+    content: `**E-Bike Lastenräder** kaufen heißt: Zuladung, Motor und Preis zusammen denken. Im Katalog stehen fünf Modelle, vom Fiido Titan für 1.699 € bis zum Urban Arrow Family für 4.974 €. Wer ein E-Bike Lastenrad für Kinder, Einkäufe oder den Hund sucht, bekommt hier die Katalogdaten in einer Tabelle, eine klare Einordnung von Bauarten und eine ehrliche Liste dessen, was wir nicht führen (zum Beispiel kein Cube Lastenrad und kein Fiido T2).
+
+> **Hinweis:** Die Modelle in diesem Beitrag sind Pedelecs. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller und können je nach Ausführung und Modelljahr abweichen.
+
+## E-Bike Lastenräder kaufen: Welcher Typ passt zu Familie, Hund oder Gewerbe? {#typ}
+
+Ein E-Bike Lastenrad ist ein Pedelec mit verstärktem Rahmen, Lastenträger oder Transportbox und einem Motor, der auch mit Last am Berg anschiebt. Im Katalog stehen die Typen „Cargo kompakt“ (Tern GSD, Tern HSD), „Cargo“ (Urban Arrow Family, Babboe Curve) und „Fatbike Cargo“ (Fiido Titan). Welcher passt, hängt davon ab, was du transportierst und wo du das Rad abstellst.
+
+- **Familie mit Kindern:** Zwei Kinder und Einkäufe verlangen viel Zuladung und einen stabilen Ständer. Hier liegen Tern GSD, Urban Arrow Family und Babboe Curve.
+- **Einkauf und Alltag in der Stadt:** Ein kompaktes Cargo wie das Tern HSD (28,9 kg) ist handlicher und passt leichter in den Keller.
+- **Hund oder Gelände:** Das Fiido Titan ist ein Fatbike mit Lastenträger; für den Hund brauchst du eine passende Sicherung, die der Katalog nicht beschreibt.
+
+Nach dem ADFC gilt ein Pedelec mit Unterstützung bis 25 km/h rechtlich als Fahrrad; die Dauerleistung darf 250 Watt betragen. Alle fünf Modelle nennen im Katalog 250 W und 25 km/h. Die Quelle dazu ist der [ADFC-Ratgeber zum Elektrorad-Kauf](https://www.adfc.de/artikel/elektrorad-kaufberatung).
+
+## Lastenrad kaufen: Longtail, Bakfiets oder Fatbike-Cargo? {#bauart}
+
+Ein Lastenrad kaufen heißt zuerst: die Bauart wählen. Beim kompakten Cargo (Tern GSD, HSD) sitzt die Last hinten auf einem verlängerten Gepäckträger, das Rad bleibt kurz und wendig. Beim klassischen Cargo (Urban Arrow Family, Babboe Curve) wird die Last in einer Box transportiert, meist vor dem Fahrer. Das Fatbike-Cargo (Fiido Titan) setzt auf breite Reifen.
+
+Der Katalog nennt nur die Bezeichnung „Cargo“ beziehungsweise „Cargo kompakt“, nicht die Lage der Box. Die Bauart prüfst du auf der Herstellerseite: Für das Tern GSD gibt es eine [Pressemitteilung zur dritten Generation](https://www.ternbicycles.com/en/node/348863), die ein maximales zulässiges Gesamtgewicht von 210 kg nennt. Ob dein bestelltes [Tern GSD](/shop/e-bikes-pedelecs/tern-gsd/) dieser Generation entspricht, klärst du vor dem Kauf, denn der Katalog nennt die Generation nicht.
+
+Wer in einer engen Wohnstraße lebt, achtet auf die Länge. Wer drei Kinder transportiert, achtet auf die Zahl der Sitzplätze. Beides steht nicht im Katalog; frag danach, bevor du bestellst.
+
+## Was kosten E-Bike Lastenräder wirklich? {#preis}
+
+E-Bike Lastenräder kosten im Katalog zwischen 1.699 € und 4.974 €. Das günstigste Modell ist das Fiido Titan, das teuerste der Urban Arrow Family. Dazwischen liegen Tern HSD (3.450 €), Babboe Curve (3.700 €) und Tern GSD (4.900 €). Der Unterschied zwischen GSD und HSD beträgt 1.450 €.
+
+| Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
+|---|---|---|---|---|---|
+| [Fiido Titan](/shop/e-bikes-pedelecs/fiido-titan/) | 1.699 € | k. A. | 55 Nm | 696 Wh | 38 kg |
+| [Tern HSD](/shop/e-bikes-pedelecs/tern-hsd/) | 3.450 € | Bosch Performance Line | 75 Nm | 545 Wh | 28,9 kg |
+| [Babboe Curve](/shop/e-bikes-pedelecs/babboe-curve/) | 3.700 € | Yamaha PW-ST | 70 Nm | 500 Wh | k. A. |
+| [Tern GSD](/shop/e-bikes-pedelecs/tern-gsd/) | 4.900 € | Bosch Cargo Line | 85 Nm | 400–800 Wh | 34,6 kg |
+| [Urban Arrow Family](/shop/e-bikes-pedelecs/urban-arrow-family/) | 4.974 € | Bosch Cargo Line | 85 Nm | 500–750 Wh | k. A. |
+
+„k. A.“ bedeutet: Der Katalog nennt diesen Wert nicht. Die Preise sind Shop-Preise inklusive 19 % MwSt. Die Motoren sind laut Katalog [Bosch Cargo Line](https://www.bosch-ebike.com/en/products/cargo-line) (GSD, Urban Arrow), Bosch Performance Line (HSD) und Yamaha PW-ST (Babboe); beim Fiido Titan nennt der Katalog keinen Motorhersteller.
+
+![Balkendiagramm: Katalogpreise von fünf Lastenrädern mit Motor von 1.699 € bis 4.974 €](/images/blog/blog-e-bike-lastenraeder-preisvergleich.webp "Katalogpreise der fünf E-Bike Lastenräder in Euro")
+
+Die Anschaffung ist nicht alles. Rechne außerdem mit Zubehör wie Kindersitzen, Regenverdeck oder Hundebox; diese Preise führt der Katalog nicht. Beim Akku gilt: Die Kapazität bestimmt, wie weit du mit Last kommst, und der Akku ist meist das teuerste Verschleißteil. Mehr dazu in unserem Ratgeber [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/).
+
+### Krypto-Rabatt: Wie viel sparst du?
+
+Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Die Tabelle zeigt die Ersparnis auf den Produktpreis, ohne Versand. Alle Zahlungswege erklärt unser Ratgeber [E-Bike auf Raten kaufen](/magazin/e-bike-auf-raten-kaufen/); eine eigene Ratenzahlung bieten wir nicht an.
+
+| Modell | Preis | Ersparnis bei 5 % | Preis mit Krypto-Rabatt |
+|---|---|---|---|
+| Fiido Titan | 1.699 € | 84,95 € | 1.614,05 € |
+| Tern HSD | 3.450 € | 172,50 € | 3.277,50 € |
+| Babboe Curve | 3.700 € | 185 € | 3.515 € |
+| Tern GSD | 4.900 € | 245 € | 4.655 € |
+| Urban Arrow Family | 4.974 € | 248,70 € | 4.725,30 € |
+
+## Wie viel Zuladung und Reichweite brauche ich? {#zuladung}
+
+Die Zuladung entscheidet, ob ein Lastenrad zu dir passt. Der Katalog nennt für keines der fünf Modelle eine Zuladung. Vom Hersteller Tern liegt nur das maximale zulässige Gesamtgewicht des GSD vor (210 kg); Fahrer, Kinder und Ladung müssen zusammen darunter bleiben. Für die anderen Modelle fragst du die Zuladung vor dem Kauf schriftlich ab.
+
+Bei der Reichweite sind die Angaben dünn: Das Babboe Curve nennt 40 bis 60 km, das Fiido Titan bis 80 km. Tern GSD, Tern HSD und Urban Arrow Family nennen keine Reichweite, sondern nur die Akkugröße (Wattstunden). Mit voller Last am Berg sinkt die Reichweite deutlich unter Herstellerwerte; plane Reserve ein.
+
+![Balkendiagramm: Leergewicht von Tern HSD, Tern GSD und Fiido Titan in Kilogramm](/images/blog/blog-e-bike-lastenraeder-gewichtsvergleich.webp "Gewicht in kg nach Katalogangabe: drei der fünf E-Bike Lastenräder")
+
+Das Gewicht kennt der Katalog nur für drei Modelle: Tern HSD 28,9 kg, Tern GSD 34,6 kg, Fiido Titan 38 kg. Das Leergewicht zählt, wenn du das Rad eine Stufe tragen oder im Auto verladen willst.
+
+## Bestes Lastenrad für Hunde: Was zählt wirklich? {#hund}
+
+Das beste Lastenrad für Hunde ist das, das dein Hund sicher erreicht, in dem er gesichert sitzt und dessen Zuladung sein Gewicht samt Box abdeckt. Der Katalog nennt für kein Modell eine Hundeausstattung. Bei jedem Rad fragst du deshalb Zuladung, Einstiegshöhe der Box und zugelassene Sicherungen beim Hersteller ab.
+
+Drei Prüfpunkte:
+
+1. **Zuladung:** Hundegewicht plus Box plus Fahrer müssen unter dem zulässigen Gesamtgewicht bleiben.
+2. **Einstieg:** Ein großer Hund braucht eine niedrige Kante oder eine Rampe.
+3. **Standfestigkeit:** Ein Ständer, der auch beim Einsteigen hält, ist wichtiger als ein Kilo weniger Gewicht.
+
+## Cube Lastenrad, Fiido T2 und Co.: Was der Katalog nicht führt {#marken}
+
+Ein Cube Lastenrad führen wir nicht. Von Cube stehen im Katalog nur E-MTB-, Trekking- und City-Modelle, kein Cargo. Auch das Fiido T2 Longtail steht nicht im Katalog; von Fiido gibt es nur das Fatbike Cargo Titan. Wer ein Cube Lastenrad sucht, findet bei uns also keines und sollte das beim Händler der Marke klären.
+
+Die Alternativen im Katalog:
+
+- Für Kinder und Familie: [Tern GSD kaufen](/shop/e-bikes-pedelecs/tern-gsd/) und [Urban Arrow Family Preis](/shop/e-bikes-pedelecs/urban-arrow-family/) (4.900 € und 4.974 €, beide Bosch Cargo Line mit 85 Nm).
+- Für den Alltag: [Tern HSD](/shop/e-bikes-pedelecs/tern-hsd/) (3.450 €, 28,9 kg) und [Babboe Curve kaufen](/shop/e-bikes-pedelecs/babboe-curve/) (3.700 €, Yamaha PW-ST mit 70 Nm).
+- Für Budget und Gelände: [Fiido Titan](/shop/e-bikes-pedelecs/fiido-titan/) (1.699 €, 696 Wh, bis 80 km).
+
+Alle Modelle findest du in der Kategorie [E-Bikes & Pedelecs](/shop/e-bikes-pedelecs/).
+
+## Häufige Fehlkäufe beim E-Lastenrad {#fehler}
+
+Die meisten Fehlkäufe beim E-Lastenrad entstehen, weil Zuladung, Platzbedarf oder Akku nicht zum Alltag passen. Das lässt sich vermeiden: Wer vorher Gewicht, Stellplatz, Akkugröße und Zubehör klärt, bestellt selten das falsche Modell. Prüfe vor der Bestellung:
+
+- **Zuladung nicht abgefragt:** Zwei Kinder, ein Hund und der Wocheneinkauf können das zulässige Gesamtgewicht übersteigen.
+- **Zu lang für den Stellplatz:** Ein Cargo braucht einen Platz, an dem es sicher steht und lädt.
+- **Akku zu klein:** 400 Wh reichen mit Last bergauf nicht weit; das Tern GSD nennt 400 bis 800 Wh.
+- **Zubehör vergessen:** Kindersitz, Verdeck, Ständer und Schloss sind meist extra.
+- **Spedition unterschätzt:** Ein Lastenrad kommt per Spedition; plane einen Termin und jemanden zum Abladen ein.
+
+## Versand, Gewährleistung und Rückgabe {#service}
+
+Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
+
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+
+## Fazit: Welches E-Bike Lastenrad passt zu dir?
+
+Für Familien mit Kindern sind Tern GSD und Urban Arrow Family die stärksten Katalogmodelle. Wer kompakt bleiben will, nimmt das Tern HSD. Das Fiido Titan ist das günstigste Modell für Transport und Gelände. Frag bei jedem Modell nach Zuladung, Gewicht, Reichweite und Zubehör, weil der Katalog sie nicht überall nennt.
+
+## Häufige Fragen zu E-Bike Lastenrädern {#faq}
+
+### Wie viel kostet ein E-Bike Lastenrad?
+
+Im Katalog kosten E-Bike Lastenräder zwischen 1.699 € (Fiido Titan) und 4.974 € (Urban Arrow Family). Das Tern HSD kostet 3.450 €, das Babboe Curve 3.700 € und das Tern GSD 4.900 €. Mit Krypto-Zahlung (BTC oder USDT) sparst du 5 %. Wer E-Bikes Lastenräder vergleicht, rechnet zusätzlich Zubehör wie Kindersitz oder Regenverdeck ein.
+
+### Welches Lastenrad eignet sich für Hunde?
+
+Der Katalog nennt für kein Lastenrad eine Hundeausstattung. Entscheidend sind die Zuladung, ein niedriger Einstieg und eine sichere Box oder Sicherung. Das beste Lastenrad für Hunde gibt es nicht pauschal. Wer ein Lastenrad kaufen will, fragt den Hersteller nach zugelassenem Zubehör für das Modell, bevor er bestellt.
+
+### Ist das Modell pedelec-konform nach EN 15194?
+
+Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt).
+
+### Wie lange hält der Akku bei voller Zuladung?
+
+Der Katalog nennt dafür keine Werte. Er nennt Reichweiten nur für das Babboe Curve (40 bis 60 km) und das Fiido Titan (bis 80 km), jeweils ohne Angabe der Last. Mit voller Zuladung und Steigungen fällt die Reichweite niedriger aus; ein größerer Akku schafft Reserve.
+
+### Wie wird ein E-Bike oder E-Moto versandt?
+
+In Deutschland liefern wir per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut und werden gemäß ADR Klasse 9 (UN 3480 / UN 3481) transportiert. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör.`,
+  },
+  {
     slug: 'kinder-elektro-motorrad-kaufen',
     title: 'Kinder Elektro Motorrad kaufen: Kaufberatung & Preise',
     excerpt: 'Kinder Elektro Motorrad kaufen: Sur-Ron Hyper Bee Kids im Datencheck mit Gewicht, Akku, Sicherheitsfragen, Off-Road-Hinweis und Vergleich mit Erwachsenen-Modellen.',
@@ -5471,6 +5741,90 @@ export const SEO = {
     }
   },
   posts: {
+    'cube-light-e-mtb-kaufen': {
+      'de': {
+        title: 'Cube Light E-MTB kaufen: Modelle, Preise, Ladegerät',
+        description: 'Cube Light E-MTB kaufen: vier Cube E-MTBs ab 2.379 € mit Bosch CX im Katalogvergleich, dazu Gewicht, Ladegerät-Hinweise und 5 % Krypto-Rabatt.'
+      },
+      'de-CH': {
+        title: 'Cube Light E-MTB kaufen: Modelle, Preise, Ladegerät',
+        description: 'Cube Light E-MTB kaufen: vier Cube E-MTBs ab 2.379 € mit Bosch CX im Katalogvergleich, dazu Gewicht, Ladegerät-Hinweise und 5 % Krypto-Rabatt.'
+      },
+      'en': {
+        title: 'Buy Cube Light e-MTB: Models, Prices, Charger',
+        description: 'Buy a Cube Light e-MTB: four Cube e-MTBs from €2,379 with Bosch CX compared by catalogue data, plus weight, charger notes and a 5% crypto discount.'
+      },
+      'fr': {
+        title: 'Acheter Cube Light VTT électrique : modèles et prix',
+        description: 'Acheter un Cube Light VTT électrique : quatre VTT Cube dès 2 379 € avec Bosch CX comparés au catalogue, avec poids, chargeur et remise crypto de 5 %.'
+      },
+      'it': {
+        title: 'Comprare Cube Light e-MTB: modelli, prezzi',
+        description: 'Comprare una Cube Light e-MTB: quattro e-MTB Cube da 2.379 € con Bosch CX a confronto nel catalogo, con peso, caricabatterie e sconto cripto del 5 %.'
+      },
+      'es': {
+        title: 'Comprar Cube Light e-MTB: modelos y precios',
+        description: 'Comprar una Cube Light e-MTB: cuatro e-MTB Cube desde 2.379 € con Bosch CX comparadas según el catálogo, con peso, cargador y 5 % de descuento cripto.'
+      },
+      'pt': {
+        title: 'Comprar Cube Light e-MTB: modelos e preços',
+        description: 'Comprar uma Cube Light e-MTB: quatro e-MTB Cube desde 2.379 € com Bosch CX comparadas segundo o catálogo, com peso, carregador e desconto cripto de 5 %.'
+      },
+      'nl': {
+        title: 'Cube Light e-MTB kopen: modellen en prijzen',
+        description: 'Een Cube Light e-MTB kopen: vier Cube e-MTB\'s vanaf € 2.379 met Bosch CX vergeleken volgens de catalogus, met gewicht, lader en 5% cryptokorting.'
+      },
+      'pl': {
+        title: 'Kup Cube Light e-MTB: modele, ceny, ładowarka',
+        description: 'Kup Cube Light e-MTB: cztery e-MTB Cube od 2 379 € z Bosch CX w porównaniu katalogowym, z wagą, wskazówkami o ładowarce i 5% rabatu krypto.'
+      },
+      'cs': {
+        title: 'Koupit Cube Light e-MTB: modely, ceny, nabíječka',
+        description: 'Koupit Cube Light e-MTB: čtyři e-MTB Cube od 2 379 € s Bosch CX v katalogovém srovnání, s hmotností, tipy k nabíječce a 5% slevou za krypto.'
+      }
+    },
+    'e-bike-lastenraeder-kaufen': {
+      'de': {
+        title: 'E-Bike Lastenräder kaufen: Modelle & Preise im Vergleich',
+        description: 'E-Bike Lastenräder kaufen: fünf Modelle von 1.699 € bis 4.974 € im Katalogvergleich, mit Motor, Gewicht, Hinweisen zu Hunden und 5 % Krypto-Rabatt.'
+      },
+      'de-CH': {
+        title: 'E-Bike Lastenräder kaufen: Modelle & Preise im Vergleich',
+        description: 'E-Bike Lastenräder kaufen: fünf Modelle von 1.699 € bis 4.974 € im Katalogvergleich, mit Motor, Gewicht, Hinweisen zu Hunden und 5 % Krypto-Rabatt.'
+      },
+      'en': {
+        title: 'Buy E-Bike Cargo Bikes: Models and Prices Compared',
+        description: 'Buy e-bike cargo bikes: five models from €1,699 to €4,974 compared by catalogue data, with motor, weight, notes on dogs and a 5% crypto discount.'
+      },
+      'fr': {
+        title: 'Acheter des vélos cargo électriques : comparatif',
+        description: 'Acheter des vélos cargo électriques : cinq modèles de 1 699 € à 4 974 € comparés avec moteur, poids, conseils pour chiens et remise crypto de 5 %.'
+      },
+      'it': {
+        title: 'Comprare cargo bike elettriche: modelli e prezzi',
+        description: 'Comprare cargo bike elettriche: cinque modelli da 1.699 € a 4.974 € a confronto con motore, peso, consigli per cani e sconto cripto del 5 %.'
+      },
+      'es': {
+        title: 'Comprar bicicletas de carga eléctricas: comparativa',
+        description: 'Comprar bicicletas de carga eléctricas: cinco modelos de 1.699 € a 4.974 € comparados con motor, peso, consejos para perros y 5 % de descuento cripto.'
+      },
+      'pt': {
+        title: 'Comprar bicicletas de carga elétricas: comparação',
+        description: 'Comprar bicicletas de carga elétricas: cinco modelos de 1.699 € a 4.974 € comparados com motor, peso, dicas para cães e desconto cripto de 5 %.'
+      },
+      'nl': {
+        title: 'Elektrische lastenfietsen kopen: modellen en prijzen',
+        description: 'Elektrische lastenfietsen kopen: vijf modellen van € 1.699 tot € 4.974 vergeleken met motor, gewicht, tips voor honden en 5% cryptokorting.'
+      },
+      'pl': {
+        title: 'Elektryczne rowery cargo: modele i ceny w porównaniu',
+        description: 'Elektryczne rowery cargo: pięć modeli od 1 699 € do 4 974 € w porównaniu z silnikiem, wagą, wskazówkami dla psów i 5% rabatu krypto.'
+      },
+      'cs': {
+        title: 'Elektrická nákladní kola koupit: modely a ceny',
+        description: 'Elektrická nákladní kola koupit: pět modelů od 1 699 € do 4 974 € porovnáno s motorem, hmotností, tipy pro psy a 5% slevou za krypto.'
+      }
+    },
     'kinder-elektro-motorrad-kaufen': {
       'de': {
         title: 'Kinder Elektro Motorrad kaufen: Kaufberatung & Preise',

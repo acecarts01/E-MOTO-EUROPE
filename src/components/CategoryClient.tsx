@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { Link } from '@/src/i18n/routing';
-import { CATEGORIES, PRODUCTS, SITE } from '@/src/config/site';
+import { CATEGORIES, PRODUCTS, POSTS, SITE } from '@/src/config/site';
 import { SmartImage } from '@/src/components/SmartImage';
 import { useI18n } from '@/src/lib/cart-context';
 import { ChevronRight, ShieldCheck, AlertTriangle } from 'lucide-react';
@@ -24,6 +24,12 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
     description: locCat.description || baseCategory.description,
     legalStatus: locCat.legalStatus || baseCategory.legalStatus,
   };
+
+  const catSlugs = PRODUCTS.filter((pp) => pp.category === catSlug).map((pp) => pp.slug);
+  const guidePosts = POSTS.filter((gp: any) => (gp.related || []).some((r: string) => catSlugs.includes(r))).slice(0, 8).map((gp: any) => {
+    const gl = (t.posts || []).find((lp: any) => lp.slug === gp.slug) || ({} as any);
+    return { slug: gp.slug, title: gl.title || gp.title };
+  });
 
   // Localized products for this category
   const localizedProducts = t.products || [];
@@ -139,6 +145,19 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
           ))}
         </div>
 
+
+        {guidePosts.length > 0 && (
+          <div className="mt-16 space-y-4">
+            <h2 className="text-lg font-bold text-white font-mono uppercase tracking-widest">{t.magazine?.moreArticles || 'Weitere Beiträge'}</h2>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              {guidePosts.map((gp: any) => (
+                <li key={gp.slug}>
+                  <Link href={`/magazin/${gp.slug}/` as any} className="block bg-[#11131A] border border-white/5 rounded-xl p-4 text-sm text-slate-200 hover:border-[#2F6BFF] hover:text-white transition-all">{gp.title}</Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </div>
     </div>
   );

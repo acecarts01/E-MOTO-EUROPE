@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { Link } from '@/src/i18n/routing';
-import { SITE, SHOP, CONTACT, PRODUCTS } from '@/src/config/site';
+import { SITE, SHOP, CONTACT, PRODUCTS, POSTS } from '@/src/config/site';
 import { SmartImage } from '@/src/components/SmartImage';
 import { useI18n, useCart } from '@/src/lib/cart-context';
 import { ProductAddToCart } from '@/app/[locale]/shop/[category]/[slug]/ProductAddToCart';
@@ -48,6 +48,11 @@ export function ProductClient({ slug }: { slug: string }) {
   const relatedProducts = PRODUCTS.filter(p => p.slug !== product.slug && p.category === product.category).slice(0, 3).map(rp => {
     const rLoc = localizedProducts.find((lp: any) => lp.slug === rp.slug) || ({} as any);
     return { ...rp, name: rLoc.name || rp.name };
+  });
+
+  const guidePosts = POSTS.filter((gp: any) => (gp.related || []).includes(product.slug)).slice(0, 4).map((gp: any) => {
+    const gl = (t.posts || []).find((lp: any) => lp.slug === gp.slug) || ({} as any);
+    return { slug: gp.slug, title: gl.title || gp.title };
   });
 
   return (
@@ -228,6 +233,20 @@ export function ProductClient({ slug }: { slug: string }) {
             </p>
           </div>
         </div>
+
+
+        {guidePosts.length > 0 && (
+          <div className="mt-16 space-y-4">
+            <h2 className="text-xl font-bold text-white font-mono uppercase tracking-tight">{t.magazine?.moreArticles || 'Weitere Beiträge'}</h2>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              {guidePosts.map((gp: any) => (
+                <li key={gp.slug}>
+                  <Link href={`/magazin/${gp.slug}/` as any} className="block bg-[#11131A] border border-white/5 rounded-xl p-4 text-sm text-slate-200 hover:border-[#2F6BFF] hover:text-white transition-all">{gp.title}</Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
 
         {/* Related Products Section */}
         {relatedProducts.length > 0 && (
