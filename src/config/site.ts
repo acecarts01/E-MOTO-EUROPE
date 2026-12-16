@@ -3814,6 +3814,178 @@ export const PRODUCTS: Product[] = [
 
 export const POSTS: Post[] = [
   {
+    slug: 'e-bike-fully-kaufen',
+    title: 'E-Bike Fully kaufen: E-MTB Fully oder Hardtail?',
+    excerpt: 'E-Bike Fully kaufen: E-MTB Fully, Hardtail und Light E-MTB aus dem Katalog nach Preis, Gewicht, Akku und Drehmoment, mit Bosch-Daten, Testkriterien und 5 % Krypto-Rabatt.',
+    category: 'Kaufberatung',
+    date: '2026-12-16',
+    updated: '2026-12-16',
+    readTime: '11 Min. Lesezeit',
+    image: '/images/blog/blog-e-bike-fully-kaufen.webp',
+    imageAlt: 'Grafik zum E-Bike Fully kaufen: Hardtail ab 1.800 €, Fully ab 2.300 €, Light-Fully ab 3.520 €, Drehmoment, Akku und 5 % Krypto-Rabatt',
+    author: 'E-MOTO Europe Redaktion',
+    related: ['cube-stereo-hybrid', 'haibike-alltrack', 'cube-reaction-hybrid-pro', 'orbea-rise'],
+    content: `Wer ein **E-Bike Fully kaufen** will, entscheidet zwischen drei Bauarten: Hardtail, Fully mit vollem Antrieb und Light-Fully. Im Katalog beginnen E-MTB Hardtails bei 1.800 €, Fullys bei 2.300 € und Light-E-MTBs bei 3.520 €. Der Preisabstand zwischen Hardtail und Fully ist kleiner als gedacht, und das Gewicht hängt stärker vom Modell ab als von der Bauart. Dieser Ratgeber vergleicht alle E-MTBs aus dem Katalog nach Preis, Gewicht, Akku, Motor und Drehmoment, jeweils nach Herstellerangabe. Federweg ist nur beim Cube Stereo Hybrid 160 angegeben; Bremsen, Gabel, Dämpfer und Rahmengröße führt der Katalog nicht, und wo eine Angabe fehlt, steht das dabei.
+
+> **Hinweis:** Alle Modelle in diesem Artikel sind Pedelecs. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inkl. 19 % deutscher MwSt.; technische Daten stammen vom Hersteller und können je nach Ausführung und Modelljahr abweichen.
+
+## E-Bike Fully kaufen: Wann lohnt sich ein Fully? {#fully}
+
+Ein Fully lohnt sich, wenn du regelmäßig auf Trails, Wurzelwegen oder steilen Abfahrten unterwegs bist: Der gefederte Hinterbau hält das Hinterrad besser am Boden und entlastet Rücken und Handgelenke. Auf Forstwegen und Pendelstrecken reicht oft ein Hardtail, das weniger Teile hat und weniger Wartung braucht.
+
+Die Abwägung in drei Punkten:
+
+- **Fahrverhalten:** Ein E-MTB Fully federt vorn und hinten. Das bringt Traktion und Komfort im Gelände, kostet aber bewegliche Teile (Dämpfer, Lager am Hinterbau), die gewartet werden müssen.
+- **Einfachheit:** Ein E-MTB-Hardtail hat nur eine Federgabel vorn. Es ist einfacher aufgebaut und eignet sich für Touren, Forstwege und leichte Trails.
+- **Preis im Katalog:** Das günstigste Hardtail, das [Haibike Hardseven](/shop/e-bikes-pedelecs/haibike-hardseven/), kostet 1.800 € und damit 500 € weniger als das günstigste Fully, das [Haibike AllTrack](/shop/e-bikes-pedelecs/haibike-alltrack/) mit 2.300 €. Das Hardtail [Cube Reaction Hybrid Pro](/shop/e-bikes-pedelecs/cube-reaction-hybrid-pro/) kostet mit 2.379 € aber 79 € mehr als das AllTrack. Ein Hardtail ist im Katalog also nicht automatisch günstiger.
+
+Wie viel Geländeeinsatz du wirklich planst, entscheidet die Wahl stärker als der Preis. Fährst du, ehrlich gerechnet, mehr als die Hälfte deiner Strecken auf Asphalt und Schotter, ist das Hardtail die einfachere Lösung.
+
+## E-MTB Fully oder Hardtail: Die Vergleichstabelle {#vergleich}
+
+Die Tabelle zeigt alle E-MTB Hardtails, Fullys und Light-Fullys aus dem Katalog, innerhalb jeder Gruppe nach Preis sortiert. Sie ist eine Auswahl nach Datenlage, keine Rangliste: Ein hoher Preis ist kein Qualitätsurteil, und das Drehmoment allein sagt nichts über das Fahrverhalten. Alle Werte sind Herstellerangaben.
+
+| Typ | Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
+|---|---|---|---|---|---|---|
+| Hardtail | [Haibike Hardseven](/shop/e-bikes-pedelecs/haibike-hardseven/) | 1.800 € | Yamaha PW-ST | 70 Nm | 630–750 Wh | k. A. |
+| Hardtail | [Cube Reaction Hybrid Pro](/shop/e-bikes-pedelecs/cube-reaction-hybrid-pro/) | 2.379 € | Bosch Performance Line CX | 85 Nm | 800 Wh | 26,9 kg |
+| Hardtail | [Cube Reaction Hybrid](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) | 3.300 € | Bosch Performance Line CX | 85 Nm | 600–800 Wh | 26,9 kg |
+| Fully | [Haibike AllTrack](/shop/e-bikes-pedelecs/haibike-alltrack/) | 2.300 € | Bosch Performance Line CX | 85 Nm | 720–800 Wh | k. A. |
+| Fully | [Cube Stereo Hybrid](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) | 3.099 € | Bosch Performance Line CX | 85 Nm | 625–750 Wh | k. A. |
+| Fully | [Haibike AllMtn](/shop/e-bikes-pedelecs/haibike-allmtn/) | 3.349 € | Yamaha PW-X3 | 85 Nm | 800 Wh | k. A. |
+| Fully | [Cube Stereo Hybrid 160](/shop/e-bikes-pedelecs/cube-stereo-hybrid-160/) | 4.200 € | Bosch Performance Line CX | 85 Nm | 750 Wh | 23,9 kg |
+| Fully | [Specialized Turbo Levo](/shop/e-bikes-pedelecs/specialized-turbo-levo/) | 4.500 € | Specialized Full-Power | bis 111 Nm | 700–840 Wh | 24,72 kg |
+| Fully (Enduro) | [Haibike Nduro](/shop/e-bikes-pedelecs/haibike-nduro/) | 4.500 € | Yamaha PW-X3 | 85 Nm | 720 Wh | k. A. |
+| Fully (Enduro) | [Orbea Wild](/shop/e-bikes-pedelecs/orbea-wild/) | 5.999 € | Bosch Performance Line CX | 85 Nm | 625–800 Wh | k. A. |
+| Light-Fully | [Orbea Rise](/shop/e-bikes-pedelecs/orbea-rise/) | 3.520 € | Shimano EP8 RS | 60 Nm | 420 Wh | 16,3 kg |
+| Light-Fully | [Specialized Turbo Levo SL](/shop/e-bikes-pedelecs/specialized-turbo-levo-sl/) | 5.919 € | Specialized SL 1.2 | 50 Nm | 320–360 Wh | 18,9 kg |
+
+„k. A." heißt: Der Katalog enthält für dieses Modell keine Gewichtsangabe. Frag sie bei Interesse vorher an, denn bei E-MTBs entscheidet das Gewicht über Transport, Fahrradträger und Kellertreppe.
+
+Was die Tabelle zeigt:
+
+- **Antrieb:** Sechs der zwölf Modelle nutzen den Bosch Performance Line CX, drei den Yamaha PW-ST oder PW-X3, zwei einen Specialized-Antrieb und eines den Shimano EP8 RS.
+- **Drehmoment:** Die meisten Modelle nennen 85 Nm. Nur der Specialized Turbo Levo (bis 111 Nm) liegt darüber, die Light-Fullys liegen mit 50 und 60 Nm darunter.
+- **Gewicht:** Das Hardtail Cube Reaction Hybrid wiegt 26,9 kg, das Fully Cube Stereo Hybrid 160 nur 23,9 kg. Im Katalog ist das Hardtail also nicht das leichtere Rad, das Gewicht folgt Modell, Akku und Rahmen.
+
+![Balkendiagramm: E-MTB Fully oder Hardtail im Preisvergleich, zwölf Katalogmodelle von 1.800 € bis 5.999 €](/images/blog/blog-e-bike-fully-preisvergleich.webp "Zwölf E-MTBs aus dem Katalog nach Preis, nach Bauart eingefärbt")
+
+## Light E-MTB Fully: Leichtbau oder Reichweite? {#light}
+
+Ein Light E-MTB Fully spart gegenüber einem Fully mit vollem Antrieb im Katalog 5,0 bis 8,4 kg, hat dafür aber kleinere Akkus (320–420 Wh statt 625–840 Wh) und weniger Drehmoment (50–60 Nm statt 85 bis 111 Nm). Es passt, wenn du ein agiles, leichtes Rad willst und mit begrenzter Reichweite planen kannst.
+
+Zwei Light-Fullys und zwei Vergleichsmodelle mit vollem Antrieb, jeweils mit Gewichtsangabe:
+
+| Modell | Typ | Preis | Gewicht | Akku | Drehmoment |
+|---|---|---|---|---|---|
+| [Orbea Rise](/shop/e-bikes-pedelecs/orbea-rise/) | Light-Fully | 3.520 € | 16,3 kg | 420 Wh | 60 Nm |
+| [Specialized Turbo Levo SL](/shop/e-bikes-pedelecs/specialized-turbo-levo-sl/) | Light-Fully | 5.919 € | 18,9 kg | 320–360 Wh | 50 Nm |
+| [Cube Stereo Hybrid 160](/shop/e-bikes-pedelecs/cube-stereo-hybrid-160/) | Fully | 4.200 € | 23,9 kg | 750 Wh | 85 Nm |
+| [Specialized Turbo Levo](/shop/e-bikes-pedelecs/specialized-turbo-levo/) | Fully | 4.500 € | 24,72 kg | 700–840 Wh | bis 111 Nm |
+
+Zum Light E-MTB gehört die Frage nach dem Modelljahr. Orbea nennt auf der [Herstellerseite zum Rise](https://www.orbea.com/de-de/m/rise) für das aktuelle Rise SL 140 mm Federweg vorn und hinten und ein Gewicht ab etwa 17 kg; als Akkus führt Orbea 420, 630 und 840 Wh auf, als Motor den Shimano EP810-RS mit bis zu 100 Nm. Der Katalog führt das Rise mit 16,3 kg, 420 Wh und 60 Nm. Werte können je nach Modelljahr und Ausführung abweichen, deshalb gilt: Frag vor der Bestellung nach Modelljahr, Ausführung und Akkugröße des konkreten Rads.
+
+Ein Light-Fully ist kein Ersatz für einen großen Akku. Wer lange Touren mit viel Höhenmetern plant, kommt mit 320–420 Wh schneller an die Grenze als mit 750 Wh, und der Aufpreis für das niedrige Gewicht ist hoch: Das Specialized Turbo Levo SL kostet 5.919 € und damit 1.419 € mehr als das Turbo Levo mit vollem Antrieb für 4.500 €.
+
+## Leichtes E-MTB: Gewicht, Motor und Akku im Vergleich {#gewicht}
+
+Beim leichten E-MTB entscheiden drei Werte zusammen: Gewicht, Akkukapazität und Drehmoment. Im Katalog liegt das Gewicht der E-MTBs mit Angabe zwischen 16,3 und 26,9 kg, die Akkus zwischen 320 und 840 Wh und das Drehmoment zwischen 50 und 111 Nm. Mehr Akku bringt mehr Reichweite, kostet aber Gewicht.
+
+![Balkendiagramm: leichtes E-MTB im Gewichtsvergleich, sechs Katalogmodelle von 16,3 kg bis 26,9 kg](/images/blog/blog-e-bike-fully-gewichtsvergleich.webp "Gewicht in kg nach Herstellerangabe, sechs E-MTBs mit Gewichtsangabe")
+
+### Wie viel Drehmoment braucht ein E-MTB?
+
+Die meisten E-MTBs im Katalog nennen 85 Nm. Für die aktuelle Generation des Bosch Performance Line CX nennt Bosch auf der [Herstellerseite](https://www.bosch-ebike.com/de/produkte/performance-line-cx) bis zu 120 Nm als maximal mögliches Antriebsdrehmoment; im Auslieferungszustand können die Werte niedriger sein und sich per eBike Flow App anpassen lassen. Höhere Performance-Werte können laut Bosch zu erhöhtem Verschleiß führen.
+
+Zwei Einordnungen dazu:
+
+- **Unterstützung bleibt bei 25 km/h:** Bosch nennt für diese Drive Unit eine maximal unterstützte Geschwindigkeit von 25 km/h und 250 W Nenndauerleistung. Mehr Drehmoment ändert daran nichts, es verändert nur, wie kräftig das Rad anschiebt.
+- **Mehr ist nicht automatisch besser:** Der ADFC beschreibt in seiner [Kaufberatung zum Elektrorad](https://www.adfc.de/artikel/elektrorad-kaufberatung), dass Mountainbikes deutlich mehr Drehmoment haben, was für den Alltag überdimensioniert ist. Fürs Gelände ist die Reserve sinnvoll, im Pendelverkehr bezahlst du sie mit Gewicht und Preis.
+
+Wie sich der Antrieb anfühlt, zeigt der Film [„Performance Line CX | Power meets Control" von Bosch eBike Systems](https://www.youtube.com/watch?v=oZDiPHsHXMY) (offizieller Kanal des Herstellers, etwa zwei Minuten; wir beschreiben ihn nur nach Titel, Kanal und Länge). Bosch beschreibt auf seiner Produktseite den eMTB-Modus als Fahrmodus für den „Uphill Flow". Wie du Akkukapazität und Reichweite einschätzt, erklärt unser Ratgeber [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/).
+
+## E-MTB Fully günstig kaufen: Welcher Preisrahmen ist realistisch? {#preis}
+
+Im Katalog beginnt das günstigste E-MTB Fully, das Haibike AllTrack, bei 2.300 €. Eine zweite Gruppe liegt zwischen 3.099 und 3.520 € (Cube Stereo Hybrid, Haibike AllMtn, Orbea Rise), die obere Gruppe zwischen 4.200 und 5.999 €. Ein Hardtail beginnt bereits bei 1.800 €. „Günstig" heißt bei einem E-MTB Fully also vor allem: Du bezahlst nur für den Einsatzbereich, den du wirklich fährst.
+
+Die Preisstufen im Überblick:
+
+- **Bis 2.400 €:** Hardtail Haibike Hardseven (1.800 €), Fully Haibike AllTrack (2.300 €) und Hardtail Cube Reaction Hybrid Pro (2.379 €).
+- **3.000 bis 3.600 €:** Fullys wie das [Cube Stereo Hybrid](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) (3.099 €) und das [Haibike AllMtn](/shop/e-bikes-pedelecs/haibike-allmtn/) (3.349 €), das Light-Fully Orbea Rise (3.520 €) und das Hardtail Cube Reaction Hybrid (3.300 €).
+- **Ab 4.200 €:** Fullys mit Gewichtsangabe wie das Cube Stereo Hybrid 160 (23,9 kg) und das Specialized Turbo Levo (24,72 kg), dazu die Enduro-Fullys Haibike Nduro und Orbea Wild und das Light-Fully Specialized Turbo Levo SL.
+
+Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Die Tabelle zeigt die Ersparnis auf den Produktpreis, ohne Versand.
+
+| Modell | Preis | Ersparnis bei 5 % | Preis mit Krypto-Rabatt |
+|---|---|---|---|
+| Haibike Hardseven | 1.800 € | 90,00 € | 1.710,00 € |
+| Haibike AllTrack | 2.300 € | 115,00 € | 2.185,00 € |
+| Cube Stereo Hybrid | 3.099 € | 154,95 € | 2.944,05 € |
+| Orbea Rise | 3.520 € | 176,00 € | 3.344,00 € |
+| Cube Stereo Hybrid 160 | 4.200 € | 210,00 € | 3.990,00 € |
+| Specialized Turbo Levo | 4.500 € | 225,00 € | 4.275,00 € |
+
+Eine Übersicht aller Zahlarten findest du in unserem Ratgeber [E-Bike auf Raten kaufen](/magazin/e-bike-auf-raten-kaufen/). Einen eigenen Ratenkauf bieten wir nicht an.
+
+## Testkriterien für ein E-MTB Fully: Woran erkennst du ein gutes Angebot? {#test}
+
+Ein gutes Angebot erkennst du daran, dass Preis, Modelljahr, Motor, Akku, Gewicht und Federweg zusammenpassen und sich jede Angabe prüfen lässt. Der Katalog nennt Preis, Motor, Drehmoment und Akku, bei sechs von zwölf Modellen auch das Gewicht. Federweg, Bremsen, Gabel, Dämpfer und Rahmengröße musst du vor der Bestellung erfragen.
+
+Diese acht Punkte klärst du vor jeder Bestellung:
+
+1. **Modelljahr und Ausführung:** Gewicht, Drehmoment und Akku können je nach Ausführung abweichen, wie das Beispiel Orbea Rise oben zeigt.
+2. **Federweg:** Im Katalog ist er nur beim Cube Stereo Hybrid 160 angegeben (160 mm). Frag bei jedem Fully nach Federweg vorn und hinten.
+3. **Einsatzbereich:** Frag nach der Freigabe des Herstellers für Bikepark und Sprünge, wenn du das planst.
+4. **Rahmengröße:** Der Katalog führt keine Rahmengrößen. Nenne uns deine Körpergröße und Schrittlänge, bevor du bestellst.
+5. **Bremsen und Schaltung:** Beides ist im Katalog nicht erfasst. Frag nach dem genauen Bremssystem und der Schaltgruppe der Ausführung.
+6. **Gewicht:** Kannst du das Rad tragen, auf den Fahrradträger heben und die Kellertreppe hochbringen?
+7. **Akku-Ersatz:** Nach dem ADFC ist der Akku das teuerste Verschleißteil. Für E-Bikes, die ab Februar 2027 in Verkehr gebracht werden, soll er fünf Jahre lang verfügbar sein.
+8. **Wartung:** Ein Fully hat mit Dämpfer und Hinterbau-Lagern mehr Teile, die zum Service müssen als ein Hardtail. Plane das ein.
+
+## Wenn kein Fully nötig ist: Hardtail, Trekking und Tourenrad mit Bosch CX {#premium}
+
+Wer vor allem Touren und Alltag fährt, kommt mit einem Hardtail oder einem Trekking-E-Bike mit Bosch Performance Line CX oft günstiger zum Ziel als mit einem E-MTB Fully. Vier Modelle mit Herstellerangaben:
+
+- [Cube Reaction Hybrid kaufen](/shop/e-bikes-pedelecs/cube-reaction-hybrid/): 3.300 €, Hardtail mit Bosch Performance Line CX, 600–800 Wh und 26,9 kg.
+- [Cube Stereo Hybrid kaufen](/shop/e-bikes-pedelecs/cube-stereo-hybrid/): 3.099 €, Fully mit Bosch Performance Line CX und 625–750 Wh. Der Katalog nennt kein Gewicht.
+- [KTM Macina Preis](/shop/e-bikes-pedelecs/ktm-macina/): 4.599 €, 23,4 kg, 500–800 Wh und Bosch Performance Line CX. Der Katalog führt es als E-Bike und nennt weder Hardtail noch Fully.
+- [Cube Kathmandu Hybrid kaufen](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/): 3.599 €, Trekking-E-Bike mit 800 Wh und 27,5 kg, kein E-MTB.
+
+Alle Modelle siehst du in der Kategorie [E-Mountainbikes und Fullys kaufen](/shop/e-bikes-pedelecs/). Wenn dein Budget unter 2.500 € liegt, findest du im Ratgeber [Herren E-Bike günstig kaufen](/magazin/herren-e-bike-guenstig-kaufen/) Modelle mit Mittelmotor und Preisen ab 582 €.
+
+## Versand, Gewährleistung und Widerruf {#service}
+
+Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes.
+
+Worauf du bei der Spedition achten musst, erklärt unser Artikel zum [Versand von Lithium-Akkus als Gefahrgut nach ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere Seite zum [Widerruf](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Prüfe das Rad nach der Lieferung gründlich, bevor du es im Gelände einsetzt.
+
+## Fazit: Welches E-MTB passt zu dir?
+
+Wer ein E-Bike Fully kaufen will, wählt zuerst den Einsatz und dann den Preis. Für Touren und Forstwege reicht ein Hardtail ab 1.800 €, für Trails und Abfahrten ist ein Fully wie das Haibike AllTrack ab 2.300 € die passende Bauart, und wer wenig Gewicht will, bekommt ein Light-Fully ab 3.520 €. Kläre Modelljahr, Federweg, Rahmengröße und Ausstattung vorher; wir antworten gern per WhatsApp.
+
+## Häufige Fragen zum E-MTB Fully {#faq}
+
+### Was kostet ein gutes E-MTB Fully?
+
+Im Katalog beginnt ein E-MTB Fully bei 2.300 € (Haibike AllTrack). Fullys mit Bosch Performance Line CX liegen zwischen 2.300 und 5.999 €, Light-E-MTBs bei 3.520 € (Orbea Rise) und 5.919 € (Specialized Turbo Levo SL). Zahlst du mit Bitcoin oder USDT, sparst du zusätzlich 5 %.
+
+### Ist ein Hardtail ausreichend?
+
+Ein E-MTB-Hardtail reicht für Touren, Forstwege und leichte Trails, hat weniger Teile und braucht weniger Wartung. Im Katalog beginnt es bei 1.800 € (Haibike Hardseven). Für steile Abfahrten, Wurzelwege und viel Gelände ist ein Fully die bessere Wahl, weil es Hinterrad und Fahrer besser stützt.
+
+### Wie schwer ist ein Light E-MTB?
+
+Im Katalog wiegt das Light-Fully Orbea Rise 16,3 kg und das Specialized Turbo Levo SL 18,9 kg. Fullys mit vollem Antrieb und Gewichtsangabe wiegen 23,9 kg (Cube Stereo Hybrid 160) bis 24,72 kg (Specialized Turbo Levo). Orbea nennt für das aktuelle Rise SL ein Gewicht ab etwa 17 kg.
+
+### Ist ein E-MTB Fully pedelec-konform nach EN 15194?
+
+Alle E-MTBs im Katalog nennen 250 W und 25 km/h. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).
+
+### Wie wird ein E-MTB Fully versendet?
+
+In Deutschland liefern wir per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut und werden gemäß ADR Klasse 9 (UN 3480 / UN 3481) transportiert. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes.`,
+  },
+  {
     slug: 'herren-e-bike-guenstig-kaufen',
     title: 'Herren E-Bike günstig kaufen: Deals & Kaufberatung',
     excerpt: 'Herren E-Bike günstig kaufen: Katalogmodelle nach Preis, Akku und Drehmoment, Mittelmotor ab 1.699 €, Akku-Tipps nach Bosch und ADFC sowie 5 % Krypto-Rabatt.',
@@ -4959,6 +5131,48 @@ export const SEO = {
     }
   },
   posts: {
+    'e-bike-fully-kaufen': {
+      'de': {
+        title: 'E-Bike Fully kaufen: E-MTB Fully oder Hardtail?',
+        description: 'E-Bike Fully kaufen: E-MTB Fully oder Hardtail im Vergleich, Light E-MTB ab 3.520 €, Gewicht, Akku, Bosch-Drehmoment und 5 % Krypto-Rabatt im Überblick.'
+      },
+      'de-CH': {
+        title: 'E-Bike Fully kaufen: E-MTB Fully oder Hardtail?',
+        description: 'E-Bike Fully kaufen: E-MTB Fully oder Hardtail im Vergleich, Light E-MTB ab 3.520 €, Gewicht, Akku, Bosch-Drehmoment und 5 % Krypto-Rabatt im Überblick.'
+      },
+      'en': {
+        title: 'Buy a Full-Suspension E-Bike: Fully or Hardtail?',
+        description: 'Buy a full-suspension e-bike: e-MTB fully or hardtail compared, light e-MTB from €3,520, weight, battery, Bosch torque and a 5% crypto discount.'
+      },
+      'fr': {
+        title: 'Acheter un VTTAE tout suspendu : fully ou semi-rigide ?',
+        description: 'Acheter un vélo électrique tout suspendu : fully et semi-rigide comparés, VTTAE léger dès 3 520 €, poids, batterie, couple Bosch et remise crypto de 5 %.'
+      },
+      'it': {
+        title: 'Comprare e-bike full: e-MTB full o hardtail?',
+        description: 'Comprare una e-bike full: e-MTB full o hardtail a confronto, e-MTB leggera da 3.520 €, peso, batteria, coppia Bosch e sconto cripto del 5 %.'
+      },
+      'es': {
+        title: 'Comprar e-bike de doble suspensión o hardtail',
+        description: 'Comprar una e-bike de doble suspensión: e-MTB o hardtail comparadas, e-MTB ligera desde 3.520 €, peso, batería, par Bosch y 5 % de descuento cripto.'
+      },
+      'pt': {
+        title: 'Comprar e-bike de suspensão total ou hardtail',
+        description: 'Comprar uma e-bike de suspensão total: e-MTB ou hardtail em comparação, e-MTB leve desde 3.520 €, peso, bateria, binário Bosch e desconto cripto de 5 %.'
+      },
+      'nl': {
+        title: 'Fully e-bike kopen: e-MTB fully of hardtail?',
+        description: 'Fully e-bike kopen: e-MTB fully of hardtail vergeleken, lichte e-MTB vanaf € 3.520, gewicht, accu, Bosch-koppel en 5% cryptokorting in een overzicht.'
+      },
+      'pl': {
+        title: 'Rower elektryczny fully: e-MTB fully czy hardtail?',
+        description: 'Kup rower elektryczny fully: e-MTB fully i hardtail w porównaniu, lekkie e-MTB od 3 520 €, waga, bateria, moment obrotowy Bosch i 5% rabatu krypto.'
+      },
+      'cs': {
+        title: 'Elektrokolo fully koupit: fully, nebo hardtail?',
+        description: 'Koupit elektrokolo fully: e-MTB fully a hardtail v porovnání, lehké e-MTB od 3 520 €, hmotnost, baterie, točivý moment Bosch a 5% sleva za krypto.'
+      }
+    },
     'herren-e-bike-guenstig-kaufen': {
       'de': {
         title: 'Herren E-Bike günstig kaufen: Deals & Kaufberatung',
