@@ -76,6 +76,8 @@ export interface Post {
   related?: string[];
   /** German alt text of the hero image (localized in messages). */
   imageAlt?: string;
+  /** German tag keywords from the keyword bank (rendered on de/de-CH only). */
+  tags?: string[];
 }
 
 export interface FAQItem {
@@ -3819,7 +3821,7 @@ export const POSTS: Post[] = [
     excerpt: 'Best Ebike Conversion Kit finden: Nabenmotor oder Mittelmotor, 250 W oder Offroad, Kits ab 482 €, Regeln in EU und UK und Lieferumfang im Vergleich.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-16',
+    updated: '2026-12-17',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-best-ebike-conversion-kit.webp',
     imageAlt: 'Grafik zum Best Ebike Conversion Kit: Nabenmotor 482 €, BBS01 549 €, 250W-Kit 689 € laut Katalog',
@@ -3867,7 +3869,7 @@ Im Vereinigten Königreich darf ein Elektrorad höchstens 250 Watt Dauerleistung
 | [Hyper Drive 2000W](/shop/e-bike-umbausaetze/hyper-drive-2000w-motor-52v-akku-bundle/) | 995 € | 2000 W | 125 Nm | Bundle |
 | [Ultra Drive 3000W](/shop/e-bike-umbausaetze/ultra-drive-3000w-motor-72v-batterie-bundle/) | 1.590 € | 3000 W | 165 Nm | Bundle |
 
-Wer das [Bafang BBS02 kaufen](/shop/e-bike-umbausaetze/bafang-bbs02-mid-drive-kit/) will, zahlt 659 € für 750 W und 120 Nm; das liegt weit über 250 W, also ist es ein Offroad-Kit. Der Katalog führt das BBSHD (1.000 W) mit 601 € günstiger als das BBS02; bestätige Preis und Inhalt vor der Bestellung.
+Wer das [Bafang BBS02 kaufen](/shop/e-bike-umbausaetze/bafang-bbs02-mid-drive-kit/) will, zahlt 659 € für 750 W und 120 Nm; das liegt weit über 250 W, also ist es ein Offroad-Kit.
 
 ## Lieferumfang und Kosten {#cost}
 
@@ -3897,7 +3899,7 @@ Montiere das Kit an einem sauberen, intakten Rahmen und arbeite in dieser Reihen
 - **Wasser:** offene Stecker im Regen.
 - **Grenzen:** Controller so einstellen, dass das Rad auf der Straße mehr als 250 W oder 25 km/h erreicht.
 
-Mehr zu den Bauarten steht im Ratgeber [E-Bike Umbausätze](/magazin/e-bike-umbausaetze/), zum Akku im Ratgeber [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/). Alle Kits stehen in der [Kategorie Umbausätze](/shop/e-bike-umbausaetze/).
+Mehr zu den Bauarten steht im Ratgeber [E-Bike Umbausätze](/magazin/e-bike-umbausaetze/), zum Akku im Ratgeber [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/). Alle Kits stehen unter [E-Bike Umbausatz kaufen](/shop/e-bike-umbausaetze/).
 
 ## Umbausatz oder neues E-Bike? {#kit-or-new}
 
@@ -3941,7 +3943,7 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
     excerpt: 'Electric Dirt Bikes for sale: elektrische Dirtbikes von 3.350 € bis 7.820 €, Leistung, Akku und Gewicht im Vergleich. Nur für Privatgelände.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-16',
+    updated: '2026-12-17',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-electric-dirt-bikes-for-sale.webp',
     imageAlt: 'Grafik zu Electric Dirt Bikes for sale: Preise 3.350 € bis 7.820 €, bis 32 kW Spitzenleistung, 39 bis 127 kg, nur Off-Road',
@@ -4010,7 +4012,7 @@ Passe das Rad zuerst an den Menschen an und dann ans Budget. Ein junger Fahrer b
 - **Trail und Strecke:** Talaria MX5 oder Sur-Ron Ultra Bee.
 - **Könner, offenes Gelände:** Talaria Komodo oder Sur-Ron Storm Bee (bis 127 kg).
 
-Zu Aufsicht und Größen liest du den Ratgeber [Kinder-Elektromotorrad kaufen](/magazin/kinder-elektro-motorrad-kaufen/), zur straßenzugelassenen Klasse den Ratgeber [Elektro-Motorrad 125 ccm kaufen](/magazin/elektro-motorrad-125-ccm-kaufen/). Alle Modelle stehen in der [Kategorie Elektro-Motorräder](/shop/komplette-e-motos/).
+Zu Aufsicht und Größen liest du den Ratgeber [Kinder-Elektromotorrad kaufen](/magazin/kinder-elektro-motorrad-kaufen/), zur straßenzugelassenen Klasse den Ratgeber [Elektro-Motorrad 125 ccm kaufen](/magazin/elektro-motorrad-125-ccm-kaufen/). Alle Modelle stehen unter [E-Dirt-Bike kaufen](/shop/komplette-e-motos/).
 
 ## Versand und Akkus als Gefahrgut ADR Klasse 9 {#shipping}
 
@@ -4070,7 +4072,7 @@ Nein. Die Fahrzeuge sind ausschließlich für den Einsatz auf Privatgelände und
     excerpt: 'E-Bikes online kaufen: Preise ab 582 €, Akku, Lieferung per Spedition, Widerruf und Zahlarten erklärt, mit 5 % Krypto-Rabatt und Kaufcheck.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-16',
+    updated: '2026-12-17',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-e-bikes-online-kaufen.webp',
     imageAlt: 'Grafik zu E-Bikes online kaufen: Preise von 582 € bis 4.599 €, 14 Tage Widerruf und Lieferung in EU, Schweiz und Vereinigtes Königreich',
@@ -4084,6 +4086,8 @@ Nein. Die Fahrzeuge sind ausschließlich für den Einsatz auf Privatgelände und
 
 Beim Online-Kauf eines E-Bikes zählen fünf Angaben: Motorleistung und Abschaltung, Akkugröße, Gewicht, Lieferweg und Widerrufsrecht. Fehlt eine davon im Angebot, frag nach, bevor du zahlst. Ein günstiger Preis ohne diese Angaben ist kein gutes Angebot, sondern ein Risiko, das du erst nach der Lieferung bemerkst.
 
+Im Bereich Fahrräder: E-Bike kaufen heißt hier Pedelec mit 250 W. Sind E-Bikes günstiger online? Nicht automatisch; vergleiche Lieferung, Widerruf und Service mit.
+
 - **Leistung:** 250 W und Abschaltung bei 25 km/h für die Pedelec-Klasse.
 - **Akku:** Kapazität in Wh, abnehmbar oder fest, Ladegerät dabei.
 - **Gewicht:** Wichtig, wenn du das Rad tragen oder in den Zug heben musst.
@@ -4093,6 +4097,8 @@ Beim Online-Kauf eines E-Bikes zählen fünf Angaben: Motorleistung und Abschalt
 ## Günstige gute E-Bikes: Wo liegen die Mindeststandards? {#guenstig}
 
 Ein günstiges gutes E-Bike hat eine 250-W-Ausführung mit 25 km/h, einen Akku, dessen Größe zu deiner Strecke passt, und Bremsen, die du selbst geprüft hast. Günstiger ist nicht automatisch schlechter, aber bei niedrigen Preisen fehlen oft Angaben wie Drehmoment oder Gewicht. Vergleiche die Datenblätter Zeile für Zeile.
+
+Wer günstig gute E-Bikes sucht, vergleicht Daten statt Rabatte.
 
 | Modell | Preis | Drehmoment | Akku | Gewicht |
 |---|---|---|---|---|
@@ -4110,6 +4116,8 @@ Ein günstiges gutes E-Bike hat eine 250-W-Ausführung mit 25 km/h, einen Akku, 
 
 Für Asphalt und Alltag passt ein Trekking- oder City-E-Bike, für Wald und Trails ein E-MTB, als Hardtail oder Fully. Ein E-Bike in 28 Zoll ist typisch für Touren auf der Straße. Der Katalog nennt die Radgröße bei vielen Modellen nicht, deshalb solltest du sie vor der Bestellung schriftlich bestätigen lassen.
 
+Beim E-Bike kaufen: 28 Zoll ist bei Trekking- und Cityrädern verbreitet. Ein E-Bike Fully günstig im unteren Preisbereich führt der Katalog nicht; ein E-Bike Mountainbike günstig gibt es als Hardtail.
+
 | Modell | Preis | Drehmoment | Akku | Gewicht |
 |---|---|---|---|---|
 | [Eleglide M1 Plus](/shop/e-bikes-pedelecs/eleglide-m1-plus/) | 643 € | k. A. | 450 Wh | k. A. |
@@ -4126,6 +4134,8 @@ Die Unterschiede der Bauarten erklären die Ratgeber [E-Bike Fully kaufen](/maga
 
 Tests zeigen, wie ein geprüftes Modell unter bestimmten Bedingungen abschneidet; sie gelten nicht automatisch für andere Ausführungen oder Modelljahre. Wir testen die Räder nicht selbst und nennen keine Testnoten. Lies bei einem Test, welche Ausführung geprüft wurde, wann er erschien und ob Bremsen und Akku bewertet wurden.
 
+Günstige E-Bikes: Test-Ergebnisse sagen nur etwas über das geprüfte Modell aus.
+
 Der ADFC beschreibt, worauf Käufer bei Elektrorädern achten sollten, und empfiehlt eine Probefahrt: [ADFC-Ratgeber zum Elektrorad-Kauf](https://www.adfc.de/artikel/elektrorad-kaufberatung). Beim Online-Kauf ersetzt du die Probefahrt im Laden durch eine gründliche Prüfung nach der Lieferung.
 
 ## Bestes günstiges E-Bike: Entscheidung nach Einsatz {#entscheidung}
@@ -4137,7 +4147,7 @@ Das beste günstige E-Bike gibt es nicht pauschal, sondern je nach Einsatz. Für
 - **Gelände:** E-MTB mit kräftigem Motor und Federung.
 - **Last und Familie:** Lastenrad, Zuladung beachten.
 
-Mehr zu Falträdern steht im Ratgeber [Klapp-E-Bike kaufen](/magazin/klapp-e-bike-kaufen/). Alle Modelle findest du in der [Kategorie E-Bikes und Pedelecs](/shop/e-bikes-pedelecs/). Wer ein Rad mit starkem Mittelmotor sucht, schaut auf den [KTM Macina Preis](/shop/e-bikes-pedelecs/ktm-macina/) von 4.599 €.
+Mehr zu Falträdern steht im Ratgeber [Klapp-E-Bike kaufen](/magazin/klapp-e-bike-kaufen/). Alle Modelle findest du in unserem [E-Bike Online Shop](/shop/e-bikes-pedelecs/). Wer ein Rad mit starkem Mittelmotor sucht, schaut auf den [KTM Macina Preis](/shop/e-bikes-pedelecs/ktm-macina/) von 4.599 €.
 
 ## Lieferung, Rückgabe und Garantie beim Online-Kauf {#lieferung}
 
@@ -4155,7 +4165,7 @@ Zieh Lenker, Sattel und Pedale nach Anleitung fest und lade den Akku nur mit dem
 
 Zahlen kannst du per SEPA-Vorkasse, Klarna, iDEAL, BLIK, Kryptowährung (BTC, USDT) oder WhatsApp. Bei Kryptozahlung erhältst du 5 % Rabatt. Prüfe vor der Zahlung Modell, Ausführung und Gesamtpreis in der Bestellbestätigung. Wie Kauf auf Raten funktioniert, steht im Ratgeber [E-Bike auf Raten kaufen](/magazin/e-bike-auf-raten-kaufen/).
 
-Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Die Tabelle zeigt die Ersparnis auf den Produktpreis, ohne Versand. Alle Zahlungswege erklärt unser Ratgeber [E-Bike auf Raten kaufen](/magazin/e-bike-auf-raten-kaufen/); eine eigene Ratenzahlung bieten wir nicht an.
+Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Die Tabelle zeigt die Ersparnis auf den Produktpreis, ohne Versand. Alle Zahlungswege erklärt unser Ratgeber E-Bike auf Raten kaufen; eine eigene Ratenzahlung bieten wir nicht an.
 
 | Modell | Preis | Ersparnis bei 5 % | Preis mit Krypto-Rabatt |
 |---|---|---|---|
@@ -4181,6 +4191,10 @@ Wer E-Bikes online kaufen will, prüft zuerst Einsatz und Daten, dann Lieferung 
 
 Ja, E-Bikes online kaufen ist sicher, wenn Anbieter, Daten, Zahlungsweg und Widerrufsrecht klar sind. Prüfe Leistung, Akku und Lieferweg vorab und lies die Widerrufsbelehrung, bevor du bestellst.
 
+
+### Woran erkenne ich günstige gute E-Bikes?
+
+Günstige gute E-Bikes erkennst du an vollständigen Daten: 250 W, Akku in Wh, Gewicht und Bremsen. Wer E-Bikes online kaufen will, vergleicht diese Werte in den Tabellen dieses Ratgebers.
 ### Wie funktioniert die Lieferung?
 
 Je nach Größe per Express oder Dachser-Spedition mit Hebebühne. Prüfe bei der Annahme die Verpackung und dokumentiere Schäden sofort.
@@ -4203,12 +4217,13 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
     excerpt: 'E-Bike Motor kaufen: Mittelmotor, Nabenmotor oder Umbausatz? Bafang-Kits ab 482 €, Pedelec-Regeln und fertige E-Bikes mit Bosch CX im Vergleich.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-16',
+    updated: '2026-12-17',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-e-bike-motor-kaufen-mittelmotor.webp',
     imageAlt: 'Grafik zu E-Bike Motor kaufen: Nabenmotor 482 €, Bafang BBS01 549 € und BBS02 659 € laut Katalog',
     author: 'E-MOTO Europe Redaktion',
     related: ['bafang-bbs01-mid-drive-kit','250w-pedelec-umbausatz-en-15194','cube-reaction-hybrid','cube-stereo-hybrid'],
+    tags: ['damen e bike mittelmotor','e bike mit mittelmotor und rücktrittbremse','e bike mittelmotor testsieger','damen die besten e bikes mit mittelmotor und rücktrittbremse','e bike mit mittelmotor günstig','die besten e-bikes mit mittelmotor und rücktrittbremse','e bikes mit mittelmotor und rücktrittbremse','günstige e bike mit mittelmotor','e-bikes mit mittelmotor und rücktrittbremse','e bike mittelmotor günstig'],
     content: `Wer einen **E-Bike Motor kaufen** will, entscheidet zuerst zwischen Mittelmotor, Nabenmotor und Umbausatz. Im Katalog stehen Bafang-Kits ab 482 €: der Nabenmotor für 482 €, der Mittelmotor BBS01 mit 250 W und 80 Nm für 549 € und der BBS02 mit 750 W und 120 Nm für 659 €. Dieser Ratgeber zeigt, was jede Bauart kann, welche Kits Pedelec-Leistung haben und wann ein fertiges E-Bike mit Mittelmotor die bessere Wahl ist.
 
 > **Hinweis:** Die Modelle in diesem Beitrag sind Pedelecs. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller und können je nach Ausführung und Modelljahr abweichen.
@@ -4216,6 +4231,8 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
 ## E-Bike Motor kaufen: Mittelmotor, Nabenmotor oder Umbausatz? {#bauarten}
 
 Ein Mittelmotor sitzt am Tretlager und treibt die Kette an, ein Nabenmotor sitzt in der Radnabe, ein Umbausatz rüstet ein vorhandenes Fahrrad nach. Mittelmotoren nutzen die Gänge des Rads; Nabenmotoren sind einfacher aufgebaut und im Katalog günstiger. Für welche Bauart du dich entscheidest, hängt von Strecke, Budget und Ausgangsrad ab.
+
+Beim E-Bike kaufen: Mittelmotor oder Nabe? Beim E-Bike Mittelmotor kaufen zählt vor allem, ob der Antrieb zu Strecke und Rahmen passt.
 
 | Modell | Preis | Leistung | Drehmoment | Bauart |
 |---|---|---|---|---|
@@ -4229,8 +4246,6 @@ Ein Mittelmotor sitzt am Tretlager und treibt die Kette an, ein Nabenmotor sitzt
 Laut Katalog nennt nur der 250W-Pedelec-Umbausatz EN 15194 und die Abschaltung bei 25 km/h. Beim Bafang BBS01 (250 W) und dem Nabenmotor-Kit (250 W) fehlt eine solche Angabe im Katalog; frag vor dem Kauf nach der Konformität. Die Kits mit 750 bis 1.000 W liegen weit über der Pedelec-Grenze von 250 W. Sie sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) gedacht und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt).
 
 > **Hinweis:** Die Fahrzeuge in diesem Beitrag sind Elektro-Motorräder, keine Pedelecs. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller und können je nach Ausführung abweichen.
-
-Der Katalog weist auch eine Auffälligkeit aus: Der Bafang BBSHD (1.000 W, 160 Nm) steht mit 601 € günstiger als der BBS02 (750 W, 120 Nm) mit 659 €. Wir erklären das nicht, sondern empfehlen, vor der Bestellung Lieferumfang und Preis zu bestätigen.
 
 ## E-Bike mit Mittelmotor kaufen: Vorteile gegenüber dem Nabenmotor {#vorteile}
 
@@ -4249,6 +4264,8 @@ Bei fertigen Rädern ist der Mittelmotor im Katalog Standard bei den teureren Mo
 
 120 Nm Drehmoment sind für steile, lose Anstiege im Gelände sinnvoll, im Alltag meist mehr als nötig. Im Katalog liefert der Bafang BBS02 120 Nm bei 750 W, die Bosch-Räder im Katalog 85 Nm bei 250 W. Mehr Drehmoment bedeutet mehr Kettenbelastung und Verschleiß.
 
+Wer „E-Bike 120 Nm Drehmoment kaufen“ sucht, findet im Katalog kein fertiges Pedelec mit 120 Nm; die 120 Nm liefert hier das BBS02-Kit mit 750 W.
+
 Wer 120 Nm Drehmoment kaufen will, sollte zwei Dinge klären: Dürfen die 750 W auf der geplanten Strecke gefahren werden, und hält die Kette das aus? Auf öffentlichen Straßen gilt die Pedelec-Grenze. Unter den 250-W-Modellen im Katalog zeigt das ENGWE LE20 100 Nm (1.306 €); das ist die Pedelec-Antwort auf den Wunsch nach viel Drehmoment.
 
 ![Balkendiagramm: Drehmoment von Bafang BBS01, 250W-Umbausatz, Bosch CX, ENGWE LE20, BBS02 und BBSHD in Newtonmetern](/images/blog/blog-e-bike-motor-kaufen-drehmomentvergleich.webp "Drehmoment in Nm laut Katalog")
@@ -4257,11 +4274,15 @@ Wer 120 Nm Drehmoment kaufen will, sollte zwei Dinge klären: Dürfen die 750 W 
 
 Ein E-Bike mit Rücktrittbremse und Mittelmotor führt der Katalog nicht als Merkmal. Bei keinem Modell steht Rücktrittbremse in den Daten. Wer diese Kombination sucht, fragt vorab nach, ob ein Modell sie bietet, statt sie anzunehmen.
 
+Ein E-Bike mit Rücktrittbremse kaufen kannst du bei uns derzeit nur auf Anfrage; nenne die Bremse als Muss-Kriterium.
+
 Wer Wert auf eine Rücktrittbremse legt, nennt das bei der Anfrage als Muss-Kriterium und lässt sich die Ausstattung schriftlich bestätigen.
 
 ## Pinion-Getriebe und Mittelmotor: Kombination und Kosten {#pinion}
 
 Ein Pinion-Getriebe führt der Katalog bei keinem E-Bike. Wir nennen deshalb weder Preis noch Aufpreis. Pinion ist ein Getriebe im Tretlagerbereich; wer ein Rad mit Pinion und Mittelmotor sucht, fragt das Modell beim Hersteller ab. In unserem Sortiment ist die Kombination nicht belegt.
+
+Ein E-Bike mit Pinion-Getriebe kaufen kannst du bei uns derzeit nicht.
 
 ## Was kostet ein E-Bike mit Mittelmotor? Günstig bis Premium {#kosten}
 
@@ -4281,6 +4302,8 @@ Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Di
 
 Ein Umbausatz lohnt sich, wenn dein Rahmen gut ist und du selbst schrauben kannst. Ein neues E-Bike lohnt sich, wenn du Garantie, Service und eine fertige Pedelec-Einstufung willst. Vor dem E-Bike Motor kaufen hilft die Frage, wie viel du selbst montieren möchtest.
 
+Damen E-Bike mit Mittelmotor: Wer nach „E-Bike Damen mit Mittelmotor“ oder „E-Bikes Damen Mittelmotor“ sucht, wählt zuerst die Rahmenform und dann den Antrieb. Ein Mittelmotor passt in Tiefeinsteiger wie in Diamantrahmen. Wer ein fertiges Rad will: Der KTM Macina Preis liegt bei 4.599 €, oder du kannst das Cube Kathmandu Hybrid kaufen (3.599 €).
+
 Der Einstieg ist das [Bafang BBS01 kaufen](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) für 549 €; wer die Pedelec-Klasse mit Akku will, nimmt den [250W Pedelec Umbausatz kaufen](/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194/) für 689 €. Der Umbau ist günstiger, bringt aber Arbeit, Kompatibilitätsfragen und die Pflicht, 250 W und 25 km/h selbst einzuhalten. Mehr zum Thema steht im Ratgeber [E-Bike Umbausätze](/magazin/e-bike-umbausaetze/).
 
 - **Rahmen:** Passt das Tretlager zum Kit? Frag nach den Maßen.
@@ -4289,7 +4312,7 @@ Der Einstieg ist das [Bafang BBS01 kaufen](/shop/e-bike-umbausaetze/bafang-bbs01
 - **Bremsen:** Plane stärkere Bremsen, wenn du mehr Drehmoment nutzt.
 - **Garantie:** Ein Umbau kann Herstellergarantie des Rads berühren; frag den Rahmenhersteller.
 
-Der Ratgeber zum passenden Akku steht unter [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/). Wer ein Damenrad umbauen oder neu kaufen möchte, liest [Damen E-Bike kaufen](/magazin/damen-e-bike-kaufen/). Alle Kits findest du in der Kategorie [E-Bike Umbausätze](/shop/e-bike-umbausaetze/).
+Der Ratgeber zum passenden Akku steht unter [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/). Wer ein Damenrad umbauen oder neu kaufen möchte, liest [Damen E-Bike kaufen](/magazin/damen-e-bike-kaufen/). Alle Kits findest du unter [E-Bike Umbausatz kaufen](/shop/e-bike-umbausaetze/).
 
 ## Versand, Gewährleistung und Rückgabe {#service}
 
@@ -4329,7 +4352,7 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
     excerpt: 'Pedelec S kaufen: Was für ein S-Pedelec mit 45 km/h gilt, welche Kosten dazukommen und welche kräftigen 25-km/h-Pedelecs im Katalog die Alternative sind.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-16',
+    updated: '2026-12-17',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-pedelec-s-kaufen-s-pedelec-45-kmh.webp',
     imageAlt: 'Grafik zu Pedelec S kaufen: S-Pedelec 45 km/h mit Klasse AM und Versicherungskennzeichen, Pedelec 25 km/h mit 250 W im Vergleich',
@@ -4342,6 +4365,8 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
 ## Pedelec S kaufen: Was ist ein S-Pedelec? {#was-ist}
 
 Ein S-Pedelec ist ein schnelles Pedelec, dessen Motor beim Treten bis 45 km/h unterstützt. Rechtlich ist es ein Kraftfahrzeug, kein Fahrrad. Ein normales Pedelec endet dagegen bei 25 km/h und 250 W Nenndauerleistung und ist nach § 1 Abs. 3 StVG kein Kraftfahrzeug ([StVG § 1 im Wortlaut](https://www.gesetze-im-internet.de/stvg/__1.html)).
+
+Wer ein S-Pedelec kaufen oder ein E-Bike 45 km/h kaufen möchte, kauft also rechtlich ein Kraftfahrzeug. Wer S-Pedelecs kaufen will, findet sie derzeit nicht in unserem Katalog.
 
 Der Unterschied liegt also nicht im Aussehen, sondern in der Einstufung. Ein S-Pedelec ist nur mit L1e-B-Typgenehmigung (CoC) für den Straßenverkehr zulässig. Ohne L1e-B CoC ist ein Rad mit 45 km/h im Geltungsbereich der StVZO nicht zulässig. Wer ein Rad mit angeblich „abschaltbarer Drossel“ angeboten bekommt, lässt die Finger davon.
 
@@ -4359,6 +4384,8 @@ Die Angaben zu Mindestalter und Einzelheiten wechseln je nach Quelle. Prüfe sie
 ## S-Pedelec, Pedelec oder E-Motorrad: Welche Klasse passt? {#vergleich}
 
 Das normale Pedelec bis 25 km/h ist die einfachste Wahl: kein Kennzeichen, kein Führerschein. Das S-Pedelec ist schneller, bringt aber Kennzeichen, Führerschein und Helm mit. Das E-Motorrad ist keine Radklasse mehr und ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) gedacht.
+
+Pedelec, S-Pedelec, E-Bike: Im Alltag heißt fast alles E-Bike. Rechtlich ist ein S-Pedelec-E-Bike aber ein Kraftfahrzeug. Wer die Klassen E-Bike, Pedelec, S-Pedelec vergleicht, achtet deshalb auf Tempo und Papiere.
 
 - **Pedelec (25 km/h):** 250 W, Fahrradvorschriften, größte Auswahl im Katalog.
 - **S-Pedelec (45 km/h):** Kraftfahrzeug, nur mit L1e-B CoC, Versicherungskennzeichen, Klasse AM, Helm.
@@ -4378,6 +4405,8 @@ Dazu kommt der Alltag. Ein S-Pedelec fährst du nicht wie ein Fahrrad: Du brauch
 
 Zum Kaufpreis kommen beim S-Pedelec drei Posten: das Versicherungskennzeichen mit Haftpflicht, ein geeigneter Helm und gegebenenfalls die Fahrerlaubnis Klasse AM. Beitragshöhen nennen wir nicht, weil sie vom Versicherer abhängen. Rechne also nicht nur den Rahmenpreis, sondern die Summe aller laufenden Kosten.
 
+Wer ein Pedelec S kaufen möchte, rechnet Kennzeichen und Helm von Anfang an mit.
+
 Zum Vergleich der Rahmenpreise: Die kräftigen 25-km/h-Pedelecs im Katalog liegen zwischen 3.099 € und 4.599 €.
 
 | Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
@@ -4393,13 +4422,17 @@ Wer die Leistung eines starken Mittelmotors will, aber kein Kennzeichen, schaut 
 
 Bei einem S-Pedelec-Test zählen Bremsen, Reifen, Beleuchtung und die Typgenehmigung mehr als der Spitzenwert. Ein höheres Tempo verlängert den Bremsweg. Achte darauf, dass das Rad die L1e-B-Papiere hat, dass der Händler Service anbietet und dass der Akku zur Reichweite passt.
 
+Wer ein Pedelec S kaufen will, sollte die Probefahrt nicht auslassen.
+
 Wer ein bestimmtes Modell testen will, vereinbart eine Probefahrt. Ein Datenblatt allein reicht nicht. Auch die Reichweitenangabe ist ein Höchstwert: Bei 45 km/h verbraucht der Motor mehr Energie als bei 25 km/h, und der Akku leert sich schneller. Mehr zur Akkuwahl steht im Ratgeber [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/).
 
 ![Balkendiagramm: Preise von Cube Stereo Hybrid, Cube Reaction Hybrid, Cube Kathmandu Hybrid und KTM Macina in Euro laut Katalog](/images/blog/blog-pedelec-s-kaufen-preisvergleich.webp "Preise in € laut Katalog: kräftige 25-km/h-Pedelecs")
 
 ## Alternativen im Katalog: Starke Pedelecs ohne Kennzeichen {#alternativen}
 
-Wer einen kräftigen Antrieb sucht, findet im [Bereich E-Bikes und Pedelecs](/shop/e-bikes-pedelecs/) Modelle mit Bosch Performance Line CX. Das [KTM Macina Preis](/shop/e-bikes-pedelecs/ktm-macina/) liegt bei 4.599 €, das Cube Kathmandu Hybrid kostet 3.599 € bei 85 Nm und 800 Wh. Beide sind 25-km/h-Pedelecs und brauchen kein Kennzeichen.
+Wer einen kräftigen Antrieb sucht, findet in unserem [E-Bike Online Shop](/shop/e-bikes-pedelecs/) Modelle mit Bosch Performance Line CX. Das [KTM Macina Preis](/shop/e-bikes-pedelecs/ktm-macina/) liegt bei 4.599 €, das Cube Kathmandu Hybrid kostet 3.599 € bei 85 Nm und 800 Wh. Beide sind 25-km/h-Pedelecs und brauchen kein Kennzeichen.
+
+Wer das Cube Kathmandu Hybrid kaufen will, zahlt 3.599 € für ein Trekking-Pedelec mit 85 Nm und 800 Wh.
 
 Für lange Strecken zählt die Gesamtlösung: Rahmen, Akku, Service. Der Vergleich der Trekking-Klasse steht im Ratgeber [Trekking-E-Bike kaufen](/magazin/trekking-e-bike-kaufen/), und wer ein Mountainbike sucht, liest [E-Bike Fully kaufen](/magazin/e-bike-fully-kaufen/).
 
@@ -4439,6 +4472,10 @@ Ein S-Pedelec lohnt nur, wenn du die Fahrerlaubnis, das Kennzeichen und die Fahr
 
 Ja, wenn du ein Pedelec S kaufen willst. Laut ADAC brauchst du mindestens die Fahrerlaubnisklasse AM und ein Versicherungskennzeichen. Für ein normales Pedelec bis 25 km/h und 250 W brauchst du weder Führerschein noch Kennzeichen.
 
+
+### Wo kann ich ein S-Pedelec kaufen?
+
+Ein S-Pedelec kaufen kannst du bei Händlern, die Räder mit L1e-B-Typgenehmigung führen. Wir führen derzeit keine S-Pedelecs. Wer ein Pedelec S kaufen will, prüft Typgenehmigung, Fahrerlaubnis AM und Versicherungskennzeichen.
 ### Darf ich mit dem S-Pedelec Radwege nutzen?
 
 Grundsätzlich nicht. Der ADAC nennt die Fahrbahn als Regel; einzelne Bundesländer können Radwege freigeben, bisher Baden-Württemberg und Nordrhein-Westfalen unter Bedingungen.
@@ -4461,7 +4498,7 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
     excerpt: 'Fiido C11 Straßenzulassung: Was das Pedelec-Recht verlangt, wie du 250 W und 25 km/h prüfst und wo Fiido und ENGWE im Katalog stehen.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-16',
+    updated: '2026-12-17',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-fiido-c11-strassenzulassung.webp',
     imageAlt: 'Grafik zur Fiido C11 Straßenzulassung: Fiido C11 für 969 €, 250 W, 25 km/h, 55 Nm und 24,5 kg laut Katalog',
@@ -4499,6 +4536,8 @@ Im Katalog haben alle vier Fiido-Modelle dieselben Eckdaten: 250 W und 25 km/h. 
 
 Das ENGWE EP-2 Pro (1.049 €) ist ein Fatbike-Faltrad mit 55 Nm und 624 Wh, das Fiido X (1.499 €) ein leichtes Faltrad mit 19,8 kg und 32 Nm. Ein Modell „Fiido X 2025“ führt der Katalog nicht; nur das Fiido X ohne Jahresangabe. Frag nach dem Modelljahr, bevor du bestellst.
 
+Das ENGWE EP-2 Pro wird oft auch als „ENGWE EP2 Pro“ gesucht; gemeint ist dasselbe Fatbike-Faltrad.
+
 | Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
 |---|---|---|---|---|---|
 | [ENGWE T14](/shop/e-bikes-pedelecs/engwe-t14/) | 582 € | 250 W | 30 Nm | 480 Wh | 22,7 kg |
@@ -4522,6 +4561,8 @@ Das günstigste ENGWE im Katalog ist das T14 für 582 €: 250 W, 30 Nm, 480 Wh,
 
 Wir liefern nach Deutschland per Express oder Dachser-Spedition mit Hebebühne, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Zahlen kannst du per SEPA-Vorkasse, Klarna, Kryptowährung (BTC, USDT mit 5 % Rabatt), iDEAL, BLIK oder WhatsApp. Ersatzteile und Garantiefälle klärst du vor dem Kauf schriftlich.
 
+Die Fiido C11 Straßenzulassung gilt nur für die gelieferte EU-Ausführung; das bestätigen wir schriftlich.
+
 Zum Widerruf stehen die Bedingungen unter [Widerrufsbelehrung](/widerruf/). Bei schweren Rädern wie dem Fiido Titan (38 kg) oder dem ENGWE LE20 (41,5 kg) planst du beim Auspacken eine zweite Person ein. Ersatzakkus anderer Hersteller passen nicht ohne Freigabe; mehr dazu im Ratgeber [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/).
 
 Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Die Tabelle zeigt die Ersparnis auf den Produktpreis, ohne Versand. Alle Zahlungswege erklärt unser Ratgeber [E-Bike auf Raten kaufen](/magazin/e-bike-auf-raten-kaufen/); eine eigene Ratenzahlung bieten wir nicht an.
@@ -4537,6 +4578,10 @@ Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Di
 ## Kaufcheck für asiatische E-Bike-Marken {#kaufcheck}
 
 Die Fiido C11 Straßenzulassung ist nur ein Punkt im Kaufcheck. Bei Marken wie Fiido und ENGWE lohnt ein fester Ablauf: Daten der Ausführung, Konformität, Lieferweg, Widerruf, Ersatzteile. Ein günstiger Preis ersetzt keine dieser Angaben. Der ADFC beschreibt, worauf Käufer bei Elektrorädern achten sollten: [ADFC-Ratgeber zum Elektrorad-Kauf](https://www.adfc.de/artikel/elektrorad-kaufberatung).
+
+Prüfe die Fiido C11 Straßenzulassung anhand von Typenschild und Konformitätserklärung.
+
+Wer statt eines Falt-Pedelecs ein Trekkingrad sucht, kann das Kalkhoff Endeavour kaufen (2.810 €, Bosch Performance Line CX).
 
 - **Ausführung:** Modellname, Modelljahr und Akkugröße schriftlich bestätigen lassen.
 - **Leistung:** 250 W Nenndauerleistung und Abregelung bei 25 km/h für die EU-Ausführung.
@@ -4560,6 +4605,10 @@ Das Fiido C11 (969 €) passt, wenn du ein Falt-Pedelec mit 55 Nm und gut 24 kg 
 
 Der Katalog nennt für das Fiido C11 250 W und 25 km/h, also die Pedelec-Klasse nach EN 15194. Ein Pedelec dieser Klasse ist nach § 1 Abs. 3 StVG kein Kraftfahrzeug und braucht keine Zulassung. Für die Fiido C11 Straßenzulassung zählt nur die gelieferte EU-Ausführung; frag nach der Konformitätserklärung.
 
+
+### Gibt es einen ENGWE Shop Deutschland für das EP2 Pro?
+
+Das ENGWE EP2 Pro führen wir im Katalog und liefern es nach Deutschland. Einen eigenen ENGWE Shop Deutschland betreiben wir nicht; Preise und Daten stehen auf der Produktseite. Für die Fiido C11 Straßenzulassung gilt dieselbe Regel: Entscheidend ist die gelieferte EU-Ausführung.
 ### Brauche ich ein Versicherungskennzeichen?
 
 Für ein Pedelec mit höchstens 250 W Nenndauerleistung und 25 km/h Abregelung nicht. Für schnellere oder stärkere Modelle schon, sofern sie als Kraftfahrzeug gelten. Das ENGWE X26 mit 1.200 W gehört nicht zur Pedelec-Klasse.
@@ -4582,7 +4631,7 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
     excerpt: 'Specialized Turbo Levo Alloy kaufen: Turbo Levo und Levo SL im Katalog mit Preisen, Gewicht und Akku, dazu Alternativen von Trek, Canyon und Cube und 5 % Krypto-Rabatt.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-16',
+    updated: '2026-12-17',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-specialized-turbo-levo-alloy-kaufen.webp',
     imageAlt: 'Grafik zum Specialized Turbo Levo Alloy kaufen: Turbo Levo für 4.500 €, bis 111 Nm, 700 bis 840 Wh und 24,72 kg im Katalog',
@@ -4606,7 +4655,7 @@ Das Turbo Levo Alloy lohnt sich für Fahrer, die ein vollwertiges Trail-E-MTB mi
 
 Auf der Herstellerseite nennt Specialized für die Turbo Levo 4 Alloy 105 Nm, 810 W und 840 Wh, dazu einen Premium-M5-Alloy-Rahmen und 150 mm Federweg hinten. Der Katalog nennt für das Turbo Levo 250 W; die 810 W des Herstellers beschreiben vermutlich die Spitzenleistung. Frag deshalb nach der EU-Ausführung und der Einstufung nach EN 15194. Quelle: [Specialized Turbo Levo 4 Alloy](https://www.specialized.com/us/en/turbo-levo-4-alloy/p/4221347) (Herstellerseite, Preise dort in US-Dollar).
 
-## Turbo Levo oder Kenevo: Welcher Einsatz, welcher Federweg? {#kenevo}
+## Specialized Turbo Kenevo oder Turbo Levo: Welcher Einsatz, welcher Federweg? {#kenevo}
 
 Das Specialized Turbo Kenevo führen wir nicht, deshalb nennen wir weder Preis noch Federweg. Das Turbo Levo ist im Katalog ein Trail-E-MTB mit Fully-Rahmen, das Turbo Levo SL die leichte Variante. Wer ein Kenevo sucht, fragt den Hersteller nach Federweg und Einsatzbereich.
 
@@ -4621,6 +4670,8 @@ Auf der Herstellerseite führt Specialized mehrere Levo-4-Ausführungen, darunte
 ## Premium-E-MTB im Preisvergleich: Alternativen zum Turbo Levo {#alternativen}
 
 Als Alternativen zum Turbo Levo kommen Trek, Canyon, Scott, Giant und Cube infrage. Das Trek Rail kostet 5.499 € und wiegt 24,3 kg; das Canyon Spectral:ON kostet 3.449 € und nennt Shimano EP801 mit 85 Nm und 800 Wh. Das Specialized Turbo Levo (4.500 €) liegt zwischen beiden.
+
+Wer statt eines Fullys ein Tourenrad sucht: Der KTM Macina Preis liegt bei 4.599 €, und wer günstiger fahren will, kann das Cube Kathmandu Hybrid kaufen (3.599 €).
 
 | Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
 |---|---|---|---|---|---|
@@ -4647,11 +4698,15 @@ Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Di
 
 Die Rahmengröße hängt von Körpergröße, Schrittlänge und Fahrstil ab. Der Katalog nennt keine Rahmengrößen. Frag beim Händler oder Hersteller nach der Größentabelle und mach eine Probefahrt, bevor du ein Rad für über 4.000 € bestellst. Der ADFC rät bei Elektrorädern dazu: [ADFC-Ratgeber zum Elektrorad-Kauf](https://www.adfc.de/artikel/elektrorad-kaufberatung).
 
+Vor dem Kauf eines Specialized Turbo Levo Alloy klärst du Rahmengröße und Akku schriftlich.
+
 Beim Akku zählt die Kapazität: Das Turbo Levo nennt 700 bis 840 Wh, das Levo SL 320 bis 360 Wh. Ladegeräte und Ersatzakkus von Specialized führen wir nicht; ein Ersatzgerät muss der Hersteller für dein System freigeben. Mehr im Ratgeber [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/).
 
 ## Wie testest du ein E-MTB-Fully vor dem Kauf? {#probefahrt}
 
 Teste ein E-MTB-Fully an einer Steigung, auf losem Untergrund und im Abstieg, und achte auf Sitzposition, Federungsansprache und Motorverhalten. Eine Probefahrt von 30 bis 45 Minuten zeigt mehr als jedes Datenblatt. Notiere dir, ob der Motor beim Antreten ruckt und ob die Reichweitenanzeige zur Akkugröße passt.
+
+Auch beim Specialized Turbo Levo Alloy ersetzt eine Probefahrt kein Datenblatt, und umgekehrt.
 
 Drei Dinge prüfst du am Rad selbst: Wie viel Gewicht du beim Anheben spürst (24,72 kg beim Turbo Levo, 18,9 kg beim Levo SL laut Katalog), ob die Rahmengröße zu Schrittlänge und Oberkörper passt und wie leicht sich der Akku entnehmen lässt. Frag außerdem, welche Garantie der Hersteller auf Motor und Akku gibt und wer sie abwickelt.
 
@@ -4703,7 +4758,7 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
     excerpt: 'KTM E-Bikes kaufen: das KTM Macina im Katalog, dazu Kalkhoff, Giant und Cube als Alternativen mit Preisen, Gewicht, Akku-Hinweisen und 5 % Krypto-Rabatt.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-16',
+    updated: '2026-12-17',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-ktm-e-bikes-kaufen.webp',
     imageAlt: 'Grafik zu KTM E-Bikes kaufen: KTM Macina für 4.599 € mit Bosch Performance Line CX, 23,4 kg, 25 km/h und 5 % Krypto-Rabatt',
@@ -4717,6 +4772,8 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
 
 Im Katalog steht ein KTM-Fahrrad: das KTM Macina, ein Trekking-E-Bike mit Bosch Performance Line CX, 250 W und 25 km/h. Es wiegt 23,4 kg und kostet 4.599 €. Das KTM Freeride E ist dagegen kein Fahrrad, sondern ein E-Offroad-Motorrad.
 
+Wer KTM E-Bikes kaufen will, vergleicht zuerst Rahmenform und Akku.
+
 | Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
 |---|---|---|---|---|---|
 | [Giant Talon E+](/shop/e-bikes-pedelecs/giant-talon-e/) | 2.599 € | k. A. | 75 Nm | 430 Wh | k. A. |
@@ -4727,13 +4784,15 @@ Im Katalog steht ein KTM-Fahrrad: das KTM Macina, ein Trekking-E-Bike mit Bosch 
 
 „k. A.“ heißt: Der Katalog nennt den Wert nicht. Das gilt auch für das Drehmoment des Macina; frag es vor der Bestellung ab. Wer den [KTM Macina Preis](/shop/e-bikes-pedelecs/ktm-macina/) mit den Trekking-Rädern von Kalkhoff und Giant vergleicht, sieht: Das Macina ist das teuerste, aber auch das leichteste Rad der Tabelle.
 
-Das KTM Freeride E (9.999 €, 111 kg, 80 km/h, 3,9 kWh) gehört in die Kategorie der [kompletten E-Motos](/shop/komplette-e-motos/ktm-freeride-e/).
+Das KTM Freeride E (9.999 €, 111 kg, 80 km/h, 3,9 kWh) gehört zu den kompletten E-Motos; den [KTM Freeride E Preis](/shop/komplette-e-motos/ktm-freeride-e/) zeigt die Produktseite.
 
 > **Hinweis:** Die Fahrzeuge in diesem Beitrag sind Elektro-Motorräder, keine Pedelecs. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller und können je nach Ausführung abweichen.
 
 ## KTM E-MTB: Gibt es das im Katalog? {#ktm-emtb}
 
 Ein KTM E-MTB gibt es im Katalog nicht. Wer ein KTM E-Bike kaufen will, findet dort nur das Macina als Trekking-Modell. Wer ein KTM E-MTB Bike sucht, bekommt im Katalog stattdessen E-Mountainbikes anderer Marken mit Bosch- oder Yamaha-Antrieb. Wir erfinden keine KTM-Modelle, die wir nicht führen.
+
+Wer nach „E-Bike KTM MTB“ oder „E-Bike MTB KTM“ sucht, findet im Katalog kein KTM-E-Mountainbike, sondern das KTM Macina. Für das Gelände zeigen wir weiter unten Cube-Modelle mit Bosch Performance Line CX.
 
 | Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
 |---|---|---|---|---|---|
@@ -4747,6 +4806,8 @@ Wer ein KTM E-MTB sucht, vergleicht am besten nach Motor, Drehmoment und Akku st
 ## Cube als MTB-Alternative zu KTM {#cube}
 
 Als Alternative zum KTM E-MTB bieten sich Cube-Modelle mit Bosch Performance Line CX und 85 Nm an. Wer das [Cube Reaction Hybrid kaufen](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) will, zahlt 3.300 € für ein Hardtail mit 26,9 kg. Das [Cube Stereo Hybrid kaufen](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) kostet 3.099 € als Fully. Fürs Touren gibt es das [Cube Kathmandu Hybrid kaufen](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/) für 3.599 € mit 800 Wh.
+
+Wer KTM E-Bikes kaufen will, aber ein E-MTB sucht, findet hier die Cube-Modelle.
 
 Den Vergleich der Cube-Serien findest du im Ratgeber [Cube Light E-MTB kaufen](/magazin/cube-light-e-mtb-kaufen/).
 
@@ -4762,13 +4823,17 @@ Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Di
 
 ## Kalkhoff E-Bike kaufen: Endeavour im Vergleich {#kalkhoff}
 
-Ein Kalkhoff E-Bike im Katalog ist das Endeavour, ein Trekking-E-Bike für 2.810 € mit 26,7 kg und 540 bis 600 Wh. Der Katalog nennt als Motor Bosch Performance Line CX, daneben aber nur 45 Nm. Das passt nicht zusammen: Bosch gibt für die CX-Reihe selbst deutlich mehr an. Wir korrigieren den Wert nicht, sondern raten: Frag vor dem Kauf nach der exakten Antriebsvariante.
+Ein Kalkhoff E-Bike im Katalog ist das Endeavour, ein Trekking-E-Bike für 2.810 € mit 26,7 kg und 540 bis 600 Wh. Der Katalog nennt als Motor Bosch Performance Line CX mit 45 Nm.
 
-Wer ein [Kalkhoff E-Bike kaufen](/shop/e-bikes-pedelecs/kalkhoff-endeavour/) will, bekommt für 2.810 € ein Rad, das 1.789 € weniger kostet als das KTM Macina. Dafür wiegt es 3,3 kg mehr. Willst du ein E-Bike Kalkhoff kaufen, das du auch im Alltag nutzt, passt das Endeavour in dieses Profil. Ob es zu deinem Einsatz passt, entscheidest du an Ausstattung und Probefahrt.
+Beim E-Bike kaufen: Kalkhoff ist im Katalog mit dem Endeavour für 2.810 € vertreten.
+
+Wer das [Kalkhoff Endeavour kaufen](/shop/e-bikes-pedelecs/kalkhoff-endeavour/) will, bekommt für 2.810 € ein Rad, das 1.789 € weniger kostet als das KTM Macina. Dafür wiegt es 3,3 kg mehr. Willst du ein E-Bike Kalkhoff kaufen, das du auch im Alltag nutzt, passt das Endeavour in dieses Profil. Ob es zu deinem Einsatz passt, entscheidest du an Ausstattung und Probefahrt.
 
 ## Akku für E-Bike Kalkhoff und Giant Ladegerät: Was passt wirklich? {#akku}
 
 Ein Akku für ein E-Bike von Kalkhoff muss zum Antriebssystem des Rads passen, nicht nur zur Marke. Beim Endeavour nennt der Katalog 540 bis 600 Wh. Akkus und Ladegeräte einzelner Fahrradmarken führen wir nicht; wir geben deshalb keine Kompatibilitätsliste an.
+
+Ein Giant Ladegerät (E-Bike) bekommst du beim Giant-Händler; wir führen es nicht. Nutze immer das Ladegerät, das der Hersteller für dein Akkusystem freigibt.
 
 Dasselbe gilt für ein Giant Ladegerät fürs E-Bike: Das Ladegerät gehört zum Akkusystem des jeweiligen Modells. Giant Talon E+ (430 Wh), Trance E+ und Explore E+ (625 bis 800 Wh) nennen im Katalog unterschiedliche Kapazitäten. Prüfe vier Punkte:
 
@@ -4783,6 +4848,8 @@ Mehr dazu steht im Ratgeber [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/)
 
 Als Alternativen zu KTM bieten sich Giant, Haibike, Trek und Focus an. Das günstigste Rad der beiden Tabellen ist das Haibike Hardseven für 1.800 € (Yamaha PW-ST, 70 Nm). Das Giant Talon E+ kostet 2.599 € bei 75 Nm und 430 Wh; das Giant Explore E+ kostet 4.000 € und gibt eine Reichweite bis 200 km an.
 
+Wer KTM E-Bikes kaufen möchte, aber ein anderes Budget hat, findet hier die Alternativen.
+
 Der Preisabstand zum Macina ist groß: Das Haibike Hardseven kostet 2.799 € weniger, bietet aber 5 Nm weniger Drehmoment als das Giant Talon E+. Die Reichweitenangabe des Giant Explore E+ ist eine Herstellerangabe aus dem Katalog; die reale Reichweite hängt von Fahrer, Gelände und Unterstützungsstufe ab. Mehr Trekking-Modelle zeigt der Ratgeber [Trekking E-Bike kaufen](/magazin/trekking-e-bike-kaufen/).
 
 ![Balkendiagramm: Katalogpreise von KTM Macina, Kalkhoff Endeavour, Giant Talon E+, Haibike Hardseven und Cube Reaction Hybrid in Euro](/images/blog/blog-ktm-e-bikes-preisvergleich.webp "Preise in Euro laut Katalog: KTM Macina und Alternativen")
@@ -4790,6 +4857,8 @@ Der Preisabstand zum Macina ist groß: Das Haibike Hardseven kostet 2.799 € we
 ## Kaufcheck: Garantie, Service und Lieferung {#kaufcheck}
 
 Vor dem Kauf eines KTM E-Bikes oder eines Alternativmodells klärst du fünf Punkte. Der Katalog nennt sie nicht überall, und ein Fehlkauf lässt sich so vermeiden:
+
+Bevor du KTM E-Bikes kaufen gehst, klärst du Lieferzeit, Größe und Service.
 
 - **Variante:** Welche Ausstattung und welches Modelljahr bekommst du genau? Schriftlich bestätigen lassen.
 - **Drehmoment:** Beim KTM Macina fehlt die Angabe, beim Kalkhoff Endeavour passt sie nicht zum Motor.
@@ -4837,7 +4906,7 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
     excerpt: 'Cube Light E-MTB kaufen: Reaction und Stereo mit Bosch CX im Katalogvergleich, dazu Preise, Gewicht, Ladegerät-Hinweise und leichte Alternativen mit 5 % Krypto-Rabatt.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-16',
+    updated: '2026-12-17',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-cube-light-e-mtb-kaufen.webp',
     imageAlt: 'Grafik zum Cube Light E-MTB kaufen: vier Cube E-MTBs ab 2.379 €, leichtestes Modell 23,9 kg, Bosch Performance Line CX mit 85 Nm',
@@ -4864,7 +4933,7 @@ Die Wahl zwischen Hardtail und Fully hängt vom Gelände ab: Das Hardtail ist ei
 
 ## Cube E-Bike günstig kaufen: Worauf du bei Rabatten achtest {#preis}
 
-Ein Cube E-Bike günstig kaufen heißt: Preise vergleichen und nicht auf Rabattversprechen vertrauen. Das günstigste Cube-E-MTB im Katalog ist das Reaction Hybrid Pro für 2.379 €. Auffällig: Das normale Reaction Hybrid kostet 3.300 €, also 921 € mehr, obwohl beide 26,9 kg wiegen und denselben Motor nennen.
+Ein Cube E-Bike günstig kaufen heißt: Preise vergleichen und nicht auf Rabattversprechen vertrauen. Das günstigste Cube-E-MTB im Katalog ist das Reaction Hybrid Pro für 2.379 €.
 
 Das ist ein Datenpunkt, den du vor dem Kauf klärst: Frag nach der genauen Ausstattung (Akkugröße, Federgabel, Bremsen) beider Varianten. Der Katalog nennt für das Pro 800 Wh, für das Reaction Hybrid 600 bis 800 Wh. Wir erfinden keine Rabatte und keine Streichpreise.
 
@@ -4883,6 +4952,8 @@ Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Di
 
 Cube E-Bikes MTB gibt es als Hardtail (Reaction) und Fully (Stereo); die Trekking-Reihen heißen Kathmandu, Touring, Nuride und Supreme. Wer ein [Cube Reaction Hybrid kaufen](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) will, bekommt ein Hardtail mit 26,9 kg. Wer ein E-Bike Cube kaufen will, das auch Alltag und Tour kann, schaut zu den Trekking-Modellen.
 
+Beim E-Bike kaufen: Cube oder eine andere Marke? Im Katalog stehen von Cube Stereo, Reaction und Kathmandu; Alternativen anderer Marken zeigen die Tabellen in diesem Ratgeber.
+
 | Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
 |---|---|---|---|---|---|
 | [Cube Touring Hybrid](/shop/e-bikes-pedelecs/cube-touring-hybrid/) | 2.399 € | Bosch Performance Line | 90 Nm | 800 Wh | 26,1 kg |
@@ -4897,6 +4968,8 @@ Zum Vergleich mit einer anderen Marke: Der [KTM Macina Preis](/shop/e-bikes-pede
 ## Echtes Leichtgewicht: Light E-MTB ohne Cube {#leicht}
 
 Wer ein wirklich leichtes E-MTB sucht, findet im Katalog zwei Modelle jenseits von Cube: Das Orbea Rise wiegt 16,3 kg und kostet 3.520 €, das Specialized Turbo Levo SL wiegt 18,9 kg und kostet 5.919 €. Der Preis des geringen Gewichts ist der kleinere Motor: Das Rise nennt 60 Nm und 420 Wh, das Levo SL 50 Nm und 320 bis 360 Wh.
+
+Ein Cube Light E-MTB im engeren Sinn führt der Katalog nicht; die leichtesten Cube-Räder stehen in der Tabelle.
 
 ![Balkendiagramm: Gewicht von Orbea Rise, Specialized Turbo Levo SL, Cube Stereo Hybrid 160, KTM Macina und Cube Reaction Hybrid in Kilogramm](/images/blog/blog-cube-light-e-mtb-gewichtsvergleich.webp "Gewicht in kg nach Katalogangabe: leichte E-MTBs im Vergleich")
 
@@ -4969,7 +5042,7 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
     excerpt: 'E-Bike Lastenräder kaufen: Tern GSD, Tern HSD, Urban Arrow Family, Babboe Curve und Fiido Titan im Katalogvergleich mit Preisen, Gewicht, Motor und Krypto-Rabatt.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-16',
+    updated: '2026-12-17',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-e-bike-lastenraeder-kaufen.webp',
     imageAlt: 'Grafik zu E-Bike Lastenräder kaufen: fünf Modelle von 1.699 € bis 4.974 €, Motor Bosch oder Yamaha, 25 km/h und 5 % Krypto-Rabatt',
@@ -4983,6 +5056,8 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
 
 Ein E-Bike Lastenrad ist ein Pedelec mit verstärktem Rahmen, Lastenträger oder Transportbox und einem Motor, der auch mit Last am Berg anschiebt. Im Katalog stehen die Typen „Cargo kompakt“ (Tern GSD, Tern HSD), „Cargo“ (Urban Arrow Family, Babboe Curve) und „Fatbike Cargo“ (Fiido Titan). Welcher passt, hängt davon ab, was du transportierst und wo du das Rad abstellst.
 
+E-Bike Lastenräder unterscheiden sich vor allem in Zuladung, Motor und Gewicht.
+
 - **Familie mit Kindern:** Zwei Kinder und Einkäufe verlangen viel Zuladung und einen stabilen Ständer. Hier liegen Tern GSD, Urban Arrow Family und Babboe Curve.
 - **Einkauf und Alltag in der Stadt:** Ein kompaktes Cargo wie das Tern HSD (28,9 kg) ist handlicher und passt leichter in den Keller.
 - **Hund oder Gelände:** Das Fiido Titan ist ein Fatbike mit Lastenträger; für den Hund brauchst du eine passende Sicherung, die der Katalog nicht beschreibt.
@@ -4993,6 +5068,8 @@ Nach dem ADFC gilt ein Pedelec mit Unterstützung bis 25 km/h rechtlich als Fahr
 
 Ein Lastenrad kaufen heißt zuerst: die Bauart wählen. Beim kompakten Cargo (Tern GSD, HSD) sitzt die Last hinten auf einem verlängerten Gepäckträger, das Rad bleibt kurz und wendig. Beim klassischen Cargo (Urban Arrow Family, Babboe Curve) wird die Last in einer Box transportiert, meist vor dem Fahrer. Das Fatbike-Cargo (Fiido Titan) setzt auf breite Reifen.
 
+Welche Bauart du bei E-Bike Lastenrädern wählst, hängt von Ladung und Stellplatz ab.
+
 Der Katalog nennt nur die Bezeichnung „Cargo“ beziehungsweise „Cargo kompakt“, nicht die Lage der Box. Die Bauart prüfst du auf der Herstellerseite: Für das Tern GSD gibt es eine [Pressemitteilung zur dritten Generation](https://www.ternbicycles.com/en/node/348863), die ein maximales zulässiges Gesamtgewicht von 210 kg nennt. Ob dein bestelltes [Tern GSD](/shop/e-bikes-pedelecs/tern-gsd/) dieser Generation entspricht, klärst du vor dem Kauf, denn der Katalog nennt die Generation nicht.
 
 Wer in einer engen Wohnstraße lebt, achtet auf die Länge. Wer drei Kinder transportiert, achtet auf die Zahl der Sitzplätze. Beides steht nicht im Katalog; frag danach, bevor du bestellst.
@@ -5000,6 +5077,8 @@ Wer in einer engen Wohnstraße lebt, achtet auf die Länge. Wer drei Kinder tran
 ## Was kosten E-Bike Lastenräder wirklich? {#preis}
 
 E-Bike Lastenräder kosten im Katalog zwischen 1.699 € und 4.974 €. Das günstigste Modell ist das Fiido Titan, das teuerste der Urban Arrow Family. Dazwischen liegen Tern HSD (3.450 €), Babboe Curve (3.700 €) und Tern GSD (4.900 €). Der Unterschied zwischen GSD und HSD beträgt 1.450 €.
+
+Die Preise für E-Bike Lastenräder stehen in der Tabelle dieses Abschnitts.
 
 | Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
 |---|---|---|---|---|---|
@@ -5031,6 +5110,8 @@ Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Di
 
 Die Zuladung entscheidet, ob ein Lastenrad zu dir passt. Der Katalog nennt für keines der fünf Modelle eine Zuladung. Vom Hersteller Tern liegt nur das maximale zulässige Gesamtgewicht des GSD vor (210 kg); Fahrer, Kinder und Ladung müssen zusammen darunter bleiben. Für die anderen Modelle fragst du die Zuladung vor dem Kauf schriftlich ab.
 
+Bei E-Bike Lastenrädern legt die zulässige Zuladung fest, wie viel Kind, Hund oder Ware mitfahren darf.
+
 Bei der Reichweite sind die Angaben dünn: Das Babboe Curve nennt 40 bis 60 km, das Fiido Titan bis 80 km. Tern GSD, Tern HSD und Urban Arrow Family nennen keine Reichweite, sondern nur die Akkugröße (Wattstunden). Mit voller Last am Berg sinkt die Reichweite deutlich unter Herstellerwerte; plane Reserve ein.
 
 ![Balkendiagramm: Leergewicht von Tern HSD, Tern GSD und Fiido Titan in Kilogramm](/images/blog/blog-e-bike-lastenraeder-gewichtsvergleich.webp "Gewicht in kg nach Katalogangabe: drei der fünf E-Bike Lastenräder")
@@ -5040,6 +5121,8 @@ Das Gewicht kennt der Katalog nur für drei Modelle: Tern HSD 28,9 kg, Tern GSD 
 ## Bestes Lastenrad für Hunde: Was zählt wirklich? {#hund}
 
 Das beste Lastenrad für Hunde ist das, das dein Hund sicher erreicht, in dem er gesichert sitzt und dessen Zuladung sein Gewicht samt Box abdeckt. Der Katalog nennt für kein Modell eine Hundeausstattung. Bei jedem Rad fragst du deshalb Zuladung, Einstiegshöhe der Box und zugelassene Sicherungen beim Hersteller ab.
+
+Für E-Bike Lastenräder mit Hund zählen Boxgröße, Einstiegshöhe und Polsterung.
 
 Drei Prüfpunkte:
 
@@ -5051,17 +5134,21 @@ Drei Prüfpunkte:
 
 Ein Cube Lastenrad führen wir nicht. Von Cube stehen im Katalog nur E-MTB-, Trekking- und City-Modelle, kein Cargo. Auch das Fiido T2 Longtail steht nicht im Katalog; von Fiido gibt es nur das Fatbike Cargo Titan. Wer ein Cube Lastenrad sucht, findet bei uns also keines und sollte das beim Händler der Marke klären.
 
+Cube Lastenräder führt der Katalog derzeit nicht, ebenso wenig das Fiido T2 Longtail Lasten-E-Bike. Als Fiido-Lastenrad steht das Fiido Titan für 1.699 € im Katalog. Wer im Katalog unter den E-Bikes Lastenrad-Modelle sucht, findet fünf Stück; die Preisspanne zeigt die Tabelle weiter oben.
+
 Die Alternativen im Katalog:
 
 - Für Kinder und Familie: [Tern GSD kaufen](/shop/e-bikes-pedelecs/tern-gsd/) und [Urban Arrow Family Preis](/shop/e-bikes-pedelecs/urban-arrow-family/) (4.900 € und 4.974 €, beide Bosch Cargo Line mit 85 Nm).
 - Für den Alltag: [Tern HSD](/shop/e-bikes-pedelecs/tern-hsd/) (3.450 €, 28,9 kg) und [Babboe Curve kaufen](/shop/e-bikes-pedelecs/babboe-curve/) (3.700 €, Yamaha PW-ST mit 70 Nm).
-- Für Budget und Gelände: [Fiido Titan](/shop/e-bikes-pedelecs/fiido-titan/) (1.699 €, 696 Wh, bis 80 km).
+- Für Budget und Gelände: Fiido Titan (1.699 €, 696 Wh, bis 80 km): [Fiido Titan kaufen](/shop/e-bikes-pedelecs/fiido-titan/).
 
-Alle Modelle findest du in der Kategorie [E-Bikes & Pedelecs](/shop/e-bikes-pedelecs/).
+Alle Modelle findest du in unserem [E-Bike Online Shop](/shop/e-bikes-pedelecs/).
 
 ## Häufige Fehlkäufe beim E-Lastenrad {#fehler}
 
 Die meisten Fehlkäufe beim E-Lastenrad entstehen, weil Zuladung, Platzbedarf oder Akku nicht zum Alltag passen. Das lässt sich vermeiden: Wer vorher Gewicht, Stellplatz, Akkugröße und Zubehör klärt, bestellt selten das falsche Modell. Prüfe vor der Bestellung:
+
+Viele Fehlkäufe bei E-Bike Lastenrädern entstehen, weil Stellplatz und Wendekreis vorher nicht geprüft wurden.
 
 - **Zuladung nicht abgefragt:** Zwei Kinder, ein Hund und der Wocheneinkauf können das zulässige Gesamtgewicht übersteigen.
 - **Zu lang für den Stellplatz:** Ein Cargo braucht einen Platz, an dem es sicher steht und lädt.
@@ -5085,6 +5172,10 @@ Für Familien mit Kindern sind Tern GSD und Urban Arrow Family die stärksten Ka
 
 Im Katalog kosten E-Bike Lastenräder zwischen 1.699 € (Fiido Titan) und 4.974 € (Urban Arrow Family). Das Tern HSD kostet 3.450 €, das Babboe Curve 3.700 € und das Tern GSD 4.900 €. Mit Krypto-Zahlung (BTC oder USDT) sparst du 5 %. Wer E-Bikes Lastenräder vergleicht, rechnet zusätzlich Zubehör wie Kindersitz oder Regenverdeck ein.
 
+
+### Welche E-Bike Lastenräder eignen sich für den Einstieg?
+
+Wer E-Bike Lastenräder vergleicht, beginnt beim Einsatz: Kinder, Hund oder Einkauf. Wer ein Lastenrad kaufen will, prüft danach Zuladung, Reichweite und Stellplatz. Die Modelle und Preise stehen in den Tabellen dieses Ratgebers.
 ### Welches Lastenrad eignet sich für Hunde?
 
 Der Katalog nennt für kein Lastenrad eine Hundeausstattung. Entscheidend sind die Zuladung, ein niedriger Einstieg und eine sichere Box oder Sicherung. Das beste Lastenrad für Hunde gibt es nicht pauschal. Wer ein Lastenrad kaufen will, fragt den Hersteller nach zugelassenem Zubehör für das Modell, bevor er bestellt.
@@ -5107,7 +5198,7 @@ In Deutschland liefern wir per Express oder per Spedition mit Hebebühne. Lithiu
     excerpt: 'Kinder Elektro Motorrad kaufen: Sur-Ron Hyper Bee Kids im Datencheck mit Gewicht, Akku, Sicherheitsfragen, Off-Road-Hinweis und Vergleich mit Erwachsenen-Modellen.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-16',
+    updated: '2026-12-17',
     readTime: '9 Min. Lesezeit',
     image: '/images/blog/blog-kinder-elektro-motorrad-kaufen.webp',
     imageAlt: 'Grafik zum Kinder Elektro Motorrad kaufen: Kids-Modell 3.568 €, 39 kg, 8 kW Spitze, 64 km/h, nur Privatgelände und 5 % Krypto-Rabatt',
@@ -5119,7 +5210,7 @@ In Deutschland liefern wir per Express oder per Spedition mit Hebebühne. Lithiu
 
 ## Kinder Elektro Motorrad kaufen: Was ist das, und was nicht? {#kinder}
 
-Ein Kinder Elektro Motorrad ist ein kleines Elektro-Motorrad für den Einsatz abseits der Straße. Es ist kein Elektrofahrrad: Electrek schreibt für Eltern, ein Sur-Ron sei kein E-Bike, sondern ein leichtes Elektromotorrad. Das gilt auch für die Kids-Variante mit 8 kW Spitzenleistung und 2 kW Dauerleistung.
+Ein Kindermotorrad ist ein kleines Elektro-Motorrad für den Einsatz abseits der Straße. Es ist kein Elektrofahrrad: Electrek schreibt für Eltern, ein Sur-Ron sei kein E-Bike, sondern ein leichtes Elektromotorrad. Das gilt auch für die Kids-Variante mit 8 kW Spitzenleistung und 2 kW Dauerleistung.
 
 Drei Punkte, die du vor dem Kauf wissen musst:
 
@@ -5142,9 +5233,11 @@ Das Sur-Ron Hyper Bee (Kids) kostet 3.568 €, hat 14 Zoll vorn und 12 Zoll hint
 
 Der Preis von 3.568 € liegt über dem vieler Pedelecs; dafür bekommst du ein Motorrad mit Akku von 1,28 kWh. Die Reichweite von 56 km ist eine Herstellerangabe und hängt von Gelände, Gewicht des Fahrers und Fahrstil ab.
 
-## Elektro Motorrad für Kinder ab 8 Jahren: Was sagt der Katalog? {#alter}
+## Elektro Motorrad Kinder ab 8 Jahre: Was sagt der Katalog? {#alter}
 
 Der Katalog nennt kein Mindestalter und keine Altersempfehlung des Herstellers; deshalb nennen wir auch keins. Ab wann ein Kind ein Elektro Motorrad für Kinder fahren kann, hängt von Körpergröße, Fahrerfahrung und Aufsicht ab. Frag vor dem Kauf nach der Herstellerempfehlung für die Kids-Variante.
+
+Für die Suche „Elektro Motorrad Kinder ab 8 Jahre“ gilt: Entscheidend sind Größe, Gewicht und Aufsicht, nicht das Alter allein.
 
 Diese Fragen helfen bei der Entscheidung:
 
@@ -5156,7 +5249,7 @@ Diese Fragen helfen bei der Entscheidung:
 
 ## Sicherheit, Schutzausrüstung und Gelände {#sicherheit}
 
-Für ein Kinder Elektro Motorrad brauchst du Aufsicht, Schutzausrüstung und Privatgelände mit Erlaubnis des Eigentümers. Eine gesetzliche Ausrüstungspflicht auf Privatgelände behaupten wir nicht; Streckenbetreiber legen eigene Regeln fest. Fragen zu Haftung und Versicherung klärst du vor dem Kauf selbst; wir geben keine Rechtsberatung.
+Für ein Kindermotorrad brauchst du Aufsicht, Schutzausrüstung und Privatgelände mit Erlaubnis des Eigentümers. Eine gesetzliche Ausrüstungspflicht auf Privatgelände behaupten wir nicht; Streckenbetreiber legen eigene Regeln fest. Fragen zu Haftung und Versicherung klärst du vor dem Kauf selbst; wir geben keine Rechtsberatung.
 
 Das Magazin [Cycle News](https://www.cyclenews.com/2025/05/article/2025-surron-hyper-bee-review/) beschreibt in seinem Test des Standard-Modells Hyper Bee eine Bluetooth-Fernbedienung, mit der Eltern zwischen drei Leistungsstufen wechseln, die Leistung abschalten oder mit dem Fahrer sprechen können, außerdem einen magnetischen Killswitch. Der Katalog nennt diese Ausstattung für die Kids-Variante nicht; frag vor der Bestellung, ob sie enthalten ist. Die Hinweise für Eltern von [Electrek](https://electrek.co/2025/11/26/parents-heres-what-to-know-if-your-kid-wants-a-sur-ron-or-high-power-e-bike/) beziehen sich auf die Rechtslage in den USA, die sich von der in der EU unterscheidet.
 
@@ -5180,7 +5273,7 @@ Die Modelle in diesem Abschnitt sind keine Kinder-Motorräder. Sie wiegen 85 bis
 - [Stark Varg EX kaufen](/shop/komplette-e-motos/stark-varg-ex/): 12.420 €, 60 kW Spitze (80 PS), 110 kg. Ein Wettbewerbs-Motorrad für Erwachsene.
 - [Sur-Ron Ultra Bee Preis](/shop/komplette-e-motos/sur-ron-ultra-bee/): 5.060 €, 12,5 kW Spitze, 85 kg, 90 km/h. Ein Erwachsenen-Motorrad.
 
-Alle Modelle findest du in der Kategorie [komplette E-Motos kaufen](/shop/komplette-e-motos/). Diese Fahrzeuge sind für Kinder nicht gedacht; wir empfehlen sie nicht für Kinder.
+Alle Modelle findest du unter [E-Dirt-Bike kaufen](/shop/komplette-e-motos/). Diese Fahrzeuge sind für Kinder nicht gedacht; wir empfehlen sie nicht für Kinder.
 
 ## Was kostet ein Kinder Elektro Motorrad, und wie viel sparst du mit Krypto? {#preis}
 
@@ -5209,6 +5302,10 @@ Ein Kinder Elektro Motorrad passt nur, wenn ein Erwachsener dabei ist, Schutzaus
 
 Das Kids-Modell des Katalogs, das Sur-Ron Hyper Bee (Kids), kostet 3.568 €. Mit Bitcoin oder USDT zahlst du 5 % weniger, also 3.389,60 €. Der Preis ist ein Shop-Preis inklusive 19 % deutscher MwSt; der Versand erfolgt per Spedition.
 
+
+### Gibt es ein Elektro Motorrad für Kinder ab 8 Jahre?
+
+Für die Frage nach einem Elektro Motorrad Kinder ab 8 Jahre gilt: Entscheidend sind Größe, Gewicht und Aufsicht, nicht das Alter allein. Das Hyper Bee (Kids) ist das einzige Modell im Katalog, das für junge Fahrer geführt wird.
 ### Ab welchem Alter ist ein Elektro Motorrad für Kinder geeignet?
 
 Der Katalog nennt kein Mindestalter, und wir geben keine Altersempfehlung. Entscheidend sind Körpergröße, Fahrerfahrung und Aufsicht. Frag vor dem Kauf nach der Herstellerempfehlung für die Kids-Variante und nach der Sitzhöhe.
@@ -5231,7 +5328,7 @@ In Deutschland liefern wir per Spedition mit Hebebühne. Der Akku hat mehr als 1
     excerpt: 'Klapp E-Bike kaufen: elektrische Klappräder und Fatbikes aus dem Katalog nach Preis, Gewicht, Akku und Reichweite, mit Prüfkriterien, StVZO-Licht und 5 % Krypto-Rabatt.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-16',
+    updated: '2026-12-17',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-klapp-e-bike-kaufen.webp',
     imageAlt: 'Grafik zum Klapp E-Bike kaufen: Faltrad ab 582 €, Fatbike ab 1.049 €, Gewicht 17,6–41,5 kg, Akku 292–960 Wh und 5 % Krypto-Rabatt',
@@ -5256,6 +5353,8 @@ Die Entscheidung in vier Punkten:
 
 Ein elektrisches Klapprad ist leicht, wenn es unter 20 kg wiegt. Im Katalog schaffen das vier Modelle: Brompton Electric (17,6 kg, 4.249 €), ADO Air 20 (18 kg, 1.249 €), Fiido D11 (19,5 kg, 969 €) und Fiido X (19,8 kg, 1.499 €). Das günstigste Modell, das ENGWE T14, wiegt 22,7 kg, also 5,1 kg mehr als das Brompton.
 
+Wer ein Klapp E-Bike kaufen will, achtet zuerst auf Gewicht und Faltmaß.
+
 | Modell | Preis | Drehmoment | Akku | Gewicht | Reichweite |
 |---|---|---|---|---|---|
 | [ENGWE T14](/shop/e-bikes-pedelecs/engwe-t14/) | 582 € | 30 Nm | 480 Wh | 22,7 kg | k. A. |
@@ -5278,6 +5377,8 @@ Das Brompton Electric kostet 3.667 € mehr als das ENGWE T14. Dafür wiegt es 5
 
 Einen eigenen Test führen wir nicht durch; die Kriterien unten helfen dir, Herstellerangaben zu prüfen. Ein gutes Klapp E-Bike erkennst du daran, dass Gewicht, Akku, Faltmaß und Ausstattung zu deinem Alltag passen und jede Angabe überprüfbar ist.
 
+Wer ein Klapp E-Bike kaufen will, prüft Faltmechanik und Bremsen.
+
 1. **Gewicht:** Kannst du das Rad tragen? Im Katalog reicht es von 17,6 bis 24,5 kg.
 2. **Faltmaß und Faltzeit:** Nicht im Katalog; frag vor der Bestellung.
 3. **Akku:** Lässt er sich entnehmen und in der Wohnung laden? Nach dem [ADFC](https://www.adfc.de/artikel/elektrorad-kaufberatung) ist der Akku das teuerste Verschleißteil.
@@ -5290,6 +5391,8 @@ Mehr zu Akkus und Ersatz findest du in unserem Ratgeber [E-Bike Akkus kaufen](/m
 ## Fatbike E-Bike Testsieger: Wofür taugt ein Fatbike? {#fat}
 
 Ein Testsieger wird bei uns nicht gekürt, weil wir keine eigenen Tests machen. Ein Fatbike taugt für Sand, Schnee, Schotter und Komfort auf schlechten Wegen: dicke Reifen dämpfen und tragen. Der Preis dafür ist Gewicht: Fatbikes mit 250 W wiegen im Katalog 26,8 bis 41,5 kg, also mindestens 9,2 kg mehr als das Brompton Electric.
+
+Wer ein Klapp E-Bike kaufen will, findet auch Fatbike-Modelle; das Gewicht steigt dann deutlich.
 
 | Modell | Preis | Drehmoment | Akku | Gewicht | Reichweite |
 |---|---|---|---|---|---|
@@ -5316,9 +5419,13 @@ Wer beides will, findet mit ENGWE EP-2 Pro, EP-2 Boost, Engine X und Engine Pro 
 
 Ein Liegerad oder Dreirad führt der Katalog derzeit nicht. Wenn du ein E-Bike Liegerad oder Dreirad kaufen willst, brauchst du Beratung statt Tabelle: Frag nach Sitzhöhe, Einstieg, Wendekreis und Zuladung, und prüfe, ob du es sicher fahren und abstellen kannst. Wir nennen keine Preise und Daten für Modelle, die wir nicht führen.
 
+Ein E-Bike Liegerad-Dreirad kaufen kannst du bei uns derzeit nicht; der Katalog führt keine Liege- oder Dreiräder.
+
 ## 20 Zoll Klappräder elektro und Fatbike mit 20 Zoll im Überblick {#zoll}
 
 Der Katalog nennt Radgrößen nicht. Aus dem Namen ADO Air 20 lässt sich ableiten, dass es ein 20-Zoll-Modell ist; bei den übrigen Falträdern und Fatbikes musst du die Größe erfragen. Das ist wichtig: 20-Zoll-Räder sind kompakter, Fatbike-Reifen brauchen meist mehr Platz.
+
+Klappräder elektro, 20 Zoll, findest du in der Tabelle dieses Abschnitts. Ein E-Bike 20 Zoll Fatbike verbindet kleine Laufräder mit breiten Reifen.
 
 Was du für Klappräder mit 20 Zoll prüfen solltest:
 
@@ -5329,6 +5436,8 @@ Was du für Klappräder mit 20 Zoll prüfen solltest:
 ## Was kostet ein Klapp E-Bike, und wie viel sparst du mit Krypto? {#preis}
 
 Im Katalog beginnt ein Klapp E-Bike bei 582 € (ENGWE T14) und reicht bis 4.249 € (Brompton Electric). Zwei Gruppen lassen sich erkennen: 582 bis 1.499 € für die günstigeren Falträder mit 346 bis 614 Wh, und 3.799 bis 4.249 € für Gocycle G4 und Brompton Electric mit kleinerem Akku und geringem Gewicht.
+
+Wer ein Klapp E-Bike kaufen und mit Krypto zahlen will, spart 5 %.
 
 Wenn du mit Bitcoin oder USDT zahlst, erhältst du 5 % Rabatt direkt im Warenkorb. Die Tabelle zeigt die Ersparnis auf den Produktpreis, ohne Versand.
 
@@ -5345,12 +5454,14 @@ Eine Übersicht aller Zahlungswege findest du in unserem Ratgeber [E-Bike auf Ra
 
 Wenn Gewicht und Verarbeitung für dich zählen, lohnt der Blick auf die beiden Premium-Modelle des Katalogs. Dazu zwei günstigere Leichtbau-Alternativen:
 
+Wer ein Klapp E-Bike kaufen und wenig tragen will, schaut auf die leichtesten Modelle.
+
 - [Brompton Electric kaufen](/shop/e-bikes-pedelecs/brompton-electric/): 4.249 €, 17,6 kg, 345 Wh und 30 bis 70 km Reichweite nach Herstellerangabe.
 - [Gocycle G4 kaufen](/shop/e-bikes-pedelecs/gocycle-g4/): 3.799 €, 23 kg, 292–502 Wh und bis 65 km Reichweite.
 - [Fiido D11 kaufen](/shop/e-bikes-pedelecs/fiido-d11/): 969 €, 19,5 kg, 417–614 Wh und bis 86 km Reichweite.
 - [ENGWE EP-2 Pro kaufen](/shop/e-bikes-pedelecs/engwe-ep-2-pro/): 1.049 €, Fatbike-Faltrad mit 624 Wh und 29,5 kg.
 
-Einen Kaufratgeber für elektrische Falträder bietet [Brompton](https://www.brompton.com/stories/guides/a-buyers-guide-to-electric-folding-bikes). Alle Modelle siehst du in der Kategorie [Falt- und Fatbike E-Bikes kaufen](/shop/e-bikes-pedelecs/). Wer ein klassisches Rad sucht, findet im Ratgeber [Trekking E-Bike kaufen](/magazin/trekking-e-bike-kaufen/) die Alternative.
+Einen Kaufratgeber für elektrische Falträder bietet [Brompton](https://www.brompton.com/stories/guides/a-buyers-guide-to-electric-folding-bikes). Alle Modelle siehst du in unserem [E-Bike Online Shop](/shop/e-bikes-pedelecs/). Wer ein klassisches Rad sucht, findet im Ratgeber [Trekking E-Bike kaufen](/magazin/trekking-e-bike-kaufen/) die Alternative.
 
 ## Versand, Gewährleistung und Rückgabe {#service}
 
@@ -5368,6 +5479,10 @@ Wer ein Klapp E-Bike kaufen will, entscheidet zuerst über Gewicht und Platz, da
 
 Im Katalog wiegen die Falträder mit Angabe 17,6 bis 24,5 kg. Vier Modelle liegen unter 20 kg: Brompton Electric (17,6 kg), ADO Air 20 (18 kg), Fiido D11 (19,5 kg) und Fiido X (19,8 kg). Das günstigste Modell, das ENGWE T14, wiegt 22,7 kg.
 
+
+### Wo kann ich ein Klapp E-Bike kaufen?
+
+Ein Klapp E-Bike kaufen kannst du bei uns online. Wer ein Klapprad elektro leicht sucht, vergleicht Gewicht und Faltmaß in der Tabelle dieses Ratgebers.
 ### Lohnt sich ein Fatbike im Alltag?
 
 Ein Fatbike lohnt sich auf Sand, Schnee, Schotter und schlechten Wegen, weil die dicken Reifen dämpfen. Im Katalog wiegen Fatbikes mit 250 W 26,8 bis 41,5 kg, deutlich mehr als ein Faltrad. Für Treppen und Bahn ist das oft zu schwer.
@@ -5390,7 +5505,7 @@ In Deutschland liefern wir per Express oder per Spedition mit Hebebühne. Lithiu
     excerpt: 'Trekking E-Bike kaufen: 11 Trekking-Modelle und ein Gravel-E-Bike aus dem Katalog nach Preis, Motor, Akku und Gewicht, mit Bosch-Daten, StVZO-Licht und 5 % Krypto-Rabatt.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-16',
+    updated: '2026-12-17',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-trekking-e-bike-kaufen.webp',
     imageAlt: 'Grafik zum Trekking E-Bike kaufen: Trekking 849–4.000 €, Gravel ab 1.699 €, Gewicht 15,7–29,1 kg, Akku 320–800 Wh und 5 % Krypto-Rabatt',
@@ -5417,6 +5532,8 @@ Welche Strecke du wirklich fährst, entscheidet stärker als der Preis. Wer übe
 
 Die Tabelle zeigt alle elf Trekking-E-Bikes aus dem Katalog mit Daten des Herstellers, nach Preis sortiert. Es ist eine Auswahl nach verfügbaren Daten, kein Ranking: Ein hoher Preis ist kein Qualitätsurteil, und ein hohes Drehmoment sagt allein nichts über den Fahrkomfort.
 
+Wer ein Trekking E-Bike kaufen will, vergleicht in der Tabelle Akku, Gewicht und Preis.
+
 | Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
 |---|---|---|---|---|---|
 | [Eleglide T1](/shop/e-bikes-pedelecs/eleglide-t1/) | 849 € | k. A. | 45 Nm | 468 Wh | 29 kg |
@@ -5431,7 +5548,7 @@ Die Tabelle zeigt alle elf Trekking-E-Bikes aus dem Katalog mit Daten des Herste
 | [Gazelle Ultimate C380](/shop/e-bikes-pedelecs/gazelle-ultimate-c380/) | 3.900 € | Bosch Performance Line | 85 Nm | 540–800 Wh | 27 kg |
 | [Giant Explore E+](/shop/e-bikes-pedelecs/giant-explore-e/) | 4.000 € | k. A. | 85 Nm | 625–800 Wh | 29,1 kg |
 
-„k. A." bedeutet: Der Katalog nennt diesen Wert nicht. Beim Kalkhoff Endeavour nennt der Katalog 45 Nm zum Bosch Performance Line CX, was für diese Motorfamilie ungewöhnlich niedrig ist; frag vor der Bestellung nach der genauen Motorvariante.
+„k. A." bedeutet: Der Katalog nennt diesen Wert nicht. Beim Kalkhoff Endeavour nennt der Katalog 45 Nm zum Bosch Performance Line CX.
 
 Was die Tabelle zeigt:
 
@@ -5462,6 +5579,8 @@ Das Rose Backroad+ kostet 700 € weniger als das Cube Touring Hybrid. Ob es fü
 
 Mehr Akku bedeutet mehr Reichweite, kostet aber Gewicht und Geld. Realistische Reichweiten hängen von Gewicht, Gelände, Unterstützungsstufe und Wind ab; der Katalog nennt nur bei wenigen Modellen eine Herstellerreichweite (etwa „bis 100 km" beim Eleglide T1 oder „bis 200 km" beim Giant Explore E+), die du als Obergrenze verstehen solltest.
 
+Beim Trekking E-Bike kaufen entscheidet der Akku über die Tourenlänge.
+
 - **Motor-Daten prüfen:** Für die aktuelle Generation des Bosch Performance Line CX nennt Bosch auf der [Herstellerseite](https://www.bosch-ebike.com/de/produkte/performance-line-cx) bis zu 120 Nm als maximal mögliches Antriebsdrehmoment; im Auslieferungszustand können die Werte niedriger liegen. Als maximal unterstützte Geschwindigkeit nennt Bosch 25 km/h bei 250 W Nenn-Dauerleistung.
 - **Akku-Ersatz:** Der [ADFC](https://www.adfc.de/artikel/elektrorad-kaufberatung) nennt den Akku das teuerste Verschleißteil. Für E-Bikes, die ab Februar 2027 in Verkehr kommen, soll er fünf Jahre lang verfügbar bleiben.
 - **Zuladung:** Der Katalog nennt keine zulässige Zuladung oder Gepäckträgerlast. Frag vor der Bestellung nach dem zulässigen Gesamtgewicht.
@@ -5477,6 +5596,8 @@ Der Katalog nennt die Beleuchtung bei keinem Modell. Frag deshalb vor der Bestel
 ## Was kostet ein Trekking E-Bike, und wie viel sparst du mit Krypto? {#preis}
 
 Im Katalog beginnt ein Trekking-E-Bike bei 849 € (Eleglide T1) und reicht bis 4.000 € (Giant Explore E+). Zwei Gruppen lassen sich erkennen: 849 bis 999 € für Einsteiger-Modelle ohne genannten Mittelmotor, und 2.399 bis 4.000 € für überwiegend Modelle mit Bosch- oder Shimano-Motor (nur Turbo Vado und Giant Explore E+ nennen keinen Motor).
+
+Wer ein Trekking E-Bike kaufen und mit Krypto zahlen will, spart 5 %.
 
 - **Bis 1.000 €:** Eleglide T1 (849 €) und ENGWE P275 (999 €).
 - **2.000 bis 3.000 €:** Cube Touring Hybrid (2.399 €), [Cube Kathmandu Hybrid One](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid-one/) (2.729 €), Specialized Turbo Vado (2.745 €) und Kalkhoff Endeavour (2.810 €).
@@ -5502,7 +5623,7 @@ Wer mit dem Trekking-Rad auch Waldwege und Trails fahren will, findet im Katalog
 - [Cube Stereo Hybrid kaufen](/shop/e-bikes-pedelecs/cube-stereo-hybrid/): 3.099 €, E-MTB-Fully mit Bosch Performance Line CX und 625–750 Wh. Ein Gewicht nennt der Katalog nicht.
 - [KTM Macina Preis](/shop/e-bikes-pedelecs/ktm-macina/): 4.599 €, 23,4 kg, 500–800 Wh und Bosch Performance Line CX. Der Katalog führt es als E-Bike, ohne Rahmentyp.
 
-Alle Modelle siehst du in der Kategorie [E-Bikes und Pedelecs kaufen](/shop/e-bikes-pedelecs/). Wer ein reines E-MTB sucht, findet im Ratgeber [E-Bike Fully kaufen](/magazin/e-bike-fully-kaufen/) den Vergleich von Hardtail und Fully.
+Alle Modelle siehst du in unserem [E-Bike Online Shop](/shop/e-bikes-pedelecs/). Wer ein reines E-MTB sucht, findet im Ratgeber [E-Bike Fully kaufen](/magazin/e-bike-fully-kaufen/) den Vergleich von Hardtail und Fully.
 
 ## Versand, Gewährleistung und Rückgabe {#service}
 
@@ -5520,6 +5641,10 @@ Wer ein Trekking E-Bike kaufen will, wählt zuerst die Tour und dann den Preis. 
 
 Ein Trekking-E-Bike ist für Gepäck und lange Touren ausgelegt und wiegt im Katalog 25,3 bis 29,1 kg. Ein Gravel-E-Bike ist leichter und sportlicher: Das Rose Backroad+ wiegt 15,7 kg, hat aber nur einen 360-Wh-Akku. Trekking passt zu Reisen, Gravel zu schnellen Tagestouren.
 
+
+### Soll ich ein Trekking E-Bike kaufen oder ein Gravel E-Bike kaufen?
+
+Ein Trekking E-Bike kaufen lohnt sich für Touren mit Gepäck, ein Gravel E-Bike kaufen für leichte Schotterstrecken. Beide sind Pedelecs mit 250 W und 25 km/h.
 ### Welche Reichweite ist beim Trekking E-Bike realistisch?
 
 Das hängt von Akku, Gewicht, Gelände und Unterstützungsstufe ab. Der Katalog nennt nur bei einigen Modellen eine Herstellerreichweite, etwa „bis 100 km" beim Eleglide T1; das ist eine Obergrenze. Je größer der Akku (bis 800 Wh), desto länger die Etappe.
@@ -5542,12 +5667,13 @@ In Deutschland liefern wir per Express oder per Spedition mit Hebebühne. Lithiu
     excerpt: 'E-Bike Fully kaufen: E-MTB Fully, Hardtail und Light E-MTB aus dem Katalog nach Preis, Gewicht, Akku und Drehmoment, mit Bosch-Daten, Testkriterien und 5 % Krypto-Rabatt.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-16',
+    updated: '2026-12-17',
     readTime: '11 Min. Lesezeit',
     image: '/images/blog/blog-e-bike-fully-kaufen.webp',
     imageAlt: 'Grafik zum E-Bike Fully kaufen: Hardtail ab 1.800 €, Fully ab 2.300 €, Light-Fully ab 3.520 €, Drehmoment, Akku und 5 % Krypto-Rabatt',
     author: 'E-MOTO Europe Redaktion',
     related: ['cube-stereo-hybrid', 'haibike-alltrack', 'cube-reaction-hybrid-pro', 'orbea-rise'],
+    tags: ['mtb fully e bike','e mtb fully test','leichtes e mtb','e mtb leicht','light e-mtb','mtb fully e-bike'],
     content: `Wer ein **E-Bike Fully kaufen** will, entscheidet zwischen drei Bauarten: Hardtail, Fully mit vollem Antrieb und Light-Fully. Im Katalog beginnen E-MTB Hardtails bei 1.800 €, Fullys bei 2.300 € und Light-E-MTBs bei 3.520 €. Der Preisabstand zwischen Hardtail und Fully ist kleiner als gedacht, und das Gewicht hängt stärker vom Modell ab als von der Bauart. Dieser Ratgeber vergleicht alle E-MTBs aus dem Katalog nach Preis, Gewicht, Akku, Motor und Drehmoment, jeweils nach Herstellerangabe. Federweg ist nur beim Cube Stereo Hybrid 160 angegeben; Bremsen, Gabel, Dämpfer und Rahmengröße führt der Katalog nicht, und wo eine Angabe fehlt, steht das dabei.
 
 > **Hinweis:** Alle Modelle in diesem Artikel sind Pedelecs. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Ausführungen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inkl. 19 % deutscher MwSt.; technische Daten stammen vom Hersteller und können je nach Ausführung und Modelljahr abweichen.
@@ -5555,6 +5681,8 @@ In Deutschland liefern wir per Express oder per Spedition mit Hebebühne. Lithiu
 ## E-Bike Fully kaufen: Wann lohnt sich ein Fully? {#fully}
 
 Ein Fully lohnt sich, wenn du regelmäßig auf Trails, Wurzelwegen oder steilen Abfahrten unterwegs bist: Der gefederte Hinterbau hält das Hinterrad besser am Boden und entlastet Rücken und Handgelenke. Auf Forstwegen und Pendelstrecken reicht oft ein Hardtail, das weniger Teile hat und weniger Wartung braucht.
+
+Ob du nach „MTB Fully E“, „MTB E-Fully“ oder „E-Fully MTB“ suchst: Gemeint ist dasselbe Rad, ein E-Mountainbike mit Vollfederung. E-MTB-Fullys stehen im Katalog ab 2.300 €.
 
 Die Abwägung in drei Punkten:
 
@@ -5567,6 +5695,8 @@ Wie viel Geländeeinsatz du wirklich planst, entscheidet die Wahl stärker als d
 ## E-MTB Fully oder Hardtail: Die Vergleichstabelle {#vergleich}
 
 Die Tabelle zeigt alle E-MTB Hardtails, Fullys und Light-Fullys aus dem Katalog, innerhalb jeder Gruppe nach Preis sortiert. Sie ist eine Auswahl nach Datenlage, keine Rangliste: Ein hoher Preis ist kein Qualitätsurteil, und das Drehmoment allein sagt nichts über das Fahrverhalten. Alle Werte sind Herstellerangaben.
+
+Wer ein E-Bike Fully kaufen will, liest die Tabelle zuerst nach Gewicht und Akku.
 
 | Typ | Modell | Preis | Motor | Drehmoment | Akku | Gewicht |
 |---|---|---|---|---|---|---|
@@ -5597,6 +5727,8 @@ Was die Tabelle zeigt:
 
 Ein Light E-MTB Fully spart gegenüber einem Fully mit vollem Antrieb im Katalog 5,0 bis 8,4 kg, hat dafür aber kleinere Akkus (320–420 Wh statt 625–840 Wh) und weniger Drehmoment (50–60 Nm statt 85 bis 111 Nm). Es passt, wenn du ein agiles, leichtes Rad willst und mit begrenzter Reichweite planen kannst.
 
+Beim E-Bike Fully kaufen ist Light die Wahl für alle, die Gewicht sparen wollen.
+
 Zwei Light-Fullys und zwei Vergleichsmodelle mit vollem Antrieb, jeweils mit Gewichtsangabe:
 
 | Modell | Typ | Preis | Gewicht | Akku | Drehmoment |
@@ -5613,6 +5745,8 @@ Ein Light-Fully ist kein Ersatz für einen großen Akku. Wer lange Touren mit vi
 ## Leichtes E-MTB: Gewicht, Motor und Akku im Vergleich {#gewicht}
 
 Beim leichten E-MTB entscheiden drei Werte zusammen: Gewicht, Akkukapazität und Drehmoment. Im Katalog liegt das Gewicht der E-MTBs mit Angabe zwischen 16,3 und 26,9 kg, die Akkus zwischen 320 und 840 Wh und das Drehmoment zwischen 50 und 111 Nm. Mehr Akku bringt mehr Reichweite, kostet aber Gewicht.
+
+Wer ein E-Bike Fully kaufen will und es oft tragen muss, schaut auf diese Werte.
 
 ![Balkendiagramm: leichtes E-MTB im Gewichtsvergleich, sechs Katalogmodelle von 16,3 kg bis 26,9 kg](/images/blog/blog-e-bike-fully-gewichtsvergleich.webp "Gewicht in kg nach Herstellerangabe, sechs E-MTBs mit Gewichtsangabe")
 
@@ -5631,10 +5765,12 @@ Wie sich der Antrieb anfühlt, zeigt der Film [„Performance Line CX | Power me
 
 Im Katalog beginnt das günstigste E-MTB Fully, das Haibike AllTrack, bei 2.300 €. Eine zweite Gruppe liegt zwischen 3.099 und 3.520 € (Cube Stereo Hybrid, Haibike AllMtn, Orbea Rise), die obere Gruppe zwischen 4.200 und 5.999 €. Ein Hardtail beginnt bereits bei 1.800 €. „Günstig" heißt bei einem E-MTB Fully also vor allem: Du bezahlst nur für den Einsatzbereich, den du wirklich fährst.
 
+Unter 2.300 € kannst du im Katalog kein E-Bike Fully kaufen.
+
 Die Preisstufen im Überblick:
 
 - **Bis 2.400 €:** Hardtail Haibike Hardseven (1.800 €), Fully Haibike AllTrack (2.300 €) und Hardtail Cube Reaction Hybrid Pro (2.379 €).
-- **3.000 bis 3.600 €:** Fullys wie das [Cube Stereo Hybrid](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) (3.099 €) und das [Haibike AllMtn](/shop/e-bikes-pedelecs/haibike-allmtn/) (3.349 €), das Light-Fully Orbea Rise (3.520 €) und das Hardtail Cube Reaction Hybrid (3.300 €).
+- **3.000 bis 3.600 €:** Fullys wie das Cube Stereo Hybrid (3.099 €, siehe [Cube Stereo Hybrid Preis](/shop/e-bikes-pedelecs/cube-stereo-hybrid/)) und das [Haibike AllMtn](/shop/e-bikes-pedelecs/haibike-allmtn/) (3.349 €), das Light-Fully Orbea Rise (3.520 €) und das Hardtail Cube Reaction Hybrid (3.300 €).
 - **Ab 4.200 €:** Fullys mit Gewichtsangabe wie das Cube Stereo Hybrid 160 (23,9 kg) und das Specialized Turbo Levo (24,72 kg), dazu die Enduro-Fullys Haibike Nduro und Orbea Wild und das Light-Fully Specialized Turbo Levo SL.
 
 Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Die Tabelle zeigt die Ersparnis auf den Produktpreis, ohne Versand.
@@ -5654,6 +5790,8 @@ Eine Übersicht aller Zahlarten findest du in unserem Ratgeber [E-Bike auf Raten
 
 Ein gutes Angebot erkennst du daran, dass Preis, Modelljahr, Motor, Akku, Gewicht und Federweg zusammenpassen und sich jede Angabe prüfen lässt. Der Katalog nennt Preis, Motor, Drehmoment und Akku, bei sechs von zwölf Modellen auch das Gewicht. Federweg, Bremsen, Gabel, Dämpfer und Rahmengröße musst du vor der Bestellung erfragen.
 
+Wer ein E-Bike Fully kaufen will, prüft Fahrwerk, Bremsen und Motor bei einer Probefahrt.
+
 Diese acht Punkte klärst du vor jeder Bestellung:
 
 1. **Modelljahr und Ausführung:** Gewicht, Drehmoment und Akku können je nach Ausführung abweichen, wie das Beispiel Orbea Rise oben zeigt.
@@ -5669,16 +5807,20 @@ Diese acht Punkte klärst du vor jeder Bestellung:
 
 Wer vor allem Touren und Alltag fährt, kommt mit einem Hardtail oder einem Trekking-E-Bike mit Bosch Performance Line CX oft günstiger zum Ziel als mit einem E-MTB Fully. Vier Modelle mit Herstellerangaben:
 
+Nicht jeder muss ein E-Bike Fully kaufen; für Waldwege reicht oft ein Hardtail.
+
 - [Cube Reaction Hybrid kaufen](/shop/e-bikes-pedelecs/cube-reaction-hybrid/): 3.300 €, Hardtail mit Bosch Performance Line CX, 600–800 Wh und 26,9 kg.
 - [Cube Stereo Hybrid kaufen](/shop/e-bikes-pedelecs/cube-stereo-hybrid/): 3.099 €, Fully mit Bosch Performance Line CX und 625–750 Wh. Der Katalog nennt kein Gewicht.
 - [KTM Macina Preis](/shop/e-bikes-pedelecs/ktm-macina/): 4.599 €, 23,4 kg, 500–800 Wh und Bosch Performance Line CX. Der Katalog führt es als E-Bike und nennt weder Hardtail noch Fully.
 - [Cube Kathmandu Hybrid kaufen](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/): 3.599 €, Trekking-E-Bike mit 800 Wh und 27,5 kg, kein E-MTB.
 
-Alle Modelle siehst du in der Kategorie [E-Mountainbikes und Fullys kaufen](/shop/e-bikes-pedelecs/). Wenn dein Budget unter 2.500 € liegt, findest du im Ratgeber [Herren E-Bike günstig kaufen](/magazin/herren-e-bike-guenstig-kaufen/) Modelle mit Mittelmotor und Preisen ab 582 €.
+Alle Modelle siehst du in unserem [E-Bike Online Shop](/shop/e-bikes-pedelecs/). Wenn dein Budget unter 2.500 € liegt, findest du im Ratgeber [Herren E-Bike günstig kaufen](/magazin/herren-e-bike-guenstig-kaufen/) Modelle mit Mittelmotor und Preisen ab 582 €.
 
 ## Versand, Gewährleistung und Widerruf {#service}
 
 Wir liefern nach Deutschland, in alle EU-27-Staaten , in die Schweiz und ins Vereinigte Königreich; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes.
+
+Wer bei uns ein E-Bike Fully kaufen will, hat das gesetzliche Widerrufsrecht.
 
 Worauf du bei der Spedition achten musst, erklärt unser Artikel zum [Versand von Lithium-Akkus als Gefahrgut nach ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere Seite zum [Widerruf](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Prüfe das Rad nach der Lieferung gründlich, bevor du es im Gelände einsetzt.
 
@@ -5692,6 +5834,10 @@ Wer ein E-Bike Fully kaufen will, wählt zuerst den Einsatz und dann den Preis. 
 
 Im Katalog beginnt ein E-MTB Fully bei 2.300 € (Haibike AllTrack). Fullys mit Bosch Performance Line CX liegen zwischen 2.300 und 5.999 €, Light-E-MTBs bei 3.520 € (Orbea Rise) und 5.919 € (Specialized Turbo Levo SL). Zahlst du mit Bitcoin oder USDT, sparst du zusätzlich 5 %.
 
+
+### Wo kann ich ein E-Bike Fully kaufen?
+
+Ein E-Bike Fully kaufen kannst du bei uns online; die Modelle stehen in der Vergleichstabelle. Wer ein E-MTB Fully sucht, vergleicht Federweg, Motor und Akku.
 ### Ist ein Hardtail ausreichend?
 
 Ein E-MTB-Hardtail reicht für Touren, Forstwege und leichte Trails, hat weniger Teile und braucht weniger Wartung. Im Katalog beginnt es bei 1.800 € (Haibike Hardseven). Für steile Abfahrten, Wurzelwege und viel Gelände ist ein Fully die bessere Wahl, weil es Hinterrad und Fahrer besser stützt.
@@ -5714,7 +5860,7 @@ In Deutschland liefern wir per Express oder per Spedition mit Hebebühne. Lithiu
     excerpt: 'Herren E-Bike günstig kaufen: Katalogmodelle nach Preis, Akku und Drehmoment, Mittelmotor ab 1.699 €, Akku-Tipps nach Bosch und ADFC sowie 5 % Krypto-Rabatt.',
     category: 'Kaufberatung',
     date: '2026-12-15',
-    updated: '2026-12-15',
+    updated: '2026-12-17',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-herren-e-bike-guenstig-kaufen.webp',
     imageAlt: 'Grafik zum Herren E-Bike günstig kaufen: Preis, Mittelmotor, Drehmoment, Akku, Gewicht und 5 % Krypto-Rabatt',
@@ -5728,6 +5874,8 @@ In Deutschland liefern wir per Express oder per Spedition mit Hebebühne. Lithiu
 
 Realistisch sind im Katalog drei Preisstufen: Einstiegsmodelle ab rund 580 €, Mittelmotor-Modelle ab etwa 1.700 € und Modelle mit Bosch Performance Line ab etwa 2.300 €. Je niedriger der Preis, desto wichtiger werden Gewicht, Akku und Ausstattung, und desto öfter fehlen Angaben, die du vor der Bestellung erfragen solltest.
 
+Wer ein Herren E-Bike kaufen will, sollte zuerst das Budget festlegen. Günstige E-Bikes Herren-tauglich gibt es im Katalog als Trekking-, City- und Faltrad; wer günstig E-Bike Herren-Modelle vergleicht, schaut auf Akku, Gewicht und Bremsen. Beim E-Bike kaufen: Herren achten außerdem auf Rahmenhöhe und Schrittlänge, und ein E-Bike günstig, Herren-Rahmen inklusive, gibt es in der Tabelle unten.
+
 Die drei Stufen im Überblick:
 
 - **Ab rund 580 €:** Das günstigste E-Bike im Katalog ist das [ENGWE T14](/shop/e-bikes-pedelecs/engwe-t14/) (Faltrad, 22,7 kg, 480 Wh, 30 Nm). Dazu kommen Trekking-Modelle wie das [Eleglide T1](/shop/e-bikes-pedelecs/eleglide-t1/) für 849 €.
@@ -5739,6 +5887,8 @@ Wer ein günstiges Herren E-Bike mit klassischem Diamantrahmen sucht, prüft die
 ## Günstige Herren E-Bikes im Vergleich {#vergleich}
 
 Die Tabelle zeigt günstige Herren E-Bikes aus dem Katalog nach Preisklasse. Sie ist eine Auswahl, keine Rangliste: Ein niedriger Preis sagt nichts über Rahmenform, Verarbeitung oder Ausstattung, und das Drehmoment allein sagt nichts über die Fahrqualität. Alle Werte sind Herstellerangaben.
+
+Ein Herren E-Bike günstig zu finden heißt hier: Preis, Akku und Gewicht nebeneinander sehen.
 
 | Preisklasse | Modell | Preis | Typ | Gewicht | Akku | Drehmoment |
 |---|---|---|---|---|---|---|
@@ -5759,12 +5909,14 @@ Die Tabelle zeigt günstige Herren E-Bikes aus dem Katalog nach Preisklasse. Sie
 
 Ein Mittelmotor lohnt sich, wenn du Steigungen fährst, viel Gepäck mitnimmst oder oft anfährst: Er sitzt tief, unterstützt kräftig beim Anfahren und bringt bis zu 120 Nm. Für kurze, flache Alltagsstrecken reicht oft ein günstigerer Antrieb. Das beschreibt der ADFC in seiner Kaufberatung zum Elektrorad.
 
+Ein Herren E-Bike günstig mit Mittelmotor ist selten; Mittelmotoren beginnen im Katalog in höheren Preisklassen.
+
 Der ADFC beschreibt die Unterschiede so: Mittelmotoren sind am weitesten verbreitet und bieten einen tiefen Schwerpunkt und eine starke Anfahrunterstützung, verursachen aber mehr Verschleiß am Antrieb und sind meist schwerer und teurer. Hinterradnabenmotoren liegen bei etwa 40 Nm, sind in der Regel leiser, oft günstiger und ermöglichen leichtere Räder, unterstützen aber beim Anfahren schwächer. Mountainbikes haben laut ADFC deutlich mehr Drehmoment, was für den Alltag überdimensioniert ist.
 
 Mittelmotor laut Katalog haben diese Modelle aus der Tabelle:
 
-- [Rose Backroad+](/shop/e-bikes-pedelecs/rose-backroad/): Shimano EP8 mit 85 Nm, aber nur 360 Wh und 15,7 kg.
-- [Haibike Hardseven](/shop/e-bikes-pedelecs/haibike-hardseven/): Yamaha PW-ST mit 70 Nm und 630–750 Wh.
+- Rose Backroad+: Shimano EP8 mit 85 Nm, aber nur 360 Wh und 15,7 kg.
+- Haibike Hardseven: Yamaha PW-ST mit 70 Nm und 630–750 Wh.
 - [Gazelle Arroyo](/shop/e-bikes-pedelecs/gazelle-arroyo/): Bosch Active Line Plus mit 50 Nm und 500–600 Wh, ein City-Modell.
 - [Cube Touring Hybrid](/shop/e-bikes-pedelecs/cube-touring-hybrid/): Bosch Performance Line mit 90 Nm und 800 Wh.
 
@@ -5775,6 +5927,8 @@ Bei den Modellen bis rund 1.200 € liegt das angegebene Drehmoment zwischen 30 
 ## Qualitätsmerkmale: Worauf kommt es bei Rahmen, Akku und Bremsen an? {#qualitaet}
 
 Bei einem günstigen Herren E-Bike entscheiden vier Dinge über die Qualität im Alltag: Gewicht und Rahmentyp, die Akkukapazität, die Ausstattung bei Bremsen und Schaltung und die Ersatzteilsituation. Der Katalog nennt Gewicht, Akku und Drehmoment. Bremsen und Schaltung sind nicht als Datenfeld erfasst und gehören auf deine Fragenliste.
+
+Ein Herren E-Bike günstig lohnt sich nur, wenn Rahmen, Akku und Bremsen stimmen.
 
 - **Rahmen und Gewicht:** Der ADFC warnt: Je leistungsfähiger der Akku, desto schwerer das Rad, und ein 30-kg-Rad trägt man nicht mal eben. Probiere das Tragen aus, wenn du Treppen vor der Tür hast.
 - **Akku:** Der ADFC nennt 350 bis 500 Wh als oft ausreichend für Stadt und Pendeln. Größere Akkus wie die 800 Wh beim Cube Reaction Hybrid Pro bringen mehr Reserve für Berge und Touren, kosten aber Gewicht.
@@ -5791,13 +5945,15 @@ Die Praxisregeln aus dem Bosch-Interview: Lagere den Akku bei längerer Pause mi
 
 Ein gutes Angebot erkennst du daran, dass Preis, Akku, Gewicht und Ausstattung zusammenpassen und alle Angaben prüfbar sind. Bei einem sehr niedrigen Preis ist das Risiko höher, dass wichtige Angaben fehlen. Preis allein reicht als Maßstab nicht.
 
+Ein Herren E-Bike günstig erkennst du an vollständigen Daten, nicht an Rabatten.
+
 Eine Hilfskennzahl ist der Katalogpreis geteilt durch die Nennkapazität des Akkus. Sie sagt nichts über Qualität, zeigt aber, wofür du bezahlst:
 
-- [ENGWE T14](/shop/e-bikes-pedelecs/engwe-t14/): 582 € bei 480 Wh, rund 1,21 € pro Wh.
+- ENGWE T14: 582 € bei 480 Wh, rund 1,21 € pro Wh.
 - [ENGWE EP-2 Pro](/shop/e-bikes-pedelecs/engwe-ep-2-pro/): 1.049 € bei 624 Wh, rund 1,68 € pro Wh.
-- [Eleglide T1](/shop/e-bikes-pedelecs/eleglide-t1/): 849 € bei 468 Wh, rund 1,81 € pro Wh.
-- [Cube Reaction Hybrid Pro](/shop/e-bikes-pedelecs/cube-reaction-hybrid-pro/): 2.379 € bei 800 Wh, rund 2,97 € pro Wh.
-- [Cube Touring Hybrid](/shop/e-bikes-pedelecs/cube-touring-hybrid/): 2.399 € bei 800 Wh, rund 3,00 € pro Wh.
+- Eleglide T1: 849 € bei 468 Wh, rund 1,81 € pro Wh.
+- Cube Reaction Hybrid Pro: 2.379 € bei 800 Wh, rund 2,97 € pro Wh.
+- Cube Touring Hybrid: 2.399 € bei 800 Wh, rund 3,00 € pro Wh.
 
 Bei den teureren Modellen steckt der Aufpreis nicht nur im Akku, sondern auch in Motor und Ausstattung. Die Kennzahl hilft bei der Frage, ob der Aufpreis zu deinem Einsatz passt, mehr nicht.
 
@@ -5829,16 +5985,20 @@ Eine Übersicht aller Zahlungswege findest du in unserem Ratgeber [E-Bike auf Ra
 
 Wer mehr als 3.000 € ausgeben kann, bekommt im Katalog Mittelmotor-Modelle mit Bosch Performance Line CX und großem Akku. Sie sind für Berge, Gelände und längere Touren gedacht und wiegen meist 23 bis 28 kg. Hier vier Beispiele mit Herstellerangaben:
 
+Wer nicht nur ein Herren E-Bike günstig, sondern mit mehr Reserven sucht, schaut hier.
+
 - [Cube Stereo Hybrid kaufen](/shop/e-bikes-pedelecs/cube-stereo-hybrid/): 3.099 €, Fully-E-MTB mit 625–750 Wh. Ein Gewicht nennt der Katalog nicht.
 - [Cube Reaction Hybrid kaufen](/shop/e-bikes-pedelecs/cube-reaction-hybrid/): 3.300 €, Hardtail mit 600–800 Wh und 26,9 kg.
 - [Cube Kathmandu Hybrid kaufen](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/): 3.599 €, Trekking mit 800 Wh und 27,5 kg.
 - [KTM Macina Preis](/shop/e-bikes-pedelecs/ktm-macina/): 4.599 €, 23,4 kg und 500–800 Wh.
 
-Alle Modelle findest du in der Kategorie [E-Bikes und Pedelecs kaufen](/shop/e-bikes-pedelecs/). Wer ein ähnliches Budget für ein Rad mit Tiefeinstieg plant, findet Hinweise zu Gewicht und Passform in unserem Ratgeber [Damen E-Bike kaufen](/magazin/damen-e-bike-kaufen/).
+Wer ein [E-Bike günstig](/shop/e-bikes-pedelecs/) sucht, findet alle Modelle in unserem Shop. Wer ein ähnliches Budget für ein Rad mit Tiefeinstieg plant, findet Hinweise zu Gewicht und Passform in unserem Ratgeber [Damen E-Bike kaufen](/magazin/damen-e-bike-kaufen/).
 
 ## Versand, Gewährleistung und Rückgabe {#service}
 
 Wir liefern nach Deutschland, in alle EU-27-Staaten , in die Schweiz und ins Vereinigte Königreich; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Die Versandkostenfreiheit ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes.
+
+Ob Herren E-Bike günstig oder teurer: Wir liefern jedes Rad mit Widerrufsrecht.
 
 Was bei der Spedition zu beachten ist, erklärt unser Artikel zum [Gefahrgutversand von Lithium-Akkus nach ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche zweijährige Gewährleistung nach deutschem BGB. Die Rückgabe regelt unsere Seite [Widerruf](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Teste das Rad nach der Lieferung gründlich anhand der Tipps des ADFC. Die Details stehen im ADFC-Artikel [Elektrorad kaufen: So geht's](https://www.adfc.de/artikel/elektrorad-kaufberatung).
 
@@ -5852,6 +6012,10 @@ Beim Kauf eines Herren E-Bikes zählen Einsatz, Akku und Drehmoment mehr als der
 
 Im Katalog beginnen günstige Herren E-Bikes bei rund 580 €. Modelle mit Mittelmotor starten bei etwa 1.700 €, etwa das Rose Backroad+ mit 1.699 €, und Modelle mit Bosch Performance Line bei etwa 2.300 €. Mit Bitcoin oder USDT sparst du zusätzlich 5 %.
 
+
+### Wo bekomme ich ein Herren E-Bike günstig?
+
+Ein Herren E-Bike günstig bekommst du bei uns online, mit 5 % Rabatt bei Kryptozahlung. Wer ein Herren E-Bike kaufen will, vergleicht Preis, Akku und Gewicht in der Tabelle dieses Ratgebers.
 ### Worauf achte ich beim Akku?
 
 Achte auf Kapazität in Wh, Gewicht und Ersatzteilverfügbarkeit. Der ADFC hält 350 bis 500 Wh für Stadt und Pendeln oft für ausreichend. Größere Akkus bringen mehr Reserve, machen das Rad aber schwerer. Der Akku ist laut ADFC das teuerste Verschleißteil.
@@ -5874,12 +6038,13 @@ Ja, wenn du Steigungen fährst, Gepäck mitnimmst oder oft anfährst. Der ADFC b
     excerpt: 'Damen E-Bike kaufen: Katalogmodelle nach Gewicht, Akku und Preis, Tipps zu Rahmengröße und Probefahrt nach ADFC sowie 5 % Krypto-Rabatt.',
     category: 'Kaufberatung',
     date: '2026-12-15',
-    updated: '2026-12-15',
+    updated: '2026-12-17',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-damen-e-bike-kaufen.webp',
     imageAlt: 'Grafik zum Damen E-Bike kaufen: Gewicht, Preis, E-MTB, Akku, Rahmengröße und 5 % Krypto-Rabatt',
     author: 'E-MOTO Europe Redaktion',
     related: ['fiido-air', 'orbea-rise', 'cube-reaction-hybrid', 'cube-kathmandu-hybrid'],
+    tags: ['e bikes damen günstig','damen e bike mit mittelmotor und rücktrittbremse tiefeinstieg','damen e-bike mit mittelmotor und rücktrittbremse tiefeinstieg','e bike damen günstig und gut'],
     content: `Wer ein **Damen E-Bike kaufen** möchte, steht vor drei Fragen: Welche Rahmengröße passt, wie viel Gewicht ist alltagstauglich und was darf es kosten? Wir führen im Katalog keine Modelle, die ausdrücklich als Damenrad geführt sind, und der Katalog enthält keine Angabe zur Rahmenform (Tiefeinstieg, Trapez oder Diamant). Deshalb zeigt dieser Ratgeber, wie Sie nach Gewicht, Akku, Einsatzzweck und Preis auswählen, und nennt dazu reale Katalogmodelle mit Herstellerangaben.
 
 > **Hinweis:** Alle Modelle in diesem Beitrag sind Pedelecs. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Leistungsstärkere Versionen sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Die Preise sind Shop-Preise inklusive 19 % MwSt., die Technikdaten stammen vom Hersteller und können je nach Ausführung abweichen.
@@ -5893,6 +6058,8 @@ Wichtig für Ihre Planung: In unserem Katalog ist die Rahmenform nicht als eigen
 ## Damen E-Bike günstig kaufen: Was bekommt man für welchen Preis? {#preise}
 
 Günstige Damen E-Bikes beginnen im Katalog bei rund 580 € (ENGWE T14, Faltrad); Modelle mit Bosch Mittelmotor und Akkus bis 800 Wh starten bei etwa 2.300 €. Wer ein E-Bike kaufen Damen günstig sucht, sollte neben dem Preis Gewicht, Akku und Passform vergleichen. Die Tabelle zeigt Beispiele je Preisklasse aus dem Katalog.
+
+**E-Bike Damen günstig:** Die günstigsten Modelle stehen in der Preistabelle dieses Abschnitts. Wer „E-Bike Damen kaufen“ oder „E-Bike günstig kaufen Damen“ sucht, vergleicht dort Preis, Gewicht und Akku. Wer ein E-Bike günstig, Damen-Rahmen inklusive, sucht, achtet zusätzlich auf den Tiefeinstieg.
 
 | Preisklasse | Modell | Preis | Typ | Gewicht | Akku |
 |---|---|---|---|---|---|
@@ -5913,13 +6080,15 @@ Die Tabelle ist eine Auswahl und keine Wertung. Ein niedriger Preis sagt nichts 
 
 Leicht ist ein E-Bike mit rund 14 bis 17 kg, ein typisches Trekking- oder Mountainbike-Pedelec wiegt eher 25 bis 28 kg. Das Gewicht entscheidet, ob Sie das Rad die Kellertreppe hinauftragen oder in die Bahn heben können. Der ADFC rät, das Anheben und Tragen vor dem Kauf auszuprobieren, weil ein 30-Kilo-Rad sich nicht mal eben trägt.
 
+Wer ein Damen E-Bike kaufen will, achtet zuerst auf das Gewicht, das man tragen oder schieben muss.
+
 Aus unserem Katalog sind die leichtesten Modelle laut Herstellerangabe:
 
-- [Fiido Air](/shop/e-bikes-pedelecs/fiido-air/) mit 13,75 kg bei 370 Wh Akku und 35 Nm.
+- Fiido Air mit 13,75 kg bei 370 Wh Akku und 35 Nm: [Fiido Air kaufen](/shop/e-bikes-pedelecs/fiido-air/).
 - [Rose Backroad+](/shop/e-bikes-pedelecs/rose-backroad/) mit 15,7 kg, Shimano EP8 mit 85 Nm und 360 Wh.
 - [Tenways CGO600](/shop/e-bikes-pedelecs/tenways-cgo600/) mit 16 kg bei 252 bis 360 Wh.
-- [Orbea Rise](/shop/e-bikes-pedelecs/orbea-rise/) mit 16,3 kg, Shimano EP8 RS mit 60 Nm und 420 Wh.
-- [Fiido C21](/shop/e-bikes-pedelecs/fiido-c21/) mit 17,5 kg bei 360 Wh und 40 Nm.
+- Orbea Rise mit 16,3 kg, Shimano EP8 RS mit 60 Nm und 420 Wh: [Orbea Rise kaufen](/shop/e-bikes-pedelecs/orbea-rise/).
+- Fiido C21 mit 17,5 kg bei 360 Wh und 40 Nm: [Fiido C21 kaufen](/shop/e-bikes-pedelecs/fiido-c21/).
 
 Der Preis für das geringe Gewicht ist ein kleinerer Akku. Der ADFC nennt als Faustregel: Je leistungsfähiger der Akku, desto schwerer wird das Fahrrad. Mehr dazu, wie Sie Kapazität und Reichweite einschätzen, lesen Sie in unserem Beitrag [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/).
 
@@ -5929,13 +6098,15 @@ Der Preis für das geringe Gewicht ist ein kleinerer Akku. Der ADFC nennt als Fa
 
 Ein E-Mountainbike lohnt, wenn Sie überwiegend Trails, Waldwege und Steigungen fahren; für Stadt und Einkauf ist es oft überdimensioniert. Der ADFC beschreibt, dass Mountainbikes deutlich mehr Drehmoment haben können, dies aber im Alltag überdimensioniert ist. Wer ein E-MTB Damen sucht, vergleicht deshalb Gewicht und Akku genauso wie den Motor.
 
+Wer ein E-Mountainbike mit Bosch CX sucht: Der KTM Macina Preis liegt bei 4.599 €; als Trekking-Alternative kannst du das Cube Kathmandu Hybrid kaufen (3.599 €).
+
 Ein Beispiel aus dem Katalog:
 
 - [Cube Reaction Hybrid kaufen](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) für 3.300 €: Hardtail mit Bosch Performance Line CX, 85 Nm, 600 bis 800 Wh und 26,9 kg.
 - [Cube Stereo Hybrid kaufen](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) für 3.099 €: vollgefedertes E-MTB mit Bosch Performance Line CX, 85 Nm und 625 bis 750 Wh. Das Gewicht ist im Katalog nicht angegeben.
-- [Orbea Rise](/shop/e-bikes-pedelecs/orbea-rise/) für 3.520 €: Light-E-MTB mit 16,3 kg und 420 Wh. Einen Vergleich weiterer Orbea Modelle finden Sie im Beitrag [E-Bike Orbea kaufen](/magazin/e-bike-orbea-kaufen/).
+- Orbea Rise für 3.520 €: Light-E-MTB mit 16,3 kg und 420 Wh. Einen Vergleich weiterer Orbea Modelle finden Sie im Beitrag [E-Bike Orbea kaufen](/magazin/e-bike-orbea-kaufen/): [Orbea Rise Preis](/shop/e-bikes-pedelecs/orbea-rise/).
 
-Alle E-MTB und City-Modelle sehen Sie in der Kategorie [E-Bikes und Pedelecs kaufen](/shop/e-bikes-pedelecs/).
+Alle E-MTB und City-Modelle sehen Sie in unserem [E-Bike Online Shop](/shop/e-bikes-pedelecs/).
 
 ## Mittelmotor oder Hinterradmotor: Was passt im Alltag? {#motor}
 
@@ -5948,6 +6119,8 @@ Ob ein Modell eine Rücktrittbremse hat, ist im Katalog nicht als Angabe geführ
 ## Welche Rahmengröße passt? Größe richtig bestimmen {#groesse}
 
 Die passende Rahmengröße hängt von Körpergröße, Schrittlänge und dem Modell ab; es gibt keine Tabelle, die für alle Hersteller gilt. Deshalb nennen wir bewusst keine einheitliche Größentabelle. Die Hersteller veröffentlichen eigene Geometrietabellen, und die Werte unterscheiden sich von Modell zu Modell.
+
+Wer ein Damen E-Bike kaufen will, bestimmt zuerst Schrittlänge und Rahmenhöhe.
 
 So gehen Sie vor:
 
@@ -5968,6 +6141,8 @@ Unsere eigene Regelung finden Sie auf der Seite [Widerruf](/widerruf/); dort ste
 
 Wer mit Bitcoin oder USDT bezahlt, erhält 5 % Rabatt direkt im Warenkorb. Das senkt auch den Preis eines günstigen Damen E-Bikes spürbar. Die Tabelle zeigt die Ersparnis auf den Produktpreis ohne Versand.
 
+Wer ein Damen E-Bike kaufen und sparen will, nutzt den Krypto-Rabatt von 5 %.
+
 | Modell | Preis | Ersparnis bei 5 % | Preis mit Krypto-Rabatt |
 |---|---|---|---|
 | Fiido Air | 1.799 € | 89,95 € | 1.709,05 € |
@@ -5987,6 +6162,8 @@ Der Akku ist Gefahrgut: Lithium-Ionen-Akkus werden gemäß ADR Klasse 9 (UN 3480
 
 Vor dem Kauf prüfen Sie Einsatzzweck, Gewicht, Akku, Rahmengröße und Rahmenform. Diese Liste hilft, Fehlkäufe zu vermeiden:
 
+Diese Punkte helfen, wenn du ein Damen E-Bike kaufen willst, egal ob City oder E-MTB.
+
 1. **Einsatzzweck festlegen:** Stadt, Trekking oder Gelände, denn er bestimmt Motor und Akku.
 2. **Gewicht prüfen:** Können Sie das Rad bei Bedarf tragen oder anheben?
 3. **Akku passend wählen:** 350 bis 500 Wh genügen laut ADFC oft für Stadt und Arbeitsweg.
@@ -5997,7 +6174,7 @@ Vor dem Kauf prüfen Sie Einsatzzweck, Gewicht, Akku, Rahmengröße und Rahmenfo
 
 ## Fazit: Welches Damen E-Bike passt zu Ihnen?
 
-Wenn Sie Damen E-Bikes kaufen, entscheiden Einsatzzweck, Gewicht und Passform mehr als das Etikett. Für leichte Stadträder stehen im Katalog Fiido Air und Fiido C21, für Trails Orbea Rise und Cube Reaction Hybrid, für Alltag und Touren Cube Kathmandu Hybrid. Alle Modelle finden Sie in der Kategorie [E-Bikes und Pedelecs kaufen](/shop/e-bikes-pedelecs/). Bei Fragen zu Größe oder Ausstattung antworten wir gern per WhatsApp.
+Wenn Sie Damen E-Bikes kaufen, entscheiden Einsatzzweck, Gewicht und Passform mehr als das Etikett. Für leichte Stadträder stehen im Katalog Fiido Air und Fiido C21, für Trails Orbea Rise und Cube Reaction Hybrid, für Alltag und Touren Cube Kathmandu Hybrid. Das aktuelle [E-Bike Angebot](/shop/e-bikes-pedelecs/) finden Sie im Shop. Bei Fragen zu Größe oder Ausstattung antworten wir gern per WhatsApp.
 
 ## Häufige Fragen zum Damen E-Bike kaufen {#faq}
 
@@ -6005,6 +6182,10 @@ Wenn Sie Damen E-Bikes kaufen, entscheiden Einsatzzweck, Gewicht und Passform me
 
 Im Katalog ist das Fiido Air mit 13,75 kg laut Herstellerangabe das leichteste Modell. Es hat einen 370-Wh-Akku und 35 Nm. Danach folgen Rose Backroad+ mit 15,7 kg, Tenways CGO600 mit 16 kg und Orbea Rise mit 16,3 kg.
 
+
+### Wo kann ich ein Damen E-Bike günstig kaufen?
+
+Ein Damen E-Bike kaufen kannst du bei uns online; die günstigsten Modelle stehen in der Preistabelle. Wer ein Damen E-Bike günstig kaufen will, spart bei Zahlung mit BTC oder USDT 5 %. Bei E-Bikes Damen günstig gilt: Gewicht und Rahmengröße zuerst prüfen.
 ### Was kostet ein gutes Damen E-Bike?
 
 Im Katalog beginnen günstige Modelle bei rund 580 €. Modelle mit Bosch Mittelmotor und Akkus bis 800 Wh starten bei etwa 2.300 €, etwa das Cube Reaction Hybrid Pro für 2.379 €. Wer mit Bitcoin oder USDT zahlt, spart zusätzlich 5 %.
@@ -6112,7 +6293,7 @@ Alle vier Beispiele sind Bosch-Performance-Line-CX-Modelle mit 250 W (Katalogdat
 - [Cube Kathmandu Hybrid kaufen](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/) für 3.599 € – Trekking-E-Bike mit 800 Wh.
 - [KTM Macina Preis](/shop/e-bikes-pedelecs/ktm-macina/): 4.599 € laut Katalog, 500 bis 800 Wh.
 
-Alle weiteren Modelle sehen Sie in der Kategorie [E-Bikes und Pedelecs kaufen](/shop/e-bikes-pedelecs/). Wenn Sie ein Orbea Modell vergleichen möchten, hilft unser Beitrag [E-Bike Orbea kaufen](/magazin/e-bike-orbea-kaufen/).
+Alle weiteren Modelle sehen Sie in unserem [E-Bike Online Shop](/shop/e-bikes-pedelecs/). Wenn Sie ein Orbea Modell vergleichen möchten, hilft unser Beitrag [E-Bike Orbea kaufen](/magazin/e-bike-orbea-kaufen/).
 
 Alle Preise sind Shop-Preise inklusive 19 % MwSt., zuzüglich Versand. Je nach Ausführung und Baujahr können die Herstellerwerte abweichen.
 
@@ -6136,7 +6317,7 @@ Prüfen Sie vor jedem Ratenkauf Gesamtkosten, Zinsen, Laufzeit, Widerrufsrecht u
 
 ## Fazit: E-Bike auf Raten kaufen oder sofort zahlen?
 
-Wer ein E-Bike auf Raten kaufen will, sollte Klarna und alle anderen Angebote nach Gesamtkosten und effektivem Jahreszins vergleichen. Wer die Summe verfügbar hat, spart mit dem Krypto-Rabatt am meisten. Alle Modelle finden Sie in der Kategorie [E-Bikes und Pedelecs kaufen](/shop/e-bikes-pedelecs/). Bei Fragen zur Zahlung antworten wir gerne per WhatsApp.
+Wer ein E-Bike auf Raten kaufen will, sollte Klarna und alle anderen Angebote nach Gesamtkosten und effektivem Jahreszins vergleichen. Wer die Summe verfügbar hat, spart mit dem Krypto-Rabatt am meisten. Das aktuelle [E-Bike Angebot](/shop/e-bikes-pedelecs/) finden Sie im Shop. Bei Fragen zur Zahlung antworten wir gerne per WhatsApp.
 
 ## Häufige Fragen zum E-Bike auf Raten kaufen {#faq}
 
@@ -6144,6 +6325,10 @@ Wer ein E-Bike auf Raten kaufen will, sollte Klarna und alle anderen Angebote na
 
 Wir haben keinen eigenen Ratenkauf. In der Kasse können Sie Klarna Rechnungskauf / Sofort wählen; ob Klarna für Ihre Bestellung eine Teilzahlung anbietet, entscheidet Klarna. Wir nennen deshalb keine Zinsen oder Raten und empfehlen, die Bedingungen direkt bei Klarna zu lesen.
 
+
+### Welche Zahlart wähle ich, wenn ich ein E-Bike auf Raten kaufen möchte?
+
+Wir haben keinen eigenen Ratenkredit. Wer ein E-Bike auf Raten kaufen möchte, kann in der Kasse Klarna (Pay Later) wählen; ob Klarna eine Teilzahlung anbietet, entscheidet Klarna. Wer ein E-Bike in Raten kaufen will, prüft deshalb vorab die Bedingungen bei Klarna.
 ### Gibt es einen Krypto-Rabatt?
 
 Ja. Bei Zahlung mit Bitcoin (BTC) oder USDT erhalten Sie 5 % Direktrabatt. Er wird im Warenkorb automatisch abgezogen. Bei einem E-Bike für 3.099 € sind das 154,95 € Ersparnis auf den Produktpreis.
@@ -6166,7 +6351,7 @@ Nein. Wir vermitteln keine Kredite und berechnen bei keiner unserer Zahlarten ei
     excerpt: 'E-Bike Orbea kaufen: Rise, Wild und Kemen im Vergleich mit Preisen, Motor, Akku und Pedelec-Einstufung. Dazu Alternativen von Cube und KTM.',
     category: 'Kaufberatung',
     date: '2026-12-15',
-    updated: '2026-12-15',
+    updated: '2026-12-17',
     readTime: '9 Min. Lesezeit',
     image: '/images/blog/blog-e-bike-orbea-kaufen.webp',
     imageAlt: 'Grafik zum E-Bike Orbea kaufen: Rise 3.520 €, Wild 5.999 €, Kemen 3.350 € mit Akkukapazität in Wattstunden',
@@ -6194,13 +6379,17 @@ Orbea Gravelbikes und das Rennrad Orbea Denna führen wir derzeit nicht im Shop.
 
 Die Orbea Rise ist ein leichtes E-Mountainbike mit Shimano-Antrieb: 60 Nm Drehmoment, 420 Wh Akku und in unseren Katalogdaten 16,3 kg. Sie fährt sich dadurch näher an einem normalen Mountainbike als ein Vollwert-E-MTB. Dafür ist die Unterstützung schwächer als bei der Wild.
 
+Wer ein E-Bike Orbea mit wenig Gewicht sucht, beginnt beim Rise.
+
 Beachten Sie das Modelljahr: Orbea selbst nennt auf der [Rise-Seite](https://www.orbea.com/en-pl/m/rise) für die aktuelle Baureihe den neuen Shimano EP810 RS Motor, Akkus mit 420 Wh, 630 Wh oder 840 Wh und Gewichte ab rund 17 kg. Unsere Katalogwerte (EP8 RS, 420 Wh, 16,3 kg) beschreiben die in unserem Shop gelistete Ausführung. Bezeichnungen wie die Orbea Rise H10 stehen für eine konkrete Ausstattungsvariante; wir führen die Rise ohne Variantenangabe. Welche Ausführung genau lieferbar ist, klären wir vor der Bestellung gerne per WhatsApp.
 
-Wer sich für das [Orbea Rise E-Bike](/shop/e-bikes-pedelecs/orbea-rise/) interessiert, findet Preis, Motor und Akku auf der Produktseite. Als Orbea MTB für lange Touren mit vielen Höhenmetern ist die Rise vor allem für Fahrer gedacht, die ein agiles, leichtes Rad wollen.
+Wer sich für das Orbea Rise interessiert, findet Preis, Motor und Akku auf der Produktseite: [Orbea Rise kaufen](/shop/e-bikes-pedelecs/orbea-rise/). Als Orbea MTB für lange Touren mit vielen Höhenmetern ist die Rise vor allem für Fahrer gedacht, die ein agiles, leichtes Rad wollen.
 
 ## Orbea Wild oder Rise: Wann lohnt der stärkere Motor? {#wild}
 
 Die Wild lohnt sich, wenn Sie steile Trails, Bikepark-Abfahrten oder lange Tage mit viel Zuladung planen. Sie bringt den Bosch Performance Line CX mit 85 Nm und einen Akku zwischen 625 und 800 Wh mit, kostet bei uns aber mit 5.999 € deutlich mehr als die Rise. Wer eher moderates Gelände fährt, spart mit der Rise Geld und Gewicht.
+
+Beim E-Bike Orbea entscheidet der Motor, ob Rise oder Wild besser passt.
 
 Die Wild-Seite von Orbea führt inzwischen zur Wild LT; auf der [Orbea-Seite zur Wild LT](https://www.orbea.com/en-pl/m/wild-lt) werden Akkus mit 600 Wh oder 800 Wh genannt. Das passt nicht exakt zur Spanne in unseren Katalogdaten. Auch hier gilt: Prüfen Sie Modelljahr und Ausstattung vor dem Kauf. Ein Video des Kanals BikeRadar mit dem Titel [„Orbea Wild 1st Look“](https://www.youtube.com/watch?v=K9AcJt02Xgc) zeigt die Wild in einer Erstvorstellung. Welches Modelljahr es betrifft, entnehmen Sie dem Video selbst.
 
@@ -6209,6 +6398,8 @@ Das [Orbea Wild E-Bike](/shop/e-bikes-pedelecs/orbea-wild/) finden Sie mit allen
 ## Orbea Kemen: Das Trekking-E-Bike im Check {#kemen}
 
 Die Orbea Kemen ist das Alltags- und Reiserad der drei: Shimano EP600 mit 85 Nm und ein 630-Wh-Akku für lange Strecken. Mit 3.350 € ist sie das günstigste der drei Orbea Modelle bei uns und der logische Einstieg, wenn Sie auf Asphalt und Schotterwegen unterwegs sind.
+
+Für Alltag und Touren ist das Kemen das passende E-Bike Orbea.
 
 Orbea unterscheidet bei der Kemen mehrere Ausstattungslinien. Wir führen das [Orbea Kemen Trekking-E-Bike](/shop/e-bikes-pedelecs/orbea-kemen/) in einer Ausführung; fragen Sie vor der Bestellung nach Ausstattung und Rahmengröße.
 
@@ -6230,12 +6421,14 @@ Alle drei sind mit 250 W und 25 km/h Höchstgeschwindigkeit angegeben. Das Gewic
 
 Wer ein Electric Bike Orbea sucht, aber einen anderen Preis oder Antrieb möchte, findet Alternativen bei Cube und KTM, die alle mit dem Bosch Performance Line CX und 250 W ausgestattet sind. Die folgende Liste zeigt, welches Modell zu welchem Orbea passt:
 
+Ein Orbea Gravelbike mit Motor führt der Katalog nicht. Von Orbea stehen das Rise (3.520 €), das Wild (5.999 €) und das Kemen (3.350 €) im Sortiment.
+
 - **Statt Wild:** [Cube Stereo Hybrid kaufen](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) für 3.099 € – ein E-MTB Fully mit 85 Nm und 625 bis 750 Wh. Das größere Stereo Hybrid 160 kostet 4.200 € und bringt 750 Wh und 160 mm Federweg.
 - **Statt Rise:** [Cube Reaction Hybrid kaufen](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) für 3.300 € – ein E-MTB Hardtail mit 85 Nm und 600 bis 800 Wh bei 26,9 kg. Es ist deutlich schwerer als die Rise, dafür ein Hardtail.
 - **Statt Kemen:** [Cube Kathmandu Hybrid kaufen](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/) für 3.599 € – ein Trekking-E-Bike mit 800 Wh und 27,5 kg.
 - **Als Allrounder:** Den [KTM Macina Preis](/shop/e-bikes-pedelecs/ktm-macina/) nennt unser Katalog mit 4.599 €, bei 500 bis 800 Wh und 23,4 kg.
 
-Alle weiteren Modelle sehen Sie in der Kategorie [E-Bikes und Pedelecs kaufen](/shop/e-bikes-pedelecs/). Einen Überblick über rechtliche Unterschiede zwischen Pedelec, S-Pedelec und Offroad-E-Moto bietet unser [Vergleich von Pedelec, S-Pedelec und E-Moto](/magazin/vergleich-pedelec-s-pedelec-e-moto-offroad/).
+Alle weiteren Modelle sehen Sie in unserem [E-Bike Online Shop](/shop/e-bikes-pedelecs/). Einen Überblick über rechtliche Unterschiede zwischen Pedelec, S-Pedelec und Offroad-E-Moto bietet unser [Vergleich von Pedelec, S-Pedelec und E-Moto](/magazin/vergleich-pedelec-s-pedelec-e-moto-offroad/).
 
 ## Ist ein Orbea E-Bike ein Pedelec nach EN 15194? {#pedelec}
 
@@ -6253,6 +6446,8 @@ Praktisch heißt das: Ihre Körpergröße bestimmt die Rahmengröße, die Einsat
 
 Unsere drei Orbea Modelle kosten zwischen 3.350 € und 5.999 €. Wir liefern nach Deutschland, in alle EU-27-Staaten , in die Schweiz und ins Vereinigte Königreich, in Deutschland per Express oder Dachser Spedition mit Hebebühne. Bezahlen können Sie per SEPA-Vorkasse, Krypto (BTC oder USDT mit 5 % Rabatt), Klarna, iDEAL, BLIK oder WhatsApp.
 
+Jedes E-Bike Orbea aus dem Katalog liefern wir per Spedition.
+
 Der Akku ist Gefahrgut: Lithium-Ionen-Akkus werden gemäß ADR Klasse 9 (UN 3480 / UN 3481) transportiert. Das erklärt unser Artikel zum [Gefahrgutversand von Lithium-Akkus nach ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Die Frei-Haus-Grenze von 199 € gilt für Kleinteile und Zubehör, nicht für komplette E-Bikes. Die Transportkosten hängen vom Zielland ab; fragen Sie uns vor der Bestellung per WhatsApp.
 
 ## Checkliste: Das sollten Sie vor dem Kauf prüfen {#checkliste}
@@ -6269,7 +6464,7 @@ Prüfen Sie vor dem Kauf eines Orbea E-Bikes Einsatzzweck, Ausstattung, Akku, Ra
 
 ## Fazit: Welches Orbea E-Bike passt zu mir?
 
-Für lange Touren mit leichtem Rad ist die Rise die erste Wahl, für steile Trails und Bikepark die Wild, für Alltag und Reise die Kemen. Wer ein E-Bike Orbea kaufen will, prüft zuerst Einsatzzweck, Modelljahr und Rahmengröße. Alle Modelle finden Sie in der Kategorie [E-Bikes und Pedelecs kaufen](/shop/e-bikes-pedelecs/). Bei Fragen antworten wir gerne per WhatsApp.
+Für lange Touren mit leichtem Rad ist die Rise die erste Wahl, für steile Trails und Bikepark die Wild, für Alltag und Reise die Kemen. Wer ein E-Bike Orbea kaufen will, prüft zuerst Einsatzzweck, Modelljahr und Rahmengröße. Das aktuelle [E-Bike Angebot](/shop/e-bikes-pedelecs/) finden Sie im Shop. Bei Fragen antworten wir gerne per WhatsApp.
 
 ## Häufige Fragen zum E-Bike Orbea kaufen {#faq}
 
@@ -6277,6 +6472,10 @@ Für lange Touren mit leichtem Rad ist die Rise die erste Wahl, für steile Trai
 
 Von unseren drei Modellen die Orbea Rise: Unser Katalog nennt 16,3 kg, Orbea selbst nennt für die aktuelle Baureihe Gewichte ab rund 17 kg. Für Wild und Kemen nennt unser Katalog kein Gewicht.
 
+
+### Welches E-Bike Orbea passt zu Einsteigern?
+
+Für Touren und Alltag passt das E-Bike Orbea Kemen, für Trails das Rise oder das Wild. Wer Orbea MTB und Trekkingrad vergleicht, achtet auf Motor, Akku und Gewicht; die Werte stehen in der Vergleichstabelle.
 ### Was kostet ein Orbea Rise?
 
 Die Orbea Rise kostet in unserem Shop 3.520 € inklusive 19 % MwSt., zuzüglich Versand. Welche Ausstattungsvariante und welches Modelljahr lieferbar sind, klären wir vor der Bestellung per WhatsApp.
@@ -6299,7 +6498,7 @@ Nein, derzeit nicht. Unser Orbea Sortiment umfasst die Rise, die Wild und die Ke
     excerpt: 'E-Bike Akkus kaufen: Spannung, Kapazität (Wh), Controller und Ladegerät richtig wählen. 52V- und 72V-Akkus mit Preisen, ADR-Versand und Sicherheit.',
     category: 'Kaufberatung',
     date: '2026-12-15',
-    updated: '2026-12-15',
+    updated: '2026-12-17',
     readTime: '9 Min. Lesezeit',
     image: '/images/blog/blog-e-bike-akkus-kaufen.webp',
     imageAlt: 'Grafik zum E-Bike Akkus kaufen: 72V 42Ah Traktionsakku mit 3.024 Wh, ADR Klasse 9, UN 3480, nur Off-Road',
@@ -6319,6 +6518,8 @@ Wichtig ist die Unterscheidung zwischen zwei Welten. Pedelec-Akkus, wie sie in S
 
 Die Kapazität eines Akkus in Wattstunden (Wh) ergibt sich aus Spannung mal Amperestunden: Volt × Ah = Wh. Ein 72V-Akku mit 42 Ah speichert 72 × 42 = 3.024 Wh. Je mehr Wattstunden, desto mehr Energie steht zur Verfügung. Die tatsächliche Reichweite hängt zusätzlich von Gelände, Fahrergewicht, Fahrmodus und Temperatur ab.
 
+Wer E-Bike Akkus kaufen will, rechnet zuerst die Kapazität in Wattstunden aus.
+
 Drei Rechenbeispiele aus unserem Sortiment (Herstellerangaben):
 
 - **52V 20Ah:** 52 × 20 = 1.040 Wh (HYPER-DRIVE Bundle).
@@ -6332,6 +6533,8 @@ Die Spannung bestimmt außerdem die Leistung, die der Controller abgeben kann. B
 ## Welche Akkus bieten wir an? Der Vergleich {#modellvergleich}
 
 Für 72V-Offroad-Setups eignen sich der APEX Traktionsakku mit 3.024 Wh und der Sur-Ron OEM Akku; für Umbauten gibt es Bundles aus Motor und Akku mit 52V oder 72V. Die Tabelle zeigt, welcher Akku wofür gedacht ist. Preise sind die aktuellen Shop-Preise.
+
+Beim E-Bike Akkus kaufen zählen Spannung, Kapazität und Steckersystem.
 
 | Produkt | Preis | Spannung / Kapazität | Gewicht | Einsatz |
 |---|---|---|---|---|
@@ -6358,6 +6561,8 @@ Die beiden Bundles kombinieren Motor, Akku und Zubehör. Das [HYPER-DRIVE 2000W 
 
 Der Controller muss den Spannungsbereich des Akkus abdecken und den Strom liefern können, den Motor und Akku vertragen. Wer einen Sur-Ron oder Talaria nachrüsten will, findet mit dem Torp TC500 einen Plug-and-Play Controller für 48V bis 84V Nennspannung, der bis zu 25 kW Peak mit einer 72V-Batterie abgibt und über Bluetooth 5.0 per App abgestimmt wird.
 
+Auch ein [Sur-Ron Throttle](/shop/komponenten-drivetrain/sur-ron-throttle/) (Gasgriff, 63 €) ist ein Ersatzteil, das zum Controller passen muss.
+
 Den [Sur-Ron Controller](/shop/akkus-ladetechnik/torp-tc500-controller-sur-ron-talaria/) bekommen Sie für 799 €. Er wiegt 1,1 kg und erlaubt bis zu 500A Phasenstrom. Da ein 72V-Akku mit 84V Ladeschluss geladen wird, deckt der Spannungsbereich bis 84V ihn ab. Wichtig: Der Controller ist eine Tuning-Komponente für Rennstrecken- und Offroad-Nutzung. Einen separaten Gasgriff führen wir nicht als eigenes Produkt; das HYPER-DRIVE Bundle bringt einen CNC-Gasgriff mit.
 
 ## Ladegerät für E-Bike: Welches ist das richtige? {#ladegeraet}
@@ -6373,6 +6578,8 @@ Eine feste Ladestation lohnt sich, wenn Sie mehrere Akkus regelmäßig laden ode
 ## Wie wird ein Akku versendet? Gefahrgut nach ADR Klasse 9 {#versand}
 
 Lithium-Ionen-Akkus sind Gefahrgut. Wir verschicken sie gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition mit Gefahrgutkennzeichnung nach Deutschland, in alle EU-27-Staaten , in die Schweiz und ins Vereinigte Königreich. UN 3480 gilt für Lithium-Ionen-Batterien einzeln, UN 3481 für Batterien in oder mit Ausrüstung. Die Bundesanstalt für Materialforschung und -prüfung führt UN 3480 als Gefahrzettel der Klasse 9A.
+
+Wer E-Bike Akkus kaufen will, bekommt sie als Gefahrgut per Spedition.
 
 Details zu Verpackung und Kennzeichnung erklärt unser Artikel zum [Gefahrgutversand von Lithium-Akkus nach ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Die [Kurzinfo der BAM zu UN 3480](https://www.dgg.bam.de/dgginfo/shortinfo/adr/2jk48rcn) fasst die Einstufung zusammen. Die Frei-Haus-Grenze von 199 € gilt für Kleinteile und Zubehör, nicht für Akkus. Bezahlen können Sie per SEPA-Vorkasse, Krypto (BTC oder USDT mit 5 % Rabatt), Klarna, iDEAL, BLIK oder WhatsApp. Auf die Transportkosten hat das Zielland Einfluss; fragen Sie uns vor der Bestellung gerne per WhatsApp.
 
@@ -6392,6 +6599,8 @@ Zum Thema Akkubrand gibt es Material von Fachleuten: DEKRA hat auf YouTube ein V
 
 Prüfen Sie vor dem Akkukauf Spannung, Kapazität, Dauerstrom, Controller, Ladegerät und Versandweg. Diese Liste verhindert die häufigsten Fehlkäufe:
 
+Diese Liste gilt für alle, die E-Bike Akkus kaufen.
+
 1. **Spannung klären:** 52V, 60V oder 72V? Die Nennspannung des Akkus muss zum Controller und Motor passen.
 2. **Kapazität berechnen:** Volt × Ah = Wh. Vergleichen Sie Wattstunden, nicht nur Amperestunden.
 3. **Dauerstrom des BMS prüfen:** Der Akku muss den Strom des Controllers dauerhaft liefern können.
@@ -6402,7 +6611,7 @@ Prüfen Sie vor dem Akkukauf Spannung, Kapazität, Dauerstrom, Controller, Ladeg
 
 ## Fazit: Welcher Akku passt zu mir?
 
-Für 72V-Offroad-Setups ist der APEX 72V 42Ah die größte Kapazität im Sortiment, für die Sur-Ron Light Bee der OEM-Akku, und für Umbauten bieten die Bundles Motor und Akku aus einer Hand. Wer E-Bike Akkus kaufen will, prüft immer zuerst Spannung, Controller und Ladegerät. Alle Produkte sehen Sie in der Kategorie [Akkus und Ladetechnik kaufen](/shop/akkus-ladetechnik/). Bei Fragen antworten wir gerne per WhatsApp.
+Für 72V-Offroad-Setups ist der APEX 72V 42Ah die größte Kapazität im Sortiment, für die Sur-Ron Light Bee der OEM-Akku, und für Umbauten bieten die Bundles Motor und Akku aus einer Hand. Wer E-Bike Akkus kaufen will, prüft immer zuerst Spannung, Controller und Ladegerät. Alle Produkte sehen Sie unter [E-Bike Akku kaufen](/shop/akkus-ladetechnik/). Bei Fragen antworten wir gerne per WhatsApp.
 
 ## Häufige Fragen zum E-Bike Akkus kaufen {#faq}
 
@@ -6410,6 +6619,10 @@ Für 72V-Offroad-Setups ist der APEX 72V 42Ah die größte Kapazität im Sortime
 
 Nein. Ein Akku muss zu Spannung, Dauerstrom und Anschluss des Antriebs passen. Serien-Pedelecs nutzen herstellerspezifische Akkus. Unsere 52V- und 72V-Akkus sind für Offroad-Umbauten und E-Motos gedacht und nicht für Serien-Pedelecs nach EN 15194 geeignet.
 
+
+### Wo kann ich E-Bike Akkus kaufen und das passende Ladegerät für E-Bike finden?
+
+E-Bike Akkus kaufen kannst du bei uns online. Das passende Ladegerät für E-Bike muss zur Spannung des Akkus passen; frag vor dem Kauf nach, wenn du unsicher bist.
 ### Wie berechne ich die Kapazität eines E-Bike Akkus?
 
 Multiplizieren Sie die Nennspannung mit den Amperestunden: Volt × Ah = Wattstunden. Ein 72V-Akku mit 42 Ah hat 3.024 Wh. Die Reichweite hängt zusätzlich von Gelände, Fahrergewicht, Fahrmodus und Temperatur ab.
@@ -6432,7 +6645,7 @@ Nein, nicht mit unseren Offroad-Setups. Sie sind ausschließlich für den Einsat
     excerpt: 'Elektro Motorrad 125 ccm kaufen: Was die 125er-Klasse (A1, 11 kW) bedeutet, Modellvergleich mit Preisen, L1e-B und Versand per Spedition.',
     category: 'Kaufberatung',
     date: '2026-12-15',
-    updated: '2026-12-15',
+    updated: '2026-12-17',
     readTime: '9 Min. Lesezeit',
     image: '/images/blog/blog-elektro-motorrad-125-ccm-kaufen.webp',
     imageAlt: 'Grafik zum Elektro Motorrad 125 ccm kaufen: Klasse A1, 11 kW, 0,1 kW/kg, ab 16 Jahren, nur Off-Road',
@@ -6455,6 +6668,8 @@ Hersteller nennen bei E-Motorrädern meist zwei Werte: die Spitzenleistung (Peak
 ## Elektro Motorrad 11 kW kaufen: Welche Leistung brauche ich? {#elektro-motorrad-11kw}
 
 Für den Einstieg reichen 4 bis 6 kW Dauerleistung, etwa bei der Sur-Ron Light Bee X (4 kW) oder der Ultra Bee (6 kW). Wer ein Elektro Motorrad 11 kW kaufen möchte, landet bei Modellen mit rund 10 kW Dauerleistung wie der Sur-Ron Storm Bee oder der E Ride Pro SR. Entscheidend sind Einsatzort, Gewicht und Fahrwerk.
+
+Dieser Abschnitt richtet sich an alle, die ein Elektro Motorrad 11kW kaufen wollen, also die Leistungsklasse des Führerscheins A1.
 
 Ein paar Orientierungswerte aus unserem Sortiment (Herstellerangaben, je nach Ausführung und Baujahr können sie abweichen):
 
@@ -6511,6 +6726,8 @@ Pedelec-konform nach EN 15194:2017+A1:2024 (250 W, 25 km/h) sind unsere Elektro-
 
 Unsere kompletten E-Motos kosten zwischen 4.048 € und 12.990 €. Geliefert wird in Deutschland per Express oder Dachser Spedition mit Hebebühne, in alle EU-27-Staaten , in die Schweiz und ins Vereinigte Königreich. Bezahlen können Sie per SEPA-Vorkasse, Krypto (BTC oder USDT mit 5 % Rabatt), Klarna, iDEAL, BLIK oder über WhatsApp.
 
+Wer ein Elektro Motorrad 125 ccm kaufen will, rechnet Lieferung und Papiere mit.
+
 Der Akku ist Gefahrgut: Lithium-Ionen-Batterien fallen unter UN 3480 beziehungsweise UN 3481 und werden gemäß ADR Klasse 9 befördert. Die [Gefahrgut-Datenbank der BAM](https://www.dgg.bam.de/dgginfo/shortinfo/adr/jqdyknsiufnaugr) führt UN 3480 als Klasse 9A. Wie Verpackung, Kennzeichnung und Spedition ablaufen, erklärt unser Artikel zum [Gefahrgutversand von Lithium-Akkus nach ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/).
 
 Das kostenlose Versandlimit von 199 € gilt für Kleinteile und Zubehör, nicht für komplette E-Motos. Die Frachtkosten richten sich nach dem Zielland; fragen Sie uns vor der Bestellung gern per WhatsApp.
@@ -6518,6 +6735,8 @@ Das kostenlose Versandlimit von 199 € gilt für Kleinteile und Zubehör, nicht
 ## Worauf sollte ich vor dem Kauf achten? {#checkliste}
 
 Prüfen Sie vor dem Kauf Einsatzort, Dauerleistung, Gewicht, Akku und Rechtslage, bevor Sie ein Elektro Motorrad 125 ccm kaufen. Diese Checkliste verhindert die häufigsten Fehlkäufe:
+
+Diese Liste hilft, wenn du ein Elektro Motorrad 125 ccm kaufen willst.
 
 1. **Einsatzort klären:** Privatgelände, Rennstrecke oder Trail? Für die Straße brauchen Sie ein Fahrzeug mit gültiger Typgenehmigung und L1e-B CoC.
 2. **Dauerleistung statt Spitzenleistung vergleichen:** Die Peak-Zahl klingt beeindruckend, im Alltag zählt, was das Fahrzeug dauerhaft leistet.
@@ -6528,7 +6747,7 @@ Prüfen Sie vor dem Kauf Einsatzort, Dauerleistung, Gewicht, Akku und Rechtslage
 
 ## Fazit: Welches Elektro Motorrad passt zu mir?
 
-Für Einsteiger auf Privatgelände sind die Sur-Ron Light Bee X und Ultra Bee die vernünftige Wahl, für mehr Leistung die Talaria Komodo oder die Storm Bee, und wer maximale Leistung sucht, schaut sich die Stark Varg an. Wer ein Elektro Motorrad 125 ccm kaufen will, prüft vorher immer Dauerleistung, Gewicht und Papiere. Alle Modelle sehen Sie in der Kategorie [Elektro Motorräder und Dirt Bikes kaufen](/shop/komplette-e-motos/). Bei Fragen schreiben wir Ihnen gern per WhatsApp.
+Für Einsteiger auf Privatgelände sind die Sur-Ron Light Bee X und Ultra Bee die vernünftige Wahl, für mehr Leistung die Talaria Komodo oder die Storm Bee, und wer maximale Leistung sucht, schaut sich die Stark Varg an. Wer ein Elektro Motorrad 125 ccm kaufen will, prüft vorher immer Dauerleistung, Gewicht und Papiere. Alle Modelle sehen Sie unter [E-Dirt-Bike kaufen](/shop/komplette-e-motos/). Bei Fragen schreiben wir Ihnen gern per WhatsApp.
 
 ## Häufige Fragen zum Elektro Motorrad 125 ccm kaufen {#faq}
 
@@ -6536,6 +6755,10 @@ Für Einsteiger auf Privatgelände sind die Sur-Ron Light Bee X und Ultra Bee di
 
 Nicht automatisch. „125 ccm“ beschreibt bei E-Motorrädern die Leistungsklasse A1, keine Zulassung. Für die Straße brauchen Sie ein Fahrzeug mit gültiger Typgenehmigung und L1e-B CoC. Unsere Offroad-Modelle sind ausschließlich für Privatgelände und Rennstrecken bestimmt und im Geltungsbereich der StVZO nicht zulässig, sofern kein L1e-B CoC vorliegt.
 
+
+### Wo kann ich ein Elektro Motorrad 125 ccm kaufen?
+
+Ein Elektro Motorrad 125 ccm kaufen kannst du bei uns online. Wer 125er Elektro Motorräder vergleicht, prüft Leistung, Zulassung und Führerscheinklasse A1.
 ### Was kostet ein Stark Varg SM?
 
 Die Stark Varg SM kostet bei E-MOTO Europe 12.990 €, die Stark Varg EX 12.420 €. Beide Modelle haben 60 kW Spitzenleistung (80 PS) und einen 6-kWh-Akku. Der Versand erfolgt per Spedition mit Hebebühne; die Frachtkosten richten sich nach dem Zielland.
@@ -6865,7 +7088,7 @@ export const SEO = {
       },
       'en': {
         title: 'Best Ebike Conversion Kit: Buy the Right Kit',
-        description: 'Best ebike conversion kit: hub or mid-drive, 250 W or off-road, kits from €482, UK and EU rules and what is in the box, compared before you buy.'
+        description: 'Best ebike conversion kit: compare the best ebike conversion kits, hub or mid-drive, 250 W or off-road, from €482, with UK and EU rules.'
       },
       'fr': {
         title: 'Meilleur kit de conversion vélo électrique',
@@ -6907,7 +7130,7 @@ export const SEO = {
       },
       'en': {
         title: 'Electric Dirt Bikes for Sale: Best Picks & Prices',
-        description: 'Electric dirt bikes for sale from €3,350 to €7,820: power, battery and weight compared, UK rules and ADR 9 shipping. Off-road use only.'
+        description: 'Electric dirt bikes for sale from €3,350 to €7,820: top rated electric dirt bikes compared on power, battery and weight, UK rules. Off-road only.'
       },
       'fr': {
         title: 'Motos cross électriques à vendre : prix et choix',
@@ -6941,11 +7164,11 @@ export const SEO = {
     'e-bikes-online-kaufen': {
       'de': {
         title: 'E-Bikes online kaufen: Günstig & sicher bestellen',
-        description: 'E-Bikes online kaufen: Preise ab 582 €, Akku, Lieferung per Spedition, Widerruf und Zahlarten erklärt, mit 5 % Krypto-Rabatt und Kaufcheck.'
+        description: 'E-Bikes online kaufen: günstige gute E-Bikes ab 582 €, Akku, Lieferung per Spedition, Widerruf und Zahlarten erklärt, mit 5 % Krypto-Rabatt.'
       },
       'de-CH': {
         title: 'E-Bikes online kaufen: Günstig & sicher bestellen',
-        description: 'E-Bikes online kaufen: Preise ab 582 €, Akku, Lieferung per Spedition, Widerruf und Zahlarten erklärt, mit 5 % Krypto-Rabatt und Kaufcheck.'
+        description: 'E-Bikes online kaufen: günstige gute E-Bikes ab 582 €, Akku, Lieferung per Spedition, Widerruf und Zahlarten erklärt, mit 5 % Krypto-Rabatt.'
       },
       'en': {
         title: 'Buy E-Bikes Online: Order Cheaply and Safely',
@@ -6983,11 +7206,11 @@ export const SEO = {
     'e-bike-motor-kaufen-mittelmotor': {
       'de': {
         title: 'E-Bike Motor kaufen: Mittelmotor-Guide mit Preisen',
-        description: 'E-Bike Motor kaufen: Mittelmotor, Nabenmotor oder Umbausatz? Bafang-Kits ab 482 €, Pedelec-Regeln und fertige E-Bikes mit Bosch CX im Vergleich.'
+        description: 'E-Bike Motor kaufen: Mittelmotor, Nabenmotor oder Umbausatz? E-Bikes mit Mittelmotor und Bafang-Kits ab 482 € im Vergleich, mit Pedelec-Regeln.'
       },
       'de-CH': {
         title: 'E-Bike Motor kaufen: Mittelmotor-Guide mit Preisen',
-        description: 'E-Bike Motor kaufen: Mittelmotor, Nabenmotor oder Umbausatz? Bafang-Kits ab 482 €, Pedelec-Regeln und fertige E-Bikes mit Bosch CX im Vergleich.'
+        description: 'E-Bike Motor kaufen: Mittelmotor, Nabenmotor oder Umbausatz? E-Bikes mit Mittelmotor und Bafang-Kits ab 482 € im Vergleich, mit Pedelec-Regeln.'
       },
       'en': {
         title: 'Buy an E-Bike Motor: Mid-Drive Guide with Prices',
@@ -7025,11 +7248,11 @@ export const SEO = {
     'pedelec-s-kaufen-s-pedelec-45-kmh': {
       'de': {
         title: 'Pedelec S kaufen: S-Pedelec 45 km/h Regeln & Tipps',
-        description: 'Pedelec S kaufen: Was für ein S-Pedelec mit 45 km/h gilt, welche Kosten dazukommen und welche kräftigen 25-km/h-Pedelecs im Katalog die Alternative sind.'
+        description: 'Pedelec S kaufen: Regeln für S-Pedelec 45 km/h, Kosten mit Kennzeichen und Helm. Wer ein S-Pedelec kaufen will, findet starke 25-km/h-Alternativen.'
       },
       'de-CH': {
         title: 'Pedelec S kaufen: S-Pedelec 45 km/h Regeln & Tipps',
-        description: 'Pedelec S kaufen: Was für ein S-Pedelec mit 45 km/h gilt, welche Kosten dazukommen und welche kräftigen 25-km/h-Pedelecs im Katalog die Alternative sind.'
+        description: 'Pedelec S kaufen: Regeln für S-Pedelec 45 km/h, Kosten mit Kennzeichen und Helm. Wer ein S-Pedelec kaufen will, findet starke 25-km/h-Alternativen.'
       },
       'en': {
         title: 'Buy a Pedelec S: S-Pedelec 45 km/h Rules and Tips',
@@ -7067,11 +7290,11 @@ export const SEO = {
     'fiido-c11-strassenzulassung': {
       'de': {
         title: 'Fiido C11 Straßenzulassung: Fakten vor dem Kauf',
-        description: 'Fiido C11 Straßenzulassung: Was das Pedelec-Recht verlangt, wie du 250 W und 25 km/h prüfst und wo Fiido und ENGWE im Katalog stehen.'
+        description: 'Fiido C11 Straßenzulassung: Was das Pedelec-Recht verlangt, wie du 250 W und 25 km/h prüfst, plus ENGWE EP2 Pro und Fiido X 2025 im Katalogcheck.'
       },
       'de-CH': {
         title: 'Fiido C11 Strassenzulassung: Fakten vor dem Kauf',
-        description: 'Fiido C11 Strassenzulassung: Was das Pedelec-Recht verlangt, wie du 250 W und 25 km/h prüfst und wo Fiido und ENGWE im Katalog stehen.'
+        description: 'Fiido C11 Strassenzulassung: Was das Pedelec-Recht verlangt, wie du 250 W und 25 km/h prüfst, plus ENGWE EP2 Pro und Fiido X 2025 im Katalogcheck.'
       },
       'en': {
         title: 'Fiido C11 Road Legality: Facts Before You Buy',
@@ -7109,11 +7332,11 @@ export const SEO = {
     'specialized-turbo-levo-alloy-kaufen': {
       'de': {
         title: 'Specialized Turbo Levo Alloy kaufen: Preise & Tipps',
-        description: 'Specialized Turbo Levo Alloy kaufen: Turbo Levo ab 4.500 € im Katalog, dazu Levo SL, Alternativen von Trek, Canyon und Cube sowie 5 % Krypto-Rabatt.'
+        description: 'Specialized Turbo Levo Alloy kaufen: Turbo Levo ab 4.500 €, Levo SL, Specialized Turbo Kenevo und Tero X6 eingeordnet, Alternativen und 5 % Rabatt.'
       },
       'de-CH': {
         title: 'Specialized Turbo Levo Alloy kaufen: Preise & Tipps',
-        description: 'Specialized Turbo Levo Alloy kaufen: Turbo Levo ab 4.500 € im Katalog, dazu Levo SL, Alternativen von Trek, Canyon und Cube sowie 5 % Krypto-Rabatt.'
+        description: 'Specialized Turbo Levo Alloy kaufen: Turbo Levo ab 4.500 €, Levo SL, Specialized Turbo Kenevo und Tero X6 eingeordnet, Alternativen und 5 % Rabatt.'
       },
       'en': {
         title: 'Buy Specialized Turbo Levo Alloy: Prices and Tips',
@@ -7151,11 +7374,11 @@ export const SEO = {
     'ktm-e-bikes-kaufen': {
       'de': {
         title: 'KTM E-Bikes kaufen: Modelle, Preise & Alternativen',
-        description: 'KTM E-Bikes kaufen: das KTM Macina für 4.599 € im Katalog, dazu Kalkhoff, Giant und Cube im Preisvergleich mit Akku-Tipps und 5 % Krypto-Rabatt.'
+        description: 'KTM E-Bikes kaufen: KTM Macina für 4.599 €, dazu Kalkhoff E-Bike kaufen, Giant und Cube im Preisvergleich mit Akku-Tipps und 5 % Krypto-Rabatt.'
       },
       'de-CH': {
         title: 'KTM E-Bikes kaufen: Modelle, Preise & Alternativen',
-        description: 'KTM E-Bikes kaufen: das KTM Macina für 4.599 € im Katalog, dazu Kalkhoff, Giant und Cube im Preisvergleich mit Akku-Tipps und 5 % Krypto-Rabatt.'
+        description: 'KTM E-Bikes kaufen: KTM Macina für 4.599 €, dazu Kalkhoff E-Bike kaufen, Giant und Cube im Preisvergleich mit Akku-Tipps und 5 % Krypto-Rabatt.'
       },
       'en': {
         title: 'Buy KTM E-Bikes: Models, Prices and Alternatives',
@@ -7193,11 +7416,11 @@ export const SEO = {
     'cube-light-e-mtb-kaufen': {
       'de': {
         title: 'Cube Light E-MTB kaufen: Modelle, Preise, Ladegerät',
-        description: 'Cube Light E-MTB kaufen: vier Cube E-MTBs ab 2.379 € mit Bosch CX im Katalogvergleich, dazu Gewicht, Ladegerät-Hinweise und 5 % Krypto-Rabatt.'
+        description: 'Cube Light E-MTB kaufen: vier Cube E-Bikes MTB ab 2.379 € mit Bosch CX im Vergleich, dazu Cube E-Bike Ladegerät, Gewicht und 5 % Krypto-Rabatt.'
       },
       'de-CH': {
         title: 'Cube Light E-MTB kaufen: Modelle, Preise, Ladegerät',
-        description: 'Cube Light E-MTB kaufen: vier Cube E-MTBs ab 2.379 € mit Bosch CX im Katalogvergleich, dazu Gewicht, Ladegerät-Hinweise und 5 % Krypto-Rabatt.'
+        description: 'Cube Light E-MTB kaufen: vier Cube E-Bikes MTB ab 2.379 € mit Bosch CX im Vergleich, dazu Cube E-Bike Ladegerät, Gewicht und 5 % Krypto-Rabatt.'
       },
       'en': {
         title: 'Buy Cube Light e-MTB: Models, Prices, Charger',
@@ -7235,11 +7458,11 @@ export const SEO = {
     'e-bike-lastenraeder-kaufen': {
       'de': {
         title: 'E-Bike Lastenräder kaufen: Modelle & Preise im Vergleich',
-        description: 'E-Bike Lastenräder kaufen: fünf Modelle von 1.699 € bis 4.974 € im Katalogvergleich, mit Motor, Gewicht, Hinweisen zu Hunden und 5 % Krypto-Rabatt.'
+        description: 'E-Bike Lastenräder kaufen: fünf Modelle von 1.699 € bis 4.974 € im Vergleich. Lastenrad kaufen mit Tipps zu Zuladung, Hund und 5 % Krypto-Rabatt.'
       },
       'de-CH': {
         title: 'E-Bike Lastenräder kaufen: Modelle & Preise im Vergleich',
-        description: 'E-Bike Lastenräder kaufen: fünf Modelle von 1.699 € bis 4.974 € im Katalogvergleich, mit Motor, Gewicht, Hinweisen zu Hunden und 5 % Krypto-Rabatt.'
+        description: 'E-Bike Lastenräder kaufen: fünf Modelle von 1.699 € bis 4.974 € im Vergleich. Lastenrad kaufen mit Tipps zu Zuladung, Hund und 5 % Krypto-Rabatt.'
       },
       'en': {
         title: 'Buy E-Bike Cargo Bikes: Models and Prices Compared',
@@ -7277,11 +7500,11 @@ export const SEO = {
     'kinder-elektro-motorrad-kaufen': {
       'de': {
         title: 'Kinder Elektro Motorrad kaufen: Kaufberatung & Preise',
-        description: 'Kinder Elektro Motorrad kaufen: Sur-Ron Hyper Bee Kids für 3.568 € im Datencheck, mit Gewicht, Akku, Sicherheitsfragen, Off-Road-Hinweis und 5 % Krypto-Rabatt.'
+        description: 'Kinder Elektro Motorrad kaufen: Hyper Bee Kids für 3.568 € im Datencheck, Elektro Motorrad Kinder ab 8 Jahre, Sicherheit und Off-Road-Hinweis.'
       },
       'de-CH': {
         title: 'Kinder Elektro Motorrad kaufen: Kaufberatung & Preise',
-        description: 'Kinder Elektro Motorrad kaufen: Sur-Ron Hyper Bee Kids für 3.568 € im Datencheck, mit Gewicht, Akku, Sicherheitsfragen, Off-Road-Hinweis und 5 % Krypto-Rabatt.'
+        description: 'Kinder Elektro Motorrad kaufen: Hyper Bee Kids für 3.568 € im Datencheck, Elektro Motorrad Kinder ab 8 Jahre, Sicherheit und Off-Road-Hinweis.'
       },
       'en': {
         title: 'Buy a Kids Electric Motorcycle: Guide and Prices',
@@ -7319,11 +7542,11 @@ export const SEO = {
     'klapp-e-bike-kaufen': {
       'de': {
         title: 'Klapp E-Bike kaufen: Klapprad & Fatbike im Vergleich',
-        description: 'Klapp E-Bike kaufen: Klappräder ab 582 € und Fatbikes ab 1.049 € im Vergleich, mit Gewicht, Akku, Reichweite, StVZO-Licht und 5 % Krypto-Rabatt.'
+        description: 'Klapp E-Bike kaufen: Klappräder ab 582 €, Klapprad elektro leicht im Gewichtsvergleich, Fatbikes ab 1.049 €, Akku, StVZO-Licht und 5 % Krypto-Rabatt.'
       },
       'de-CH': {
         title: 'Klapp E-Bike kaufen: Klapprad & Fatbike im Vergleich',
-        description: 'Klapp E-Bike kaufen: Klappräder ab 582 € und Fatbikes ab 1.049 € im Vergleich, mit Gewicht, Akku, Reichweite, StVZO-Licht und 5 % Krypto-Rabatt.'
+        description: 'Klapp E-Bike kaufen: Klappräder ab 582 €, Klapprad elektro leicht im Gewichtsvergleich, Fatbikes ab 1.049 €, Akku, StVZO-Licht und 5 % Krypto-Rabatt.'
       },
       'en': {
         title: 'Buy a Folding E-Bike: Folding Bike vs Fatbike',
@@ -7361,11 +7584,11 @@ export const SEO = {
     'trekking-e-bike-kaufen': {
       'de': {
         title: 'Trekking E-Bike kaufen: Gravel & Trekking im Vergleich',
-        description: 'Trekking E-Bike kaufen: Trekking und Gravel im Vergleich, ab 849 €, mit Gewicht, Akku, Bosch-Motor, StVZO-Licht und 5 % Krypto-Rabatt im Überblick.'
+        description: 'Trekking E-Bike kaufen oder Gravel E-Bike kaufen? Modelle ab 849 € mit Gewicht, Akku, Bosch-Motor, StVZO-Licht und 5 % Krypto-Rabatt im Vergleich.'
       },
       'de-CH': {
         title: 'Trekking E-Bike kaufen: Gravel & Trekking im Vergleich',
-        description: 'Trekking E-Bike kaufen: Trekking und Gravel im Vergleich, ab 849 €, mit Gewicht, Akku, Bosch-Motor, StVZO-Licht und 5 % Krypto-Rabatt im Überblick.'
+        description: 'Trekking E-Bike kaufen oder Gravel E-Bike kaufen? Modelle ab 849 € mit Gewicht, Akku, Bosch-Motor, StVZO-Licht und 5 % Krypto-Rabatt im Vergleich.'
       },
       'en': {
         title: 'Buy a Trekking E-Bike: Gravel vs Trekking Compared',
@@ -7445,11 +7668,11 @@ export const SEO = {
     'herren-e-bike-guenstig-kaufen': {
       'de': {
         title: 'Herren E-Bike günstig kaufen: Deals & Kaufberatung',
-        description: 'Herren E-Bike günstig kaufen: Preise ab 582 €, Mittelmotor ab 1.699 €, Akku-Tipps nach Bosch und ADFC sowie 5 % Krypto-Rabatt im Vergleich.'
+        description: 'Herren E-Bike günstig kaufen: günstige Herren E-Bikes ab 582 €, Mittelmotor ab 1.699 €, Akku-Tipps und 5 % Krypto-Rabatt im Vergleich.'
       },
       'de-CH': {
         title: 'Herren E-Bike günstig kaufen: Deals & Kaufberatung',
-        description: 'Herren E-Bike günstig kaufen: Preise ab 582 €, Mittelmotor ab 1.699 €, Akku-Tipps nach Bosch und ADFC sowie 5 % Krypto-Rabatt im Vergleich.'
+        description: 'Herren E-Bike günstig kaufen: günstige Herren E-Bikes ab 582 €, Mittelmotor ab 1.699 €, Akku-Tipps und 5 % Krypto-Rabatt im Vergleich.'
       },
       'en': {
         title: 'Buy a Cheap Men\'s E-Bike: Deals & Buying Guide',
@@ -7487,11 +7710,11 @@ export const SEO = {
     'damen-e-bike-kaufen': {
       'de': {
         title: 'Damen E-Bike kaufen: Modelle, Preise & Größe im Check',
-        description: 'Damen E-Bike kaufen: leichte City-Modelle, E-MTB und Preisklassen im Katalog. Mit Tipps zu Rahmengröße, Probefahrt und 5 % Krypto-Rabatt.'
+        description: 'Damen E-Bike kaufen: leichte City-Modelle und E-MTB Damen im Vergleich, E-Bike Damen günstig finden, mit Größen-Tipps und 5 % Krypto-Rabatt.'
       },
       'de-CH': {
         title: 'Damen E-Bike kaufen: Modelle, Preise & Grösse im Check',
-        description: 'Damen E-Bike kaufen: leichte City-Modelle, E-MTB und Preisklassen im Katalog. Mit Tipps zu Rahmengrösse, Probefahrt und 5 % Krypto-Rabatt.'
+        description: 'Damen E-Bike kaufen: leichte City-Modelle und E-MTB Damen im Vergleich, E-Bike Damen günstig finden, mit Grössen-Tipps und 5 % Krypto-Rabatt.'
       },
       'en': {
         title: 'Buy a Women\'s E-Bike: Models, Prices & Size Guide',
@@ -7571,11 +7794,11 @@ export const SEO = {
     'e-bike-orbea-kaufen': {
       'de': {
         title: 'E-Bike Orbea kaufen: Rise, Wild & Kemen im Überblick',
-        description: 'E-Bike Orbea kaufen: Rise, Wild und Kemen im Datenvergleich. Preise, Motor, Akku, Pedelec-Einstufung nach EN 15194 und Alternativen von Cube und KTM.'
+        description: 'E-Bike Orbea kaufen: Rise, Wild und Kemen im Vergleich. Orbea Electric Mountain Bikes mit Preis, Motor, Akku, EN 15194 und Alternativen von Cube.'
       },
       'de-CH': {
         title: 'E-Bike Orbea kaufen: Rise, Wild & Kemen im Überblick',
-        description: 'E-Bike Orbea kaufen: Rise, Wild und Kemen im Datenvergleich. Preise, Motor, Akku, Pedelec-Einstufung nach EN 15194 und Alternativen von Cube und KTM.'
+        description: 'E-Bike Orbea kaufen: Rise, Wild und Kemen im Vergleich. Orbea Electric Mountain Bikes mit Preis, Motor, Akku, EN 15194 und Alternativen von Cube.'
       },
       'en': {
         title: 'Buy Orbea E-Bikes: Rise, Wild & Kemen Compared',
@@ -7613,11 +7836,11 @@ export const SEO = {
     'e-bike-akkus-kaufen': {
       'de': {
         title: 'E-Bike Akkus kaufen: 52V & 72V Akkus im Vergleich',
-        description: 'E-Bike Akkus kaufen: Spannung, Wattstunden, Controller und Ladegerät richtig wählen. 52V- und 72V-Akkus im Preisvergleich, mit ADR-Versand.'
+        description: 'E-Bike Akkus kaufen: Akku für E-Bike und Ladegerät für E-Bike richtig wählen, 52V- und 72V-Akkus im Preisvergleich, mit ADR-Versand.'
       },
       'de-CH': {
         title: 'E-Bike Akkus kaufen: 52V & 72V Akkus im Vergleich',
-        description: 'E-Bike Akkus kaufen: Spannung, Wattstunden, Controller und Ladegerät richtig wählen. 52V- und 72V-Akkus im Preisvergleich, mit ADR-Versand.'
+        description: 'E-Bike Akkus kaufen: Akku für E-Bike und Ladegerät für E-Bike richtig wählen, 52V- und 72V-Akkus im Preisvergleich, mit ADR-Versand.'
       },
       'en': {
         title: 'Buy E-Bike Batteries: 52V & 72V Compared',
@@ -7655,11 +7878,11 @@ export const SEO = {
     'elektro-motorrad-125-ccm-kaufen': {
       'de': {
         title: 'Elektro Motorrad 125 ccm kaufen: Offroad-Guide 2026',
-        description: 'Elektro Motorrad 125 ccm kaufen: 125er-Klasse (A1, 11 kW) erklärt, Modelle im Preisvergleich, L1e-B-Regeln und Versand. Nur Off-Road.'
+        description: 'Elektro Motorrad 125 ccm kaufen: 125er Elektro Motorräder (A1, 11 kW) im Preisvergleich, L1e-B-Regeln und Versand. Nur Off-Road.'
       },
       'de-CH': {
         title: 'Elektro Motorrad 125 ccm kaufen: Offroad-Guide 2026',
-        description: 'Elektro Motorrad 125 ccm kaufen: 125er-Klasse (A1, 11 kW) erklärt, Modelle im Preisvergleich, L1e-B-Regeln und Versand. Nur Off-Road.'
+        description: 'Elektro Motorrad 125 ccm kaufen: 125er Elektro Motorräder (A1, 11 kW) im Preisvergleich, L1e-B-Regeln und Versand. Nur Off-Road.'
       },
       'en': {
         title: 'Buy an Electric Motorcycle 125cc: Off-Road Guide 2026',

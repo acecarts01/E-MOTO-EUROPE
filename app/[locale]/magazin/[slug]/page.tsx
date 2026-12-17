@@ -36,10 +36,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const lp = await localizedPost(locale, slug);
   const ogTitle = lp.title || post.title;
   const ogDesc = lp.excerpt || post.excerpt;
+  const deTags = (locale === 'de' || locale === 'de-CH') && post.tags?.length ? post.tags : null;
 
   return {
     title: seo?.title ?? `${post.title} | ${SITE.name}`,
     description: seo?.description ?? post.excerpt,
+    ...(deTags ? { keywords: deTags } : {}),
     alternates: getHrefLangAlternates(`/magazin/${post.slug}`, locale),
     openGraph: {
       type: 'article',
@@ -93,7 +95,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       name: SITE.legalName,
       url: `https://${SITE.domain}/`
     },
-    dateModified: post.updated || post.date
+    dateModified: post.updated || post.date,
+    ...((locale === 'de' || locale === 'de-CH') && post.tags?.length ? { keywords: post.tags.join(', ') } : {})
   };
 
   const breadcrumbSchema = {

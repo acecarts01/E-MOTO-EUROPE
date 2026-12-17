@@ -127,6 +127,15 @@ export function BlogPostClient({ slug }: { slug: string }) {
 
           <PostContent content={post.content} />
 
+          {(locale === 'de' || locale === 'de-CH') && basePost.tags && basePost.tags.length > 0 && (
+            <div className="post-tags mt-8 flex flex-wrap gap-2" aria-label="Schlagwörter">
+              <span className="text-xs font-mono uppercase tracking-widest text-slate-400 mr-1 self-center">Schlagwörter:</span>
+              {basePost.tags.map((tag: string) => (
+                <span key={tag} className="text-xs px-2.5 py-1 rounded-full border border-white/10 bg-white/[0.03] text-slate-300">{tag}</span>
+              ))}
+            </div>
+          )}
+
           {/* Compliance Reminder Box */}
           <div className="p-6 bg-white/[0.03] border border-white/10 rounded-xl space-y-3 mt-10 relative z-10 shadow-inner">
             <div className="font-bold text-white font-mono text-xs flex items-center gap-2 uppercase tracking-widest">
