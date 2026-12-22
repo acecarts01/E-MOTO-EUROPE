@@ -163,7 +163,7 @@ export function PostContent({ content }: { content: string }) {
       blocks.push(
         <figure key={k++} className="my-2 rounded-xl overflow-hidden border border-white/10 bg-[#0B0D14]">
           <SmartImage src={img[2]} alt={img[1]} aspectRatio="16/9" />
-          {img[3] ? <figcaption className="px-4 py-2 text-[11px] font-mono text-slate-500">{img[3]}</figcaption> : null}
+          {img[3] ? <figcaption className="px-4 py-2 text-[11px] font-mono text-slate-400">{img[3]}</figcaption> : null}
         </figure>
       );
       i++;

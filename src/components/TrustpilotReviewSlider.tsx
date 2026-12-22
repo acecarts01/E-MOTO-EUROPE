@@ -260,7 +260,7 @@ export function TrustpilotReviewSlider() {
                 onClick={() => handleCategoryChange(cat.id)}
                 className={`px-3.5 py-2 rounded-lg text-xs font-mono font-semibold transition-all ${
                   activeCategory === cat.id
-                    ? 'bg-[#00b67a] text-white shadow-lg shadow-[#00b67a]/20'
+                    ? 'bg-[#00b67a] text-[#05070E] shadow-lg shadow-[#00b67a]/20'
                     : 'bg-[#13151C] text-slate-400 hover:text-white hover:bg-[#1A1C23] border border-white/5'
                 }`}
               >
@@ -456,7 +456,7 @@ export function TrustpilotReviewSlider() {
                   setCurrentIndex(idx);
                   setAutoProgress(0);
                 }}
-                className="group h-6 min-w-6 px-1 flex items-center justify-center"
+                className="group h-6 min-w-[24px] px-1 flex items-center justify-center"
                 aria-label={`Gehe zu Rezension Folie ${idx + 1}`}
               >
                 <span aria-hidden="true" className={`block h-2 rounded-full transition-all ${
