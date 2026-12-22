@@ -17,7 +17,7 @@ export function FAQClient() {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         
         {/* Breadcrumb */}
-        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-500 flex items-center gap-1.5">
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-400 flex items-center gap-1.5">
           <Link href="/" className="hover:text-white transition-colors">
             {t.nav?.home || 'Home'}
           </Link>
@@ -56,7 +56,7 @@ export function FAQClient() {
               </div>
             ))
           ) : (
-            <div className="text-center py-10 text-slate-500 font-mono text-xs">
+            <div className="text-center py-10 text-slate-400 font-mono text-xs">
               Loading localized database...
             </div>
           )}
@@ -83,7 +83,7 @@ export function FAQClient() {
               <MessageCircle className="w-6 h-6 text-emerald-400 shrink-0 group-hover:scale-110 transition-transform" />
               <div>
                 <div className="font-bold text-white uppercase tracking-tight">{t.faqPage?.askWhatsapp || 'WhatsApp'}</div>
-                <div className="text-[10px] text-slate-500 mt-0.5">{CONTACT.whatsapp}</div>
+                <div className="text-[10px] text-slate-400 mt-0.5">{CONTACT.whatsapp}</div>
               </div>
             </a>
 
@@ -94,7 +94,7 @@ export function FAQClient() {
               <Phone className="w-6 h-6 text-[#7FA8FF] shrink-0 group-hover:scale-110 transition-transform" />
               <div>
                 <div className="font-bold text-white uppercase tracking-tight">{t.chat?.phoneDirect || 'Telefon'}</div>
-                <div className="text-[10px] text-slate-500 mt-0.5">{CONTACT.phone}</div>
+                <div className="text-[10px] text-slate-400 mt-0.5">{CONTACT.phone}</div>
               </div>
             </a>
 
@@ -105,7 +105,7 @@ export function FAQClient() {
               <Mail className="w-6 h-6 text-[#FFB020] shrink-0 group-hover:scale-110 transition-transform" />
               <div>
                 <div className="font-bold text-white uppercase tracking-tight">{t.faqPage?.askEmail || 'Kontakt'}</div>
-                <div className="text-[10px] text-slate-500 mt-0.5">{t.contactPage?.breadcrumb || 'Anfrage schreiben'}</div>
+                <div className="text-[10px] text-slate-400 mt-0.5">{t.contactPage?.breadcrumb || 'Anfrage schreiben'}</div>
               </div>
             </Link>
           </div>

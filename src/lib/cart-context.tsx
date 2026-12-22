@@ -3,7 +3,7 @@
 import React from 'react';
 import { createContext, useEffect, useState, useMemo, useContext } from 'react';
 import { SITE, SHOP, CartItem } from '@/src/config/site';
-import { Locale, translations, Translations } from '@/src/lib/i18n';
+import type { Locale, Translations } from '@/src/lib/i18n';
 import { useLocale } from 'next-intl';
 
 interface CartContextType {
@@ -70,7 +70,23 @@ const defaultContextValue: CartContextType = {
 
 const CartContext = createContext<CartContextType>(defaultContextValue);
 
-export function CartProvider({ children, initialLocale }: { children: React.ReactNode, initialLocale?: Locale }) {
+// Page-level additions to the layout's trimmed messages: the full blog post or product
+// (body / description) that only its own page needs. See src/lib/client-messages.ts.
+type MessagesPatch = { posts?: any[]; products?: any[] } | null;
+const MessagesPatchContext = createContext<MessagesPatch>(null);
+
+export function I18nPatch({ posts, products, children }: { posts?: any[]; products?: any[]; children: React.ReactNode }) {
+  const value = useMemo(() => ({ posts: (posts || []).filter(Boolean), products: (products || []).filter(Boolean) }), [posts, products]);
+  return <MessagesPatchContext.Provider value={value}>{children}</MessagesPatchContext.Provider>;
+}
+
+function mergeBySlug(base: any[] = [], extra: any[] = []) {
+  if (!extra.length) return base;
+  const bySlug = new Map(extra.map((x) => [x.slug, x]));
+  return base.map((x) => (bySlug.has(x.slug) ? { ...x, ...bySlug.get(x.slug) } : x));
+}
+
+export function CartProvider({ children, initialLocale, messages }: { children: React.ReactNode, initialLocale?: Locale, messages?: Translations }) {
   // Use next-intl hook to get the active locale
   const intlLocale = useLocale();
   const activeLocale = (initialLocale || intlLocale) as Locale;
@@ -215,8 +231,8 @@ export function CartProvider({ children, initialLocale }: { children: React.Reac
     return (subtotal - cryptoDiscountAmount) + shippingFee;
   }, [subtotal, cryptoDiscountAmount, shippingFee]);
 
-  // Sync translations with next-intl locale
-  const t = translations[activeLocale] || translations.de;
+  // Translations for the active locale, sent by the server layout (one locale, trimmed)
+  const t = messages || defaultContextValue.t;
 
   return (
     <CartContext.Provider
@@ -259,9 +275,18 @@ export function useCart() {
 
 export function useI18n() {
   const cart = useCart();
-  return { 
-    locale: cart.locale, 
-    t: cart.t, 
-    mounted: cart.mounted 
+  const patch = useContext(MessagesPatchContext);
+  const t = useMemo(() => {
+    if (!patch || (!patch.posts?.length && !patch.products?.length)) return cart.t;
+    return {
+      ...cart.t,
+      posts: mergeBySlug(cart.t?.posts, patch.posts),
+      products: mergeBySlug(cart.t?.products, patch.products),
+    };
+  }, [cart.t, patch]);
+  return {
+    locale: cart.locale,
+    t,
+    mounted: cart.mounted
   };
 }

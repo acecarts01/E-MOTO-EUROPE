@@ -7,7 +7,7 @@ import { useLocale } from 'next-intl';
 import { Link, usePathname } from '@/src/i18n/routing';
 import { SITE } from '@/src/config/site';
 import { ChevronDown } from 'lucide-react';
-import { Locale } from '@/src/lib/i18n';
+import type { Locale } from '@/src/lib/i18n';
 
 export function LocaleSwitcher() {
   const { t } = useI18n();
@@ -61,7 +61,7 @@ export function LocaleSwitcher() {
                 <span>{l.flag}</span>
                 <span>{l.label}</span>
               </span>
-              <span className="text-[10px] text-slate-500 font-mono">{l.code}</span>
+              <span className="text-[10px] text-slate-400 font-mono">{l.code}</span>
             </Link>
           ))}
         </div>

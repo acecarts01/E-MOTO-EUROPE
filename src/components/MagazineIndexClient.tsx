@@ -31,7 +31,7 @@ export function MagazineIndexClient() {
         
         {/* Header */}
         <div className="space-y-3 mb-12">
-          <div className="text-xs font-mono text-slate-500 flex items-center gap-1.5">
+          <div className="text-xs font-mono text-slate-400 flex items-center gap-1.5">
             <Link href="/" className="hover:text-white transition-colors">
               {t.nav?.home || 'Home'}
             </Link>
@@ -67,7 +67,7 @@ export function MagazineIndexClient() {
 
               <div className="p-6 flex-1 flex flex-col justify-between space-y-5">
                 <div className="space-y-3">
-                  <div className="flex items-center gap-3 text-[10px] font-mono text-slate-500">
+                  <div className="flex items-center gap-3 text-[10px] font-mono text-slate-400">
                     <span className="flex items-center gap-1.5">
                       <Calendar className="w-3.5 h-3.5" />
                       <span>{new Date(post.date).toLocaleDateString(locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}</span>

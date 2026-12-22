@@ -4,7 +4,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import { Link, usePathname, useRouter } from '@/src/i18n/routing';
 import { useCart } from '@/src/lib/cart-context';
 import { SITE, CATEGORIES, PRODUCTS, CONTACT } from '@/src/config/site';
-import { Locale } from '@/src/lib/i18n';
+import type { Locale } from '@/src/lib/i18n';
 import { LocaleSwitcher } from '@/src/components/LocaleSwitcher';
 import {
   Zap,
@@ -46,7 +46,7 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
           
           {/* Logo & Brand Wordmark */}
           <Link href="/" className="flex items-center gap-3 group focus-visible:ring-2 focus-visible:ring-[#2F6BFF] focus:outline-none">
-            <div className="w-10 h-10 rounded-full bg-[#2F6BFF] flex items-center justify-center text-[#FFB020] ring-2 ring-[#2F6BFF]/40 volt-glow transition-transform group-hover:scale-105">
+            <div className="w-10 h-10 rounded-full bg-[#285FE8] flex items-center justify-center text-[#FFB020] ring-2 ring-[#2F6BFF]/40 volt-glow transition-transform group-hover:scale-105">
               <Zap className="w-5 h-5 fill-current" />
             </div>
             <div className="flex flex-col">
@@ -107,7 +107,7 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
                           >
                             <div className="text-sm font-bold text-white group-hover:text-[#7FA8FF] transition-colors">
                               {t.categories.find((c: any) => c.slug === cat.slug)?.name || cat.name}
-                              <span className="ml-1.5 text-[11px] font-mono font-normal text-slate-500">({catProducts.length})</span>
+                              <span className="ml-1.5 text-[11px] font-mono font-normal text-slate-400">({catProducts.length})</span>
                             </div>
                           </Link>
                           <ul className="mt-2 space-y-1 border-l border-[#23252C] pl-3">
@@ -118,7 +118,7 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
                                   onClick={() => setShopMenuOpen(false)}
                                   className="block truncate text-xs text-slate-300 hover:text-white transition-colors"
                                 >
-                                  {t.products?.[p.slug]?.name || p.name}
+                                  {(t.products || []).find((lp: any) => lp.slug === p.slug)?.name || p.name}
                                 </Link>
                               </li>
                             ))}
@@ -183,13 +183,13 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
             <button
               type="button"
               onClick={openCart}
-              className="relative flex items-center gap-2 px-3 py-1.5 bg-[#2F6BFF] hover:bg-[#2459E0] text-white rounded-md text-xs font-bold transition-all shadow-md focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#2F6BFF]"
+              className="relative flex items-center gap-2 px-3 py-1.5 bg-[#285FE8] hover:bg-[#2459E0] text-white rounded-md text-xs font-bold transition-all shadow-md focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#2F6BFF]"
               aria-label={(t.a11y?.openCart || 'Open cart ({n} items)').replace('{n}', String(mounted ? itemCount : 0))}
             >
               <ShoppingBag className="w-4 h-4" />
               <span className="hidden sm:inline font-mono">{t.nav.cart}</span>
               {mounted && itemCount > 0 && (
-                <span className="bg-white text-[#7FA8FF] text-[11px] font-extrabold w-5 h-5 rounded-full flex items-center justify-center font-mono ml-0.5">
+                <span className="bg-white text-[#1E4FD8] text-[11px] font-extrabold w-5 h-5 rounded-full flex items-center justify-center font-mono ml-0.5">
                   {itemCount}
                 </span>
               )}

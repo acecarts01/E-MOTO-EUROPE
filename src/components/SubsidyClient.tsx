@@ -41,7 +41,7 @@ export function SubsidyClient() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         
         {/* Breadcrumb */}
-        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-500 flex items-center gap-1.5">
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-400 flex items-center gap-1.5">
           <Link href="/" className="hover:text-white transition-colors">{t.nav?.home || 'Home'}</Link>
           <span>/</span>
           <span className="text-slate-300">{t.nav.subsidies}</span>
@@ -83,7 +83,7 @@ export function SubsidyClient() {
                 onChange={e => setPurchasePrice(parseInt(e.target.value))}
                 className="w-full accent-[#2F6BFF] bg-[#1F2128] h-2 rounded-lg cursor-pointer"
               />
-              <div className="flex justify-between text-[10px] font-mono text-slate-500 mt-1">
+              <div className="flex justify-between text-[10px] font-mono text-slate-400 mt-1">
                 <span>€500</span>
                 <span>€2.500</span>
                 <span>€5.000</span>
@@ -98,7 +98,7 @@ export function SubsidyClient() {
                     type="button"
                     onClick={() => setEntityType('business')}
                     className={`flex-1 py-1.5 text-center rounded transition-colors ${
-                      entityType === 'business' ? 'bg-[#2F6BFF] text-white font-bold' : 'text-slate-400 hover:text-white'
+                      entityType === 'business' ? 'bg-[#285FE8] text-white font-bold' : 'text-slate-400 hover:text-white'
                     }`}
                   >
                     {((t as any).ui?.u29 ?? 'Business')}
@@ -107,7 +107,7 @@ export function SubsidyClient() {
                     type="button"
                     onClick={() => setEntityType('private')}
                     className={`flex-1 py-1.5 text-center rounded transition-colors ${
-                      entityType === 'private' ? 'bg-[#2F6BFF] text-white font-bold' : 'text-slate-400 hover:text-white'
+                      entityType === 'private' ? 'bg-[#285FE8] text-white font-bold' : 'text-slate-400 hover:text-white'
                     }`}
                   >
                     {((t as any).ui?.u30 ?? 'Private')}
@@ -196,7 +196,7 @@ export function SubsidyClient() {
 
             <Link
               href={"/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194" as any}
-              className="w-full py-3 bg-[#2F6BFF] hover:bg-[#2459E0] text-white font-mono font-bold text-xs uppercase tracking-wider rounded text-center block transition-colors"
+              className="w-full py-3 bg-[#285FE8] hover:bg-[#2459E0] text-white font-mono font-bold text-xs uppercase tracking-wider rounded text-center block transition-colors"
             >
               {((t as any).ui?.u43 ?? 'View Eligible 250W Kit')}
             </Link>

@@ -60,7 +60,7 @@ export function ProductClient({ slug }: { slug: string }) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Breadcrumbs */}
-        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-500 flex items-center gap-1.5 mb-8">
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-400 flex items-center gap-1.5 mb-8">
           <Link href="/" className="hover:text-white transition-colors">
             {t.nav?.home || 'Home'}
           </Link>
@@ -86,7 +86,7 @@ export function ProductClient({ slug }: { slug: string }) {
                 priority={true}
                 aspectRatio="4/3"
               />
-              <div className="absolute top-4 left-4 bg-[#2F6BFF] text-white text-xs font-mono font-bold px-3 py-1 rounded shadow-lg">
+              <div className="absolute top-4 left-4 bg-[#285FE8] text-white text-xs font-mono font-bold px-3 py-1 rounded shadow-lg">
                 {product.badge}
               </div>
             </div>
@@ -125,7 +125,7 @@ export function ProductClient({ slug }: { slug: string }) {
               <p className="text-xs text-slate-300 leading-relaxed font-sans relative z-10">
                 {product.legalNotice}
               </p>
-              <div className="text-[10px] text-slate-500 font-mono pt-1 relative z-10 border-t border-white/5 mt-2 flex justify-between items-center">
+              <div className="text-[10px] text-slate-400 font-mono pt-1 relative z-10 border-t border-white/5 mt-2 flex justify-between items-center">
                 <span>{t.product?.legalNotice || 'Rechtlicher Status'}</span>
                 <span>{product.isStVZO ? 'EN 15194 / § 63a StVZO' : 'Track / Off-Road Only'}</span>
               </div>
@@ -139,7 +139,7 @@ export function ProductClient({ slug }: { slug: string }) {
               
               {/* Product Title (Exactly one H1) */}
               <div>
-                <div className="text-[11px] font-mono text-slate-500 uppercase tracking-widest mb-2">
+                <div className="text-[11px] font-mono text-slate-400 uppercase tracking-widest mb-2">
                   {categoryName}
                 </div>
                 <h1 className="text-2xl sm:text-3xl font-black text-white leading-tight font-mono tracking-tight">
@@ -157,7 +157,7 @@ export function ProductClient({ slug }: { slug: string }) {
                     {t.product?.cryptoDiscountBadge || '5% Krypto-Rabatt'}
                   </span>
                 </div>
-                <div className="flex justify-between items-center text-[11px] text-slate-500 font-mono uppercase tracking-tight">
+                <div className="flex justify-between items-center text-[11px] text-slate-400 font-mono uppercase tracking-tight">
                   <span>{t.product?.vatNotice || SHOP.priceSuffix}</span>
                   <span className="text-amber-400 font-bold">
                     Krypto: €{(product.price * 0.95).toFixed(2)}
@@ -180,7 +180,7 @@ export function ProductClient({ slug }: { slug: string }) {
                   <span>{t.product?.inStock || 'Auf Lager — Versandfertig in 24h'}</span>
                 </div>
                 <div className="flex items-center gap-3">
-                  <Truck className="w-4 h-4 text-slate-500 shrink-0" />
+                  <Truck className="w-4 h-4 text-slate-400 shrink-0" />
                   <span>{t.product?.dispatchNotice || 'Versand aus deutschem Zentrallager'}</span>
                 </div>
                 <div className="flex items-center gap-3">
@@ -197,20 +197,20 @@ export function ProductClient({ slug }: { slug: string }) {
 
             {/* Technical Specifications Sheet */}
             <div className="bg-[#11131A] border border-white/10 rounded-2xl p-6 sm:p-8 space-y-5">
-              <h3 className="text-xs font-mono font-bold text-white uppercase tracking-widest flex items-center gap-2">
+              <h2 className="text-xs font-mono font-bold text-white uppercase tracking-widest flex items-center gap-2">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#FFB020]" />
                 <span>{t.product?.specs || 'Technische Spezifikationen'}</span>
-              </h3>
+              </h2>
 
               <div className="divide-y divide-white/5 text-[11px] font-mono">
                 {Object.entries((loc.specs || product.specs) as Record<string, string>).map(([key, val]) => (
                   <div key={key} className="py-2.5 flex justify-between gap-6">
-                    <span className="text-slate-500 uppercase tracking-tighter shrink-0">{t.product?.specLabels?.[key] || key}:</span>
+                    <span className="text-slate-400 uppercase tracking-tighter shrink-0">{t.product?.specLabels?.[key] || key}:</span>
                     <span className="text-white text-right font-semibold break-words min-w-0">{val}</span>
                   </div>
                 ))}
                 <div className="py-2.5 flex justify-between gap-6">
-                  <span className="text-slate-500 uppercase tracking-tighter">{((t as any).ui?.u20 ?? 'Warranty')}:</span>
+                  <span className="text-slate-400 uppercase tracking-tighter">{((t as any).ui?.u20 ?? 'Warranty')}:</span>
                   <span className="text-white text-right font-semibold">{t.product?.warranty || '24 Monate'}</span>
                 </div>
               </div>
@@ -275,7 +275,7 @@ export function ProductClient({ slug }: { slug: string }) {
                   </div>
                   <div className="min-w-0 flex-1 flex flex-col justify-between py-1">
                     <div>
-                      <div className="text-[9px] font-mono text-slate-500 uppercase tracking-widest mb-1">
+                      <div className="text-[9px] font-mono text-slate-400 uppercase tracking-widest mb-1">
                         {rel.categoryName}
                       </div>
                       <h3 className="text-sm font-bold text-white group-hover:text-[#7FA8FF] transition-colors line-clamp-2 leading-snug font-mono">

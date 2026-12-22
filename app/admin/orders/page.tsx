@@ -30,7 +30,7 @@ export default function OrdersPage() {
             <button onClick={() => remove(o.id)} className="text-red-400 text-xs">Delete</button>
           </li>
         ))}
-        {orders.length === 0 && <li className="p-4 text-slate-500 text-sm">No orders yet.</li>}
+        {orders.length === 0 && <li className="p-4 text-slate-400 text-sm">No orders yet.</li>}
       </ul>
     </div>
   );

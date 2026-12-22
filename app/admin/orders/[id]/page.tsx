@@ -50,13 +50,13 @@ export default function OrderDetail() {
         <label htmlFor="pd" className="block font-bold text-white">Payment details (paste one “Label: value” per line)</label>
         <textarea id="pd" rows={7} value={detail} onChange={(e) => setDetail(e.target.value)} placeholder={'Account holder: …\nIBAN: …\nBIC: …\nBank: …'} className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3 py-2 font-mono text-xs" />
         <div className="flex flex-wrap gap-2">
-          <button onClick={() => send(true)} className="bg-[#2F6BFF] text-white font-bold rounded px-4 py-2">Save & email customer</button>
+          <button onClick={() => send(true)} className="bg-[#285FE8] text-white font-bold rounded px-4 py-2">Save & email customer</button>
           <button onClick={() => send(false)} className="border border-white/20 rounded px-4 py-2">Save only</button>
           <a href={wa} target="_blank" rel="noopener noreferrer" className="border border-emerald-500/40 text-emerald-300 rounded px-4 py-2">Reply via WhatsApp</a>
         </div>
         {msg && <p role="status" className="text-emerald-400">{msg}</p>}
         {err && <p role="alert" className="text-red-400">{err}</p>}
-        <p className="text-slate-500 break-all">Customer page: {payLink}</p>
+        <p className="text-slate-400 break-all">Customer page: {payLink}</p>
       </section>
     </div>
   );

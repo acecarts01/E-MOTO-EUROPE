@@ -124,7 +124,7 @@ export function ReviewPopupToast() {
             <span className="font-bold text-[#00b67a] uppercase tracking-wider">
               TRUSTPILOT ECHTZEIT
             </span>
-            <span className="text-slate-500 text-[10px]">· {activeReview.date}</span>
+            <span className="text-slate-400 text-[10px]">· {activeReview.date}</span>
           </div>
 
           <button

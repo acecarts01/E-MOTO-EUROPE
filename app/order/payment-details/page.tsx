@@ -48,7 +48,7 @@ function Content() {
           {data.fields.map((f: any, i: number) => <CopyField key={i} label={f.label || ''} value={f.value} copied={rt(lang, 'copied')} onCopy={() => {}} />)}
           {paid || data.status === 'paid-claimed'
             ? <p role="status" className="text-emerald-400">{rt(lang, 'paidThanks')}</p>
-            : <button onClick={iPaid} className="w-full bg-[#2F6BFF] text-white font-bold rounded py-3">{rt(lang, 'iHavePaid')}</button>}
+            : <button onClick={iPaid} className="w-full bg-[#285FE8] text-white font-bold rounded py-3">{rt(lang, 'iHavePaid')}</button>}
         </>
       )}
     </div>

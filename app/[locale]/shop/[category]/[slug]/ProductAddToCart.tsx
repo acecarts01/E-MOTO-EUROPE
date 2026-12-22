@@ -72,7 +72,7 @@ export function ProductAddToCart({ product }: { product: Product }) {
           className={`flex-1 py-3 px-4 font-bold font-mono text-xs uppercase tracking-wider rounded transition-colors flex items-center justify-center gap-2 ${
             justAdded
               ? 'bg-emerald-600 text-white'
-              : 'bg-[#2F6BFF] hover:bg-[#2459E0] text-white shadow-lg'
+              : 'bg-[#285FE8] hover:bg-[#2459E0] text-white shadow-lg'
           }`}
         >
           {justAdded ? (

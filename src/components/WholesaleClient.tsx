@@ -64,7 +64,7 @@ export function WholesaleClient() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         
         {/* Breadcrumb */}
-        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-500 flex items-center gap-1.5">
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-400 flex items-center gap-1.5">
           <Link href="/" className="hover:text-white transition-colors">
             {t.nav?.home || 'Home'}
           </Link>
@@ -89,8 +89,8 @@ export function WholesaleClient() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           
           <div className="bg-[#11131A] border border-white/10 rounded-2xl p-6 sm:p-8 space-y-5 shadow-xl relative overflow-hidden">
-            <div className="text-[10px] font-mono text-slate-500 uppercase tracking-widest">{(t.b2b as any)?.tier1Label || 'Stufe 1 · Werkstatt'}</div>
-            <div className="text-4xl font-black text-white font-mono tracking-tighter">15% <span className="text-sm font-medium text-slate-500">OFF</span></div>
+            <div className="text-[10px] font-mono text-slate-400 uppercase tracking-widest">{(t.b2b as any)?.tier1Label || 'Stufe 1 · Werkstatt'}</div>
+            <div className="text-4xl font-black text-white font-mono tracking-tighter">15% <span className="text-sm font-medium text-slate-400">OFF</span></div>
             <p className="text-xs text-slate-400 leading-relaxed font-sans">
               {(t.b2b as any)?.tier1Text || 'Für lokale Fachwerkstätten mit gelegentlichem Bedarf an Komponenten.'}
             </p>
@@ -109,7 +109,7 @@ export function WholesaleClient() {
           <div className="bg-[#11131A] border-2 border-[#2F6BFF] rounded-2xl p-6 sm:p-8 space-y-5 shadow-2xl relative overflow-hidden">
             <div className="absolute top-0 right-0 w-32 h-32 bg-[#2F6BFF]/10 rounded-full blur-3xl pointer-events-none" />
             <div className="text-[10px] font-mono text-[#7FA8FF] uppercase tracking-widest font-bold">{(t.b2b as any)?.tier2Label || 'Stufe 2 · Pro Partner'}</div>
-            <div className="text-4xl font-black text-white font-mono tracking-tighter">25% <span className="text-sm font-medium text-slate-500">OFF</span></div>
+            <div className="text-4xl font-black text-white font-mono tracking-tighter">25% <span className="text-sm font-medium text-slate-400">OFF</span></div>
             <p className="text-xs text-slate-300 leading-relaxed font-sans">
               {(t.b2b as any)?.tier2Text || 'Für spezialisierte Händler und gewerbliche E-MTB Flottenbetreiber.'}
             </p>
@@ -130,8 +130,8 @@ export function WholesaleClient() {
           </div>
 
           <div className="bg-[#11131A] border border-white/10 rounded-2xl p-6 sm:p-8 space-y-5 shadow-xl relative overflow-hidden">
-             <div className="text-[10px] font-mono text-slate-500 uppercase tracking-widest">{(t.b2b as any)?.tier3Label || 'Stufe 3 · Distributor'}</div>
-             <div className="text-4xl font-black text-white font-mono tracking-tighter">35% <span className="text-sm font-medium text-slate-500">OFF</span></div>
+             <div className="text-[10px] font-mono text-slate-400 uppercase tracking-widest">{(t.b2b as any)?.tier3Label || 'Stufe 3 · Distributor'}</div>
+             <div className="text-4xl font-black text-white font-mono tracking-tighter">35% <span className="text-sm font-medium text-slate-400">OFF</span></div>
              <p className="text-xs text-slate-400 leading-relaxed font-sans">
                {(t.b2b as any)?.tier3Text || 'Für Großhändler und OEM-Partner mit Palettenabnahme.'}
              </p>
@@ -172,7 +172,7 @@ export function WholesaleClient() {
           <form onSubmit={handleSubmit} className="space-y-6 text-xs relative z-10 font-mono uppercase tracking-tight">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <div>
-                <label className="block text-[10px] text-slate-500 font-bold mb-2">
+                <label className="block text-[10px] text-slate-400 font-bold mb-2">
                   {(t.b2b as any)?.companyLabel || 'Firma'} *
                 </label>
                 <input
@@ -185,7 +185,7 @@ export function WholesaleClient() {
               </div>
 
               <div>
-                <label className="block text-[10px] text-slate-500 font-bold mb-2">
+                <label className="block text-[10px] text-slate-400 font-bold mb-2">
                   {(t.b2b as any)?.contactLabel || 'Kontaktperson'} *
                 </label>
                 <input
@@ -200,7 +200,7 @@ export function WholesaleClient() {
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
               <div>
-                <label className="block text-[10px] text-slate-500 font-bold mb-2">
+                <label className="block text-[10px] text-slate-400 font-bold mb-2">
                   {(t.b2b as any)?.emailLabel || 'E-Mail'} *
                 </label>
                 <input
@@ -213,7 +213,7 @@ export function WholesaleClient() {
               </div>
 
               <div>
-                <label className="block text-[10px] text-slate-500 font-bold mb-2">
+                <label className="block text-[10px] text-slate-400 font-bold mb-2">
                   {(t.b2b as any)?.phoneLabel || 'Telefon'} *
                 </label>
                 <input
@@ -226,7 +226,7 @@ export function WholesaleClient() {
               </div>
 
               <div>
-                <label className="block text-[10px] text-slate-500 font-bold mb-2">
+                <label className="block text-[10px] text-slate-400 font-bold mb-2">
                   {(t.b2b as any)?.vatLabel || 'VAT / USt-IdNr.'} *
                 </label>
                 <input
@@ -241,7 +241,7 @@ export function WholesaleClient() {
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
               <div>
-                <label className="block text-[10px] text-slate-500 font-bold mb-2">
+                <label className="block text-[10px] text-slate-400 font-bold mb-2">
                   {t.checkout?.country || 'Land'}
                 </label>
                 <select
@@ -263,7 +263,7 @@ export function WholesaleClient() {
               </div>
 
               <div>
-                <label className="block text-[10px] text-slate-500 font-bold mb-2">
+                <label className="block text-[10px] text-slate-400 font-bold mb-2">
                   {((t as any).ui?.u72 ?? 'Business Type')}
                 </label>
                 <select
@@ -279,7 +279,7 @@ export function WholesaleClient() {
               </div>
 
               <div>
-                <label className="block text-[10px] text-slate-500 font-bold mb-2">
+                <label className="block text-[10px] text-slate-400 font-bold mb-2">
                   {(t.b2b as any)?.volumeLabel || 'Jahresbedarf'}
                 </label>
                 <select
@@ -296,7 +296,7 @@ export function WholesaleClient() {
             </div>
 
             <div>
-              <label className="block text-[10px] text-slate-500 font-bold mb-2">
+              <label className="block text-[10px] text-slate-400 font-bold mb-2">
                 {t.checkout?.notes || 'Nachricht'}
               </label>
               <textarea
@@ -310,7 +310,7 @@ export function WholesaleClient() {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="w-full sm:w-auto px-10 py-4 bg-[#2F6BFF] hover:bg-[#2459E0] disabled:opacity-50 text-white font-mono font-bold text-xs uppercase tracking-widest rounded-xl transition-all flex items-center justify-center gap-3 shadow-xl shadow-[#2F6BFF]/20"
+              className="w-full sm:w-auto px-10 py-4 bg-[#285FE8] hover:bg-[#2459E0] disabled:opacity-50 text-white font-mono font-bold text-xs uppercase tracking-widest rounded-xl transition-all flex items-center justify-center gap-3 shadow-xl shadow-[#2F6BFF]/20"
             >
               {isSubmitting ? (
                 <span>{t.checkout?.submitting || 'Sending...'}</span>

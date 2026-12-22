@@ -4,6 +4,8 @@ import { notFound } from 'next/navigation';
 import { PRODUCTS, SITE } from '@/src/config/site';
 import { JsonLd } from '@/src/components/JsonLd';
 import { ProductClient } from '@/src/components/ProductClient';
+import { I18nPatch } from '@/src/lib/cart-context';
+import { fullProduct } from '@/src/lib/client-messages';
 
 import { setRequestLocale } from 'next-intl/server';
 import { routing } from '@/src/i18n/routing';
@@ -93,7 +95,9 @@ export default async function ProductDetailPage({
   return (
     <>
       <JsonLd data={productSchema} />
-      <ProductClient slug={slug} />
+      <I18nPatch products={[fullProduct(locale, slug)]}>
+        <ProductClient slug={slug} />
+      </I18nPatch>
     </>
   );
 }

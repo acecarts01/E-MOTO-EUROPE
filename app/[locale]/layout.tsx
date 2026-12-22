@@ -7,6 +7,7 @@ import { NextIntlClientProvider } from 'next-intl';
 import { getMessages, setRequestLocale } from 'next-intl/server';
 import { routing } from '@/src/i18n/routing';
 import { notFound } from 'next/navigation';
+import { clientMessages } from '@/src/lib/client-messages';
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -69,13 +70,14 @@ export default async function LocaleLayout({
   // Enable static rendering
   setRequestLocale(locale);
 
-  // Providing all messages to the client
-  // side is the easiest way to get started
+  // Only the 'nav' namespace is read through next-intl on the client (SiteShell skip link).
+  // Everything else reaches client components through SiteShell -> CartProvider as ONE locale
+  // with blog bodies and full product descriptions stripped (src/lib/client-messages.ts).
   const messages = await getMessages();
 
   return (
-    <NextIntlClientProvider messages={messages} locale={locale}>
-      <SiteShell locale={locale}>
+    <NextIntlClientProvider messages={{ nav: (messages as any).nav }} locale={locale}>
+      <SiteShell locale={locale} messages={clientMessages(locale)}>
         {children}
       </SiteShell>
     </NextIntlClientProvider>

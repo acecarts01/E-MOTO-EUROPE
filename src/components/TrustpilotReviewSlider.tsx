@@ -146,7 +146,7 @@ export function TrustpilotReviewSlider() {
                 <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-[#00b67a]">
                   VERIFIZIERTE ECHTZEIT-BEWERTUNGEN
                 </span>
-                <span className="text-[10px] text-slate-500 font-mono">· {TRUSTPILOT_STATS.lastUpdated}</span>
+                <span className="text-[10px] text-slate-400 font-mono">· {TRUSTPILOT_STATS.lastUpdated}</span>
               </div>
 
               <div className="flex items-baseline gap-3">
@@ -198,7 +198,7 @@ export function TrustpilotReviewSlider() {
                   </div>
                   <span className="w-8 text-right text-[11px] text-slate-400">{TRUSTPILOT_STATS.fourStarPercent}%</span>
                 </div>
-                <div className="flex items-center gap-2 text-slate-600">
+                <div className="flex items-center gap-2 text-slate-400">
                   <span className="w-12 text-[11px]">3–1 Stern</span>
                   <div className="flex-1 h-2 bg-white/5 rounded-full overflow-hidden">
                     <div className="h-full bg-slate-700" style={{ width: '0%' }} />
@@ -271,7 +271,7 @@ export function TrustpilotReviewSlider() {
 
           {/* Slider Play/Pause & Prev/Next Controls */}
           <div className="flex items-center justify-between sm:justify-end gap-3">
-            <span className="text-xs font-mono text-slate-500">
+            <span className="text-xs font-mono text-slate-400">
               <strong className="text-white font-bold">{currentIndex + 1}</strong>–
               <strong className="text-white font-bold">{Math.min(currentIndex + visibleCount, filteredReviews.length)}</strong> von {filteredReviews.length}
             </span>
@@ -389,7 +389,7 @@ export function TrustpilotReviewSlider() {
                             <span>{review.author}</span>
                             <span>{review.flag}</span>
                           </div>
-                          <div className="text-[11px] text-slate-500">{review.location}</div>
+                          <div className="text-[11px] text-slate-400">{review.location}</div>
                         </div>
 
                         <div className="flex items-center gap-1 text-[11px] font-mono text-[#00b67a] font-semibold bg-[#00b67a]/10 px-2 py-1 rounded">
@@ -400,7 +400,7 @@ export function TrustpilotReviewSlider() {
 
                       {/* Product Tag */}
                       <div className="bg-white/[0.02] border border-white/5 rounded-lg p-2.5 space-y-1">
-                        <div className="text-[10px] font-mono text-slate-500 uppercase tracking-wider">
+                        <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider">
                           Gekaufter Artikel:
                         </div>
                         <Link
@@ -410,14 +410,14 @@ export function TrustpilotReviewSlider() {
                           {review.productName} →
                         </Link>
                         <div className="text-[10px] font-mono text-slate-400 flex items-center gap-1.5">
-                          <Truck className="w-3 h-3 text-slate-500 shrink-0" />
+                          <Truck className="w-3 h-3 text-slate-400 shrink-0" />
                           <span className="truncate">{review.deliveryMethod}</span>
                         </div>
                       </div>
 
                       {/* Helpful Vote */}
                       <div className="flex items-center justify-between text-xs font-mono pt-1">
-                        <span className="text-[11px] text-slate-500">
+                        <span className="text-[11px] text-slate-400">
                           Trustpilot ID: <span className="text-slate-400">{review.id}</span>
                         </span>
 
@@ -456,13 +456,15 @@ export function TrustpilotReviewSlider() {
                   setCurrentIndex(idx);
                   setAutoProgress(0);
                 }}
-                className={`h-2 rounded-full transition-all ${
+                className="group h-6 min-w-6 px-1 flex items-center justify-center"
+                aria-label={`Gehe zu Rezension Folie ${idx + 1}`}
+              >
+                <span aria-hidden="true" className={`block h-2 rounded-full transition-all ${
                   currentIndex === idx
                     ? 'w-8 bg-[#00b67a]'
-                    : 'w-2 bg-white/20 hover:bg-white/40'
-                }`}
-                aria-label={`Gehe zu Rezension Folie ${idx + 1}`}
-              />
+                    : 'w-2 bg-white/20 group-hover:bg-white/40'
+                }`} />
+              </button>
             ))}
           </div>
 

@@ -45,7 +45,7 @@ export function TrackingClient() {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         
         {/* Breadcrumb */}
-        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-500 flex items-center gap-1.5">
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-400 flex items-center gap-1.5">
           <Link href="/" className="hover:text-white transition-colors">{t.nav?.home || 'Home'}</Link>
           <span>/</span>
           <span className="text-slate-300">{t.nav.tracking}</span>
@@ -77,11 +77,11 @@ export function TrackingClient() {
                 value={trackingNumber}
                 onChange={e => setTrackingNumber(e.target.value)}
                 placeholder="z. B. EMO-849201-DE"
-                className="flex-1 bg-[#171920] border border-[#2C2E35] rounded px-4 py-3 text-white text-xs font-mono uppercase placeholder-slate-500 focus:outline-none focus:border-[#2F6BFF]"
+                className="flex-1 bg-[#171920] border border-[#2C2E35] rounded px-4 py-3 text-white text-xs font-mono uppercase placeholder-slate-400 focus:outline-none focus:border-[#2F6BFF]"
               />
               <button
                 type="submit"
-                className="px-6 py-3 bg-[#2F6BFF] hover:bg-[#2459E0] text-white font-mono font-bold text-xs uppercase tracking-wider rounded transition-colors flex items-center justify-center gap-2"
+                className="px-6 py-3 bg-[#285FE8] hover:bg-[#2459E0] text-white font-mono font-bold text-xs uppercase tracking-wider rounded transition-colors flex items-center justify-center gap-2"
               >
                 <Search className="w-4 h-4" />
                 <span>{((t as any).ui?.u53 ?? 'Check Status')}</span>

@@ -35,7 +35,7 @@ export default function EnquiryDetail() {
       <label htmlFor="rp" className="block font-bold text-white">Reply</label>
       <textarea id="rp" rows={7} value={reply} onChange={(x) => setReply(x.target.value)} className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3 py-2" />
       <div className="flex gap-2">
-        <button onClick={send} className="bg-[#2F6BFF] text-white font-bold rounded px-4 py-2">Send reply by email</button>
+        <button onClick={send} className="bg-[#285FE8] text-white font-bold rounded px-4 py-2">Send reply by email</button>
         {e.phone && <a href={wa} target="_blank" rel="noopener noreferrer" className="border border-emerald-500/40 text-emerald-300 rounded px-4 py-2">WhatsApp</a>}
       </div>
       {msg && <p role="status" className="text-emerald-400">{msg}</p>}

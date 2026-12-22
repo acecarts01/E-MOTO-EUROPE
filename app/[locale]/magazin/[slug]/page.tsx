@@ -4,6 +4,8 @@ import { notFound } from 'next/navigation';
 import { POSTS, SITE, SEO } from '@/src/config/site';
 import { JsonLd } from '@/src/components/JsonLd';
 import { BlogPostClient } from '@/src/components/BlogPostClient';
+import { I18nPatch } from '@/src/lib/cart-context';
+import { fullPost } from '@/src/lib/client-messages';
 
 import { setRequestLocale } from 'next-intl/server';
 import { routing } from '@/src/i18n/routing';
@@ -122,7 +124,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       <JsonLd data={postSchema} />
       <JsonLd data={breadcrumbSchema} />
       {faqSchema && <JsonLd data={faqSchema} />}
-      <BlogPostClient slug={slug} />
+      <I18nPatch posts={[fullPost(locale, slug)]}>
+        <BlogPostClient slug={slug} />
+      </I18nPatch>
     </>
   );
 }

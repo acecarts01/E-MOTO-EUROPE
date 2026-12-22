@@ -65,7 +65,7 @@ function SearchContent() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Breadcrumb */}
-        <div className="text-xs font-mono text-slate-500 flex items-center gap-1.5 mb-6">
+        <div className="text-xs font-mono text-slate-400 flex items-center gap-1.5 mb-6">
           <Link href="/" className="hover:text-white transition-colors">
             {t.nav?.home || 'Home'}
           </Link>
@@ -97,13 +97,13 @@ function SearchContent() {
 
           {/* Quick Filters */}
           <div className="flex flex-wrap items-center gap-3 pt-2 text-[10px] font-mono relative z-10 uppercase tracking-widest">
-            <span className="text-slate-500">{t.searchPage?.filterLabel || 'Filter:'}</span>
+            <span className="text-slate-400">{t.searchPage?.filterLabel || 'Filter:'}</span>
             <button
               type="button"
               onClick={() => setSelectedStVZO('all')}
               className={`px-4 py-1.5 rounded-lg border transition-all ${
                 selectedStVZO === 'all' 
-                  ? 'bg-[#2F6BFF] border-[#2F6BFF] text-white font-bold' 
+                  ? 'bg-[#285FE8] border-[#2F6BFF] text-white font-bold' 
                   : 'bg-white/[0.03] border-white/5 text-slate-400 hover:text-white'
               }`}
             >
@@ -147,7 +147,7 @@ function SearchContent() {
             </div>
 
             {matchingProducts.length === 0 ? (
-              <div className="bg-[#11131A] border border-white/5 rounded-2xl p-12 text-center text-slate-500 text-xs font-mono uppercase tracking-widest shadow-inner">
+              <div className="bg-[#11131A] border border-white/5 rounded-2xl p-12 text-center text-slate-400 text-xs font-mono uppercase tracking-widest shadow-inner">
                 {t.searchPage?.noResults || 'Keine Treffer.'}
               </div>
             ) : (
@@ -163,7 +163,7 @@ function SearchContent() {
                         alt={p.name}
                         aspectRatio="4/3"
                       />
-                      <div className="absolute top-2.5 left-2.5 bg-[#2F6BFF] text-white text-[9px] font-mono font-bold px-2 py-0.5 rounded shadow-lg uppercase">
+                      <div className="absolute top-2.5 left-2.5 bg-[#285FE8] text-white text-[9px] font-mono font-bold px-2 py-0.5 rounded shadow-lg uppercase">
                         {p.badge}
                       </div>
                       <div className="absolute bottom-2.5 left-2.5 bg-black/80 backdrop-blur-sm px-2 py-0.5 rounded text-[9px] font-mono border border-white/10">
@@ -182,7 +182,7 @@ function SearchContent() {
                             {p.name}
                           </Link>
                         </h3>
-                        <p className="text-[10px] text-slate-500 mt-2 line-clamp-2 leading-relaxed">
+                        <p className="text-[10px] text-slate-400 mt-2 line-clamp-2 leading-relaxed">
                           {p.shortDescription}
                         </p>
                       </div>
@@ -193,7 +193,7 @@ function SearchContent() {
                         </div>
                         <Link
                           href={`/shop/${p.category}/${p.slug}` as any}
-                          className="px-3 py-1.5 bg-white/[0.03] hover:bg-[#2F6BFF] text-slate-300 hover:text-white text-[10px] font-mono font-bold rounded-lg border border-white/5 transition-all"
+                          className="px-3 py-1.5 bg-white/[0.03] hover:bg-[#285FE8] text-slate-300 hover:text-white text-[10px] font-mono font-bold rounded-lg border border-white/5 transition-all"
                         >
                           {t.shopPage?.details || 'Details'}
                         </Link>
@@ -223,7 +223,7 @@ function SearchContent() {
                     <div className="text-sm font-bold text-white group-hover:text-[#7FA8FF] transition-colors font-mono">
                       {post.title}
                     </div>
-                    <div className="text-xs text-slate-500 mt-2 line-clamp-2 font-sans leading-relaxed">
+                    <div className="text-xs text-slate-400 mt-2 line-clamp-2 font-sans leading-relaxed">
                       {post.excerpt}
                     </div>
                   </Link>
@@ -241,7 +241,7 @@ function SearchContent() {
 
 export function SearchClient() {
   return (
-    <Suspense fallback={<div className="p-20 text-center text-slate-500 font-mono text-xs animate-pulse">SYSTEM SEARCH LOADING...</div>}>
+    <Suspense fallback={<div className="p-20 text-center text-slate-400 font-mono text-xs animate-pulse">SYSTEM SEARCH LOADING...</div>}>
       <SearchContent />
     </Suspense>
   );

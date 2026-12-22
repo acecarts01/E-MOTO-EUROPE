@@ -32,7 +32,7 @@ export default function EnquiriesPage() {
             <button onClick={() => remove(e.id)} className="text-red-400 text-xs">Delete</button>
           </li>
         ))}
-        {shown.length === 0 && <li className="p-4 text-slate-500 text-sm">Nothing here.</li>}
+        {shown.length === 0 && <li className="p-4 text-slate-400 text-sm">Nothing here.</li>}
       </ul>
     </div>
   );

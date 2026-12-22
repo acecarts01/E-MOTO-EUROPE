@@ -95,7 +95,7 @@ export function HeroSlider({ slides, intervalMs = 6500, prevLabel = 'Previous', 
               <Link
                 href={s.href as any}
                 tabIndex={i === index ? 0 : -1}
-                className="inline-flex items-center gap-2 px-4 py-2.5 bg-[#2F6BFF] hover:bg-[#2459E0] text-white font-mono font-bold text-xs uppercase tracking-wider rounded-lg transition-colors"
+                className="inline-flex items-center gap-2 px-4 py-2.5 bg-[#285FE8] hover:bg-[#2459E0] text-white font-mono font-bold text-xs uppercase tracking-wider rounded-lg transition-colors"
               >
                 <span>{s.cta}</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -123,7 +123,7 @@ export function HeroSlider({ slides, intervalMs = 6500, prevLabel = 'Previous', 
           >
             <ChevronRight className="w-4 h-4" />
           </button>
-          <div className="absolute z-20 top-5 left-5 flex items-center gap-2">
+          <div className="absolute z-20 top-4 left-4 flex items-center gap-0">
             {slides.map((s, i) => (
               <button
                 key={s.src}
@@ -131,8 +131,10 @@ export function HeroSlider({ slides, intervalMs = 6500, prevLabel = 'Previous', 
                 onClick={() => go(i)}
                 aria-label={s.title}
                 aria-current={i === index}
-                className={`h-1.5 rounded-full transition-all ${i === index ? 'w-8 bg-[#FFB020]' : 'w-3 bg-white/40 hover:bg-white/70'}`}
-              />
+                className="group h-6 min-w-6 px-1 flex items-center justify-center"
+              >
+                <span aria-hidden="true" className={`block h-1.5 rounded-full transition-all ${i === index ? 'w-8 bg-[#FFB020]' : 'w-3 bg-white/40 group-hover:bg-white/70'}`} />
+              </button>
             ))}
           </div>
         </>

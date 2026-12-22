@@ -99,22 +99,22 @@ export function HomeClient() {
               {/* Catalog facts */}
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
                 <div className="p-3 bg-[#11131A] rounded-xl border border-white/5 space-y-0.5">
-                  <div className="text-[10px] font-mono text-slate-500 uppercase">{st.products}</div>
+                  <div className="text-[10px] font-mono text-slate-400 uppercase">{st.products}</div>
                   <div className="text-base font-bold font-mono text-white">{PRODUCTS.length}</div>
                   <div className="text-[10px] text-[#FFB020]">{st.productsSub} {fmt(minPrice).replace(/[.,]00$/, '')}</div>
                 </div>
                 <div className="p-3 bg-[#11131A] rounded-xl border border-white/5 space-y-0.5">
-                  <div className="text-[10px] font-mono text-slate-500 uppercase">{st.categories}</div>
+                  <div className="text-[10px] font-mono text-slate-400 uppercase">{st.categories}</div>
                   <div className="text-base font-bold font-mono text-white">{CATEGORIES.length}</div>
                   <div className="text-[10px] text-[#7FA8FF]">{st.categoriesSub}</div>
                 </div>
                 <div className="p-3 bg-[#11131A] rounded-xl border border-white/5 space-y-0.5">
-                  <div className="text-[10px] font-mono text-slate-500 uppercase">{st.shipping}</div>
+                  <div className="text-[10px] font-mono text-slate-400 uppercase">{st.shipping}</div>
                   <div className="text-base font-bold font-mono text-white">{st.shippingValue}</div>
                   <div className="text-[10px] text-emerald-400">{st.shippingSub}</div>
                 </div>
                 <div className="p-3 bg-[#11131A] rounded-xl border border-white/5 space-y-0.5">
-                  <div className="text-[10px] font-mono text-slate-500 uppercase">{st.crypto}</div>
+                  <div className="text-[10px] font-mono text-slate-400 uppercase">{st.crypto}</div>
                   <div className="text-base font-bold font-mono text-white">−5 %</div>
                   <div className="text-[10px] text-slate-400">{st.cryptoSub}</div>
                 </div>
@@ -124,7 +124,7 @@ export function HomeClient() {
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
                 <Link
                   href="/shop"
-                  className="px-7 py-4 bg-[#2F6BFF] hover:bg-[#2459E0] text-white font-mono font-bold text-xs uppercase tracking-wider rounded-xl transition-all shadow-xl shadow-[#2F6BFF]/20 flex items-center justify-center gap-2 group"
+                  className="px-7 py-4 bg-[#285FE8] hover:bg-[#2459E0] text-white font-mono font-bold text-xs uppercase tracking-wider rounded-xl transition-all shadow-xl shadow-[#2F6BFF]/20 flex items-center justify-center gap-2 group"
                 >
                   <span>{t.hero?.ctaShop || 'Gesamtkatalog entdecken'}</span>
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -405,7 +405,7 @@ export function HomeClient() {
                 </div>
 
                 <div className="p-5 space-y-2">
-                  <div className="text-[10px] font-mono text-slate-500 uppercase">
+                  <div className="text-[10px] font-mono text-slate-400 uppercase">
                     {(((t as any).categories || []).find((c: any) => c.slug === p.category) || {}).name || p.categoryName}
                   </div>
                   <h3 className="font-bold text-white text-sm group-hover:text-[#7FA8FF] transition-colors leading-snug line-clamp-2 font-mono">
@@ -427,14 +427,14 @@ export function HomeClient() {
                       {(t.bestsellersSection as any)?.cryptoPrice || 'Krypto'}: {fmt(p.price * 0.95)}
                     </div>
                   </div>
-                  <div className="text-[10px] text-slate-500 font-mono text-right">
+                  <div className="text-[10px] text-slate-400 font-mono text-right">
                     {t.product?.vatNotice || 'inkl. 19% MwSt.'}
                   </div>
                 </div>
 
                 <Link
                   href={`/shop/${p.category}/${p.slug}/` as any}
-                  className="w-full py-2.5 px-3 bg-[#191B22] hover:bg-[#2F6BFF] text-slate-200 hover:text-white font-mono text-xs font-bold rounded-xl transition-colors flex items-center justify-center gap-1.5"
+                  className="w-full py-2.5 px-3 bg-[#191B22] hover:bg-[#285FE8] text-slate-200 hover:text-white font-mono text-xs font-bold rounded-xl transition-colors flex items-center justify-center gap-1.5"
                 >
                   <span>{t.bestsellersSection?.viewDetails || 'Details & Kaufen'}</span>
                   <ArrowRight className="w-3.5 h-3.5" />

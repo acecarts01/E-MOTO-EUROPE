@@ -67,7 +67,7 @@ async function B2BConfirmationContent({
                   <div className="w-6 h-6 rounded bg-white/5 flex items-center justify-center text-[10px] font-bold text-cyan-400 shrink-0 border border-white/10">0{i+1}</div>
                   <div>
                     <div className="text-sm font-bold text-white uppercase tracking-tighter font-mono">{item.title}</div>
-                    <div className="text-xs text-slate-500">{item.desc}</div>
+                    <div className="text-xs text-slate-400">{item.desc}</div>
                   </div>
                 </li>
               ))}

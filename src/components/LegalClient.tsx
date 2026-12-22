@@ -53,7 +53,7 @@ export function LegalClient({ type, content }: LegalClientProps) {
       </div>
 
       <div className="mt-16 pt-8 border-t border-slate-800 text-center">
-        <p className="text-slate-500 text-sm">
+        <p className="text-slate-400 text-sm">
           {SITE.legalName} &copy; {new Date().getFullYear()} — {t.footer.rightsReserved}
         </p>
       </div>

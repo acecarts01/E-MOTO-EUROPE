@@ -44,7 +44,7 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
           <label className="block text-xs text-slate-400" htmlFor="pc">Passcode</label>
           <input id="pc" type="password" autoFocus value={input} onChange={(e) => setInput(e.target.value)} className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3 py-2 text-white" />
           {error && <p role="alert" className="text-xs text-red-400">{error}</p>}
-          <button className="w-full bg-[#2F6BFF] text-white font-bold rounded py-2">Sign in</button>
+          <button className="w-full bg-[#285FE8] text-white font-bold rounded py-2">Sign in</button>
         </form>
       </main>
     );

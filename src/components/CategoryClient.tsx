@@ -47,7 +47,7 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Breadcrumbs */}
-        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-500 flex items-center gap-1.5 mb-6">
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-400 flex items-center gap-1.5 mb-6">
           <Link href="/" className="hover:text-white transition-colors">
             {t.nav?.home || 'Home'}
           </Link>
@@ -72,8 +72,8 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
               {category.description}
             </p>
 
-            <div className="flex flex-wrap gap-2 mt-6 pt-6 border-t border-white/5 text-[10px] font-mono text-slate-500">
-              <span className="uppercase tracking-tighter text-slate-600">
+            <div className="flex flex-wrap gap-2 mt-6 pt-6 border-t border-white/5 text-[10px] font-mono text-slate-400">
+              <span className="uppercase tracking-tighter text-slate-400">
                 {((t as any).ui?.u0 ?? 'Subcategories:')}
               </span>
               {category.subcategories.map((sub, i) => (
@@ -98,7 +98,7 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
                   alt={p.name}
                   aspectRatio="4/3"
                 />
-                <div className="absolute top-3 left-3 bg-[#2F6BFF] text-white text-[10px] font-mono font-bold px-2.5 py-0.5 rounded shadow-lg">
+                <div className="absolute top-3 left-3 bg-[#285FE8] text-white text-[10px] font-mono font-bold px-2.5 py-0.5 rounded shadow-lg">
                   {p.badge}
                 </div>
                 <div className="absolute bottom-3 left-3 bg-black/80 backdrop-blur-sm px-2.5 py-0.5 rounded text-[10px] font-mono border border-white/10">
@@ -112,12 +112,12 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
 
               <div className="p-5 flex-1 flex flex-col justify-between space-y-4">
                 <div>
-                  <h3 className="text-sm font-bold text-white group-hover:text-[#7FA8FF] transition-colors line-clamp-2 leading-snug font-mono">
+                  <h2 className="text-sm font-bold text-white group-hover:text-[#7FA8FF] transition-colors line-clamp-2 leading-snug font-mono">
                     <Link href={`/shop/${p.category}/${p.slug}/` as any}>
                       {p.name}
                     </Link>
-                  </h3>
-                  <p className="text-[11px] text-slate-500 mt-2 line-clamp-2 leading-relaxed">
+                  </h2>
+                  <p className="text-[11px] text-slate-400 mt-2 line-clamp-2 leading-relaxed">
                     {p.shortDescription}
                   </p>
                 </div>
@@ -134,7 +134,7 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
 
                   <Link
                     href={`/shop/${p.category}/${p.slug}/` as any}
-                    className="px-3.5 py-2 bg-white/[0.03] hover:bg-[#2F6BFF] text-slate-300 hover:text-white text-xs font-mono font-bold rounded-lg border border-white/10 transition-all flex items-center gap-1.5"
+                    className="px-3.5 py-2 bg-white/[0.03] hover:bg-[#285FE8] text-slate-300 hover:text-white text-xs font-mono font-bold rounded-lg border border-white/10 transition-all flex items-center gap-1.5"
                   >
                     <span>{t.shopPage?.details || 'Details'}</span>
                     <ChevronRight className="w-3.5 h-3.5" />

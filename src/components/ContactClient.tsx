@@ -59,7 +59,7 @@ export function ContactClient() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         
         {/* Breadcrumb */}
-        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-500 flex items-center gap-1.5">
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-400 flex items-center gap-1.5">
           <Link href="/" className="hover:text-white transition-colors">{t.nav?.home || 'Home'}</Link>
           <span>/</span>
           <span className="text-slate-300">{t.contactPage?.breadcrumb || 'Kontakt'}</span>
@@ -116,7 +116,7 @@ export function ContactClient() {
                   value={formData.name}
                   onChange={e => setFormData({ ...formData, name: e.target.value })}
                   placeholder="Max Mustermann"
-                  className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3.5 py-2.5 text-white placeholder-slate-500 focus:outline-none focus:border-[#2F6BFF]"
+                  className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3.5 py-2.5 text-white placeholder-slate-400 focus:outline-none focus:border-[#2F6BFF]"
                 />
               </div>
 
@@ -131,7 +131,7 @@ export function ContactClient() {
                     value={formData.email}
                     onChange={e => setFormData({ ...formData, email: e.target.value })}
                     placeholder="name@beispiel.de"
-                    className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3.5 py-2.5 text-white placeholder-slate-500 focus:outline-none focus:border-[#2F6BFF]"
+                    className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3.5 py-2.5 text-white placeholder-slate-400 focus:outline-none focus:border-[#2F6BFF]"
                   />
                 </div>
                 <div>
@@ -143,7 +143,7 @@ export function ContactClient() {
                     value={formData.phone}
                     onChange={e => setFormData({ ...formData, phone: e.target.value })}
                     placeholder="+49 89 ..."
-                    className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3.5 py-2.5 text-white placeholder-slate-500 focus:outline-none focus:border-[#2F6BFF]"
+                    className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3.5 py-2.5 text-white placeholder-slate-400 focus:outline-none focus:border-[#2F6BFF]"
                   />
                 </div>
               </div>
@@ -174,18 +174,18 @@ export function ContactClient() {
                   value={formData.message}
                   onChange={e => setFormData({ ...formData, message: e.target.value })}
                   placeholder="..."
-                  className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3.5 py-2.5 text-white placeholder-slate-500 focus:outline-none focus:border-[#2F6BFF]"
+                  className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3.5 py-2.5 text-white placeholder-slate-400 focus:outline-none focus:border-[#2F6BFF]"
                 />
               </div>
 
-              <div className="text-[11px] text-slate-500 font-mono">
+              <div className="text-[11px] text-slate-400 font-mono">
                 {((t as any).ui?.u1 ?? 'By submitting, you agree to the processing of your data in accordance with our privacy policy.')}
               </div>
 
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full py-3 bg-[#2F6BFF] hover:bg-[#2459E0] disabled:opacity-50 text-white font-mono font-bold text-xs uppercase tracking-wider rounded transition-colors flex items-center justify-center gap-2 shadow-lg"
+                className="w-full py-3 bg-[#285FE8] hover:bg-[#2459E0] disabled:opacity-50 text-white font-mono font-bold text-xs uppercase tracking-wider rounded transition-colors flex items-center justify-center gap-2 shadow-lg"
               >
                 {isSubmitting ? (
                   <span>{t.contactPage?.submitting}</span>

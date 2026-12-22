@@ -20,7 +20,7 @@ export function AboutClient() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         
         {/* Breadcrumb */}
-        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-500 flex items-center gap-1.5">
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-400 flex items-center gap-1.5">
           <Link href="/" className="hover:text-white transition-colors">{t.nav?.home || 'Home'}</Link>
           <span>/</span>
           <span className="text-slate-300">{t.aboutPage?.breadcrumb || 'Über uns'}</span>
@@ -29,7 +29,7 @@ export function AboutClient() {
         {/* Header */}
         <div className="space-y-4">
           <div className="inline-flex items-center gap-2 px-3 py-1 bg-[#191B22] border border-[#2E3037] rounded text-slate-300 text-xs font-mono">
-            <span className="w-2 h-2 rounded-full bg-[#2F6BFF]" />
+            <span className="w-2 h-2 rounded-full bg-[#285FE8]" />
             <span>{t.aboutPage?.badge || 'INGENIEURS-STANDORT DEUTSCHLAND'}</span>
           </div>
           <h1 className="text-3xl sm:text-5xl font-extrabold text-white leading-tight">
@@ -120,7 +120,7 @@ export function AboutClient() {
           </div>
           <Link
             href={'/contact' as any}
-            className="px-6 py-3 bg-[#2F6BFF] hover:bg-[#2459E0] text-white font-mono font-bold text-xs uppercase tracking-wider rounded transition-colors whitespace-nowrap"
+            className="px-6 py-3 bg-[#285FE8] hover:bg-[#2459E0] text-white font-mono font-bold text-xs uppercase tracking-wider rounded transition-colors whitespace-nowrap"
           >
             {t.contactPage?.submitBtn || 'Werkstatttermin anfragen'}
           </Link>

@@ -53,7 +53,7 @@ export function BlogPostClient({ slug }: { slug: string }) {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Breadcrumb Navigation */}
-        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-500 flex items-center gap-1.5 mb-8">
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-400 flex items-center gap-1.5 mb-8">
           <Link href="/" className="hover:text-white transition-colors">
             {t.nav?.home || 'Home'}
           </Link>
@@ -73,14 +73,14 @@ export function BlogPostClient({ slug }: { slug: string }) {
             {post.title}
           </h1>
 
-          <div className="flex flex-wrap items-center gap-4 text-[10px] font-mono text-slate-500 pt-2 border-b border-white/5 pb-6">
+          <div className="flex flex-wrap items-center gap-4 text-[10px] font-mono text-slate-400 pt-2 border-b border-white/5 pb-6">
             <span className="flex items-center gap-1.5">
-              <Calendar className="w-4 h-4 text-slate-600" />
+              <Calendar className="w-4 h-4 text-slate-400" />
               <span>{t.magazine?.publishedOn || 'Veröffentlicht am'} {new Date(post.date).toLocaleDateString(locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}</span>
             </span>
             <span>·</span>
             <span className="flex items-center gap-1.5">
-              <Clock className="w-4 h-4 text-slate-600" />
+              <Clock className="w-4 h-4 text-slate-400" />
               <span>{t.magazine?.readTime || 'Lesezeit:'} {post.readTime}</span>
             </span>
             <span>·</span>
@@ -161,7 +161,7 @@ export function BlogPostClient({ slug }: { slug: string }) {
                 className="bg-[#11131A] border border-white/5 rounded-2xl p-5 hover:border-[#2F6BFF] transition-all flex flex-col justify-between group shadow-xl"
               >
                 <div className="space-y-3">
-                  <div className="text-[9px] font-mono text-slate-500 uppercase tracking-widest">
+                  <div className="text-[9px] font-mono text-slate-400 uppercase tracking-widest">
                     {p.categoryName}
                   </div>
                   <h3 className="text-sm font-bold text-white group-hover:text-[#7FA8FF] transition-colors line-clamp-2 leading-snug font-mono">

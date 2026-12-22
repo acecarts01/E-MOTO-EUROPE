@@ -133,7 +133,7 @@ export function CartDrawer() {
   };
 
   return (
-    <div className="fixed inset-0 z-50 overflow-hidden" role="dialog" aria-modal="true">
+    <div className="fixed inset-0 z-50 overflow-hidden" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title">
       {/* Backdrop */}
       <div
         onClick={closeCart}
@@ -148,7 +148,7 @@ export function CartDrawer() {
           <div className="p-4 sm:p-5 border-b border-[#24262D] flex items-center justify-between bg-[#15171E]">
             <div className="flex items-center gap-2.5">
               <ShoppingBag className="w-5 h-5 text-[#7FA8FF]" />
-              <h2 className="text-base font-bold font-mono tracking-wide">{t.cart.title}</h2>
+              <h2 id="cart-drawer-title" className="text-base font-bold font-mono tracking-wide">{t.cart.title}</h2>
               <span className="bg-[#24262D] text-slate-300 text-xs px-2 py-0.5 rounded-full font-mono">
                 {items.length}
               </span>
@@ -178,7 +178,7 @@ export function CartDrawer() {
                 </div>
                 <div className="w-full h-1.5 bg-[#25272E] rounded-full overflow-hidden">
                   <div
-                    className="h-full bg-[#2F6BFF] transition-all duration-300 rounded-full"
+                    className="h-full bg-[#285FE8] transition-all duration-300 rounded-full"
                     style={{ width: `${Math.min(100, (subtotal / SHOP.freeShippingThreshold) * 100)}%` }}
                   />
                 </div>
@@ -190,17 +190,17 @@ export function CartDrawer() {
           <div className="flex-1 overflow-y-auto p-4 sm:p-5 space-y-4">
             {items.length === 0 ? (
               <div className="py-16 text-center space-y-4">
-                <div className="w-16 h-16 mx-auto rounded-full bg-[#1A1C23] flex items-center justify-center text-slate-500">
+                <div className="w-16 h-16 mx-auto rounded-full bg-[#1A1C23] flex items-center justify-center text-slate-400">
                   <ShoppingBag className="w-8 h-8" />
                 </div>
                 <div className="text-slate-300 font-medium">{t.cart.empty}</div>
-                <p className="text-xs text-slate-500 max-w-xs mx-auto">
+                <p className="text-xs text-slate-400 max-w-xs mx-auto">
                   {t.cart.emptySub}
                 </p>
                 <button
                   type="button"
                   onClick={closeCart}
-                  className="inline-flex items-center justify-center px-4 py-2 text-xs font-bold text-white bg-[#2F6BFF] hover:bg-[#2459E0] rounded-md transition-colors"
+                  className="inline-flex items-center justify-center px-4 py-2 text-xs font-bold text-white bg-[#285FE8] hover:bg-[#2459E0] rounded-md transition-colors"
                 >
                   {t.cart.startShopping}
                 </button>
@@ -265,7 +265,7 @@ export function CartDrawer() {
                     <button
                       type="button"
                       onClick={() => removeItem(item.slug)}
-                      className="absolute top-2 right-2 text-slate-500 hover:text-red-400 p-1"
+                      className="absolute top-2 right-2 text-slate-400 hover:text-red-400 p-1"
                       aria-label={`${item.name} aus dem Warenkorb entfernen`}
                     >
                       <Trash2 className="w-4 h-4" />
@@ -318,7 +318,7 @@ export function CartDrawer() {
                       value={formData.name}
                       onChange={e => setFormData({ ...formData, name: e.target.value })}
                       placeholder="Max Mustermann"
-                      className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3 py-2 text-white placeholder-slate-500 focus:outline-none focus:border-[#2F6BFF]"
+                      className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3 py-2 text-white placeholder-slate-400 focus:outline-none focus:border-[#2F6BFF]"
                     />
                   </div>
 
@@ -333,7 +333,7 @@ export function CartDrawer() {
                         value={formData.email}
                         onChange={e => setFormData({ ...formData, email: e.target.value })}
                         placeholder="ihre@email.de"
-                        className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3 py-2 text-white placeholder-slate-500 focus:outline-none focus:border-[#2F6BFF]"
+                        className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3 py-2 text-white placeholder-slate-400 focus:outline-none focus:border-[#2F6BFF]"
                       />
                     </div>
                     <div>
@@ -346,7 +346,7 @@ export function CartDrawer() {
                         value={formData.phone}
                         onChange={e => setFormData({ ...formData, phone: e.target.value })}
                         placeholder="+49 170 1234567"
-                        className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3 py-2 text-white placeholder-slate-500 focus:outline-none focus:border-[#2F6BFF]"
+                        className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3 py-2 text-white placeholder-slate-400 focus:outline-none focus:border-[#2F6BFF]"
                       />
                     </div>
                   </div>
@@ -361,7 +361,7 @@ export function CartDrawer() {
                       value={formData.street}
                       onChange={e => setFormData({ ...formData, street: e.target.value })}
                       placeholder={(t.cart as any).phStreet}
-                      className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3 py-2 text-white placeholder-slate-500 focus:outline-none focus:border-[#2F6BFF]"
+                      className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3 py-2 text-white placeholder-slate-400 focus:outline-none focus:border-[#2F6BFF]"
                     />
                   </div>
 
@@ -376,7 +376,7 @@ export function CartDrawer() {
                         value={formData.zip}
                         onChange={e => setFormData({ ...formData, zip: e.target.value })}
                         placeholder="80331"
-                        className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3 py-2 text-white placeholder-slate-500 focus:outline-none focus:border-[#2F6BFF]"
+                        className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3 py-2 text-white placeholder-slate-400 focus:outline-none focus:border-[#2F6BFF]"
                       />
                     </div>
                     <div>
@@ -389,7 +389,7 @@ export function CartDrawer() {
                         value={formData.city}
                         onChange={e => setFormData({ ...formData, city: e.target.value })}
                         placeholder={(t.cart as any).phCity}
-                        className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3 py-2 text-white placeholder-slate-500 focus:outline-none focus:border-[#2F6BFF]"
+                        className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3 py-2 text-white placeholder-slate-400 focus:outline-none focus:border-[#2F6BFF]"
                       />
                     </div>
                   </div>
@@ -473,7 +473,7 @@ export function CartDrawer() {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full py-3 bg-[#2F6BFF] hover:bg-[#2459E0] disabled:opacity-50 text-white rounded font-bold font-mono tracking-wide text-xs transition-colors flex items-center justify-center gap-2 mt-4"
+                  className="w-full py-3 bg-[#285FE8] hover:bg-[#2459E0] disabled:opacity-50 text-white rounded font-bold font-mono tracking-wide text-xs transition-colors flex items-center justify-center gap-2 mt-4"
                 >
                   {isSubmitting ? (
                     <span>{t.checkout.submitting}</span>
@@ -517,13 +517,13 @@ export function CartDrawer() {
               <button
                 type="button"
                 onClick={() => setIsCheckingOut(true)}
-                className="w-full py-3 bg-[#2F6BFF] hover:bg-[#2459E0] text-white font-bold font-mono tracking-wide rounded-md text-xs transition-all flex items-center justify-center gap-2 shadow-lg"
+                className="w-full py-3 bg-[#285FE8] hover:bg-[#2459E0] text-white font-bold font-mono tracking-wide rounded-md text-xs transition-all flex items-center justify-center gap-2 shadow-lg"
               >
                 <span>{t.cart.checkoutBtn}</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
 
-              <div className="text-[10px] text-center text-slate-500 font-mono">
+              <div className="text-[10px] text-center text-slate-400 font-mono">
                 {SHOP.taxNotice}
               </div>
             </div>

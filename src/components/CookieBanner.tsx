@@ -46,7 +46,7 @@ export function CookieBanner() {
           <button
             type="button"
             onClick={acceptCookies}
-            className="flex-1 md:flex-none py-2 px-4 bg-[#2F6BFF] hover:bg-[#2459E0] text-white font-mono text-xs font-bold rounded transition-colors"
+            className="flex-1 md:flex-none py-2 px-4 bg-[#285FE8] hover:bg-[#2459E0] text-white font-mono text-xs font-bold rounded transition-colors"
           >
             {t.compliance?.cookieAccept}
           </button>

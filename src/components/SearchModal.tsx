@@ -64,7 +64,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
   };
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto p-4 sm:p-6 lg:p-20 bg-black/80 backdrop-blur-sm flex items-start justify-center" role="dialog" aria-modal="true">
+    <div className="fixed inset-0 z-50 overflow-y-auto p-4 sm:p-6 lg:p-20 bg-black/80 backdrop-blur-sm flex items-start justify-center" role="dialog" aria-modal="true" aria-label={(t as any).ui?.searchPlaceholder || 'Search'}>
       <div className="w-full max-w-2xl bg-[#13151C] border border-[#2B2D34] rounded-xl shadow-2xl overflow-hidden text-white animate-in fade-in zoom-in-95">
         
         {/* Search Input Bar */}
@@ -76,7 +76,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
             value={query}
             onChange={e => setQuery(e.target.value)}
             placeholder={(t as any).ui?.searchPlaceholder}
-            className="w-full bg-transparent text-sm text-white placeholder-slate-500 focus:outline-none"
+            className="w-full bg-transparent text-sm text-white placeholder-slate-400 focus:outline-none"
           />
           {query && (
             <button
@@ -105,7 +105,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
               type="button"
               onClick={() => setFilterStVZO('all')}
               className={`px-2.5 py-1 rounded transition-colors text-[11px] font-medium ${
-                filterStVZO === 'all' ? 'bg-[#2F6BFF] text-white font-bold' : 'text-slate-400 hover:text-white'
+                filterStVZO === 'all' ? 'bg-[#285FE8] text-white font-bold' : 'text-slate-400 hover:text-white'
               }`}
             >
               {(t as any).ui?.allSystems}
@@ -147,14 +147,14 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
         {/* Results List */}
         <div className="max-h-96 overflow-y-auto p-4 space-y-3">
           {filteredProducts.length === 0 && filteredPosts.length === 0 ? (
-            <div className="py-10 text-center text-slate-500 text-xs">
+            <div className="py-10 text-center text-slate-400 text-xs">
               {((t as any).ui?.searchNone || '').replace('{q}', query)}
             </div>
           ) : (
             <>
               {filteredProducts.length > 0 && (
                 <div className="space-y-2">
-                  <div className="text-[10px] font-mono text-slate-500 uppercase tracking-wider px-1">
+                  <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider px-1">
                     Passende Produkte ({filteredProducts.length})
                   </div>
                   {filteredProducts.map(p => (
@@ -176,7 +176,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
                         <div className="text-xs font-extrabold text-[#7FA8FF] font-mono">
                           €{p.price.toFixed(2)}
                         </div>
-                        <div className="text-[10px] text-slate-500 font-mono">inkl. 19% MwSt.</div>
+                        <div className="text-[10px] text-slate-400 font-mono">inkl. 19% MwSt.</div>
                       </div>
                     </Link>
                   ))}
@@ -185,7 +185,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
 
               {filteredPosts.length > 0 && (
                 <div className="space-y-2 pt-2 border-t border-[#22242B]">
-                  <div className="text-[10px] font-mono text-slate-500 uppercase tracking-wider px-1">
+                  <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider px-1">
                     Passende Rechts- & Technikartikel ({filteredPosts.length})
                   </div>
                   {filteredPosts.map(post => (

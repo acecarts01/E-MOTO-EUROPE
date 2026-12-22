@@ -49,7 +49,7 @@ async function InquiryConfirmationContent({
           </p>
 
           <div className="p-4 bg-white/5 border border-white/10 rounded-xl space-y-1">
-            <div className="text-[10px] text-slate-500 font-bold uppercase tracking-widest">{u.ticketId}</div>
+            <div className="text-[10px] text-slate-400 font-bold uppercase tracking-widest">{u.ticketId}</div>
             <div className="text-xl font-black text-white font-mono uppercase">{ticketId}</div>
           </div>
 
@@ -76,7 +76,7 @@ async function InquiryConfirmationContent({
 
           <Link
             href="/shop"
-            className="w-full sm:w-auto px-10 py-4 bg-[#2F6BFF] hover:bg-[#2459E0] text-white font-bold text-xs uppercase tracking-widest rounded-xl transition-all shadow-xl shadow-[#2F6BFF]/20 flex items-center justify-center gap-3"
+            className="w-full sm:w-auto px-10 py-4 bg-[#285FE8] hover:bg-[#2459E0] text-white font-bold text-xs uppercase tracking-widest rounded-xl transition-all shadow-xl shadow-[#2F6BFF]/20 flex items-center justify-center gap-3"
           >
             <span>{t('continueShopping')}</span>
             <ArrowRight className="w-5 h-5" />

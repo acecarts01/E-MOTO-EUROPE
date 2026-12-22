@@ -65,11 +65,11 @@ export function Footer() {
 
             <div className="space-y-1.5 text-[11px] text-slate-400 font-mono">
               <div className="flex items-center gap-2">
-                <Building2 className="w-3.5 h-3.5 text-slate-500 shrink-0" />
+                <Building2 className="w-3.5 h-3.5 text-slate-400 shrink-0" />
                 <span>{CONTACT.address}</span>
               </div>
               <div className="flex items-center gap-2">
-                <Phone className="w-3.5 h-3.5 text-slate-500 shrink-0" />
+                <Phone className="w-3.5 h-3.5 text-slate-400 shrink-0" />
                 <a href={`tel:${CONTACT.phoneClean}`} className="hover:text-white transition-colors">
                   {CONTACT.phone}
                 </a>
@@ -81,7 +81,7 @@ export function Footer() {
                 </a>
               </div>
               <div className="flex items-center gap-2">
-                <Mail className="w-3.5 h-3.5 text-slate-500 shrink-0" />
+                <Mail className="w-3.5 h-3.5 text-slate-400 shrink-0" />
                 {/* Entity-encoded email as required by WebForge rules */}
                 <span dangerouslySetInnerHTML={{ __html: CONTACT.emailEncoded }} className="text-slate-300" />
               </div>
@@ -190,7 +190,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <a href="/llms.txt" className="hover:text-white transition-colors font-mono text-[11px] text-slate-500">
+                <a href="/llms.txt" className="hover:text-white transition-colors font-mono text-[11px] text-slate-400">
                   llms.txt (AI Index)
                 </a>
               </li>
@@ -224,7 +224,7 @@ export function Footer() {
           </div>
 
           <div className="flex items-center gap-2 text-[11px] text-slate-400 font-mono">
-            <Truck className="w-4 h-4 text-slate-500" />
+            <Truck className="w-4 h-4 text-slate-400" />
             <span>{(t as any).ui?.footCarriers}</span>
           </div>
         </div>

@@ -70,7 +70,7 @@ export function ShopIndexClient() {
         
         {/* Header Breadcrumb & Title */}
         <div className="space-y-3 mb-8">
-          <div className="text-xs font-mono text-slate-500 flex items-center gap-1.5">
+          <div className="text-xs font-mono text-slate-400 flex items-center gap-1.5">
             <Link href="/" className="hover:text-white transition-colors">{t.nav?.home || 'Home'}</Link>
             <span>/</span>
             <span className="text-slate-300">{t.shopPage?.breadcrumb || 'Shop'}</span>
@@ -94,7 +94,7 @@ export function ShopIndexClient() {
               onClick={() => setSelectedCat('all')}
               className={`px-3 py-1.5 font-mono rounded transition-colors ${
                 selectedCat === 'all'
-                  ? 'bg-[#2F6BFF] text-white font-bold'
+                  ? 'bg-[#285FE8] text-white font-bold'
                   : 'bg-[#1A1C23] text-slate-300 hover:text-white'
               }`}
             >
@@ -109,7 +109,7 @@ export function ShopIndexClient() {
                   onClick={() => setSelectedCat(c.slug)}
                   className={`px-3 py-1.5 font-mono rounded transition-colors ${
                     selectedCat === c.slug
-                      ? 'bg-[#2F6BFF] text-white font-bold'
+                      ? 'bg-[#285FE8] text-white font-bold'
                       : 'bg-[#1A1C23] text-slate-300 hover:text-white'
                   }`}
                 >
@@ -157,7 +157,7 @@ export function ShopIndexClient() {
 
             {/* Sort Select */}
             <div className="flex items-center gap-2 bg-[#1A1C23] border border-[#282A31] rounded px-2">
-              <span className="text-[10px] font-mono text-slate-500 uppercase">{t.shopPage?.sortBy || 'Sortierung'}:</span>
+              <span className="text-[10px] font-mono text-slate-400 uppercase">{t.shopPage?.sortBy || 'Sortierung'}:</span>
               <select
                 value={sortBy}
                 onChange={e => setSortBy(e.target.value as 'featured' | 'price-asc' | 'price-desc')}
@@ -186,7 +186,7 @@ export function ShopIndexClient() {
                   alt={p.name}
                   aspectRatio="4/3"
                 />
-                <div className="absolute top-2.5 left-2.5 bg-[#2F6BFF] text-white text-[10px] font-mono font-bold px-2 py-0.5 rounded">
+                <div className="absolute top-2.5 left-2.5 bg-[#285FE8] text-white text-[10px] font-mono font-bold px-2 py-0.5 rounded">
                   {p.badge}
                 </div>
                 <div className="absolute bottom-2.5 left-2.5 bg-black/80 backdrop-blur-sm px-2 py-0.5 rounded text-[10px] font-mono border border-white/10">
@@ -216,13 +216,13 @@ export function ShopIndexClient() {
                 <div className="bg-[#171920] p-2 rounded text-[10px] font-mono text-slate-300 space-y-0.5">
                   {p.specs.power && (
                     <div className="flex justify-between">
-                      <span className="text-slate-500">Power:</span>
+                      <span className="text-slate-400">Power:</span>
                       <span className="text-white font-medium">{p.specs.power}</span>
                     </div>
                   )}
                   {p.specs.torque && (
                     <div className="flex justify-between">
-                      <span className="text-slate-500">{((t as any).ui?.u22 ?? 'Torque')}:</span>
+                      <span className="text-slate-400">{((t as any).ui?.u22 ?? 'Torque')}:</span>
                       <span className="text-[#7FA8FF] font-medium">{p.specs.torque}</span>
                     </div>
                   )}
@@ -233,7 +233,7 @@ export function ShopIndexClient() {
                     <div className="text-sm font-extrabold text-white font-mono">
                       €{p.price.toFixed(2)}
                     </div>
-                    <div className="text-[10px] text-slate-500 font-mono">
+                    <div className="text-[10px] text-slate-400 font-mono">
                       {t.shopPage?.cryptoPrice || 'Krypto'}: €{(p.price * 0.95).toFixed(2)}
                     </div>
                   </div>
@@ -245,7 +245,7 @@ export function ShopIndexClient() {
                       className={`p-2 rounded transition-colors ${
                         addedSlug === p.slug
                           ? 'bg-emerald-600 text-white'
-                          : 'bg-[#2F6BFF] hover:bg-[#2459E0] text-white'
+                          : 'bg-[#285FE8] hover:bg-[#2459E0] text-white'
                       }`}
                       aria-label={addedSlug === p.slug ? t.shopPage?.addedToCart : t.shopPage?.addToCart}
                     >

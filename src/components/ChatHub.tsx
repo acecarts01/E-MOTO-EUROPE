@@ -25,7 +25,7 @@ export function ChatHub() {
         <button
           type="button"
           onClick={() => setIsOpen(!isOpen)}
-          className="flex items-center gap-2.5 px-4 py-3 bg-[#2F6BFF] hover:bg-[#2459E0] text-white rounded-full shadow-2xl transition-all transform hover:scale-105 font-mono text-xs font-bold border border-white/20 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#2F6BFF]"
+          className="flex items-center gap-2.5 px-4 py-3 bg-[#285FE8] hover:bg-[#2459E0] text-white rounded-full shadow-2xl transition-all transform hover:scale-105 font-mono text-xs font-bold border border-white/20 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#2F6BFF]"
           aria-label={isOpen ? (t.chat?.close || 'Chat-Hub schließen') : (t.chat?.open || 'Werkstatt-Chat öffnen')}
           aria-expanded={isOpen}
         >
@@ -77,7 +77,7 @@ export function ChatHub() {
               {t.chat?.subtitle || `Willkommen bei ${SITE.name}. Haben Sie Fragen zu E-Motos, Hochvolt-Umbausätzen oder StVZO-Zulassungen?`}
             </p>
             <div className="flex items-center gap-1.5 text-[11px] text-slate-400 font-mono">
-              <Clock className="w-3.5 h-3.5 text-slate-500" />
+              <Clock className="w-3.5 h-3.5 text-slate-400" />
               <span>{t.chat?.availabilityNotice || CONTACT.openingHours}</span>
             </div>
           </div>
@@ -102,7 +102,7 @@ export function ChatHub() {
                   <div className="text-[11px] text-slate-400 font-mono">{CONTACT.whatsapp}</div>
                 </div>
               </div>
-              <Send className="w-3.5 h-3.5 text-slate-500 group-hover:text-white transition-colors" />
+              <Send className="w-3.5 h-3.5 text-slate-400 group-hover:text-white transition-colors" />
             </a>
 
             {/* Phone */}
@@ -121,7 +121,7 @@ export function ChatHub() {
                   <div className="text-[11px] text-slate-400 font-mono">{CONTACT.phone}</div>
                 </div>
               </div>
-              <Send className="w-3.5 h-3.5 text-slate-500 group-hover:text-white transition-colors" />
+              <Send className="w-3.5 h-3.5 text-slate-400 group-hover:text-white transition-colors" />
             </a>
 
             {/* Email */}
@@ -140,12 +140,12 @@ export function ChatHub() {
                   <div className="text-[11px] text-slate-400 font-mono">{CONTACT.email}</div>
                 </div>
               </div>
-              <Send className="w-3.5 h-3.5 text-slate-500 group-hover:text-white transition-colors" />
+              <Send className="w-3.5 h-3.5 text-slate-400 group-hover:text-white transition-colors" />
             </a>
           </div>
 
           {/* Privacy Footnote */}
-          <div className="p-3 bg-[#0C0E15] border-t border-white/5 text-[10px] text-slate-500 text-center font-mono flex items-center justify-center gap-1">
+          <div className="p-3 bg-[#0C0E15] border-t border-white/5 text-[10px] text-slate-400 text-center font-mono flex items-center justify-center gap-1">
             <ShieldCheck className="w-3.5 h-3.5 text-emerald-500" />
             <span>100% DSGVO-konform ohne Third-Party Tracking</span>
           </div>

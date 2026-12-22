@@ -70,9 +70,9 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
             </div>
 
             <div className="text-left sm:text-right space-y-1">
-              <div className="text-[10px] text-slate-500 font-bold uppercase tracking-widest">{((t as any).ui?.u5 ?? 'Issued by:')}</div>
+              <div className="text-[10px] text-slate-400 font-bold uppercase tracking-widest">{((t as any).ui?.u5 ?? 'Issued by:')}</div>
               <div className="text-xs font-bold text-white">{SITE.legalName}</div>
-              <div className="text-[10px] text-slate-500">{((t as any).ui?.u6 ?? 'Central Depot: Munich')}</div>
+              <div className="text-[10px] text-slate-400">{((t as any).ui?.u6 ?? 'Central Depot: Munich')}</div>
             </div>
           </div>
 
@@ -86,13 +86,13 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
           <h2 className="text-sm font-bold text-white uppercase tracking-[0.2em] flex items-center gap-3">
             <span className="w-1.5 h-1.5 rounded-full bg-[#FFB020]" />
             <span>{t.confirmation?.orderTitle || 'Kostenaufstellung'}</span>
-            <span className="text-[10px] font-normal text-slate-500 tracking-normal">({SITE.currency} EUR)</span>
+            <span className="text-[10px] font-normal text-slate-400 tracking-normal">({SITE.currency} EUR)</span>
           </h2>
 
           <div className="overflow-x-auto text-[11px]">
             <table className="w-full text-left">
               <thead>
-                <tr className="border-b border-white/10 text-slate-500 tracking-widest uppercase">
+                <tr className="border-b border-white/10 text-slate-400 tracking-widest uppercase">
                   <th className="py-4 font-bold">{t.confirmation?.productCol || 'POSITION'}</th>
                   <th className="py-4 font-bold text-right">{t.confirmation?.totalCol || 'BETRAG'}</th>
                 </tr>
@@ -101,7 +101,7 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
                 <tr>
                   <td className="py-5">
                     <div className="font-bold text-white">{((t as any).ui?.u7 ?? 'E-MOTO Powertrain Components')}</div>
-                    <div className="text-[10px] text-slate-500 mt-1 font-sans normal-case">{((t as any).ui?.u8 ?? 'Order-specific picking and packing')}</div>
+                    <div className="text-[10px] text-slate-400 mt-1 font-sans normal-case">{((t as any).ui?.u8 ?? 'Order-specific picking and packing')}</div>
                   </td>
                   <td className="py-5 text-right font-bold text-white text-sm">€{totalNum.toFixed(2)}</td>
                 </tr>
@@ -119,12 +119,12 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
                 )}
 
                 <tr>
-                  <td className="py-4 text-slate-500">{((t as any).ui?.u9 ?? 'Subtotal (Net)')}</td>
+                  <td className="py-4 text-slate-400">{((t as any).ui?.u9 ?? 'Subtotal (Net)')}</td>
                   <td className="py-4 text-right text-slate-400">€{netAmount}</td>
                 </tr>
 
                 <tr>
-                  <td className="py-4 text-slate-500">{((t as any).ui?.u10 ?? 'Statutory VAT (19%)')}</td>
+                  <td className="py-4 text-slate-400">{((t as any).ui?.u10 ?? 'Statutory VAT (19%)')}</td>
                   <td className="py-4 text-right text-slate-400">€{vatAmount}</td>
                 </tr>
 
@@ -140,7 +140,7 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
         {/* Step-by-Step Payment Instructions */}
         <div className="bg-[#11131A] border border-white/10 rounded-2xl p-6 sm:p-8 space-y-6 shadow-xl">
           <h2 className="text-sm font-bold text-white uppercase tracking-[0.2em] flex items-center gap-3">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#2F6BFF]" />
+            <span className="w-1.5 h-1.5 rounded-full bg-[#285FE8]" />
             <span>{((t as any).ui?.u12 ?? '2. Payment Instructions')}</span>
           </h2>
 
@@ -159,7 +159,7 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
 
               {/* BTC */}
               <div className="p-5 bg-white/[0.02] border border-white/10 rounded-xl space-y-3">
-                <div className="text-slate-500 font-bold tracking-widest uppercase">Bitcoin (BTC) Address:</div>
+                <div className="text-slate-400 font-bold tracking-widest uppercase">Bitcoin (BTC) Address:</div>
                 <div className="flex items-center justify-between gap-4 p-3 bg-black rounded-lg border border-white/10 break-all">
                   <span className="text-white text-xs">bc1qemoto99eu72vtractionpower2026k9x</span>
                   <button
@@ -174,7 +174,7 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
 
               {/* USDT */}
               <div className="p-5 bg-white/[0.02] border border-white/10 rounded-xl space-y-3">
-                <div className="text-slate-500 font-bold tracking-widest uppercase">Tether USDT (TRC-20):</div>
+                <div className="text-slate-400 font-bold tracking-widest uppercase">Tether USDT (TRC-20):</div>
                 <div className="flex items-center justify-between gap-4 p-3 bg-black rounded-lg border border-white/10 break-all">
                   <span className="text-white text-xs">TXemotoEuropeMobility2026Traction99</span>
                   <button
@@ -202,17 +202,17 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="p-5 bg-white/[0.02] border border-white/10 rounded-xl space-y-2">
-                  <div className="text-slate-500 font-bold tracking-widest uppercase">{t.confirmation?.sepaBankName || 'BANK'}</div>
+                  <div className="text-slate-400 font-bold tracking-widest uppercase">{t.confirmation?.sepaBankName || 'BANK'}</div>
                   <div className="font-bold text-white text-sm">Deutsche Bank AG München</div>
                 </div>
 
                 <div className="p-5 bg-white/[0.02] border border-white/10 rounded-xl space-y-2">
-                  <div className="text-slate-500 font-bold tracking-widest uppercase">{t.confirmation?.sepaHolder || 'HOLDER'}</div>
+                  <div className="text-slate-400 font-bold tracking-widest uppercase">{t.confirmation?.sepaHolder || 'HOLDER'}</div>
                   <div className="font-bold text-white text-sm">E-MOTO Europe Mobility Systems GmbH</div>
                 </div>
 
                 <div className="p-5 bg-white/[0.02] border border-white/10 rounded-xl space-y-2">
-                  <div className="text-slate-500 font-bold tracking-widest uppercase">IBAN</div>
+                  <div className="text-slate-400 font-bold tracking-widest uppercase">IBAN</div>
                   <div className="flex items-center justify-between gap-4">
                     <span className="font-bold text-white text-sm tracking-widest break-all">DE89700700100987654321</span>
                     <button onClick={() => copyToClipboard('DE89700700100987654321', 'iban')} className="p-2 bg-white/5 rounded-lg text-slate-300 shrink-0">
@@ -222,7 +222,7 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
                 </div>
 
                 <div className="p-5 bg-white/[0.02] border border-white/10 rounded-xl space-y-2">
-                  <div className="text-slate-500 font-bold tracking-widest uppercase">BIC / SWIFT</div>
+                  <div className="text-slate-400 font-bold tracking-widest uppercase">BIC / SWIFT</div>
                   <div className="flex items-center justify-between gap-4">
                     <span className="font-bold text-white text-sm tracking-widest">DEUTDEDBMUC</span>
                     <button onClick={() => copyToClipboard('DEUTDEDBMUC', 'bic')} className="p-2 bg-white/5 rounded-lg text-slate-300 shrink-0">
@@ -255,7 +255,7 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
             <h3 className="text-xl font-black text-white">
               {((t as any).ui?.u17 ?? 'Verify Order via WhatsApp')}
             </h3>
-            <p className="text-xs text-slate-500 font-sans normal-case tracking-normal">
+            <p className="text-xs text-slate-400 font-sans normal-case tracking-normal">
               {((t as any).ui?.u18 ?? 'Send your order reference for instant clearance.')}
             </p>
           </div>
@@ -284,7 +284,7 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
 
           <Link
             href="/shop"
-            className="px-8 py-3.5 bg-[#2F6BFF] hover:bg-[#2459E0] text-white rounded-xl text-xs font-bold transition-all flex items-center gap-3 shadow-xl shadow-[#2F6BFF]/20 uppercase tracking-widest"
+            className="px-8 py-3.5 bg-[#285FE8] hover:bg-[#2459E0] text-white rounded-xl text-xs font-bold transition-all flex items-center gap-3 shadow-xl shadow-[#2F6BFF]/20 uppercase tracking-widest"
           >
             <span>{t.confirmation?.continueShopping || 'Back to Store'}</span>
             <ArrowRight className="w-5 h-5" />
