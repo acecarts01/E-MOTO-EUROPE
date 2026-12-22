@@ -7138,7 +7138,7 @@ export const SEO = {
       },
       'it': {
         title: 'Moto da cross elettriche in vendita: prezzi',
-        description: 'Moto da cross elettriche in vendita da 3.350 € a 7.820 €: potenza, batteria e peso a confronto, regole UK e spedizione ADR 9. Solo fuoristrada.'
+        description: 'Moto da cross elettriche in vendita: moto cross elettrica prezzi da 3.350 € a 7.820 €, potenza, batteria e peso a confronto. Solo fuoristrada.'
       },
       'es': {
         title: 'Motos de cross eléctricas en venta: precios',
@@ -7149,8 +7149,8 @@ export const SEO = {
         description: 'Motos de cross elétricas à venda de 3.350 € a 7.820 €: potência, bateria e peso comparados, regras UK e envio ADR 9. Só todo-o-terreno.'
       },
       'nl': {
-        title: 'Elektrische crossmotoren te koop: prijzen',
-        description: 'Elektrische crossmotoren te koop van € 3.350 tot € 7.820: vermogen, accu en gewicht vergeleken, UK-regels en ADR 9-verzending. Alleen offroad.'
+        title: 'Elektrische crossmotor kopen: modellen en prijzen',
+        description: 'Elektrische crossmotor kopen: crossmotor elektrisch van € 3.350 tot € 7.820, vermogen, accu en gewicht vergeleken, ADR 9-verzending. Alleen offroad.'
       },
       'pl': {
         title: 'Elektryczne motocrossy na sprzedaż: ceny',
