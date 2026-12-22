@@ -6845,9 +6845,9 @@ export const SEO = {
       },
       'nl': {
         primary: 'elektrische dirtbike',
-        secondary: ['elektrische dirtbike kopen', 'elektrische crossmotor kopen', 'elektrische crossmotor prijs', 'elektrische enduro te koop', 'elektrische offroad motor', 'elektrische motorcross kopen', 'elektrische crossmotor te koop', 'elektrische crossmotor'],
-        title: 'Elektrische dirtbike kopen – Crossmotor | E-MOTO EUROPE',
-        description: 'Elektrische dirtbike en crossmotor kopen: offroad e-moto\'s uitsluitend voor privéterrein en circuit (off-road only). Levering in de hele EU.'
+        secondary: ['elektrische dirtbike kopen', 'elektrische crossmotor prijs', 'elektrische enduro te koop', 'elektrische offroad motor', 'elektrische motorcross kopen', 'elektrische crossmotor te koop'],
+        title: 'Elektrische dirtbike kopen – Offroad e-moto | E-MOTO EUROPE',
+        description: 'Elektrische dirtbike kopen: elektrische enduro te koop en offroad motoren, uitsluitend voor privéterrein en circuit (off-road only). Levering in de hele EU.'
       },
       'pl': {
         primary: 'elektryczny cross cena',
