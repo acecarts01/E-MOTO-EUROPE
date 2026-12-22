@@ -358,7 +358,7 @@ export const PRODUCTS = [
       bms: '150A Dauer / 300A Peak Bluetooth Smart BMS',
       weight: '14.8 kg'
     },
-    images: ['/images/products/battery-72v-42ah.webp', '/images/products/battery-72v-42ah-2.webp']
+    images: ['/images/products/battery-72v-42ah.webp']
   },
   {
     slug: 'torp-tc500-controller-sur-ron-talaria',
@@ -3724,7 +3724,7 @@ export const POSTS = [
     excerpt: 'Best Ebike Conversion Kit finden: Nabenmotor oder Mittelmotor, 250 W oder Offroad, Kits ab 482 €, Regeln in EU und UK und Lieferumfang im Vergleich.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-17',
+    updated: '2026-12-22',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-best-ebike-conversion-kit.webp',
     imageAlt: 'Grafik zum Best Ebike Conversion Kit: Nabenmotor 482 €, BBS01 549 €, 250W-Kit 689 € laut Katalog',
@@ -3758,6 +3758,8 @@ Ein Nabenmotor-Kit ersetzt ein Laufrad und ist einfacher zu montieren, ein Mitte
 
 Wer einen [Bafang Nabenmotor kaufen](/shop/e-bike-umbausaetze/bafang-hub-motor-kit/) will, zahlt 482 € für 250 W bei 36 oder 48 V. Das [Bafang BBS01 Kit](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) ist der 250-W-Mittelmotor für 549 € mit 80 Nm. Wie Mittelmotoren im Vergleich zu fertigen Rädern abschneiden, steht im Ratgeber [E-Bike Motor kaufen](/magazin/e-bike-motor-kaufen-mittelmotor/).
 
+Wie ein Mittelmotor-Kit aufgebaut ist und montiert wird, zeigt das Video [Bafang 1,000W & 250W eBike conversion kit review II BBS01, BBSHD](https://www.youtube.com/watch?v=pYwigfka7_M) vom Kanal Schematix (auf Englisch). Der BBS01 aus dem Video ist die 250-W-Ausführung, die auch im Katalog steht.
+
 ## 250-W-Pedelec-Kit oder Offroad-Kit: der rechtliche Unterschied {#legal}
 
 In der EU und in Deutschland liegt die Pedelec-Klasse bei 250 W Nenndauerleistung und 25 km/h nach EN 15194. Ein Rad, das diese Grenzen überschreitet, ist kein Pedelec mehr. Das gilt für das fertige Rad, egal welches Kit du verbaust.
@@ -3773,6 +3775,8 @@ Im Vereinigten Königreich darf ein Elektrorad höchstens 250 Watt Dauerleistung
 | [Ultra Drive 3000W](/shop/e-bike-umbausaetze/ultra-drive-3000w-motor-72v-batterie-bundle/) | 1.590 € | 3000 W | 165 Nm | Bundle |
 
 Wer das [Bafang BBS02 kaufen](/shop/e-bike-umbausaetze/bafang-bbs02-mid-drive-kit/) will, zahlt 659 € für 750 W und 120 Nm; das liegt weit über 250 W, also ist es ein Offroad-Kit.
+
+In der EU regelt das die [Verordnung (EU) Nr. 168/2013](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32013R0168): Fahrräder mit Tretunterstützung bis 250 W Nenndauerleistung, deren Unterstützung spätestens bei 25 km/h endet, fallen nicht unter die Verordnung. Ein stärkeres Kit wie der BBS02 mit 750 W macht das Rad dagegen zu einem Fahrzeug der Klasse L, das ohne Typgenehmigung nicht auf öffentliche Straßen darf.
 
 ## Lieferumfang und Kosten {#cost}
 
@@ -3846,7 +3850,7 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
     excerpt: 'Electric Dirt Bikes for sale: elektrische Dirtbikes von 3.350 € bis 7.820 €, Leistung, Akku und Gewicht im Vergleich. Nur für Privatgelände.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-17',
+    updated: '2026-12-22',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-electric-dirt-bikes-for-sale.webp',
     imageAlt: 'Grafik zu Electric Dirt Bikes for sale: Preise 3.350 € bis 7.820 €, bis 32 kW Spitzenleistung, 39 bis 127 kg, nur Off-Road',
@@ -3887,6 +3891,8 @@ Wir testen die Modelle nicht selbst und veröffentlichen keine Bewertungen, desh
 Wer das [Talaria MX5 kaufen](/shop/komplette-e-motos/talaria-mx5/) will, findet im Katalog 5.336 €, 13,4 kW Spitze, 72 kg und 19-Zoll-Räder. Wer das [E Ride Pro SR kaufen](/shop/komplette-e-motos/e-ride-pro-sr/) will, zahlt 5.059 € bei 25 kW Spitze, 83 kg und 100 km angegebener Reichweite. Frag nach aktuellen Datenblättern, weil Modelljahre wechseln.
 
 ![Balkendiagramm: Gewicht von Sur-Ron Hyper Bee, Light Bee X, Talaria MX5, Talaria Komodo und Sur-Ron Storm Bee in Kilogramm](/images/blog/blog-electric-dirt-bikes-for-sale-gewichtsvergleich.webp "Gewicht in kg laut Katalog")
+
+Wie sich ein großes Elektro-Dirtbike im Gelände fährt, zeigt der Test [Surron Storm Bee ELECTRIC BIKE TEST](https://www.youtube.com/watch?v=eFP8_fPbH_0) vom Kanal Dirtbike Magazine (auf Englisch).
 
 ## Günstige elektrische Dirtbikes für Erwachsene: Was du wirklich bekommst {#cheap}
 
@@ -3930,6 +3936,8 @@ Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Di
 | E Ride Pro SR | 5.059 € | 252,95 € | 4.806,05 € |
 | Talaria MX5 | 5.336 € | 266,80 € | 5.069,20 € |
 | Sur-Ron Storm Bee | 7.820 € | 391 € | 7.429 € |
+
+Die [Kurzinfo der BAM zu UN 3480](https://www.dgg.bam.de/dgginfo/shortinfo/adr/2jk48rcn) fasst die Einstufung von Lithium-Ionen-Akkus als Gefahrgut zusammen.
 
 ## Laden, Lagern und Pflege {#care}
 
@@ -3975,7 +3983,7 @@ Nein. Die Fahrzeuge sind ausschließlich für den Einsatz auf Privatgelände und
     excerpt: 'E-Bikes online kaufen: Preise ab 582 €, Akku, Lieferung per Spedition, Widerruf und Zahlarten erklärt, mit 5 % Krypto-Rabatt und Kaufcheck.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-17',
+    updated: '2026-12-22',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-e-bikes-online-kaufen.webp',
     imageAlt: 'Grafik zu E-Bikes online kaufen: Preise von 582 € bis 4.599 €, 14 Tage Widerruf und Lieferung in EU, Schweiz und Vereinigtes Königreich',
@@ -3996,6 +4004,8 @@ Im Bereich Fahrräder: E-Bike kaufen heißt hier Pedelec mit 250 W. Sind E-Bikes
 - **Gewicht:** Wichtig, wenn du das Rad tragen oder in den Zug heben musst.
 - **Lieferung:** Paketdienst oder Spedition, wer trägt das Paket ins Haus?
 - **Widerruf:** Frist, Rücksendeweg und Kosten vor dem Kauf lesen.
+
+Einen kurzen Überblick über die wichtigsten Punkte vor dem Kauf gibt das Video [ADAC Tipps für den Kauf eines Pedelec/E-Bike](https://www.youtube.com/watch?v=h7qTRIp3jFA) vom Kanal ADAC Mittelrhein e.V.
 
 ## Günstige gute E-Bikes: Wo liegen die Mindeststandards? {#guenstig}
 
@@ -4255,7 +4265,7 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
     excerpt: 'Pedelec S kaufen: Was für ein S-Pedelec mit 45 km/h gilt, welche Kosten dazukommen und welche kräftigen 25-km/h-Pedelecs im Katalog die Alternative sind.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-17',
+    updated: '2026-12-22',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-pedelec-s-kaufen-s-pedelec-45-kmh.webp',
     imageAlt: 'Grafik zu Pedelec S kaufen: S-Pedelec 45 km/h mit Klasse AM und Versicherungskennzeichen, Pedelec 25 km/h mit 250 W im Vergleich',
@@ -4284,6 +4294,8 @@ Für ein S-Pedelec brauchst du mindestens die Fahrerlaubnisklasse AM und ein Ver
 
 Die Angaben zu Mindestalter und Einzelheiten wechseln je nach Quelle. Prüfe sie vor dem Kauf bei der Straßenverkehrsbehörde.
 
+Die Frage nach dem Führerschein erklärt der ADAC auch im Video [E-Bike, Fahrrad, S-Pedelec: Brauche ich einen Führerschein?](https://www.youtube.com/watch?v=teq0HXS4akI).
+
 ## S-Pedelec, Pedelec oder E-Motorrad: Welche Klasse passt? {#vergleich}
 
 Das normale Pedelec bis 25 km/h ist die einfachste Wahl: kein Kennzeichen, kein Führerschein. Das S-Pedelec ist schneller, bringt aber Kennzeichen, Führerschein und Helm mit. Das E-Motorrad ist keine Radklasse mehr und ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) gedacht.
@@ -4297,6 +4309,8 @@ Pedelec, S-Pedelec, E-Bike: Im Alltag heißt fast alles E-Bike. Rechtlich ist ei
 > **Hinweis:** Die Fahrzeuge in diesem Beitrag sind Elektro-Motorräder, keine Pedelecs. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller und können je nach Ausführung abweichen.
 
 Wer mehr Tempo will, sollte also nicht ein 250-W-Pedelec „freischalten“. Das gehört zu den Eingriffen, die ein Rad aus der Fahrradklasse nehmen. Wer schnell fahren will, wählt bewusst ein genehmigtes S-Pedelec oder bleibt bei 25 km/h.
+
+EU-weit ordnet die [Verordnung (EU) Nr. 168/2013](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32013R0168) die Fahrzeuge ein: Pedelecs bis 250 W, deren Unterstützung bei 25 km/h endet, fallen nicht unter die Verordnung; S-Pedelecs mit Unterstützung bis 45 km/h sind Kleinkrafträder der Klasse L1e-B und brauchen eine Typgenehmigung.
 
 ## Für wen lohnt es sich, ein Pedelec S zu kaufen? {#fuer-wen}
 
@@ -4401,7 +4415,7 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
     excerpt: 'Fiido C11 Straßenzulassung: Was das Pedelec-Recht verlangt, wie du 250 W und 25 km/h prüfst und wo Fiido und ENGWE im Katalog stehen.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-17',
+    updated: '2026-12-22',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-fiido-c11-strassenzulassung.webp',
     imageAlt: 'Grafik zur Fiido C11 Straßenzulassung: Fiido C11 für 969 €, 250 W, 25 km/h, 55 Nm und 24,5 kg laut Katalog',
@@ -4434,6 +4448,8 @@ Für die Fiido C11 Straßenzulassung und jedes ähnliche Rad prüfst du vier Pun
 | [Fiido X](/shop/e-bikes-pedelecs/fiido-x/) | 1.499 € | 250 W | 32 Nm | 370–614 Wh | 19,8 kg |
 
 Im Katalog haben alle vier Fiido-Modelle dieselben Eckdaten: 250 W und 25 km/h. Das [Fiido C11 kaufen](/shop/e-bikes-pedelecs/fiido-c11/) liegt mit 969 € gleichauf mit dem Fiido D11, ist aber mit 24,5 kg schwerer und hat mehr Drehmoment (55 Nm gegenüber 32 Nm). Wer es leichter will, schaut zum [Fiido C21 kaufen](/shop/e-bikes-pedelecs/fiido-c21/): 864 €, 17,5 kg, 40 Nm, aber nur 360 Wh.
+
+Wie die C11 aufgebaut und bedient wird, zeigt Fiido im offiziellen Video [How to Assemble & Use the Fiido C11](https://www.youtube.com/watch?v=esAtHckuNXw) vom Kanal FIIDO E-bike Official (auf Englisch). Die Einstufung als Pedelec prüfst du trotzdem anhand der Daten deiner EU-Ausführung.
 
 ## Fiido X 2025 und ENGWE EP-2 Pro: Was unterscheidet die Modelle? {#vergleich}
 
@@ -4534,7 +4550,7 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
     excerpt: 'Specialized Turbo Levo Alloy kaufen: Turbo Levo und Levo SL im Katalog mit Preisen, Gewicht und Akku, dazu Alternativen von Trek, Canyon und Cube und 5 % Krypto-Rabatt.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-17',
+    updated: '2026-12-22',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-specialized-turbo-levo-alloy-kaufen.webp',
     imageAlt: 'Grafik zum Specialized Turbo Levo Alloy kaufen: Turbo Levo für 4.500 €, bis 111 Nm, 700 bis 840 Wh und 24,72 kg im Katalog',
@@ -4557,6 +4573,8 @@ Das Turbo Levo Alloy lohnt sich für Fahrer, die ein vollwertiges Trail-E-MTB mi
 „k. A.“ heißt: Der Katalog nennt den Wert nicht. Wer das [Specialized Turbo Levo kaufen](/shop/e-bikes-pedelecs/specialized-turbo-levo/) will, bekommt laut Katalog einen Motor „Specialized Full-Power“ mit bis zu 111 Nm. Das Turbo Levo SL ist mit 18,9 kg deutlich leichter, hat aber nur 50 Nm und 320 bis 360 Wh. Der Preis steigt dafür auf 5.919 €.
 
 Auf der Herstellerseite nennt Specialized für die Turbo Levo 4 Alloy 105 Nm, 810 W und 840 Wh, dazu einen Premium-M5-Alloy-Rahmen und 150 mm Federweg hinten. Der Katalog nennt für das Turbo Levo 250 W; die 810 W des Herstellers beschreiben vermutlich die Spitzenleistung. Frag deshalb nach der EU-Ausführung und der Einstufung nach EN 15194. Quelle: [Specialized Turbo Levo 4 Alloy](https://www.specialized.com/us/en/turbo-levo-4-alloy/p/4221347) (Herstellerseite, Preise dort in US-Dollar).
+
+Specialized stellt die vierte Generation im offiziellen Video [The All-New Turbo Levo 4](https://www.youtube.com/watch?v=-kheFuqbaZg) vom Kanal Specialized Bicycles vor (auf Englisch); das Video zeigt die Baureihe allgemein, nicht speziell die Alloy-Ausführung.
 
 ## Specialized Turbo Kenevo oder Turbo Levo: Welcher Einsatz, welcher Federweg? {#kenevo}
 
@@ -4945,7 +4963,7 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
     excerpt: 'E-Bike Lastenräder kaufen: Tern GSD, Tern HSD, Urban Arrow Family, Babboe Curve und Fiido Titan im Katalogvergleich mit Preisen, Gewicht, Motor und Krypto-Rabatt.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-17',
+    updated: '2026-12-22',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-e-bike-lastenraeder-kaufen.webp',
     imageAlt: 'Grafik zu E-Bike Lastenräder kaufen: fünf Modelle von 1.699 € bis 4.974 €, Motor Bosch oder Yamaha, 25 km/h und 5 % Krypto-Rabatt',
@@ -4976,6 +4994,8 @@ Welche Bauart du bei E-Bike Lastenrädern wählst, hängt von Ladung und Stellpl
 Der Katalog nennt nur die Bezeichnung „Cargo“ beziehungsweise „Cargo kompakt“, nicht die Lage der Box. Die Bauart prüfst du auf der Herstellerseite: Für das Tern GSD gibt es eine [Pressemitteilung zur dritten Generation](https://www.ternbicycles.com/en/node/348863), die ein maximales zulässiges Gesamtgewicht von 210 kg nennt. Ob dein bestelltes [Tern GSD](/shop/e-bikes-pedelecs/tern-gsd/) dieser Generation entspricht, klärst du vor dem Kauf, denn der Katalog nennt die Generation nicht.
 
 Wer in einer engen Wohnstraße lebt, achtet auf die Länge. Wer drei Kinder transportiert, achtet auf die Zahl der Sitzplätze. Beides steht nicht im Katalog; frag danach, bevor du bestellst.
+
+Das kompakte Cargo-Konzept zeigt Tern im offiziellen Video [Introducing the All-New Tern GSD](https://www.youtube.com/watch?v=DsHTkiKQ8k0) vom Kanal Tern Bicycles (auf Englisch).
 
 ## Was kosten E-Bike Lastenräder wirklich? {#preis}
 
@@ -5101,7 +5121,7 @@ In Deutschland liefern wir per Express oder per Spedition mit Hebebühne. Lithiu
     excerpt: 'Kinder Elektro Motorrad kaufen: Sur-Ron Hyper Bee Kids im Datencheck mit Gewicht, Akku, Sicherheitsfragen, Off-Road-Hinweis und Vergleich mit Erwachsenen-Modellen.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-17',
+    updated: '2026-12-22',
     readTime: '9 Min. Lesezeit',
     image: '/images/blog/blog-kinder-elektro-motorrad-kaufen.webp',
     imageAlt: 'Grafik zum Kinder Elektro Motorrad kaufen: Kids-Modell 3.568 €, 39 kg, 8 kW Spitze, 64 km/h, nur Privatgelände und 5 % Krypto-Rabatt',
@@ -5135,6 +5155,8 @@ Das Sur-Ron Hyper Bee (Kids) kostet 3.568 €, hat 14 Zoll vorn und 12 Zoll hint
 ![Balkendiagramm: Gewichtsvergleich Kinder Elektro Motorrad Sur-Ron Hyper Bee Kids mit Erwachsenen-Modellen von 39 kg bis 110 kg](/images/blog/blog-kinder-elektro-motorrad-gewichtsvergleich.webp "Gewicht in kg nach Herstellerangabe: Kids-Modell und Erwachsenen-Motorräder")
 
 Der Preis von 3.568 € liegt über dem vieler Pedelecs; dafür bekommst du ein Motorrad mit Akku von 1,28 kWh. Die Reichweite von 56 km ist eine Herstellerangabe und hängt von Gelände, Gewicht des Fahrers und Fahrstil ab.
+
+Das Modell stellt der Hersteller auf seiner Seite [Sur-Ron Hyper Bee](https://www.surron.com/hyper-bee) vor. Einen ersten Fahreindruck gibt das Video [First Look and Review 2025 Surron Hyper Bee](https://www.youtube.com/watch?v=kArFaKAwXdE) vom Kanal Alex Dombi - WeRideTwo (auf Englisch); es zeigt das Standardmodell, nicht die Kids-Variante.
 
 ## Elektro Motorrad Kinder ab 8 Jahre: Was sagt der Katalog? {#alter}
 
