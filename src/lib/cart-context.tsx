@@ -29,9 +29,7 @@ interface CartContextType {
   locale: Locale;
   t: Translations;
 
-  // Compliance (Age Gate & Cookies)
-  isAgeVerified: boolean;
-  verifyAge: () => void;
+  // Compliance (Cookies)
   cookieConsent: boolean | null;
   acceptCookies: () => void;
   declineCookies: () => void;
@@ -60,8 +58,6 @@ const defaultContextValue: CartContextType = {
     toggleCart: () => {},
     locale: 'de' as Locale,
     t: new Proxy({}, { get: () => () => '' }) as any,
-    isAgeVerified: true,
-    verifyAge: () => {},
     cookieConsent: true,
     acceptCookies: () => {},
     declineCookies: () => {},
@@ -94,7 +90,6 @@ export function CartProvider({ children, initialLocale, messages }: { children: 
   // Server-safe initial states
   const [items, setItems] = useState<CartItem[]>([]);
   const [isCartOpen, setIsCartOpen] = useState(false);
-  const [isAgeVerified, setIsAgeVerified] = useState<boolean>(true);
   const [cookieConsent, setCookieConsent] = useState<boolean | null>(true);
   const [mounted, setMounted] = useState<boolean>(false);
 
@@ -106,13 +101,6 @@ export function CartProvider({ children, initialLocale, messages }: { children: 
         const savedCart = localStorage.getItem(SITE.cartKey);
         if (savedCart) {
           setItems(JSON.parse(savedCart));
-        }
-
-        const savedAge = localStorage.getItem('emoto-age-verified');
-        if (savedAge === 'true') {
-          setIsAgeVerified(true);
-        } else {
-          setIsAgeVerified(false);
         }
 
         const savedCookie = localStorage.getItem('emoto-cookie-consent');
@@ -140,15 +128,6 @@ export function CartProvider({ children, initialLocale, messages }: { children: 
       // ignore
     }
   }, [items, mounted]);
-
-  const verifyAge = () => {
-    setIsAgeVerified(true);
-    try {
-      localStorage.setItem('emoto-age-verified', 'true');
-    } catch {
-      // ignore
-    }
-  };
 
   const acceptCookies = () => {
     setCookieConsent(true);
@@ -256,8 +235,6 @@ export function CartProvider({ children, initialLocale, messages }: { children: 
         toggleCart,
         locale: activeLocale,
         t,
-        isAgeVerified,
-        verifyAge,
         cookieConsent,
         acceptCookies,
         declineCookies,

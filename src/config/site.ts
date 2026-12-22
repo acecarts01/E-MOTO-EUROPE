@@ -8251,7 +8251,7 @@ export const COMPLIANCE = {
     'Versprechen von Straßenzulassung für Motoren >250W ohne CoC',
     'Gefahrgut-Umgehung beim Akkuversand'
   ],
-  ageGate: true,
+  ageGate: false,
   ageMinimum: 16,
   gdpr: true,
   disclaimer: 'WICHTIGER RECHTS- UND SICHERHEITSHINWEIS (DEUTSCHLAND / STVZO & EU): Elektrische Dirt Bikes, High-Power E-Motos und Umbausätze mit mehr als 250 Watt Nenndauerleistung, Unterstützung über 25 km/h oder Daumengas/Drehgas ohne zwingende Tretunterstützung sind reine Sportgeräte. Sie sind im Geltungsbereich der StVZO NICHT für den öffentlichen Straßenverkehr, Fahrradwege oder den öffentlichen Forstbetrieb zugelassen, es sei denn, sie verfügen ausdrücklich über eine EG-Übereinstimmungsbescheinigung (CoC) als L1e-B Kleinkraftrad. Reine Offroad-Modelle dürfen ausschließlich auf abgesperrtem Privatgelände oder speziellen Rennstrecken betrieben werden. Nur Umbausätze mit maximal 250W Nenndauerleistung und Tretunterstützung bis 25 km/h entsprechen der europäischen Norm EN 15194 und sind führerschein-, zulassungs- und helmpflichtfrei im Straßenverkehr legal fahrbar.'

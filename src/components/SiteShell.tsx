@@ -7,7 +7,6 @@ import { Nav } from '@/src/components/Nav';
 import { Footer } from '@/src/components/Footer';
 import { CartDrawer } from '@/src/components/CartDrawer';
 import { ChatHub } from '@/src/components/ChatHub';
-import { AgeGateModal } from '@/src/components/AgeGateModal';
 import { CookieBanner } from '@/src/components/CookieBanner';
 import { SearchModal } from '@/src/components/SearchModal';
 import { ReviewPopupToast } from '@/src/components/ReviewPopupToast';
@@ -48,9 +47,6 @@ export function SiteShell({ children, locale, messages }: { children: React.Reac
 
         {/* Live Chat Hub (Native GDPR Compliant) */}
         <ChatHub />
-
-        {/* German 16+ Age Verification Gate */}
-        <AgeGateModal />
 
         {/* Strict TTDSG / DSGVO Cookie Banner */}
         <CookieBanner />
