@@ -7,7 +7,7 @@
 - Product-link keywords (4): tern gsd kaufen, urban arrow family preis, babboe curve kaufen, tern hsd. Each is the anchor text of a link to the product page (localised anchor in the translations).
 - Tags: 0 of 10 in the brief, N/I fallback not used. Tags are not rendered by the post template.
 - Category link: `/shop/e-bikes-pedelecs/`
-- Related posts linked: e-bike-akkus-kaufen, e-bike-auf-raten-kaufen, adr-klasse-9-gefahrgutversand-lithium-batterien
+- Related posts linked: e-bike-akkus-kaufen, e-bike-auf-raten-kaufen, lithium-akku-kaufen
 - Images (original generated infographics): `blog-e-bike-lastenraeder-kaufen.webp` (hero, alt carries the main keyword), `blog-e-bike-lastenraeder-preisvergleich.webp`, `blog-e-bike-lastenraeder-gewichtsvergleich.webp` (inline alts use natural descriptions, not the main keyword)
 - Related products in config: tern-gsd, urban-arrow-family, babboe-curve, tern-hsd. Product and category pages now link back to the post through these related entries (inbound links).
 

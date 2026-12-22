@@ -242,3 +242,36 @@ ukkit,UK,product-secondary,"bafang display",140,16,(product primary)
 ukkit,UK,product-secondary,"bafang nabenmotor for sale",0,,(product primary)
 ukkit,UK,product-secondary,"bafang bbs01",40,5,(product primary)
 ukkit,UK,product-secondary,"bafang bbs02 for sale",0,,(product primary)
+legal,DE,main,"talaria straßenzulassung",20,1,T
+legal,DE,secondary,"sur ron zulassung",20,4,T
+legal,DE,secondary,"e dirt bike straßenzulassung",110,8,C
+legal,DE,secondary,"surron straßenzulassung",210,10,I
+legal,DE,product-secondary,"sur ron light bee l1e",320,8,(product primary)
+legal,DE,product-secondary,"surron ultra bee l1e",210,12,(product primary)
+legal,DE,product-secondary,"talaria xxx",1300,19,(product primary)
+legal,DE,product-secondary,"talaria sting r",390,5,(product primary)
+legal,DE,tag,"sur ron l1e",210,7,I,T
+legal,DE,tag,"talaria l1e",90,3,I
+legal,DE,tag,"e dirt bike mit straßenzulassung",70,6,I
+akku,DE,main,"lithium akku kaufen",30,18,T
+akku,DE,secondary,"lithium ionen akku kaufen",30,18,T
+akku,DE,secondary,"72v akku",320,10,I
+akku,DE,product-secondary,"sur ron akku",140,3,(product primary)
+akku,DE,product-secondary,"sur ron controller",70,3,(product primary)
+akku,DE,tag,"akku versand gefahrgut",20,21,I
+akku,DE,tag,"72v batterie",70,16,I
+akku,DE,tag,"72v ladegerät",50,5,I
+akku,DE,tag,"elektro motorrad akku",20,15,I,T
+akku,DE,tag,"72v lithium akku",20,8,I,T
+akku,DE,tag,"sur ron akku 72v",20,1,I,T
+akku,DE,tag,"72v lifepo4 akku",10,7,I,T
+akku,DE,tag,"talaria sting akku",20,4,I
+vs,DE,main,"sur ron vs talaria",20,1,C
+vs,DE,secondary,"talaria vs sur ron",20,1,C
+vs,DE,secondary,"surron oder talaria",20,4,I,C
+vs,DE,product-secondary,"sur ron light bee x",720,14,(product primary)
+vs,DE,product-secondary,"talaria mx5 kaufen",20,3,(product primary)
+vs,DE,product-secondary,"talaria komodo kaufen",70,2,(product primary)
+vs,DE,product-secondary,"sur ron ultra bee preis",110,11,(product primary)
+vs,DE,product-secondary,"sur ron storm bee kaufen",20,20,(product primary)
+vs,DE,tag,"talaria ersatzteile",30,3,I

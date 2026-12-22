@@ -371,6 +371,21 @@ const vercelJson = {
       source: "/:prefix*/shop/e-bike-umbausaetze/250w-street-legal-pedelec-umbaussatz-stvzo/",
       destination: "/:prefix*/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194/",
       permanent: true
+    },
+    {
+      source: "/:prefix*/magazin/stvzo-recht-e-moto-pedelec-deutschland-2026/",
+      destination: "/:prefix*/magazin/talaria-strassenzulassung/",
+      permanent: true
+    },
+    {
+      source: "/:prefix*/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/",
+      destination: "/:prefix*/magazin/lithium-akku-kaufen/",
+      permanent: true
+    },
+    {
+      source: "/:prefix*/magazin/vergleich-pedelec-s-pedelec-e-moto-offroad/",
+      destination: "/:prefix*/magazin/pedelec-s-kaufen-s-pedelec-45-kmh/",
+      permanent: true
     }
   ],
   headers: [

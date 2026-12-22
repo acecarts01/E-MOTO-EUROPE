@@ -10,7 +10,7 @@
 - Locales: 10 (de, de-CH, en, es, fr, it, nl, pl, pt, cs)
 - Images (original generated infographics): `blog-e-bike-fully-kaufen.webp` (hero), `blog-e-bike-fully-preisvergleich.webp` (12 models by price, colour = design, with legend), `blog-e-bike-fully-gewichtsvergleich.webp` (6 models with a catalogue weight, with legend)
 - Related products in config: cube-stereo-hybrid, haibike-alltrack, cube-reaction-hybrid-pro, orbea-rise
-- Internal links to posts: e-bike-akkus-kaufen, e-bike-auf-raten-kaufen, herren-e-bike-guenstig-kaufen, adr-klasse-9-gefahrgutversand-lithium-batterien, and `/widerruf/`
+- Internal links to posts: e-bike-akkus-kaufen, e-bike-auf-raten-kaufen, herren-e-bike-guenstig-kaufen, lithium-akku-kaufen, and `/widerruf/`
 
 ## Honest framing
 The catalogue has frame type per model (E-MTB Hardtail / Fully / Enduro Fully / Fully (Light)) but no suspension travel (except "160 mm" on the Stereo Hybrid 160), no brake, fork, shock or frame-size data, and no weight for 6 of the 12 E-MTBs (Haibike Hardseven, AllTrack, AllMtn, Nduro, Cube Stereo Hybrid, Orbea Wild). The post says so and lists these as questions to ask before ordering. Weight statements use only models with a catalogue weight (Orbea Rise 16,3; Levo SL 18,9; Stereo Hybrid 160 23,9; Turbo Levo 24,72; Reaction Hybrid and Pro 26,9). Derived figures are arithmetic only: Hardseven 500 EUR below AllTrack; Reaction Hybrid Pro 79 EUR above AllTrack; light vs full-power weight gap 5,0-8,4 kg; Levo SL 1.419 EUR above Levo; 5 % crypto savings.

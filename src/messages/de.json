@@ -5282,22 +5282,28 @@
   ],
   "posts": [
     {
-      "slug": "stvzo-recht-e-moto-pedelec-deutschland-2026",
-      "title": "StVZO, Pedelec & E-Moto: Rechtliche Fakten für Deutschland & EU 2026",
-      "excerpt": "Wann ist ein E-Bike legal? Alles zu EN 15194, 250W Begrenzung, Daumengas-Verbot, L1e-B Typgenehmigungen und Fahren auf Privatgelände.",
-      "category": "Rechtsleitfaden"
+      "slug": "talaria-strassenzulassung",
+      "title": "Talaria Straßenzulassung: L1e, Sur-Ron & Rechtslage 2026",
+      "excerpt": "Talaria Straßenzulassung: Welche Talaria und Sur-Ron eine L1e-B-Zulassung haben, was Kennzeichen, Versicherung und Führerschein kosten. Nur mit CoC.",
+      "category": "Rechtsleitfaden",
+      "readTime": "9 Min. Lesezeit",
+      "imageAlt": "Talaria Straßenzulassung: Warnschild an einer deutschen Landstraße als Symbol für StVZO und L1e-B"
     },
     {
-      "slug": "adr-klasse-9-gefahrgutversand-lithium-batterien",
-      "title": "Lithium-Akkus & Gefahrgutlogistik nach ADR Klasse 9 (UN 3480)",
-      "excerpt": "Warum Traktionsbatterien über 100Wh strengen Gefahrgut-Vorschriften unterliegen und wie wir zertifizierten Speditionsversand sicherstellen.",
-      "category": "Gefahrgut & Technik"
+      "slug": "lithium-akku-kaufen",
+      "title": "Lithium Akku kaufen: 72V-Akkus, Preise & ADR-Versand",
+      "excerpt": "Lithium Akku kaufen: 72V-Traktionsakkus mit Molicel-Zellen und Smart-BMS im Preisvergleich, UN 38.3 erklärt, Versand nach ADR Klasse 9. 5 % Krypto-Rabatt.",
+      "category": "Gefahrgut & Technik",
+      "readTime": "8 Min. Lesezeit",
+      "imageAlt": "Lithium Akku kaufen: Lithium-Akku mit roten Ladeklemmen als Symbol für 72V-Traktionsakkus"
     },
     {
-      "slug": "vergleich-pedelec-s-pedelec-e-moto-offroad",
-      "title": "Vergleich 2026: Pedelec vs. S-Pedelec vs. High-Torque E-Moto",
-      "excerpt": "Leistung, Rechtslage, Kosten und Einsatzzwecke: Der neutrale Leitfaden zur Wahl des richtigen Antriebssystems für Alltag oder Rennstrecke.",
-      "category": "Kaufberatung"
+      "slug": "sur-ron-vs-talaria",
+      "title": "Sur Ron vs Talaria: Modelle, Preise & Daten im Vergleich",
+      "excerpt": "Sur Ron vs Talaria: Light Bee X, Ultra Bee und Storm Bee gegen XXX, MX5 und Komodo mit Preisen, Leistung und Gewicht. Welches E-Moto passt zu dir?",
+      "category": "Kaufberatung",
+      "readTime": "7 Min. Lesezeit",
+      "imageAlt": "Sur Ron vs Talaria: Sur-Ron Light Bee X und Talaria XXX nebeneinander auf weißem Hintergrund"
     },
     {
       "slug": "elektro-motorrad-125-ccm-kaufen",

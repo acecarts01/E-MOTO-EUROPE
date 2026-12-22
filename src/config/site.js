@@ -3816,7 +3816,7 @@ Ein Kit lohnt sich, wenn dein Rad gut ist und du gern daran arbeitest. Ein neues
 
 Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
 
-Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/lithium-akku-kaufen/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
 
 ## Fazit: So findest du das Best Ebike Conversion Kit
 
@@ -3949,7 +3949,7 @@ Kontrolliere Reifen, Kette und Bremsbeläge regelmäßig. Ein Ersatzakku ist sch
 
 Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
 
-Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/lithium-akku-kaufen/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
 
 ## Fazit: Electric Dirt Bikes for sale richtig vergleichen
 
@@ -4092,7 +4092,7 @@ Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Di
 
 Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
 
-Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/lithium-akku-kaufen/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
 
 ## Fazit: So bestellst du sicher
 
@@ -4231,7 +4231,7 @@ Der Ratgeber zum passenden Akku steht unter [E-Bike Akkus kaufen](/magazin/e-bik
 
 Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
 
-Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/lithium-akku-kaufen/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
 
 ## Fazit: Welcher Motor passt zu dir?
 
@@ -4377,7 +4377,7 @@ Die meisten Fehlkäufe entstehen, weil Käufer die Rechtsklasse nicht prüfen un
 
 Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
 
-Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/lithium-akku-kaufen/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
 
 ## Fazit: Pedelec S kaufen oder beim Pedelec bleiben?
 
@@ -4512,7 +4512,7 @@ Wer statt eines Falt-Pedelecs ein Trekkingrad sucht, kann das Kalkhoff Endeavour
 
 Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
 
-Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/lithium-akku-kaufen/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
 
 ## Fazit: Welches Falt-Pedelec passt zu dir?
 
@@ -4645,7 +4645,7 @@ Die häufigsten Fehler sind ein ungeklärtes Modelljahr, eine falsche Rahmengrö
 
 Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
 
-Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/lithium-akku-kaufen/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
 
 ## Fazit: Welches Specialized passt zu dir?
 
@@ -4793,7 +4793,7 @@ Die Hersteller informieren auf ihren Seiten über ihre Modelle: [KTM Bikes](http
 
 Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
 
-Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/lithium-akku-kaufen/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
 
 ## Fazit: Welches Rad passt zu dir?
 
@@ -4929,7 +4929,7 @@ Bevor du ein Cube E-Bike kaufen willst, klärst du fünf Punkte, weil der Katalo
 
 Wir liefern nach Deutschland, in alle EU-27-Staaten , in die Schweiz und ins Vereinigte Königreich; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
 
-Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/lithium-akku-kaufen/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
 
 ## Fazit: Welches Cube-E-MTB passt zu dir?
 
@@ -5083,7 +5083,7 @@ Viele Fehlkäufe bei E-Bike Lastenrädern entstehen, weil Stellplatz und Wendekr
 
 Wir liefern nach Deutschland, in alle EU-27-Staaten , in die Schweiz und ins Vereinigte Königreich; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
 
-Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/lithium-akku-kaufen/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
 
 ## Fazit: Welches E-Bike Lastenrad passt zu dir?
 
@@ -5215,7 +5215,7 @@ Eine Übersicht aller Zahlungswege findest du in unserem Ratgeber [E-Bike auf Ra
 
 Der Akku des Hyper Bee (Kids) hat 58 V und 1,28 kWh, also mehr als 100 Wh. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481). Wir liefern nach Deutschland, in alle EU-27-Staaten , in die Schweiz und ins Vereinigte Königreich; in Deutschland per Spedition mit Hebebühne.
 
-Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/lithium-akku-kaufen/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
 
 ## Fazit: Passt ein Kinder Elektro Motorrad zu euch?
 
@@ -5392,7 +5392,7 @@ Einen Kaufratgeber für elektrische Falträder bietet [Brompton](https://www.bro
 
 Wir liefern nach Deutschland, in alle EU-27-Staaten , in die Schweiz und ins Vereinigte Königreich; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes.
 
-Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast.
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/lithium-akku-kaufen/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast.
 
 ## Fazit: Welches Klapp E-Bike passt zu dir?
 
@@ -5554,7 +5554,7 @@ Alle Modelle siehst du in unserem [E-Bike Online Shop](/shop/e-bikes-pedelecs/).
 
 Wir liefern nach Deutschland, in alle EU-27-Staaten , in die Schweiz und ins Vereinigte Königreich; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes.
 
-Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast.
+Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/lithium-akku-kaufen/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast.
 
 ## Fazit: Welches E-Bike passt zu deiner Tour?
 
@@ -5747,7 +5747,7 @@ Wir liefern nach Deutschland, in alle EU-27-Staaten , in die Schweiz und ins Ver
 
 Wer bei uns ein E-Bike Fully kaufen will, hat das gesetzliche Widerrufsrecht.
 
-Worauf du bei der Spedition achten musst, erklärt unser Artikel zum [Versand von Lithium-Akkus als Gefahrgut nach ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere Seite zum [Widerruf](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Prüfe das Rad nach der Lieferung gründlich, bevor du es im Gelände einsetzt.
+Worauf du bei der Spedition achten musst, erklärt unser Artikel zum [Versand von Lithium-Akkus als Gefahrgut nach ADR Klasse 9](/magazin/lithium-akku-kaufen/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere Seite zum [Widerruf](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Prüfe das Rad nach der Lieferung gründlich, bevor du es im Gelände einsetzt.
 
 ## Fazit: Welches E-MTB passt zu dir?
 
@@ -5925,7 +5925,7 @@ Wir liefern nach Deutschland, in alle EU-27-Staaten , in die Schweiz und ins Ver
 
 Ob Herren E-Bike günstig oder teurer: Wir liefern jedes Rad mit Widerrufsrecht.
 
-Was bei der Spedition zu beachten ist, erklärt unser Artikel zum [Gefahrgutversand von Lithium-Akkus nach ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Es gilt die gesetzliche zweijährige Gewährleistung nach deutschem BGB. Die Rückgabe regelt unsere Seite [Widerruf](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Teste das Rad nach der Lieferung gründlich anhand der Tipps des ADFC. Die Details stehen im ADFC-Artikel [Elektrorad kaufen: So geht's](https://www.adfc.de/artikel/elektrorad-kaufberatung).
+Was bei der Spedition zu beachten ist, erklärt unser Artikel zum [Gefahrgutversand von Lithium-Akkus nach ADR Klasse 9](/magazin/lithium-akku-kaufen/). Es gilt die gesetzliche zweijährige Gewährleistung nach deutschem BGB. Die Rückgabe regelt unsere Seite [Widerruf](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Teste das Rad nach der Lieferung gründlich anhand der Tipps des ADFC. Die Details stehen im ADFC-Artikel [Elektrorad kaufen: So geht's](https://www.adfc.de/artikel/elektrorad-kaufberatung).
 
 ## Fazit: Welches Herren E-Bike passt zu dir?
 
@@ -6081,7 +6081,7 @@ Alternativ finden Sie in unserem Beitrag [E-Bike auf Raten kaufen](/magazin/e-bi
 
 Wir liefern nach Deutschland, in alle EU-27-Staaten , in die Schweiz und ins Vereinigte Königreich; in Deutschland per Express oder Dachser Spedition mit Hebebühne. Die Gratis-Versand-Grenze von 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes.
 
-Der Akku ist Gefahrgut: Lithium-Ionen-Akkus werden gemäß ADR Klasse 9 (UN 3480 / UN 3481) transportiert. Was das für Verpackung und Spedition bedeutet, erklärt unser Beitrag zum [Gefahrgutversand von Lithium-Batterien nach ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/).
+Der Akku ist Gefahrgut: Lithium-Ionen-Akkus werden gemäß ADR Klasse 9 (UN 3480 / UN 3481) transportiert. Was das für Verpackung und Spedition bedeutet, erklärt unser Beitrag zum [Gefahrgutversand von Lithium-Batterien nach ADR Klasse 9](/magazin/lithium-akku-kaufen/).
 
 ## Checkliste: Das prüfen Sie vor dem Kauf eines Damen E-Bikes {#checkliste}
 
@@ -6226,7 +6226,7 @@ Alle Preise sind Shop-Preise inklusive 19 % MwSt., zuzüglich Versand. Je nach A
 
 Wir liefern nach Deutschland, in alle EU-27-Staaten , in die Schweiz und ins Vereinigte Königreich, in Deutschland per Express oder per Dachser Spedition mit Hebebühne. Die Frei-Haus-Grenze von 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes. Die Transportkosten hängen vom Zielland ab.
 
-Der Akku ist Gefahrgut: Lithium-Ionen-Akkus werden gemäß ADR Klasse 9 (UN 3480 / UN 3481) transportiert. Was das für Verpackung und Spedition bedeutet, erklärt unser Artikel zum [Gefahrgutversand von Lithium-Akkus nach ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/).
+Der Akku ist Gefahrgut: Lithium-Ionen-Akkus werden gemäß ADR Klasse 9 (UN 3480 / UN 3481) transportiert. Was das für Verpackung und Spedition bedeutet, erklärt unser Artikel zum [Gefahrgutversand von Lithium-Akkus nach ADR Klasse 9](/magazin/lithium-akku-kaufen/).
 
 ## Checkliste: Das sollten Sie vor dem Ratenkauf prüfen {#checkliste}
 
@@ -6353,7 +6353,7 @@ Ein Orbea Gravelbike mit Motor führt der Katalog nicht. Von Orbea stehen das Ri
 - **Statt Kemen:** [Cube Kathmandu Hybrid kaufen](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/) für 3.599 € – ein Trekking-E-Bike mit 800 Wh und 27,5 kg.
 - **Als Allrounder:** Den [KTM Macina Preis](/shop/e-bikes-pedelecs/ktm-macina/) nennt unser Katalog mit 4.599 €, bei 500 bis 800 Wh und 23,4 kg.
 
-Alle weiteren Modelle sehen Sie in unserem [E-Bike Online Shop](/shop/e-bikes-pedelecs/). Einen Überblick über rechtliche Unterschiede zwischen Pedelec, S-Pedelec und Offroad-E-Moto bietet unser [Vergleich von Pedelec, S-Pedelec und E-Moto](/magazin/vergleich-pedelec-s-pedelec-e-moto-offroad/).
+Alle weiteren Modelle sehen Sie in unserem [E-Bike Online Shop](/shop/e-bikes-pedelecs/). Einen Überblick über rechtliche Unterschiede zwischen Pedelec, S-Pedelec und Offroad-E-Moto bietet unser [Vergleich von Pedelec, S-Pedelec und E-Moto](/magazin/pedelec-s-kaufen-s-pedelec-45-kmh/).
 
 ## Ist ein Orbea E-Bike ein Pedelec nach EN 15194? {#pedelec}
 
@@ -6373,7 +6373,7 @@ Unsere drei Orbea Modelle kosten zwischen 3.350 € und 5.999 €. Wir liefern n
 
 Jedes E-Bike Orbea aus dem Katalog liefern wir per Spedition.
 
-Der Akku ist Gefahrgut: Lithium-Ionen-Akkus werden gemäß ADR Klasse 9 (UN 3480 / UN 3481) transportiert. Das erklärt unser Artikel zum [Gefahrgutversand von Lithium-Akkus nach ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Die Frei-Haus-Grenze von 199 € gilt für Kleinteile und Zubehör, nicht für komplette E-Bikes. Die Transportkosten hängen vom Zielland ab; fragen Sie uns vor der Bestellung per WhatsApp.
+Der Akku ist Gefahrgut: Lithium-Ionen-Akkus werden gemäß ADR Klasse 9 (UN 3480 / UN 3481) transportiert. Das erklärt unser Artikel zum [Gefahrgutversand von Lithium-Akkus nach ADR Klasse 9](/magazin/lithium-akku-kaufen/). Die Frei-Haus-Grenze von 199 € gilt für Kleinteile und Zubehör, nicht für komplette E-Bikes. Die Transportkosten hängen vom Zielland ab; fragen Sie uns vor der Bestellung per WhatsApp.
 
 ## Checkliste: Das sollten Sie vor dem Kauf prüfen {#checkliste}
 
@@ -6506,7 +6506,7 @@ Lithium-Ionen-Akkus sind Gefahrgut. Wir verschicken sie gemäß ADR Klasse 9 (UN
 
 Wer E-Bike Akkus kaufen will, bekommt sie als Gefahrgut per Spedition.
 
-Details zu Verpackung und Kennzeichnung erklärt unser Artikel zum [Gefahrgutversand von Lithium-Akkus nach ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/). Die [Kurzinfo der BAM zu UN 3480](https://www.dgg.bam.de/dgginfo/shortinfo/adr/2jk48rcn) fasst die Einstufung zusammen. Die Frei-Haus-Grenze von 199 € gilt für Kleinteile und Zubehör, nicht für Akkus. Bezahlen können Sie per SEPA-Vorkasse, Krypto (BTC oder USDT mit 5 % Rabatt), Klarna, iDEAL, BLIK oder WhatsApp. Auf die Transportkosten hat das Zielland Einfluss; fragen Sie uns vor der Bestellung gerne per WhatsApp.
+Details zu Verpackung und Kennzeichnung erklärt unser Artikel zum [Gefahrgutversand von Lithium-Akkus nach ADR Klasse 9](/magazin/lithium-akku-kaufen/). Die [Kurzinfo der BAM zu UN 3480](https://www.dgg.bam.de/dgginfo/shortinfo/adr/2jk48rcn) fasst die Einstufung zusammen. Die Frei-Haus-Grenze von 199 € gilt für Kleinteile und Zubehör, nicht für Akkus. Bezahlen können Sie per SEPA-Vorkasse, Krypto (BTC oder USDT mit 5 % Rabatt), Klarna, iDEAL, BLIK oder WhatsApp. Auf die Transportkosten hat das Zielland Einfluss; fragen Sie uns vor der Bestellung gerne per WhatsApp.
 
 ## Was sagt die EU-Batterieverordnung zu E-Bike Akkus? {#batterieverordnung}
 
@@ -6631,6 +6631,8 @@ Die Talaria Komodo bringt 32 kW Spitzenleistung und 8,6 kW Dauerleistung mit. We
 
 Viele Käufer suchen außerdem nach „Talaria XXX Black Edition 2024“ oder „Talaria XXXPro“. Im Shop ist die [Talaria XXX](/shop/komplette-e-motos/talaria-xxx/) für 4.299 € gelistet (60 V, 56 kg, Aluminium-6061-Rahmen, 4-Kolben-Scheibenbremse). Farb- und Ausstattungsvarianten fragen Sie bitte vor der Bestellung kurz per WhatsApp an, dann bestätigen wir Ihnen, was lieferbar ist.
 
+Wer sich nur zwischen den beiden bekanntesten Marken entscheiden will, findet im Ratgeber [Sur Ron vs Talaria im Vergleich](/magazin/sur-ron-vs-talaria/) alle Modelle mit Preis, Leistung und Gewicht.
+
 ## Stark Varg Supermoto Preis: Was kostet ein 80-PS-Elektro-Supermoto? {#stark-varg}
 
 Die Stark Varg SM kostet bei uns 12.990 €, die Offroad-Variante Stark Varg EX 12.420 €. Beide haben 60 kW Spitzenleistung (80 PS), einen 6-kWh-Akku und ein hochwertiges Fahrwerk. Mit der 125er-Klasse haben sie nichts mehr zu tun: Sie spielen eine Liga darüber.
@@ -6643,9 +6645,9 @@ Ja, aber nur mit Typgenehmigung. Fahrzeuge der Klasse L1e-B (Kleinkrafträder, b
 
 Auch hinter der Suche nach „Talaria Sting L1e“ steckt diese Frage. Entscheidend ist nicht der Modellname, sondern ob für genau das Fahrzeug, das Sie kaufen, ein gültiges L1e-B CoC existiert. Fragen Sie vor dem Kauf nach dem Dokument und lassen Sie es sich bestätigen.
 
-Rechtlich lohnt der Blick in die [Verordnung (EU) Nr. 168/2013](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32013R0168): Sie regelt die Fahrzeugklassen der L-Kategorie (darunter L3e mit den Unterklassen A1 bis A3) und nimmt unter anderem Fahrzeuge, die in erster Linie für die Benutzung im Gelände bestimmt sind, sowie Pedelecs mit bis zu 250 W Nenndauerleistung vom Anwendungsbereich aus. Diese Ausnahme macht ein Geländefahrzeug aber nicht zum Straßenfahrzeug. Mehr dazu lesen Sie in unserem [StVZO-Leitfaden für E-Motos und Pedelecs](/magazin/stvzo-recht-e-moto-pedelec-deutschland-2026/).
+Rechtlich lohnt der Blick in die [Verordnung (EU) Nr. 168/2013](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32013R0168): Sie regelt die Fahrzeugklassen der L-Kategorie (darunter L3e mit den Unterklassen A1 bis A3) und nimmt unter anderem Fahrzeuge, die in erster Linie für die Benutzung im Gelände bestimmt sind, sowie Pedelecs mit bis zu 250 W Nenndauerleistung vom Anwendungsbereich aus. Diese Ausnahme macht ein Geländefahrzeug aber nicht zum Straßenfahrzeug. Mehr dazu lesen Sie in unserem [StVZO-Leitfaden für E-Motos und Pedelecs](/magazin/talaria-strassenzulassung/).
 
-Pedelec-konform nach EN 15194:2017+A1:2024 (250 W, 25 km/h) sind unsere Elektro-Motorräder nicht; wer ein straßentaugliches Fahrrad mit Motor sucht, findet im Shop die passenden Pedelec-Umbausätze. Die Unterschiede erklärt der [Vergleich Pedelec, S-Pedelec und Offroad-E-Moto](/magazin/vergleich-pedelec-s-pedelec-e-moto-offroad/).
+Pedelec-konform nach EN 15194:2017+A1:2024 (250 W, 25 km/h) sind unsere Elektro-Motorräder nicht; wer ein straßentaugliches Fahrrad mit Motor sucht, findet im Shop die passenden Pedelec-Umbausätze. Die Unterschiede erklärt der [Vergleich Pedelec, S-Pedelec und Offroad-E-Moto](/magazin/pedelec-s-kaufen-s-pedelec-45-kmh/).
 
 ## Was kostet ein Elektro Motorrad und wie wird es geliefert? {#preis-versand}
 
@@ -6653,7 +6655,7 @@ Unsere kompletten E-Motos kosten zwischen 4.048 € und 12.990 €. Geliefert wi
 
 Wer ein Elektro Motorrad 125 ccm kaufen will, rechnet Lieferung und Papiere mit.
 
-Der Akku ist Gefahrgut: Lithium-Ionen-Batterien fallen unter UN 3480 beziehungsweise UN 3481 und werden gemäß ADR Klasse 9 befördert. Die [Gefahrgut-Datenbank der BAM](https://www.dgg.bam.de/dgginfo/shortinfo/adr/jqdyknsiufnaugr) führt UN 3480 als Klasse 9A. Wie Verpackung, Kennzeichnung und Spedition ablaufen, erklärt unser Artikel zum [Gefahrgutversand von Lithium-Akkus nach ADR Klasse 9](/magazin/adr-klasse-9-gefahrgutversand-lithium-batterien/).
+Der Akku ist Gefahrgut: Lithium-Ionen-Batterien fallen unter UN 3480 beziehungsweise UN 3481 und werden gemäß ADR Klasse 9 befördert. Die [Gefahrgut-Datenbank der BAM](https://www.dgg.bam.de/dgginfo/shortinfo/adr/jqdyknsiufnaugr) führt UN 3480 als Klasse 9A. Wie Verpackung, Kennzeichnung und Spedition ablaufen, erklärt unser Artikel zum [Gefahrgutversand von Lithium-Akkus nach ADR Klasse 9](/magazin/lithium-akku-kaufen/).
 
 Das kostenlose Versandlimit von 199 € gilt für Kleinteile und Zubehör, nicht für komplette E-Motos. Die Frachtkosten richten sich nach dem Zielland; fragen Sie uns vor der Bestellung gern per WhatsApp.
 
@@ -6701,37 +6703,431 @@ Nein, nicht mit unseren Offroad-Modellen. Sie sind ausschließlich für den Eins
 Für den Einstieg eignet sich die Sur-Ron Light Bee X: Sie ist mit 4.048 € das günstigste Modell in dieser Übersicht, mit 4 kW Dauerleistung gut dosierbar und im Gelände handlich. Wer mehr Reichweite und Topspeed möchte, wählt die Sur-Ron Ultra Bee mit 90 km/h.`,
   },
   {
-    slug: 'stvzo-recht-e-moto-pedelec-deutschland-2026',
-    title: 'StVZO, Pedelec & E-Moto: Rechtliche Fakten für Deutschland & EU 2026',
-    excerpt: 'Wann ist ein E-Bike legal? Alles zu EN 15194, 250W Begrenzung, Daumengas-Verbot, L1e-B Typgenehmigungen und Fahren auf Privatgelände.',
+    slug: 'talaria-strassenzulassung',
+    title: 'Talaria Straßenzulassung: L1e, Sur-Ron & Rechtslage 2026',
+    excerpt: 'Talaria Straßenzulassung: Welche Talaria und Sur-Ron eine L1e-B-Zulassung haben, was Kennzeichen, Versicherung und Führerschein kosten. Nur mit CoC.',
     category: 'Rechtsleitfaden',
     date: '2026-02-15',
-    readTime: '6 Min. Lesezeit',
-    image: '/images/blog/blog-stvzo.webp',
+    updated: '2026-12-22',
+    readTime: '9 Min. Lesezeit',
+    image: '/images/blog/blog-talaria-strassenzulassung.webp',
+    imageAlt: 'Talaria Straßenzulassung: Warnschild an einer deutschen Landstraße als Symbol für StVZO und L1e-B',
     author: 'E-MOTO Europe Redaktion',
-    content: `Elektromobilität auf zwei Rädern erlebt eine beispiellose Dynamik. Gleichzeitig herrscht im Markt erhebliche Verunsicherung bezüglich der rechtlichen Rahmenbedingungen im Geltungsbereich der Straßenverkehrs-Zulassungs-Ordnung (StVZO), des Straßenverkehrsgesetzes (StVG) sowie der europäischen Fahrzeugklassenverordnung (EU) Nr. 168/2013.\n\n### Die drei rechtlichen Säulen im Überblick\n\n1. **Pedelec nach § 63a Abs. 2 StVZO & EN 15194**:\n   Ein Fahrrad mit Trethilfe, dessen Motor maximal 250 Watt Nenndauerleistung erbringt und die Unterstützung beim Erreichen von 25 km/h oder bei Beendigung des Tretens abbricht. Gilt verkehrsrechtlich als Fahrrad: Keine Helmpflicht (wird dringend empfohlen), kein Kennzeichen, keine Versicherungspflicht, freie Radwegbenutzung.\n\n2. **S-Pedelec & E-Motos mit Straßenzulassung (L1e-B)**:\n   Fahrzeuge bis 45 km/h oder über 250W mit EU-Typgenehmigung (CoC). Versicherungskennzeichen, Führerschein (mind. Klasse AM) und Helmpflicht sind zwingend erforderlich. Radwege innerorts dürfen nicht befahren werden.\n\n3. **Reine Offroad-Sportgeräte (Sur-Ron, Talaria, ETM, High-Power DIY-Kits)**:\n   Leistungen von 1000W bis 15kW ohne CoC-Papiere. Diese Fahrzeuge dürfen im Geltungsbereich der StVZO NICHT im öffentlichen Straßenraum, auf Radwegen oder in öffentlichen Forsten betrieben werden. Der Betrieb ist ausschließlich auf abgesperrtem Privatgrundstück oder ausgewiesenen Motorsportstrecken gestattet.`
+    related: ['sur-ron-light-bee-l1e', 'sur-ron-ultra-bee-road-version', 'talaria-xxx', 'talaria-sting-r-mx4'],
+    tags: ['sur ron l1e', 'talaria l1e', 'e dirt bike mit straßenzulassung'],
+    content: `Die **Talaria Straßenzulassung** hängt nicht an der Marke, sondern an den Papieren: Nur eine Ausführung mit EU-Typgenehmigung, etwa als Kleinkraftrad der Klasse L1e-B, darf mit Versicherungskennzeichen auf die Straße. Die üblichen MX-Modelle von Talaria und Sur-Ron sind Off-Road-Sportgeräte ohne Zulassung. Dieser Ratgeber zeigt, welche Klasse welches E-Moto hat, was Kennzeichen, Versicherung und Führerschein kosten und welche Modelle im Katalog als Straßenversion geführt werden.
+
+> **Hinweis:** Die E-Motos in diesem Beitrag sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt. Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Für Straßenversionen gilt: Entscheidend ist die Übereinstimmungsbescheinigung (CoC) der ausgelieferten Ausführung, nicht der Modellname. Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller.
+
+## Talaria Straßenzulassung: Was gilt in Deutschland? {#kurz}
+
+Eine Talaria hat in Deutschland nur dann eine Straßenzulassung, wenn das konkrete Fahrzeug einem genehmigten Typ entspricht und versichert ist. So verlangt es § 3 der Fahrzeug-Zulassungsverordnung. Fehlt die EU-Typgenehmigung, bleibt das Bike ein Sportgerät für Privatgelände und Rennstrecke, egal wie es aussieht.
+
+Die Verordnung ist eindeutig: Eine Zulassung wird erteilt, wenn das Fahrzeug einem genehmigten Typ entspricht oder eine Einzelgenehmigung hat und eine Kfz-Haftpflichtversicherung besteht ([FZV § 3 im Wortlaut](https://www.gesetze-im-internet.de/fzv_2023/__3.html)). Kleinkrafträder wie L1e-B-Modelle brauchen keine Zulassungsbescheinigung, dürfen aber nur mit gültigem Versicherungskennzeichen fahren. Leichtkrafträder bis 11 kW bekommen ein amtliches Kennzeichen.
+
+Für die Talaria Straßenzulassung heißt das: Der Händler muss dir die Typgenehmigung schriftlich nachweisen. Ein Aufkleber „Straßenversion“ oder ein Lichtset ersetzt sie nicht.
+
+## L1e-B, L3e oder Off-Road: Welche Klasse hat welches E-Moto? {#klassen}
+
+Die EU teilt Zweiräder nach Höchstgeschwindigkeit und Nenndauerleistung ein. L1e-B endet bei 45 km/h und 4 kW, L3e-A1 bei 11 kW. Ein E-Dirt-Bike ohne Typgenehmigung fällt in keine Straßenklasse. Wer die E-Dirt-Bike-Straßenzulassung sucht, prüft deshalb zuerst die Klasse im CoC.
+
+Die Grenzwerte stehen in Anhang I der [Verordnung (EU) Nr. 168/2013](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32013R0168). In der Praxis ergeben sich drei Gruppen:
+
+| Klasse | Grenze | Führerschein | Kennzeichen | Beispiele im Katalog |
+|---|---|---|---|---|
+| Pedelec (EN 15194) | 250 W, Unterstützung bis 25 km/h | keiner | keins | 250W Pedelec Umbausatz |
+| L1e-B (Kleinkraftrad) | 45 km/h, 4 kW | AM (in Klasse B enthalten) | Versicherungskennzeichen | Sur-Ron Light Bee L1e |
+| L3e-A1 (Leichtkraftrad) | 11 kW | A1, A2, A oder B196 | amtliches Kennzeichen | Sur-Ron Ultra Bee (road version) |
+| Off-Road ohne CoC | keine Straßenklasse | – | keins möglich | Talaria XXX, Sting R MX4, MX5 |
+
+Für die Talaria Straßenzulassung zählt also allein die Klasse im CoC. Die Tabelle zeigt, warum viele Käufer enttäuscht werden: Die starken MX-Ausführungen liegen weit über 4 kW und haben keine Papiere. Ein Straßenbetrieb ist damit ausgeschlossen. Wer ein E-Dirt-Bike mit Straßenzulassung will, kauft gezielt eine genehmigte Ausführung.
+
+## Surron Straßenzulassung: Light Bee L1e und Ultra Bee Road-Version {#sur-ron}
+
+Für die Sur-Ron Zulassung gilt dieselbe Regel wie bei Talaria. Im Katalog stehen zwei Ausführungen, die für die Straße gedacht sind: die Sur-Ron Light Bee L1e mit 45 km/h Höchstgeschwindigkeit und die Ultra Bee als Road-Version. Wer nach einer Sur Ron L1e sucht, findet sie also in genau diesen beiden Ausführungen. Alle anderen Sur-Ron-Modelle im Shop sind Off-Road-Ausführungen.
+
+Die [Sur-Ron Light Bee L1e](/shop/komplette-e-motos/sur-ron-light-bee-l1e/) kostet 4.970 € und hat laut Hersteller einen 72-V-Akku mit 35 Ah sowie eine auf 45 km/h begrenzte Höchstgeschwindigkeit (L1e-B). Sie fällt damit in die Klasse, für die ein Versicherungskennzeichen und der Führerschein AM reichen.
+
+Viele suchen nach der [Surron Ultra Bee L1e](/shop/komplette-e-motos/sur-ron-ultra-bee-road-version/); im Katalog steht die Ultra Bee als Road-Version für 7.199 €. Laut Hersteller leistet sie 6 kW dauerhaft und 12,5 kW in der Spitze und erreicht 90 km/h. Mit dieser Leistung liegt sie nicht in L1e-B, sondern in der Leichtkraftrad-Klasse: Du brauchst einen Motorradführerschein (A1 oder höher, alternativ B196) und ein amtliches Kennzeichen.
+
+Für beide Modelle gilt: Lass dir vor der Bestellung schriftlich bestätigen, dass die ausgelieferte Ausführung mit CoC kommt. Die Off-Road-Varianten wie die Sur-Ron Light Bee X (4.048 €, 75 km/h) sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt.
+
+Was die L1e-Klasse in der Praxis bedeutet, zeigt Voltheads im Video [50er E-Cross Vergleich: Surron, 79Bike, Talaria, E-Ride](https://www.youtube.com/watch?v=oI5k4b857Dk), in dem mehrere 45-km/h-Modelle nebeneinander gefahren werden.
+
+## Talaria Straßenzulassung bei Sting, XXX und MX-Modellen {#talaria}
+
+Talaria verkauft einige Modelle in einer L1e-Ausführung mit Typgenehmigung. In unserem Katalog führen wir derzeit die Off-Road-Ausführungen: Talaria XXX, Sting R MX4, MX4, MX3, MX5, X3 und Komodo. Diese Modelle haben keine Straßenzulassung und lassen sich nicht nachträglich zulassen.
+
+Wer eine Talaria mit Straßenzulassung sucht, achtet auf das Kürzel Talaria L1e in der Modellbezeichnung und auf das CoC im Lieferumfang. Ohne diese Papiere hilft auch kein Umbau. Wie eine L1e-Straßenversion im Alltag aussieht, zeigt Steve's Bikes im Video [I bought a Talaria Sting L1e Road Legal](https://www.youtube.com/watch?v=wZpaK8aGvRI).
+
+| Modell | Preis | Ausführung laut Katalog | Einsatz |
+|---|---|---|---|
+| [Talaria XXX](/shop/komplette-e-motos/talaria-xxx/) | 4.299 € | Off-Road, 60 V, 56 kg | Privatgelände, Rennstrecke |
+| [Talaria Sting R](/shop/komplette-e-motos/talaria-sting-r-mx4/) MX4 | 4.784 € | Off-Road, 60 V / 38–45 Ah | Privatgelände, Rennstrecke |
+| Talaria MX5 | 5.336 € | Off-Road, 13,4 kW Peak, 95 km/h | Privatgelände, Rennstrecke |
+| Talaria Komodo | 5.243 € | Off-Road, 32 kW Peak, 105 km/h | Privatgelände, Rennstrecke |
+
+Wer eine Talaria kaufen will und vor allem im Gelände fährt, ist mit der leichten [Talaria XXX](/shop/komplette-e-motos/talaria-xxx/) gut bedient. Der Talaria Sting R bringt mehr Akkukapazität für längere Sessions. Beide gehören auf die Strecke, nicht auf die Straße.
+
+Wer noch zwischen beiden Marken schwankt, findet im Vergleich [Sur Ron vs Talaria](/magazin/sur-ron-vs-talaria/) alle Off-Road-Modelle mit Preisen, Leistung und Gewicht.
+
+## E-Dirt-Bike Straßenzulassung nachträglich: Warum Umbauten scheitern {#nachtraeglich}
+
+Eine nachträgliche Talaria Straßenzulassung für ein Off-Road-Modell ist in der Praxis kaum möglich. Ohne Typgenehmigung bliebe nur eine Einzelgenehmigung mit Gutachten, und dafür müssen Bremsen, Beleuchtung, Lärm, elektromagnetische Verträglichkeit und Leistung nachgewiesen werden. Ein Lichtset und ein Spiegel reichen dafür bei Weitem nicht.
+
+Hinzu kommt die Leistung: Eine Talaria MX5 mit 13,4 kW Spitzenleistung passt in keine L1e-Klasse. Eine Drosselung per Software macht aus einem MX-Modell kein typgenehmigtes Fahrzeug. Umgekehrt gilt: Wer eine L1e-Ausführung entdrosselt, verliert die Betriebserlaubnis. Mit diesem Fahrzeug darf er dann nicht mehr auf öffentlichen Straßen fahren.
+
+Wer also eine E-Dirt-Bike-Straßenzulassung plant, entscheidet sich vor dem Kauf: genehmigte Straßenversion oder Off-Road-Modell für Privatgelände. Beides zugleich gibt es nicht.
+
+## Kennzeichen, Versicherung, Führerschein: Was kostet die Straße? {#kosten}
+
+Wer eine Talaria Straßenzulassung oder eine Sur-Ron-Straßenversion nutzt, rechnet mehr als den Kaufpreis. Dazu kommen Versicherung, Kennzeichen und gegebenenfalls ein Führerschein. Bei L1e-B reicht ein Versicherungskennzeichen, das jährlich neu gekauft wird. Bei L3e brauchst du eine Kfz-Haftpflicht und ein amtliches Kennzeichen. Beiträge nennen wir nicht, weil sie vom Versicherer abhängen.
+
+- **L1e-B (45 km/h):** Versicherungskennzeichen, Führerschein AM (ab 16; in Klasse B enthalten), Helm.
+- **L3e-A1 (bis 11 kW):** amtliches Kennzeichen, Haftpflicht, Führerschein A1, A2, A oder B196, Helm.
+- **Off-Road:** kein Kennzeichen möglich; Transport zur Strecke per Anhänger oder Transporter.
+
+Wichtig: Wer ohne Versicherung oder ohne Fahrerlaubnis fährt, begeht keine Ordnungswidrigkeit, sondern eine Straftat (§ 6 Pflichtversicherungsgesetz, § 21 Straßenverkehrsgesetz). Das gilt auch für E-Motos ohne Kennzeichen im öffentlichen Raum, im Wald oder auf Feldwegen.
+
+## Privatgelände und Rennstrecke: Wo Off-Road-Modelle fahren dürfen {#privatgelaende}
+
+Ohne Talaria Straßenzulassung gilt: Off-Road-E-Motos dürfen nur auf abgesperrtem Privatgelände mit Erlaubnis des Eigentümers oder auf genehmigten Motocross- und Enduro-Strecken fahren. Öffentliche Wege, Waldwege und Parkplätze sind tabu. Viele Strecken verlangen Schutzkleidung und eine Anmeldung.
+
+Für den Einsatz auf der Strecke brauchst du die passende Ausrüstung: Helm, Brille, Stiefel und Protektoren findest du in unserer [Sicherheitsausrüstung](/shop/sicherheitsausruestung/). Wer auf einer Strecke trainiert, fährt mit voller Leistung und ohne Kennzeichen legal. Das ist der Einsatz, für den Talaria XXX, Sting R und Sur-Ron Light Bee X gebaut sind.
+
+Für Kinder und Jugendliche gelten dieselben Regeln: Kinder-E-Motos fahren nur auf Privatgelände. Mehr dazu im Ratgeber [Kinder Elektro Motorrad kaufen](/magazin/kinder-elektro-motorrad-kaufen/).
+
+## Pedelec nach EN 15194: Die Alternative ohne Kennzeichen {#pedelec}
+
+Wer ohne Kennzeichen und Führerschein auf Straße und Radweg fahren will, braucht ein Pedelec: Pedelec-konform nach EN 15194:2017+A1:2024 (250W, 25 km/h). Der Motor unterstützt nur beim Treten und schaltet bei 25 km/h ab. Rechtlich ist so ein Rad ein Fahrrad, kein Kraftfahrzeug.
+
+Unser [250W Pedelec Umbausatz](/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194/) für 689 € macht aus einem vorhandenen Fahrrad ein Pedelec. Wer mehr Tempo will und Papiere akzeptiert, liest den Ratgeber [Pedelec S kaufen](/magazin/pedelec-s-kaufen-s-pedelec-45-kmh/). Wer ein E-Motorrad mit bis zu 11 kW sucht, findet die Klasse im Ratgeber [Elektro Motorrad 125 ccm kaufen](/magazin/elektro-motorrad-125-ccm-kaufen/).
+
+## Prüfliste vor dem Kauf einer Straßenversion {#pruefliste}
+
+Wer die Talaria Straßenzulassung vor dem Kauf prüfen will, klärt fünf Punkte schriftlich: Klasse im CoC, Fahrzeug-Identnummer, Versicherbarkeit, deinen Führerschein und den Lieferumfang. Fehlt einer davon, ist das Fahrzeug für die Straße nicht nutzbar.
+
+- **CoC:** Klasse L1e-B oder L3e, ausgestellt auf genau diese Ausführung.
+- **Fahrzeug-Identnummer:** stimmt mit dem CoC überein.
+- **Versicherung:** vorab ein Angebot für Versicherungskennzeichen oder Haftpflicht einholen.
+- **Führerschein:** AM für L1e-B, A1/B196 oder höher für L3e-A1.
+- **Lieferumfang:** Licht, Hupe, Spiegel, Kennzeichenhalter sind an der genehmigten Ausführung montiert.
+
+Wer nur auf der Strecke fährt, braucht nichts davon. Dann zählen Akku, Fahrwerk und Gewicht. Die Off-Road-Auswahl findest du in der Kategorie [E-Motos und Dirt Bikes kaufen](/shop/komplette-e-motos/).
+
+## Versand, Zahlung und Rückgabe {#service}
+
+Wir liefern nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich; in Deutschland per Express oder per Dachser-Spedition mit Hebebühne. E-Motos mit Lithium-Akku über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481). Mehr dazu im Ratgeber [Lithium Akku kaufen und versenden](/magazin/lithium-akku-kaufen/).
+
+Bezahlen kannst du per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto. Mit Bitcoin oder USDT sparst du 5 %: Bei der Sur-Ron Light Bee L1e sind das 248,50 €, bei der Talaria XXX 214,95 €. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/). Fragen zur Ausführung beantworten wir vor dem Kauf per WhatsApp.
+
+## Fazit: Talaria Straßenzulassung nur mit Papieren
+
+Die Talaria Straßenzulassung steht und fällt mit dem CoC, nicht mit dem Modellnamen. Eine L1e-Ausführung fährt mit Versicherungskennzeichen bis 45 km/h; die starken MX-Modelle bleiben auf Privatgelände und Rennstrecke. Wer beides will, kauft zwei Fahrzeuge oder entscheidet sich bewusst für eine Klasse.
+
+## Häufige Fragen zur Talaria Straßenzulassung {#faq}
+
+### Hat die Talaria XXX eine Straßenzulassung?
+
+Nein. Die Talaria XXX in unserem Katalog ist eine Off-Road-Ausführung ohne CoC. Sie ist ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt. Eine Talaria Straßenzulassung gibt es nur für Ausführungen mit EU-Typgenehmigung, etwa als L1e-B.
+
+### Kann ich eine Talaria nachträglich zulassen?
+
+Praktisch nicht. Ohne Typgenehmigung bliebe nur eine Einzelgenehmigung mit Gutachten, und die Leistung der MX-Modelle passt in keine L1e-Klasse. Eine Software-Drossel ersetzt keine Genehmigung.
+
+### Welche Sur-Ron hat eine Zulassung?
+
+Im Katalog sind die Sur-Ron Light Bee L1e (45 km/h, L1e-B) und die Sur-Ron Ultra Bee als Road-Version für die Straße gedacht. Lass dir das CoC der ausgelieferten Ausführung vor dem Kauf schriftlich bestätigen. Alle anderen Sur-Ron-Modelle sind Off-Road-Ausführungen.
+
+### Was kostet eine Talaria Straßenzulassung?
+
+Die Talaria Straßenzulassung selbst kostet nichts extra, sie steckt im CoC der L1e-Ausführung. Laufend zahlst du das Versicherungskennzeichen, dessen Beitrag vom Versicherer abhängt. Für Off-Road-Modelle gibt es keine Zulassung, auch nicht gegen Aufpreis.
+
+### Welchen Führerschein brauche ich für ein E-Dirt-Bike mit Straßenzulassung?
+
+Für L1e-B bis 45 km/h reicht die Klasse AM, die im Autoführerschein B enthalten ist. Für Leichtkrafträder bis 11 kW brauchst du A1, A2, A oder die Schlüsselzahl B196.
+
+### Was passiert, wenn ich ohne Zulassung auf der Straße fahre?
+
+Fahren ohne Versicherung ist nach § 6 Pflichtversicherungsgesetz eine Straftat, Fahren ohne passende Fahrerlaubnis nach § 21 StVG ebenfalls. Off-Road-Modelle gehören deshalb ausschließlich auf Privatgelände und Rennstrecken.
+
+### Ist ein Pedelec die Alternative?
+
+Ja, wenn du ohne Kennzeichen fahren willst. Pedelec-konform nach EN 15194:2017+A1:2024 (250W, 25 km/h) bedeutet Fahrradstatus: kein Führerschein, kein Kennzeichen, Radwege erlaubt.`
   },
   {
-    slug: 'adr-klasse-9-gefahrgutversand-lithium-batterien',
-    title: 'Lithium-Akkus & Gefahrgutlogistik nach ADR Klasse 9 (UN 3480)',
-    excerpt: 'Warum Traktionsbatterien über 100Wh strengen Gefahrgut-Vorschriften unterliegen und wie wir zertifizierten Speditionsversand sicherstellen.',
+    slug: 'lithium-akku-kaufen',
+    title: 'Lithium Akku kaufen: 72V-Akkus, Preise & ADR-Versand',
+    excerpt: 'Lithium Akku kaufen: 72V-Traktionsakkus mit Molicel-Zellen und Smart-BMS im Preisvergleich, UN 38.3 erklärt, Versand nach ADR Klasse 9. 5 % Krypto-Rabatt.',
     category: 'Gefahrgut & Technik',
     date: '2026-01-28',
-    readTime: '5 Min. Lesezeit',
-    image: '/images/blog/blog-battery-adr.webp',
+    updated: '2026-12-22',
+    readTime: '8 Min. Lesezeit',
+    image: '/images/blog/blog-lithium-akku-kaufen.webp',
+    imageAlt: 'Lithium Akku kaufen: Lithium-Akku mit roten Ladeklemmen als Symbol für 72V-Traktionsakkus',
     author: 'E-MOTO Europe Redaktion',
-    content: `Traktionsbatterien moderner E-Motos speichern zwischen 1.000 und über 3.000 Wattstunden chemischer Energie. Gesetzlich gelten Lithium-Ionen-Zellen ab 100Wh Nennenergie gemäß dem Europäischen Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße (ADR) ausnahmslos als Gefahrgut der Klasse 9 (UN 3480 für reine Batterien, UN 3481 für Batterien in Ausrüstungen).\n\n### Verpackung und Kennzeichnung\n\nJede unserer Batterielieferungen erfolgt in UN-zertifizierten 4G-Kartonagen mit stoßabsorbierendem, nicht brennbarem Innenfutter (Vermiculit/Spezialschaum). Alle Sendungen tragen den standardisierten Gefahrgutaufkleber Klasse 9A mit UN-Nummer sowie eine offizielle Speditionsbegleiterklärung.`
+    related: ['72v-42ah-traktionsakku-smart-bms-adr9', 'ultra-drive-3000w-motor-72v-batterie-bundle', 'sur-ron-battery-oem', 'torp-tc500-controller-sur-ron-talaria'],
+    tags: ['akku versand gefahrgut', '72v batterie', '72v ladegerät', 'elektro motorrad akku', '72v lithium akku', 'sur ron akku 72v', '72v lifepo4 akku', 'talaria sting akku'],
+    content: `Wer einen **Lithium Akku kaufen** will, kauft Gefahrgut: Jeder Lithium-Akku über 100 Wh wird nach ADR Klasse 9 als UN 3480 transportiert, mit Gefahrzettel 9A, geprüfter Verpackung und Spedition. Ein 72-V-Traktionsakku mit 42 Ah speichert 3.024 Wh, also das Dreißigfache dieser Grenze. Dieser Ratgeber erklärt, wie du Spannung, Kapazität, Zellen und BMS vergleichst, welche Akkus im Katalog stehen und wie der Versand abläuft.
+
+> **Hinweis:** 72-V-Akkus und die passenden Antriebe sind für E-Motos und Umbauten bestimmt, die ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) gedacht sind. Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller.
+
+## Lithium Akku kaufen: Worauf kommt es an? {#worauf}
+
+Beim Lithium Akku kaufen zählen vier Werte: Spannung, Kapazität in Wattstunden, Dauerstrom des BMS und die verbauten Zellen. Die Spannung muss zum Controller passen, die Kapazität bestimmt die Reichweite, der BMS-Strom die Leistung. Erst danach kommen Gewicht, Stecker und Preis.
+
+Die Wattstunden berechnest du einfach: Spannung mal Kapazität. 72 V mal 42 Ah ergeben 3.024 Wh, 72 V mal 28 Ah ergeben 2.016 Wh. Je mehr Wattstunden, desto länger die Session auf der Strecke, aber desto schwerer der Akku.
+
+Wichtig ist der Unterschied zwischen Nennspannung und Ladeschluss. Ein 72-V-Akku mit 20 Zellen in Reihe wird bis 84 V geladen. Dein Controller muss diese Ladeschlussspannung vertragen, sonst schaltet er ab oder nimmt Schaden. Viele Sur-Ron- und Talaria-Modelle fahren ab Werk mit 60 V; ein 72-V-Akku braucht dann einen passenden Controller.
+
+## 72 Volt Akku im Katalog: Preise und Daten {#katalog}
+
+Im Katalog stehen ein einzelner 72-V-Traktionsakku, der Original-Akku von Sur-Ron und ein 72-V-Antriebsbundle. Die Preise liegen zwischen 1.390 € und 2.420 €. Entscheidend ist, ob du nur Energie nachrüsten willst oder Motor, Controller und Akku als abgestimmtes Set brauchst.
+
+| Produkt | Preis | Spannung / Kapazität | Energie | Besonderheit |
+|---|---|---|---|---|
+| [APEX 72V 42Ah Traktionsakku](/shop/akkus-ladetechnik/72v-42ah-traktionsakku-smart-bms-adr9/) | 1.390 € | 72 V / 42 Ah | 3.024 Wh | Molicel P42A, 150-A-BMS mit Bluetooth |
+| [ULTRA-DRIVE 3000W Bundle](/shop/e-bike-umbausaetze/ultra-drive-3000w-motor-72v-batterie-bundle/) | 1.590 € | 72 V / 28 Ah | 2.016 Wh | Motor, Controller und Akku im Set |
+| [Sur Ron Akku](/shop/akkus-ladetechnik/sur-ron-battery-oem/) (OEM) | 2.420 € | 60 V / 72 V | k. A. | Original-Ersatzakku für die Light Bee |
+
+Der APEX-Akku bringt laut Hersteller Molicel-Zellen vom Typ INR-21700 P42A, ein Smart-BMS mit 150 A Dauer- und 300 A Spitzenstrom und wiegt 14,8 kg. Wer den Akku mit einem starken Controller kombiniert, etwa dem [Torp TC500 Controller](/shop/akkus-ladetechnik/torp-tc500-controller-sur-ron-talaria/) für 799 €, bekommt die Leistung auch an das Hinterrad.
+
+Wer lieber ein fertiges Set will, nimmt das ULTRA-DRIVE-Bundle: 3.000 W Nennleistung, 165 Nm, 72-V-Controller mit 80 A und Akku in einem Paket. Den Original-Akku für die Light Bee findest du als Sur Ron Akku im Katalog; er ist die erste Wahl, wenn du ohne Umbau tauschen willst. Wer dagegen einen 72V Akku mit mehr Kapazität sucht, greift zum APEX-Traktionsakku und einem passenden Controller.
+
+## Lithium Ionen Akku kaufen: Zellen, BMS und Ladegerät vergleichen {#vergleich}
+
+Ein guter 72-V-Akku hat Markenzellen mit belegtem Datenblatt, ein BMS mit ausreichend Dauerstrom und ein passendes Ladegerät. Billige Akkus sparen meist an den Zellen oder am BMS. Das merkst du nicht beim Kauf, sondern erst bei Spannungseinbruch, Hitze oder einem frühen Kapazitätsverlust.
+
+- **Zellen:** Typ und Hersteller nennen lassen, zum Beispiel 21700-Zellen mit Datenblatt.
+- **BMS:** Dauerstrom muss über dem Strom liegen, den dein Controller abruft.
+- **Ladegerät:** ein 72V Ladegerät mit 84 V Ladeschluss, Stecker passend zum Akku.
+- **Stecker und Maße:** Passt der Akku ins Fach? Passt der Stecker zum Controller?
+- **Nachweis:** UN-38.3-Prüfbericht des Akkus, ohne den kein Transport nach ADR möglich ist.
+
+Den UN-38.3-Prüfbericht solltest du bei jedem Akku verlangen. Er belegt, dass der Akkutyp die Transportprüfungen bestanden hat. Wer einen Lithium Akku kaufen will, ohne diesen Nachweis zu sehen, riskiert, dass der Akku gar nicht legal verschickt werden kann.
+
+## ADR Klasse 9: Was gilt beim Versand von Lithium-Akkus? {#adr}
+
+Lithium-Ionen-Akkus über 100 Wh sind Gefahrgut der Klasse 9. Allein verschickte Akkus laufen unter UN 3480, Akkus in einem Fahrzeug oder Gerät unter UN 3481. Das Paket braucht den Gefahrzettel 9A, eine zugelassene Verpackung und einen Beförderer, der Gefahrgut nach ADR transportiert.
+
+Die Datenbank Gefahrgut der Bundesanstalt für Materialforschung und -prüfung fasst die Vorgaben für [UN 3480 nach ADR](https://www.dgg.bam.de/dgginfo/shortinfo/adr/2jk48rcn) zusammen. Für den Käufer sind vor allem drei Punkte wichtig:
+
+- **Freistellung nur bis 100 Wh:** Die Erleichterungen der Sondervorschrift 188 gelten nur für kleine Akkus bis 100 Wh. Ein 72-V-Traktionsakku fällt immer unter die vollen Vorschriften.
+- **Prüfung UN 38.3:** Jeder Akkutyp muss die UN-Transportprüfungen bestanden haben, bevor er versendet werden darf.
+- **Kennzeichnung:** Gefahrzettel 9A, UN-Nummer und Beförderungspapier; im Tunnel gilt der Beschränkungscode E.
+
+Wie die Verpackung und Kennzeichnung in der Praxis aussieht, erklärt Lion Technology im Video [Shipping Lithium Batteries](https://www.youtube.com/watch?v=7xnKYcXKBHs). Das Video zeigt die Regeln für den US-Versand; die Grundlagen zu UN 3480, Prüfung und Kennzeichnung gelten genauso nach ADR.
+
+Beschädigte oder defekte Akkus unterliegen noch strengeren Regeln. Ein aufgeblähter oder heruntergefallener Akku wird deshalb nicht einfach zurückgeschickt. Melde dich vorher, wir klären den Transport.
+
+## So liefern wir deinen 72-V-Akku {#lieferung}
+
+Wir versenden Traktionsakkus in UN-geprüften Verpackungen mit Gefahrzettel 9A und Beförderungspapier, in Deutschland per Spedition mit Hebebühne. Die Spedition kündigt die Zustellung telefonisch an. Prüfe die Verpackung bei Übergabe auf Schäden.
+
+Wir liefern nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für Akkus über 100 Wh, Bundles oder E-Motos.
+
+- **Verpackung:** UN-zertifizierte Kartonage mit nicht brennbarem Innenfutter.
+- **Kennzeichnung:** Gefahrzettel Klasse 9A, UN 3480 beziehungsweise UN 3481.
+- **Zustellung:** Spedition mit Hebebühne und telefonischer Avisierung.
+- **Annahme:** Beschädigte Verpackung notieren und nicht öffnen.
+
+Wir sind als Hersteller beziehungsweise Vertreiber von Batterien registriert (BattG DE 83910247). Die Rücknahme von Altakkus erklären unsere Batteriehinweise; sprich uns vor einer Rücksendung an, denn auch ein Altakku ist Gefahrgut.
+
+## 72V Akku laden, lagern und pflegen {#pflege}
+
+Lade deinen Akku 72V nur mit dem passenden Ladegerät, auf nicht brennbarem Untergrund und nicht unbeaufsichtigt. Lagere ihn kühl, trocken und teilgeladen statt voll oder leer. Ein 72V Lithium Akku, der lange leer steht, kann tiefentladen und unbrauchbar werden. Das gilt für jeden Elektro Motorrad Akku, egal welcher Marke.
+
+- **Laden:** passendes Ladegerät mit 84 V Ladeschluss, Raumtemperatur, Rauchmelder in der Nähe.
+- **Lagern:** etwa halb geladen, frostfrei und trocken; alle paar Wochen die Spannung prüfen.
+- **Fahren:** Hitzestau vermeiden, nach harten Sessions abkühlen lassen.
+- **Prüfen:** Gehäuse, Stecker und Kabel regelmäßig auf Schäden ansehen.
+
+Ein Akku mit Bluetooth-BMS zeigt dir Zellspannungen und Temperatur in der App. So erkennst du früh, wenn eine Zellgruppe abweicht. Das ist ein Vorteil des APEX-Akkus gegenüber einfachen Akkus ohne Datenzugriff.
+
+## Umrüsten auf 72 V: Was du außer dem Akku brauchst {#umruesten}
+
+Wer von 60 V auf 72 V umrüstet, braucht meist mehr als den Akku: einen Controller, der 84 V verträgt, ein passendes Ladegerät und gegebenenfalls ein neues Kabel. Der Motor selbst verträgt die höhere Spannung oft, wird aber schneller und heißer. Plane deshalb das ganze System.
+
+Ein typisches Upgrade besteht aus APEX-Akku, Torp TC500 und dem passenden Ladegerät. Wer bei Sur-Ron bleiben will, findet den Original-[Sur Ron Controller](/shop/komponenten-drivetrain/sur-ron-controller/) für 949 € im Katalog. Mehr Leistung heißt auch mehr Verschleiß an Kette, Bremsen und Reifen. Diese Umbauten sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt; mit Straßenzulassung verträgt sich ein Leistungsumbau nicht. Warum, erklärt der Ratgeber [Talaria Straßenzulassung](/magazin/talaria-strassenzulassung/).
+
+Wer ein E-Bike umbauen will und auf der Straße fahren möchte, bleibt bei 250 W: Unser [E-Bike Umbausatz mit Akku](/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194/) ist Pedelec-konform nach EN 15194:2017+A1:2024 (250W, 25 km/h). Für Pedelec-Akkus gibt es den eigenen Ratgeber [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/).
+
+## Kosten und Krypto-Rabatt {#kosten}
+
+Wer einen Lithium Akku kaufen will und mit Bitcoin oder USDT zahlt, spart 5 % direkt im Warenkorb. Daneben akzeptieren wir SEPA-Vorkasse, Klarna, iDEAL und BLIK. Die Tabelle zeigt die Ersparnis auf den Produktpreis, ohne Versand.
+
+| Produkt | Preis | Ersparnis bei 5 % | Preis mit Krypto-Rabatt |
+|---|---|---|---|
+| APEX 72V 42Ah Traktionsakku | 1.390 € | 69,50 € | 1.320,50 € |
+| ULTRA-DRIVE 3000W Bundle | 1.590 € | 79,50 € | 1.510,50 € |
+| Sur-Ron Battery (OEM) | 2.420 € | 121 € | 2.299 € |
+| Torp TC500 Controller | 799 € | 39,95 € | 759,05 € |
+
+Weitere Akkus und Ladegeräte findest du in der Kategorie [E-Bike Akku kaufen](/shop/akkus-ladetechnik/).
+
+## Fazit: Lithium Akku kaufen mit Papieren und Spedition
+
+Beim Lithium Akku kaufen zählen Zellen, BMS, Ladeschluss und der UN-38.3-Nachweis mehr als der Preis pro Wattstunde. Der Versand läuft als Gefahrgut nach ADR Klasse 9 per Spedition. Wer das ganze System plant, Akku, Controller und Ladegerät, fährt länger und sicherer.
+
+## Häufige Fragen zum Lithium Akku kaufen {#faq}
+
+### Warum kann ich einen 72V Akku nicht als normales Paket verschicken?
+
+Weil ein 72-V-Traktionsakku weit über 100 Wh hat und damit Gefahrgut der Klasse 9 ist (UN 3480). Er braucht eine zugelassene Verpackung, den Gefahrzettel 9A und einen Beförderer für Gefahrgut. Normale Paketdienste nehmen solche Akkus nicht an.
+
+### Passt ein 72V Akku in meine Sur-Ron oder Talaria?
+
+Mechanisch oft ja, elektrisch nur mit passendem Controller. Der Ladeschluss liegt bei 84 V. Der Werks-Controller vieler 60-V-Modelle verträgt das nicht. Prüfe Maße, Stecker und Controller, bevor du einen Lithium Akku kaufen willst.
+
+### Was bedeutet UN 38.3?
+
+UN 38.3 ist die Transportprüfung für Lithium-Akkus, unter anderem mit Höhen-, Temperatur-, Vibrations-, Schock- und Kurzschlusstest. Ohne bestandene Prüfung darf ein Akku nicht versendet werden. Verlange den Prüfbericht beim Kauf.
+
+### Wie lange hält ein 72-V-Akku?
+
+Das hängt von Zellen, Ladeverhalten und Belastung ab. Hersteller nennen Ladezyklen unter Laborbedingungen. Wer teilgeladen lagert, Hitze vermeidet und nicht tiefentlädt, verlängert die Lebensdauer deutlich.
+
+### Kann ich einen defekten Akku zurückschicken?
+
+Ja, aber nicht auf eigene Faust. Beschädigte Lithium-Akkus unterliegen strengeren Transportregeln. Melde dich per WhatsApp oder E-Mail, wir organisieren den Rücktransport.
+
+### Darf ich mit einem 72-V-Umbau auf die Straße?
+
+Nein. Umbauten mit 72-V-Akku sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt und im Geltungsbereich der StVZO nicht zulässig (sofern kein L1e-B CoC vorliegt).`
   },
   {
-    slug: 'vergleich-pedelec-s-pedelec-e-moto-offroad',
-    title: 'Vergleich 2026: Pedelec vs. S-Pedelec vs. High-Torque E-Moto',
-    excerpt: 'Leistung, Rechtslage, Kosten und Einsatzzwecke: Der neutrale Leitfaden zur Wahl des richtigen Antriebssystems für Alltag oder Rennstrecke.',
+    slug: 'sur-ron-vs-talaria',
+    title: 'Sur Ron vs Talaria: Modelle, Preise & Daten im Vergleich',
+    excerpt: 'Sur Ron vs Talaria: Light Bee X, Ultra Bee und Storm Bee gegen XXX, MX5 und Komodo mit Preisen, Leistung und Gewicht. Welches E-Moto passt zu dir?',
     category: 'Kaufberatung',
     date: '2026-01-10',
-    readTime: '8 Min. Lesezeit',
-    image: '/images/blog/blog-comparison.webp',
+    updated: '2026-12-22',
+    readTime: '7 Min. Lesezeit',
+    image: '/images/blog/blog-sur-ron-vs-talaria.webp',
+    imageAlt: 'Sur Ron vs Talaria: Sur-Ron Light Bee X und Talaria XXX nebeneinander auf weißem Hintergrund',
     author: 'E-MOTO Europe Redaktion',
-    content: `Die Wahl des passenden Zweirads hängt vor allem vom geplanten Einsatzort ab: Wer täglich zur Arbeit pendeln möchte, benötigt ein gesetzeskonformes Pedelec nach EN 15194. Wer hingegen auf abgesperrtem Terrain maximale Beschleunigung, 72V Drehmomentspitzen und echtes Motocross-Feeling sucht, greift zu einem High-Torque E-Moto.`
+    related: ['sur-ron-light-bee-x', 'talaria-xxx', 'talaria-mx5', 'talaria-komodo'],
+    tags: ['talaria ersatzteile'],
+    content: `**Sur Ron vs Talaria:** Beide Marken bauen leichte Elektro-Crossbikes mit Aluminiumrahmen, 60- bis 104-V-Akkus und Preisen zwischen 3.350 € und 7.820 € im Katalog. Sur-Ron ist der Pionier der Klasse mit dem größten Zubehörmarkt, Talaria bietet in vielen Klassen mehr Akku oder Leistung fürs Geld. Dieser Vergleich stellt die Modelle Klasse für Klasse gegenüber und sagt, welches Bike zu welchem Fahrer passt.
+
+> **Hinweis:** Die Fahrzeuge in diesem Beitrag sind Elektro-Motorräder, keine Pedelecs. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Preise sind Shop-Preise inklusive 19 % deutscher MwSt; technische Daten stammen vom Hersteller und können je nach Modelljahr abweichen.
+
+## Sur Ron vs Talaria: Die Kurzantwort {#kurz}
+
+Das Duell Sur Ron vs Talaria entscheidest du nach Einsatz und Budget. Für Einsteiger und Tuner ist die Sur-Ron Light Bee X wegen ihres riesigen Teilemarkts die sichere Wahl. Wer für etwa denselben Preis mehr Akku will, nimmt die Talaria XXX. In der Mittelklasse und bei den großen Modellen liegt Talaria preislich oft vorn.
+
+- **Einsteiger, 50–60 kg:** Sur-Ron Light Bee X (4.048 €) oder Talaria XXX (4.299 €).
+- **Mittelklasse, 70–85 kg:** Sur-Ron Ultra Bee (5.060 €) oder Talaria MX5 (5.336 €).
+- **Oberklasse, ab 98 kg:** Sur-Ron Storm Bee (7.820 €) oder Talaria Komodo (5.243 €).
+
+Alle Modelle in diesem Vergleich sind Off-Road-Ausführungen. Für die Straße gelten eigene Regeln; mehr dazu im Ratgeber [Talaria Straßenzulassung](/magazin/talaria-strassenzulassung/).
+
+## Einsteigerklasse: Sur-Ron Light Bee X gegen Talaria XXX {#einsteiger}
+
+In der Einsteigerklasse treffen die Sur-Ron Light Bee X und die Talaria XXX aufeinander. Beide wiegen um 56 bis 57 kg und fahren mit 60 V. Die Light Bee X kostet 4.048 € und nennt 4 kW Dauerleistung, 75 km/h und 76 km Reichweite; die Talaria XXX kostet 4.299 € und bringt 19/17-Zoll-Räder und Vierkolben-Bremsen mit 220-mm-Scheiben.
+
+| Modell | Preis | Leistung | Akku | Spitze | Gewicht |
+|---|---|---|---|---|---|
+| [Sur Ron Light Bee X](/shop/komplette-e-motos/sur-ron-light-bee-x/) | 4.048 € | 8 kW Peak / 4 kW | 60 V / 2,4 kWh | 75 km/h | 57 kg |
+| [Talaria XXX kaufen](/shop/komplette-e-motos/talaria-xxx/) | 4.299 € | k. A. | 60 V | k. A. | 56 kg |
+| Talaria X3 | 3.350 € | k. A. | 60 V / 40 Ah | k. A. | k. A. |
+| Sur-Ron Light Bee S | 4.890 € | k. A. | 60 V / 32 Ah | k. A. | k. A. |
+
+Der Vorteil der Sur-Ron ist das Umfeld: Für die Light Bee gibt es Akkus, Controller, Federelemente und Ersatzteile von unzähligen Herstellern. Wer später tunen will, findet hier die meisten Teile. Die Talaria punktet ab Werk mit Fahrwerk und Bremsen. Wer günstig einsteigen will, schaut auf die Talaria X3 für 3.350 € mit 40-Ah-Akku.
+
+Die Unterschiede der Light-Bee-Generationen erklärt Voltheads im Video [Surron kaufen? Diese Unterschiede musst du vorher kennen!](https://www.youtube.com/watch?v=ACNRPsL8cEY), einen direkten Fahrvergleich von Sur-Ron X und Talaria Sting zeigt Electric Cycle Rider in [Sur Ron X vs. Talaria Sting](https://www.youtube.com/watch?v=YLd8mGYprh0).
+
+## Mittelklasse: Sur-Ron Ultra Bee gegen Talaria MX5 und Sting R {#mittelklasse}
+
+In der Mittelklasse stehen die Sur-Ron Ultra Bee und die Talaria MX5 gegeneinander. Die Ultra Bee kostet 5.060 € und nennt 12,5 kW Spitze, 6 kW Dauer, 4,07 kWh und 90 km/h. Die MX5 kostet 5.336 € und nennt 13,4 kW Spitze, 5,5 kW Dauer, 72 V mit 2,88 kWh und 95 km/h bei 72 kg.
+
+| Modell | Preis | Leistung | Akku | Reichweite | Spitze | Gewicht |
+|---|---|---|---|---|---|---|
+| Sur-Ron Ultra Bee | 5.060 € | 12,5 kW / 6 kW | 74 V / 4,07 kWh | 100 km | 90 km/h | 85 kg |
+| [Talaria MX5 kaufen](/shop/komplette-e-motos/talaria-mx5/) | 5.336 € | 13,4 kW / 5,5 kW | 72 V / 2,88 kWh | 120 km | 95 km/h | 72 kg |
+| Talaria Sting R MX4 | 4.784 € | k. A. | 60 V / 38–45 Ah | k. A. | k. A. | k. A. |
+| Talaria MX3 | 4.508 € | k. A. | 60 V / 38,4 Ah | 80 km | k. A. | 63 kg |
+
+Die Ultra Bee hat laut Hersteller den größeren Akku, die MX5 ist 13 kg leichter und etwas stärker in der Spitze. Leichter heißt im Gelände: einfacher zu werfen, weniger ermüdend auf Trails. Mehr Akku heißt: längere Sessions ohne Ladepause. Den aktuellen [Sur Ron Ultra Bee Preis](/shop/komplette-e-motos/sur-ron-ultra-bee/) findest du direkt im Shop.
+
+Zwischen beiden liegen die Talaria Sting R MX4 für 4.784 € und die MX3 für 4.508 €. Sie sind die Wahl für Fahrer, die mehr Akku als bei der XXX wollen, aber nicht die Größe einer Ultra Bee brauchen.
+
+## Oberklasse: Sur-Ron Storm Bee gegen Talaria Komodo {#oberklasse}
+
+In der Oberklasse ist der Preisunterschied am größten. Die Sur-Ron Storm Bee kostet 7.820 € und nennt 22,5 kW Spitze, 10 kW Dauer, 104 V mit 5,7 kWh, 110 km/h und 127 kg. Die Talaria Komodo kostet 5.243 € und nennt 32 kW Spitze, 8,6 kW Dauer, 97,2 V mit 4,37 kWh, 105 km/h und 98 kg.
+
+| Modell | Preis | Leistung | Akku | Reichweite | Spitze | Gewicht |
+|---|---|---|---|---|---|---|
+| [Sur Ron Storm Bee kaufen](/shop/komplette-e-motos/sur-ron-storm-bee/) | 7.820 € | 22,5 kW / 10 kW | 104 V / 5,7 kWh | 120 km | 110 km/h | 127 kg |
+| [Talaria Komodo kaufen](/shop/komplette-e-motos/talaria-komodo/) | 5.243 € | 32 kW / 8,6 kW | 97,2 V / 4,37 kWh | 115 km | 105 km/h | 98 kg |
+
+Auf dem Papier liefert die Komodo für 2.577 € weniger mehr Spitzenleistung und wiegt 29 kg weniger. Die Storm Bee hat den größeren Akku und die höhere Dauerleistung, ist aber eher ein vollwertiges Enduro-Motorrad als ein leichtes Crossbike. Wer eine leichte, starke Maschine für die Strecke sucht, findet in der Komodo das bessere Paket; wer Langstrecke im Gelände fährt, profitiert vom Storm-Bee-Akku.
+
+## Talaria vs Sur Ron: Ersatzteile, Tuning und Service {#teile}
+
+Bei Ersatzteilen und Tuning liegt Sur-Ron vorn. Die Light Bee ist seit Jahren auf dem Markt, entsprechend groß ist das Angebot an Akkus, Controllern, Federung und Verschleißteilen. Talaria holt auf, viele Teile sind aber modellspezifisch. Wer viel selbst schraubt, sollte das vor dem Kauf einplanen.
+
+Im Katalog findest du für Sur-Ron den Original-Akku, den Controller und den Gasgriff. Für beide Marken passt der [Torp TC500 Controller](/shop/akkus-ladetechnik/torp-tc500-controller-sur-ron-talaria/) für 799 € und der CNC-Gasgriff von Genuine FX für 179 €. Was beim Akku-Upgrade auf 72 V zu beachten ist, steht im Ratgeber [Lithium Akku kaufen](/magazin/lithium-akku-kaufen/).
+
+Mehr Leistung heißt mehr Verschleiß: Kette, Ritzel, Bremsbeläge und Reifen musst du bei beiden Marken öfter tauschen, wenn du tunst. Plane dafür ein Budget ein.
+
+## Welches Bike passt zu welchem Fahrer? {#wer}
+
+Die Wahl bei Sur Ron vs Talaria hängt von Körpergröße, Erfahrung und Einsatz ab. Leichte Fahrer und Einsteiger fahren die Light Bee X oder die XXX. Erfahrene Fahrer über 80 kg sind mit Ultra Bee oder MX5 besser bedient. Die großen Modelle lohnen nur, wenn du die Leistung auf einer Strecke auch nutzt.
+
+- **Einsteiger und Jugendliche ab dem passenden Alter:** Light Bee X oder Talaria XXX; für Kinder gibt es eigene Modelle im Ratgeber [Kinder Elektro Motorrad kaufen](/magazin/kinder-elektro-motorrad-kaufen/).
+- **Trail und Enduro:** Talaria MX5 wegen des geringen Gewichts, Ultra Bee für längere Touren.
+- **Motocross-Strecke:** Talaria Komodo oder Storm Bee, je nach Budget und Erfahrung.
+- **Tuner:** Sur-Ron Light Bee X wegen des größten Teilemarkts.
+
+Wer noch zwischen E-Moto und E-Motorrad mit 11 kW schwankt, findet die Klassen im Ratgeber [Elektro Motorrad 125 ccm kaufen](/magazin/elektro-motorrad-125-ccm-kaufen/).
+
+## Sur Ron vs Talaria: Kosten, Krypto-Rabatt und Zahlung {#kosten}
+
+Mit Bitcoin oder USDT sparst du 5 % direkt im Warenkorb. Daneben akzeptieren wir SEPA-Vorkasse, Klarna, iDEAL und BLIK. Die Tabelle zeigt die Ersparnis auf den Produktpreis, ohne Versand.
+
+| Modell | Preis | Ersparnis bei 5 % | Preis mit Krypto-Rabatt |
+|---|---|---|---|
+| Sur-Ron Light Bee X | 4.048 € | 202,40 € | 3.845,60 € |
+| Talaria XXX | 4.299 € | 214,95 € | 4.084,05 € |
+| Sur-Ron Ultra Bee | 5.060 € | 253 € | 4.807 € |
+| Talaria MX5 | 5.336 € | 266,80 € | 5.069,20 € |
+| Talaria Komodo | 5.243 € | 262,15 € | 4.980,85 € |
+| Sur-Ron Storm Bee | 7.820 € | 391 € | 7.429 € |
+
+Alle Modelle findest du in der Kategorie [Elektro Enduro kaufen](/shop/komplette-e-motos/). Technische Daten nennt Sur-Ron auf der [offiziellen Herstellerseite](https://www.surron.com/).
+
+## Versand, Gewährleistung und Rückgabe {#service}
+
+Wir liefern nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich; in Deutschland per Express oder per Spedition mit Hebebühne und telefonischer Avisierung. E-Motos mit Lithium-Akku über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481).
+
+Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/). Fragen zu Modell und Ausstattung beantworten wir vor dem Kauf per WhatsApp.
+
+## Fazit: Sur Ron vs Talaria – wer passt zu dir?
+
+Sur Ron vs Talaria ist keine Glaubensfrage, sondern eine Frage der Klasse. Sur-Ron gewinnt beim Teilemarkt und beim Einstieg, Talaria in der Mittel- und Oberklasse beim Preis pro Leistung. Wer zuerst die Klasse wählt und dann die Marke, kauft das passende Bike.
+
+## Häufige Fragen zu Sur Ron vs Talaria {#faq}
+
+### Surron oder Talaria: Was ist besser?
+
+Keine Marke ist generell besser. Sur-Ron hat den größeren Teilemarkt und die etablierte Light Bee X. Talaria bietet in Mittel- und Oberklasse laut Katalog oft mehr Leistung oder weniger Gewicht pro Euro, etwa die Komodo gegenüber der Storm Bee.
+
+### Ist die Talaria XXX stärker als die Sur-Ron Light Bee X?
+
+Für die Talaria XXX nennt unser Katalog keine Leistungsangabe, deshalb vergleichen wir keine Zahlen. Beide wiegen um 56 bis 57 kg und fahren mit 60 V. Die Talaria hat ab Werk Vierkolben-Bremsen mit 220-mm-Scheiben.
+
+### Welches Modell ist am günstigsten?
+
+Im Katalog ist die Talaria X3 für 3.350 € das günstigste Modell dieses Vergleichs, gefolgt von der Sur-Ron Light Bee X für 4.048 €. Mit Krypto-Zahlung sparst du jeweils 5 %.
+
+### Darf ich mit Sur-Ron oder Talaria auf die Straße?
+
+Nur mit einer Ausführung mit EU-Typgenehmigung, zum Beispiel L1e-B. Die Modelle in diesem Vergleich sind Off-Road-Ausführungen und ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt.
+
+### Passen Sur-Ron-Teile an eine Talaria?
+
+Nur teilweise. Universelle Teile wie Gasgriffe oder bestimmte Controller passen an beide, etwa der Torp TC500. Akkus, Rahmenteile und Federelemente sind meist modellspezifisch.`
   }
 ]
 
@@ -8027,133 +8423,139 @@ export const SEO = {
         description: 'Koupit elektrickou motorku 125 ccm: třída 125 (A1, 11 kW) vysvětlena, modely s cenami, pravidla L1e-B a doprava. Pouze off-road.'
       }
     },
-    'vergleich-pedelec-s-pedelec-e-moto-offroad': {
+    'sur-ron-vs-talaria': {
       'de': {
-        title: 'Pedelec, S-Pedelec oder E-Moto? Vergleich 2026',
-        description: 'Pedelec (250 W, 25 km/h), S-Pedelec und Off-Road-E-Moto im Vergleich: Leistung, Einsatzbereich und rechtliche Einordnung nach StVZO und EN 15194.'
+        primary: 'sur ron vs talaria',
+        secondary: ['talaria vs sur ron', 'surron oder talaria', 'sur ron light bee x', 'talaria mx5 kaufen', 'talaria komodo kaufen', 'sur ron ultra bee preis', 'sur ron storm bee kaufen'],
+        tags: ['talaria ersatzteile'],
+        title: 'Sur Ron vs Talaria 2026: Bestes Modell im Preisvergleich',
+        description: 'Sur Ron vs Talaria: Light Bee X, Ultra Bee und Storm Bee gegen XXX, MX5 und Komodo mit Preisen, Leistung und Gewicht. Welches E-Moto passt zu dir?'
       },
       'de-CH': {
-        title: 'Pedelec, S-Pedelec oder E-Moto? Vergleich 2026',
-        description: 'Pedelec (250 W, 25 km/h), S-Pedelec und Off-Road-E-Moto im Vergleich: Leistung, Einsatzbereich und rechtliche Einordnung nach StVZO und EN 15194.'
+        title: 'Sur Ron vs Talaria 2026: Bestes Modell im Preisvergleich',
+        description: 'Sur Ron vs Talaria: Light Bee X, Ultra Bee und Storm Bee gegen XXX, MX5 und Komodo mit Preisen, Leistung und Gewicht. Welches E-Moto passt zu dir?'
       },
       'en': {
-        title: 'Pedelec vs S-Pedelec vs E-Moto: 2026 Comparison',
-        description: 'Pedelec (250 W, 25 km/h), S-Pedelec and off-road e-moto compared: power, use and legal classification under StVZO and EN 15194.'
+        title: 'Sur Ron vs Talaria 2026: Best Model by Price & Specs',
+        description: 'Sur Ron vs Talaria: Light Bee X, Ultra Bee and Storm Bee against XXX, MX5 and Komodo with prices, power and weight. Which e-moto suits you best?'
       },
       'fr': {
-        title: 'Pedelec, S-Pedelec ou e-moto ? Comparatif 2026',
-        description: 'Pedelec (250 W, 25 km/h), S-Pedelec et e-moto tout-terrain comparés : puissance, usage et classification juridique selon StVZO et EN 15194.'
+        title: 'Sur Ron vs Talaria 2026 : meilleur modèle, prix et données',
+        description: 'Sur Ron vs Talaria : Light Bee X, Ultra Bee et Storm Bee face aux XXX, MX5 et Komodo avec prix, puissance et poids. Quelle e-moto vous convient ?'
       },
       'it': {
-        title: 'Pedelec, S-Pedelec o e-moto? Confronto 2026',
-        description: 'Pedelec (250 W, 25 km/h), S-Pedelec ed e-moto off-road a confronto: potenza, uso e classificazione giuridica secondo StVZO ed EN 15194.'
+        title: 'Sur Ron vs Talaria 2026: il miglior modello per prezzo',
+        description: 'Sur Ron vs Talaria: Light Bee X, Ultra Bee e Storm Bee contro XXX, MX5 e Komodo con prezzi, potenza e peso. Quale e-moto fa per te?'
       },
       'es': {
-        title: 'Pedelec, S-Pedelec o e-moto: comparativa 2026',
-        description: 'Pedelec (250 W, 25 km/h), S-Pedelec y e-moto off-road comparadas: potencia, uso y clasificación legal según StVZO y EN 15194.'
+        title: 'Sur Ron vs Talaria 2026: mejor modelo por precio y datos',
+        description: 'Sur Ron vs Talaria: Light Bee X, Ultra Bee y Storm Bee frente a XXX, MX5 y Komodo con precios, potencia y peso. ¿Qué e-moto encaja contigo?'
       },
       'pt': {
-        title: 'Pedelec, S-Pedelec ou e-moto: comparação 2026',
-        description: 'Pedelec (250 W, 25 km/h), S-Pedelec e e-moto off-road comparadas: potência, uso e enquadramento legal segundo StVZO e EN 15194.'
+        title: 'Sur Ron vs Talaria 2026: melhor modelo por preço e dados',
+        description: 'Sur Ron vs Talaria: Light Bee X, Ultra Bee e Storm Bee contra XXX, MX5 e Komodo com preços, potência e peso. Que e-moto é a tua?'
       },
       'nl': {
-        title: 'Pedelec, S-Pedelec of e-motor? Vergelijking 2026',
-        description: 'Pedelec (250 W, 25 km/u), S-Pedelec en off-road e-motor vergeleken: vermogen, gebruik en juridische indeling volgens StVZO en EN 15194.'
+        title: 'Sur Ron vs Talaria 2026: beste model op prijs en specs',
+        description: 'Sur Ron vs Talaria: Light Bee X, Ultra Bee en Storm Bee tegen XXX, MX5 en Komodo met prijzen, vermogen en gewicht. Welke e-moto past bij jou?'
       },
       'pl': {
-        title: 'Pedelec, S-Pedelec czy e-motor? Porównanie 2026',
-        description: 'Pedelec (250 W, 25 km/h), S-Pedelec i e-motocykl terenowy w porównaniu: moc, zastosowanie i klasyfikacja prawna wg StVZO i EN 15194.'
+        title: 'Sur Ron vs Talaria 2026: najlepszy model, ceny i dane',
+        description: 'Sur Ron vs Talaria: Light Bee X, Ultra Bee i Storm Bee kontra XXX, MX5 i Komodo z cenami, mocą i masą. Który e-moto pasuje do ciebie?'
       },
       'cs': {
-        title: 'Pedelec, S-Pedelec nebo e-moto? Srovnání 2026',
-        description: 'Pedelec (250 W, 25 km/h), S-Pedelec a terénní e-moto v porovnání: výkon, použití a právní zařazení podle StVZO a EN 15194.'
+        title: 'Sur Ron vs Talaria 2026: nejlepší model, ceny a údaje',
+        description: 'Sur Ron vs Talaria: Light Bee X, Ultra Bee a Storm Bee proti XXX, MX5 a Komodo s cenami, výkonem a hmotností. Která e-moto se hodí k vám?'
       }
     },
-    'adr-klasse-9-gefahrgutversand-lithium-batterien': {
+    'lithium-akku-kaufen': {
       'de': {
-        title: 'ADR Klasse 9: Lithium-Akkus sicher versenden (UN 3480)',
-        description: 'So werden Traktionsakkus über 100 Wh nach ADR Klasse 9 (UN 3480 / UN 3481) verpackt, gekennzeichnet und per Spedition mit Hebebühne geliefert.'
+        primary: 'lithium akku kaufen',
+        secondary: ['lithium ionen akku kaufen', 'sur ron akku', 'sur ron controller', '72v akku'],
+        tags: ['akku versand gefahrgut', '72v batterie', '72v ladegerät', 'elektro motorrad akku', '72v lithium akku', 'sur ron akku 72v', '72v lifepo4 akku', 'talaria sting akku'],
+        title: 'Lithium Akku kaufen: 72V Akku ab 1.390 € mit ADR-Versand',
+        description: 'Lithium Akku kaufen: 72V-Traktionsakkus mit Molicel-Zellen und Smart-BMS im Preisvergleich, UN 38.3 erklärt, Versand nach ADR Klasse 9. 5 % Krypto-Rabatt.'
       },
       'de-CH': {
-        title: 'ADR Klasse 9: Lithium-Akkus sicher versenden (UN 3480)',
-        description: 'So werden Traktionsakkus über 100 Wh nach ADR Klasse 9 (UN 3480 / UN 3481) verpackt, gekennzeichnet und per Spedition mit Hebebühne geliefert.'
+        title: 'Lithium Akku kaufen: 72V Akku ab 1.390 € mit ADR-Versand',
+        description: 'Lithium Akku kaufen: 72V-Traktionsakkus mit Molicel-Zellen und Smart-BMS im Preisvergleich, UN 38.3 erklärt, Versand nach ADR Klasse 9. 5 % Krypto-Rabatt.'
       },
       'en': {
-        title: 'ADR Class 9: Shipping Lithium Batteries (UN 3480)',
-        description: 'How traction batteries above 100 Wh are packed, labelled and delivered under ADR Class 9 (UN 3480 / UN 3481), by freight carrier with tail-lift.'
+        title: 'Lithium Batteries for Sale: Buy 72V Packs from €1,390',
+        description: 'Lithium batteries for sale: 72V traction packs with Molicel cells and smart BMS compared, UN 38.3 explained, ADR Class 9 freight. 5% crypto discount.'
       },
       'fr': {
-        title: 'ADR classe 9 : expédier des batteries lithium',
-        description: 'Comment les batteries de traction de plus de 100 Wh sont emballées, étiquetées et livrées selon l\'ADR classe 9 (UN 3480 / UN 3481), par transporteur avec hayon.'
+        title: 'Batterie lithium ion prix : acheter une 72 V dès 1 390 €',
+        description: 'Batterie lithium ion prix : batteries de traction 72 V à cellules Molicel et BMS comparées, UN 38.3 expliqué, transport ADR classe 9. 5 % de remise crypto.'
       },
       'it': {
-        title: 'ADR classe 9: spedizione batterie al litio',
-        description: 'Come le batterie di trazione oltre 100 Wh vengono imballate, etichettate e consegnate secondo ADR classe 9 (UN 3480 / UN 3481), con spedizioniere e sponda.'
+        title: 'Batterie al litio prezzi: compra una 72 V da 1.390 €',
+        description: 'Batterie al litio prezzi: batterie di trazione 72 V con celle Molicel e BMS a confronto, UN 38.3 spiegato, spedizione ADR classe 9. 5 % di sconto cripto.'
       },
       'es': {
-        title: 'ADR clase 9: envío de baterías de litio',
-        description: 'Cómo se embalan, etiquetan y entregan las baterías de tracción de más de 100 Wh según ADR clase 9 (UN 3480 / UN 3481), con transportista y plataforma elevadora.'
+        title: 'Baterías de litio precio: compra una 72 V desde 1.390 €',
+        description: 'Baterías de litio precio: baterías de tracción 72 V con celdas Molicel y BMS comparadas, UN 38.3 explicado, envío ADR clase 9. 5 % de descuento cripto.'
       },
       'pt': {
-        title: 'ADR classe 9: envio de baterias de lítio',
-        description: 'Como as baterias de tração acima de 100 Wh são embaladas, etiquetadas e entregues segundo ADR classe 9 (UN 3480 / UN 3481), com transportadora e plataforma.'
+        title: 'Baterias de lítio preço: compre uma 72 V desde 1.390 €',
+        description: 'Baterias de lítio preço: baterias de tração 72 V com células Molicel e BMS comparadas, UN 38.3 explicado, envio ADR classe 9. 5 % de desconto cripto.'
       },
       'nl': {
-        title: 'ADR klasse 9: lithiumaccu\'s veilig verzenden',
-        description: 'Hoe tractieaccu\'s boven 100 Wh volgens ADR klasse 9 (UN 3480 / UN 3481) worden verpakt, gelabeld en met een vrachtwagen met laadklep geleverd.'
+        title: 'Lithium accu kopen: 72V-accu vanaf 1.390 € met ADR',
+        description: 'Lithium accu kopen: 72V-tractieaccu\'s met Molicel-cellen en slim BMS vergeleken, UN 38.3 uitgelegd, verzending volgens ADR klasse 9. 5 % cryptokorting.'
       },
       'pl': {
-        title: 'ADR klasa 9: wysyłka akumulatorów litowych',
-        description: 'Jak akumulatory trakcyjne powyżej 100 Wh są pakowane, oznaczane i dostarczane zgodnie z ADR klasa 9 (UN 3480 / UN 3481) przez spedycję z windą załadowczą.'
+        title: 'Akumulator litowy 72V: kup od 1 390 € z wysyłką ADR',
+        description: 'Akumulator litowy 72V: akumulatory trakcyjne z ogniwami Molicel i BMS w porównaniu, UN 38.3 wyjaśnione, wysyłka ADR klasa 9. 5 % rabatu za krypto.'
       },
       'cs': {
-        title: 'ADR třída 9: přeprava lithiových baterií',
-        description: 'Jak se trakční baterie nad 100 Wh balí, označují a dodávají podle ADR třídy 9 (UN 3480 / UN 3481) spedicí s hydraulickým čelem.'
+        title: 'Lithiová baterie 72V: kupte od 1 390 € s dopravou ADR',
+        description: 'Lithiová baterie 72V: trakční baterie s články Molicel a BMS v porovnání, UN 38.3 vysvětleno, doprava podle ADR třída 9. Sleva 5 % za kryptoměny.'
       }
     },
-    'stvzo-recht-e-moto-pedelec-deutschland-2026': {
+    'talaria-strassenzulassung': {
       'de': {
         primary: 'talaria straßenzulassung',
-        secondary: ['sur ron zulassung', 'e dirt bike straßenzulassung', 'talaria straßenzulassung ratgeber', 'talaria straßenzulassung erklärt', 'talaria straßenzulassung überblick'],
-        tags: ['e-moto regeln', 'e-moto gesetz', 'e-moto versicherung', 'e-moto kennzeichen', 'e-moto bußgeld', 'e-moto voraussetzungen', 'e-moto stvzo', 'e-moto l1e', 'e-moto privatgelände', 'e-moto coc papiere'],
-        title: 'Talaria Straßenzulassung? StVZO, L1e & Pedelec erklärt',
-        description: 'Talaria und Sur-Ron haben ohne L1e-B CoC keine Straßenzulassung. Was StVZO, EN 15194 und der Betrieb auf Privatgelände für E-Motos bedeuten.'
+        secondary: ['sur ron zulassung', 'e dirt bike straßenzulassung', 'sur ron light bee l1e', 'surron ultra bee l1e', 'talaria xxx', 'talaria sting r', 'surron straßenzulassung'],
+        tags: ['sur ron l1e', 'talaria l1e', 'e dirt bike mit straßenzulassung'],
+        title: 'Talaria Straßenzulassung 2026: L1e-Version richtig kaufen',
+        description: 'Talaria Straßenzulassung: Welche Talaria und Sur-Ron eine L1e-B-Zulassung haben, was Kennzeichen, Versicherung und Führerschein kosten. Nur mit CoC.'
       },
       'de-CH': {
-        title: 'Talaria Strassenzulassung? StVZO, L1e & Pedelec erklärt',
-        description: 'Talaria und Sur-Ron haben ohne L1e-B CoC keine Strassenzulassung. Was StVZO, EN 15194 und der Betrieb auf Privatgelände für E-Motos bedeuten.'
+        title: 'Talaria Strassenzulassung 2026: L1e-Version richtig kaufen',
+        description: 'Talaria Strassenzulassung: Welche Talaria und Sur-Ron eine L1e-B-Zulassung haben, was Kennzeichen, Versicherung und Führerschein kosten. Nur mit CoC.'
       },
       'en': {
-        title: 'Talaria Road Approval? StVZO, L1e & Pedelec Explained',
-        description: 'Without an L1e-B CoC, Talaria and Sur-Ron have no road approval. What StVZO, EN 15194 and private-land use mean for e-motos in Germany and the EU.'
+        title: 'Talaria Road Legal 2026: Buy the Right L1e Version',
+        description: 'Is a Talaria road legal? Which Talaria and Sur-Ron models have L1e-B approval, what plates, insurance and licence cost, and why MX models stay off-road.'
       },
       'fr': {
-        title: 'Talaria homologation route ? StVZO, L1e & pedelec',
-        description: 'Sans CoC L1e-B, Talaria et Sur-Ron n\'ont pas d\'homologation routière. Ce que StVZO, EN 15194 et l\'usage sur terrain privé impliquent pour les e-motos.'
+        title: 'Talaria homologué 2026 : acheter la bonne version L1e',
+        description: 'Talaria homologué ? Quels Talaria et Sur-Ron ont une réception L1e-B, ce que coûtent plaque, assurance et permis, et pourquoi les MX restent off-road.'
       },
       'it': {
-        title: 'Talaria omologazione stradale? StVZO, L1e e pedelec',
-        description: 'Senza CoC L1e-B, Talaria e Sur-Ron non hanno omologazione stradale. Cosa significano StVZO, EN 15194 e uso su terreno privato per le e-moto.'
+        title: 'Talaria omologata 2026: compra la versione L1e giusta',
+        description: 'Talaria omologata? Quali Talaria e Sur-Ron hanno l\'omologazione L1e-B, costi di contrassegno, assicurazione e patente, e perché i MX restano off-road.'
       },
       'es': {
-        title: '¿Talaria homologada? StVZO, L1e y pedelec explicados',
-        description: 'Sin CoC L1e-B, Talaria y Sur-Ron no tienen homologación para la vía pública. Qué implican StVZO, EN 15194 y el uso en terreno privado para las e-motos.'
+        title: 'Talaria homologada 2026: compra la versión L1e correcta',
+        description: '¿Talaria homologada? Qué Talaria y Sur-Ron tienen homologación L1e-B, cuánto cuestan placa, seguro y permiso, y por qué los MX se quedan off-road.'
       },
       'pt': {
-        title: 'Talaria homologada? StVZO, L1e e pedelec explicados',
-        description: 'Sem CoC L1e-B, Talaria e Sur-Ron não têm homologação para via pública. O que StVZO, EN 15194 e o uso em terreno privado significam para as e-motos.'
+        title: 'Talaria homologada 2026: compre a versão L1e certa',
+        description: 'Talaria homologada? Que Talaria e Sur-Ron têm homologação L1e-B, quanto custam placa, seguro e carta, e porque os modelos MX ficam off-road.'
       },
       'nl': {
-        title: 'Talaria wegtoelating? StVZO, L1e & pedelec uitgelegd',
-        description: 'Zonder L1e-B CoC hebben Talaria en Sur-Ron geen wegtoelating. Wat StVZO, EN 15194 en gebruik op privéterrein betekenen voor e-motoren.'
+        title: 'Talaria wegtoelating 2026: koop de juiste L1e-versie',
+        description: 'Talaria wegtoelating? Welke Talaria en Sur-Ron een L1e-B-toelating hebben, wat plaatje, verzekering en rijbewijs kosten en waarom MX-modellen offroad blijven.'
       },
       'pl': {
-        title: 'Talaria homologacja drogowa? StVZO, L1e i pedelec',
-        description: 'Bez L1e-B CoC Talaria i Sur-Ron nie mają homologacji drogowej. Co oznaczają StVZO, EN 15194 i jazda na terenie prywatnym dla e-motocykli.'
+        title: 'Talaria homologacja drogowa 2026: kup właściwą L1e',
+        description: 'Talaria homologacja drogowa: które Talaria i Sur-Ron mają homologację L1e-B, ile kosztują tablica, OC i prawo jazdy, i dlaczego MX zostają off-road.'
       },
       'cs': {
-        title: 'Talaria silniční homologace? StVZO, L1e a pedelec',
-        description: 'Bez L1e-B CoC nemají Talaria a Sur-Ron silniční homologaci. Co znamenají StVZO, EN 15194 a provoz na soukromém pozemku pro e-motorky.'
+        title: 'Talaria silniční homologace 2026: kupte správnou L1e',
+        description: 'Talaria silniční homologace: které Talaria a Sur-Ron mají homologaci L1e-B, kolik stojí značka, pojištění a řidičák a proč modely MX zůstávají off-road.'
       }
     }
   }

@@ -495,19 +495,19 @@ const de = {
   ],
   posts: [
     {
-      slug: 'stvzo-recht-e-moto-pedelec-deutschland-2026',
+      slug: 'talaria-strassenzulassung',
       title: 'StVZO, Pedelec & E-Moto: Rechtliche Fakten für Deutschland & EU 2026',
       excerpt: 'Wann ist ein E-Bike legal? Alles zu EN 15194, 250W Begrenzung, Daumengas-Verbot, L1e-B Typgenehmigungen und Fahren auf Privatgelände.',
       category: 'Rechtsleitfaden'
     },
     {
-      slug: 'adr-klasse-9-gefahrgutversand-lithium-batterien',
+      slug: 'lithium-akku-kaufen',
       title: 'Lithium-Akkus & Gefahrgutlogistik nach ADR Klasse 9 (UN 3480)',
       excerpt: 'Warum Traktionsbatterien über 100Wh strengen Gefahrgut-Vorschriften unterliegen und wie wir zertifizierten Speditionsversand sicherstellen.',
       category: 'Gefahrgut & Technik'
     },
     {
-      slug: 'vergleich-pedelec-s-pedelec-e-moto-offroad',
+      slug: 'pedelec-s-kaufen-s-pedelec-45-kmh',
       title: 'Vergleich 2026: Pedelec vs. S-Pedelec vs. High-Torque E-Moto',
       excerpt: 'Leistung, Rechtslage, Kosten und Einsatzzwecke: Der neutrale Leitfaden zur Wahl des richtigen Antriebssystems für Alltag oder Rennstrecke.',
       category: 'Kaufberatung'
@@ -1035,19 +1035,19 @@ const en = {
   ],
   posts: [
     {
-      slug: 'stvzo-recht-e-moto-pedelec-deutschland-2026',
+      slug: 'talaria-strassenzulassung',
       title: 'Road Legality, Pedelec & E-Moto: Facts for Europe 2026',
       excerpt: 'When is an e-bike legal? Everything about EN 15194, 250W limits, throttle bans, L1e-B type approval, and private property use.',
       category: 'Legal Guide'
     },
     {
-      slug: 'adr-klasse-9-gefahrgutversand-lithium-batterien',
+      slug: 'lithium-akku-kaufen',
       title: 'Lithium Batteries & ADR Class 9 Hazmat Logistics (UN 3480)',
       excerpt: 'Why traction batteries over 100Wh are subject to strict dangerous goods regulations and how we ensure certified freight delivery.',
       category: 'Hazmat & Tech'
     },
     {
-      slug: 'vergleich-pedelec-s-pedelec-e-moto-offroad',
+      slug: 'pedelec-s-kaufen-s-pedelec-45-kmh',
       title: '2026 Comparison: Pedelec vs. S-Pedelec vs. High-Torque E-Moto',
       excerpt: 'Power, legal status, costs, and use cases: The neutral guide to choosing the right drivetrain for commuting or racing.',
       category: 'Buying Guide'
@@ -1355,13 +1355,13 @@ const fr = createDictionary({
   ],
   posts: [
     {
-      slug: 'stvzo-recht-e-moto-pedelec-deutschland-2026',
+      slug: 'talaria-strassenzulassung',
       title: 'Législation Route, Pedelec & E-Moto : Faits pour l\'Europe 2026',
       excerpt: 'Quand un vélo électrique est-il légal ? Tout sur l\'EN 15194, les limites de 250W et l\'usage sur terrain privé.',
       category: "Guide Juridique"
     },
     {
-      slug: 'adr-klasse-9-gefahrgutversand-lithium-batterien',
+      slug: 'lithium-akku-kaufen',
       title: 'Batteries Lithium & Logistique ADR Classe 9 (UN 3480)',
       excerpt: "Pourquoi les batteries de traction de plus de 100 Wh sont soumises à des réglementations strictes sur les matières dangereuses.",
       category: "Technique & ADR"
@@ -1648,13 +1648,13 @@ const it = createDictionary({
   ],
   posts: [
     {
-      slug: 'stvzo-recht-e-moto-pedelec-deutschland-2026',
+      slug: 'talaria-strassenzulassung',
       title: 'Legislazione Stradale, Pedelec & E-Moto: Fatti per l\'Europa 2026',
       excerpt: 'Quando una bici elettrica è legale? Tutto su EN 15194, limiti 250W e uso su terreno privato.',
       category: "Guida Legale"
     },
     {
-      slug: 'adr-klasse-9-gefahrgutversand-lithium-batterien',
+      slug: 'lithium-akku-kaufen',
       title: 'Batterie al Litio & Logistica ADR Classe 9 (UN 3480)',
       excerpt: "Perché le batterie di trazione sopra i 100 Wh sono soggette a rigide normative sulle merci pericolose.",
       category: "Tecnica & ADR"
@@ -1941,13 +1941,13 @@ const es = createDictionary({
   ],
   posts: [
     {
-      slug: 'stvzo-recht-e-moto-pedelec-deutschland-2026',
+      slug: 'talaria-strassenzulassung',
       title: 'Legislación Vial, Pedelec & E-Moto: Datos para Europa 2026',
       excerpt: '¿Cuándo es legal una bici eléctrica? Todo sobre EN 15194, límites 250W y uso en terreno privado.',
       category: "Guía Legal"
     },
     {
-      slug: 'adr-klasse-9-gefahrgutversand-lithium-batterien',
+      slug: 'lithium-akku-kaufen',
       title: 'Baterías de Litio & Logística ADR Clase 9 (UN 3480)',
       excerpt: "Por qué las baterías de tracción de más de 100 Wh están sujetas a estrictas normativas sobre mercancías peligrosas.",
       category: "Técnica & ADR"
@@ -2234,13 +2234,13 @@ const pt = createDictionary({
   ],
   posts: [
     {
-      slug: 'stvzo-recht-e-moto-pedelec-deutschland-2026',
+      slug: 'talaria-strassenzulassung',
       title: 'Legislação Rodoviária, Pedelec & E-Moto: Dados para Europa 2026',
       excerpt: 'Quando é legal uma bicicleta elétrica? Tudo sobre EN 15194, limites 250W e uso em terreno privado.',
       category: "Guia Legal"
     },
     {
-      slug: 'adr-klasse-9-gefahrgutversand-lithium-batterien',
+      slug: 'lithium-akku-kaufen',
       title: 'Baterias de Lítio & Logística ADR Classe 9 (UN 3480)',
       excerpt: "Por que as baterias de tração de mais de 100 Wh estão sujeitas a normas rigorosas sobre mercadorias perigosas.",
       category: "Técnica & ADR"
@@ -2527,13 +2527,13 @@ const nl = createDictionary({
   ],
   posts: [
     {
-      slug: 'stvzo-recht-e-moto-pedelec-deutschland-2026',
+      slug: 'talaria-strassenzulassung',
       title: 'Wegwetgeving, Pedelec & E-Moto: Feiten voor Europa 2026',
       excerpt: 'Wanneer is een e-bike legaal? Alles over EN 15194, 250W limieten en gebruik op privéterrein.',
       category: "Juridische Gids"
     },
     {
-      slug: 'adr-klasse-9-gefahrgutversand-lithium-batterien',
+      slug: 'lithium-akku-kaufen',
       title: 'Lithium Accu\'s & ADR Klasse 9 Logistiek (UN 3480)',
       excerpt: "Waarom tractie-accu's boven 100 Wh onder strenge regelgeving voor gevaarlijke goederen vallen.",
       category: "Techniek & ADR"
@@ -2820,13 +2820,13 @@ const pl = createDictionary({
   ],
   posts: [
     {
-      slug: 'stvzo-recht-e-moto-pedelec-deutschland-2026',
+      slug: 'talaria-strassenzulassung',
       title: 'Przepisy Drogowe, Pedelec & E-Moto: Fakty dla Europy 2026',
       excerpt: 'Kiedy rower elektryczny jest legalny? Wszystko o EN 15194, limitach 250W i użytkowaniu na terenie prywatnym.',
       category: "Poradnik Prawny"
     },
     {
-      slug: 'adr-klasse-9-gefahrgutversand-lithium-batterien',
+      slug: 'lithium-akku-kaufen',
       title: 'Baterie Litowe & Logistyka ADR Klasa 9 (UN 3480)',
       excerpt: "Dlaczego baterie trakcyjne powyżej 100 Wh podlegają surowym przepisom dotyczącym towarów niebezpiecznych.",
       category: "Technika & ADR"
@@ -3113,13 +3113,13 @@ const cs = createDictionary({
   ],
   posts: [
     {
-      slug: 'stvzo-recht-e-moto-pedelec-deutschland-2026',
+      slug: 'talaria-strassenzulassung',
       title: 'Silniční Předpisy, Pedelec & E-Moto: Fakta pro Evropu 2026',
       excerpt: 'Kdy je elektrokolo legální? Vše o EN 15194, limitech 250W a použití na soukromém pozemku.',
       category: "Právní Průvodce"
     },
     {
-      slug: 'adr-klasse-9-gefahrgutversand-lithium-batterien',
+      slug: 'lithium-akku-kaufen',
       title: 'Lithiové Baterie & Logistika ADR Třída 9 (UN 3480)',
       excerpt: "Proč trakční baterie nad 100 Wh podléhají přísným předpisům o nebezpečném zboží.",
       category: "Technika & ADR"
