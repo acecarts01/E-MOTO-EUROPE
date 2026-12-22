@@ -6860,6 +6860,12 @@ export const SEO = {
         secondary: ['elektricke enduro cena', 'koupit elektricke enduro', 'elektricke enduro prodej', 'elektricke enduro akce', 'elektricke enduro e-shop'],
         title: 'Elektrické enduro – cena a prodej | E-MOTO EUROPE',
         description: 'Elektrické enduro a motokros: cena a prodej offroad e-moto výhradně pro soukromé pozemky a tratě (off-road only). Doprava spedicí po celé EU.'
+      },
+      'pt': {
+        primary: 'motas elétricas preços',
+        secondary: ['motas elétricas', 'motas elétricas baratas', 'motos elétricas portugal preços'],
+        title: 'Motas elétricas preços – Off-road | E-MOTO EUROPE',
+        description: 'Motas elétricas: preços de motos cross e enduro elétricas, exclusivamente para terreno privado e pista (off-road only). Envio por transportadora para a UE.'
       }
     },
     'e-bike-umbausaetze': {
@@ -6892,6 +6898,32 @@ export const SEO = {
         secondary: ['bafang zestaw cena', 'kup bafang zestaw', 'bafang zestaw sklep', 'bafang zestaw sprzedaż', 'bafang zestaw promocja'],
         title: 'Bafang zestaw – zestawy konwersji e-bike | E-MOTO EUROPE',
         description: 'Bafang zestaw: zestawy konwersji pedelec 250 W (EN 15194) i zestawy offroad do 5000 W wyłącznie na teren prywatny. Wysyłka do całej UE.'
+      },
+      'de-CH': {
+        // no Semrush keyword passes KD 1-28 / vol >= 10 here (checked 22 Dec 2026)
+        title: 'E-Bike Umbausatz – Kits & Motoren | E-MOTO EUROPE',
+        description: 'E-Bike Umbausätze und Motoren: 250-W-Pedelec-Kits nach EN 15194 und Offroad-Kits 1000–5000 W nur für Privatgelände. Lieferung in die Schweiz.'
+      },
+      'fr': {
+        // no Semrush keyword passes KD 1-28 / vol >= 10 here (checked 22 Dec 2026)
+        title: 'Kits de conversion vélo électrique | E-MOTO EUROPE',
+        description: 'Kits de conversion pour vélo électrique : kits pedelec 250 W selon EN 15194 et kits off-road 1000–5000 W réservés au terrain privé. Livraison UE et Suisse.'
+      },
+      'es': {
+        // no Semrush keyword passes KD 1-28 / vol >= 10 here (checked 22 Dec 2026)
+        title: 'Kits de conversión e-bike – Motores | E-MOTO EUROPE',
+        description: 'Kits de conversión para e-bike: kits pedelec de 250 W según EN 15194 y kits off-road de 1000–5000 W solo para terreno privado. Envío a la UE y Suiza.'
+      },
+      'pt': {
+        // no Semrush keyword passes KD 1-28 / vol >= 10 here (checked 22 Dec 2026)
+        title: 'Kits de conversão e-bike – Motores | E-MOTO EUROPE',
+        description: 'Kits de conversão para bicicleta elétrica: kits pedelec de 250 W segundo EN 15194 e kits off-road de 1000–5000 W só para terreno privado. Envio UE.'
+      },
+      'cs': {
+        primary: 'motorovy kit na kolo',
+        secondary: [],
+        title: 'Motorový kit na kolo – Přestavba | E-MOTO EUROPE',
+        description: 'Motorový kit na kolo: pedelec sady 250 W podle EN 15194 a offroad sady 1000–5000 W pouze pro soukromé pozemky. Doprava do celé EU a Švýcarska.'
       }
     },
     'akkus-ladetechnik': {
@@ -6942,6 +6974,17 @@ export const SEO = {
         secondary: ['kup bateria do roweru elektrycznego', 'bateria do roweru elektrycznego sklep', 'bateria do roweru elektrycznego sprzedaż', 'bateria do roweru elektrycznego promocja', 'zamów bateria do roweru elektrycznego'],
         title: 'Bateria do roweru elektrycznego cena | E-MOTO EUROPE',
         description: 'Bateria do roweru elektrycznego: ceny akumulatorów litowych 52V, 60V i 72V ze smart BMS. Wysyłka jako towar niebezpieczny ADR klasa 9 (UN 3480).'
+      },
+      'pt': {
+        // no Semrush keyword passes KD 1-28 / vol >= 10 here (checked 22 Dec 2026)
+        title: 'Baterias e carregadores (ADR 9) | E-MOTO EUROPE',
+        description: 'Baterias de lítio 52 V, 60 V e 72 V com BMS e carregadores rápidos. Transporte de mercadorias perigosas ADR classe 9 (UN 3480 / UN 3481) por transportadora.'
+      },
+      'cs': {
+        primary: 'nabíječka na elektrokolo',
+        secondary: [],
+        title: 'Nabíječka na elektrokolo a baterie | E-MOTO EUROPE',
+        description: 'Nabíječka na elektrokolo a lithiové baterie 52 V, 60 V a 72 V s BMS. Přeprava nebezpečného zboží ADR třídy 9 (UN 3480 / UN 3481) spedicí po EU.'
       }
     },
     'komponenten-drivetrain': {
@@ -6950,6 +6993,52 @@ export const SEO = {
         secondary: ['sur ron ersatzteile kaufen', 'sur ron ersatzteile preis', 'sur ron ersatzteile günstig', 'sur ron ersatzteile angebot', 'sur ron ersatzteile online bestellen'],
         title: 'Sur-Ron Ersatzteile – Controller & Gasgriffe | E-MOTO EUROPE',
         description: 'Sur-Ron Ersatzteile kaufen: Controller, CNC-Gasgriffe, Drehmomentstützen und Kettenkits. Offroad- und Tuning-Teile, nicht zulässig im Geltungsbereich der StVZO.'
+      },
+      'de-CH': {
+        // no Semrush keyword passes KD 1-28 / vol >= 10 here (checked 22 Dec 2026)
+        title: 'Sur-Ron Teile – Controller & Gasgriffe | E-MOTO EUROPE',
+        description: 'Sur-Ron Teile: programmierbarer Controller, Gasgriffe und CNC-Gasgriff für Offroad E-Motos, nur für Privatgelände und Rennstrecken. Versand in die Schweiz.'
+      },
+      'en': {
+        primary: 'sur ron parts',
+        secondary: [],
+        title: 'Sur-Ron Parts – Controllers & Throttles | E-MOTO EUROPE',
+        description: 'Sur Ron parts: programmable controller, throttles and a CNC throttle for off-road e-motos, for private land and race tracks only. Shipped to UK, EU and CH.'
+      },
+      'fr': {
+        // no Semrush keyword passes KD 1-28 / vol >= 10 here (checked 22 Dec 2026)
+        title: 'Pièces Sur-Ron – Contrôleur & gâchettes | E-MOTO EUROPE',
+        description: 'Pièces Sur-Ron : contrôleur Sur-Ron programmable, poignées d’accélérateur et poignée CNC pour e-motos tout-terrain, réservées au terrain privé et au circuit.'
+      },
+      'it': {
+        // no Semrush keyword passes KD 1-28 / vol >= 10 here (checked 22 Dec 2026)
+        title: 'Ricambi Sur-Ron – Centralina e acceleratori | E-MOTO EUROPE',
+        description: 'Ricambi Sur-Ron: centralina programmabile, acceleratori e acceleratore CNC per e-moto off-road, solo per terreni privati e piste. Spedizione UE e Svizzera.'
+      },
+      'es': {
+        // no Semrush keyword passes KD 1-28 / vol >= 10 here (checked 22 Dec 2026)
+        title: 'Recambios Sur-Ron – Controlador | E-MOTO EUROPE',
+        description: 'Recambios Sur-Ron: controlador Sur-Ron programable, aceleradores y acelerador CNC para e-motos off-road, solo para terreno privado y circuito. Envío UE y Suiza.'
+      },
+      'pt': {
+        // no Semrush keyword passes KD 1-28 / vol >= 10 here (checked 22 Dec 2026)
+        title: 'Peças Sur-Ron – Controlador e acelerador | E-MOTO EUROPE',
+        description: 'Peças Sur-Ron: controlador Sur-Ron programável, aceleradores e acelerador CNC para e-motos off-road, só para terreno privado e pista. Envio para a UE e Suíça.'
+      },
+      'nl': {
+        // no Semrush keyword passes KD 1-28 / vol >= 10 here (checked 22 Dec 2026)
+        title: 'Sur-Ron onderdelen – Controller & gas | E-MOTO EUROPE',
+        description: 'Sur-Ron onderdelen: programmeerbare controller, gashendels en CNC-gashendel voor offroad e-moto’s, uitsluitend voor privéterrein en circuit. Levering EU.'
+      },
+      'pl': {
+        // no Semrush keyword passes KD 1-28 / vol >= 10 here (checked 22 Dec 2026)
+        title: 'Części Sur-Ron – Sterownik i manetki | E-MOTO EUROPE',
+        description: 'Części Sur-Ron: programowalny sterownik Sur-Ron, manetki gazu i manetka CNC do e-motocykli offroad, wyłącznie na teren prywatny i tor. Wysyłka do całej UE.'
+      },
+      'cs': {
+        // no Semrush keyword passes KD 1-28 / vol >= 10 here (checked 22 Dec 2026)
+        title: 'Díly Sur-Ron – Řídicí jednotka a plyn | E-MOTO EUROPE',
+        description: 'Díly Sur-Ron: programovatelná řídicí jednotka Sur-Ron, plynové rukojeti a CNC plyn pro offroad e-moto, pouze pro soukromé pozemky a tratě. Doprava po celé EU.'
       }
     },
     'sicherheitsausruestung': {
@@ -6976,6 +7065,102 @@ export const SEO = {
         secondary: ['equipamento motocross preço', 'comprar equipamento motocross', 'equipamento motocross à venda', 'equipamento motocross promoção', 'loja equipamento motocross'],
         title: 'Equipamento motocross – Capacetes | E-MOTO EUROPE',
         description: 'Equipamento motocross: capacetes ECE 22.06, proteções e acessórios para e-motos todo o terreno. Envio para toda a União Europeia e para a Suíça.'
+      },
+      'de': {
+        primary: 'motocross bekleidung',
+        secondary: ['leatt helmet motocross'],
+        title: 'Motocross Bekleidung – Helme & Stiefel | E-MOTO EUROPE',
+        description: 'Motocross Bekleidung und Schutz: Leatt Helmet Motocross, Fox- und Troy-Lee-Helme nach ECE 22.06, Alpinestars-Stiefel und Protektoren. Versand EU, CH & UK.'
+      },
+      'de-CH': {
+        primary: 'motocross helm',
+        secondary: ['motocross bekleidung'],
+        title: 'Motocross Helm – Bekleidung & Schutz | E-MOTO EUROPE',
+        description: 'Motocross Helm und Motocross Bekleidung: Helme von Fox, Leatt und Troy Lee Designs, Alpinestars-Stiefel, Protektoren und Handschuhe. Lieferung in die Schweiz.'
+      },
+      'en': {
+        primary: 'motocross helmet',
+        secondary: [],
+        title: 'Motocross Helmet – Boots & Protection | E-MOTO EUROPE',
+        description: 'Motocross helmet range: Fox, Leatt, Troy Lee Designs and iXS helmets, Alpinestars and Fox boots, body protectors, gloves and a neck brace. Ships to UK & EU.'
+      },
+      'es': {
+        primary: 'casco motocross',
+        secondary: ['botas motocross baratas'],
+        title: 'Casco motocross – Botas y protecciones | E-MOTO EUROPE',
+        description: 'Casco motocross de Fox, Leatt, Troy Lee e iXS, botas de motocross Alpinestars y Fox, protectores, guantes y collarín Leatt. Envío a la UE, Suiza y Reino Unido.'
+      },
+      'pl': {
+        // no Semrush keyword passes KD 1-28 / vol >= 10 here (checked 22 Dec 2026)
+        title: 'Kaski i odzież motocrossowa | E-MOTO EUROPE',
+        description: 'Kaski motocrossowe Fox, Leatt, Troy Lee Designs i iXS, buty Alpinestars i Fox, ochraniacze, rękawice i kołnierz Leatt. Wysyłka do UE, Szwajcarii i UK.'
+      },
+      'cs': {
+        // no Semrush keyword passes KD 1-28 / vol >= 10 here (checked 22 Dec 2026)
+        title: 'Přilby a chrániče na motokros | E-MOTO EUROPE',
+        description: 'Přilby na motokros Fox, Leatt, Troy Lee Designs a iXS, boty Alpinestars a Fox, chrániče těla, rukavice a límec Leatt. Doprava do EU, Švýcarska a UK.'
+      }
+    },
+    'e-bikes-pedelecs': {
+      'de': {
+        primary: 'e bike angebot',
+        secondary: ['e bike online shop', 'e bike günstig'],
+        title: 'E-Bike Angebot – Pedelecs online kaufen | E-MOTO EUROPE',
+        description: 'E-Bike Angebot im Online Shop: Pedelecs nach EN 15194 (250 W, 25 km/h) günstig ab 582 €, E-MTB, Trekking- und Falt-E-Bikes. Versand EU, Schweiz & UK.'
+      },
+      'de-CH': {
+        primary: 'e bike online shop',
+        secondary: ['e bike angebot', 'e bike händler'],
+        title: 'E-Bike Online Shop – Pedelecs | E-MOTO EUROPE',
+        description: 'E-Bike Online Shop für die Schweiz: Pedelecs nach EN 15194 (250 W, 25 km/h), E-MTB und Trekking-E-Bikes im Angebot ab 582 €. Lieferung in die Schweiz.'
+      },
+      'en': {
+        primary: 'electric bike for sale',
+        secondary: ['cheap electric bike'],
+        title: 'Electric Bike for Sale – Pedelecs | E-MOTO EUROPE',
+        description: 'Electric bike for sale: cheap electric bikes from €582, e-MTB, trekking and folding pedelecs (250 W, 25 km/h, EN 15194). Shipped to the UK, EU and Switzerland.'
+      },
+      'fr': {
+        primary: 'velo electrique pas cher',
+        secondary: ['velo electrique promo', 'velo electrique prix', 'acheter velo electrique'],
+        title: 'Vélo électrique pas cher – Pedelecs | E-MOTO EUROPE',
+        description: 'Vélo électrique pas cher : prix dès 582 €, VTT électriques, vélos de trekking et pliants (250 W, 25 km/h, EN 15194). Livraison UE, Suisse et Royaume-Uni.'
+      },
+      'it': {
+        primary: 'bici elettrica vendita',
+        secondary: ['bici elettrica prezzo', 'bici elettrica economica'],
+        title: 'Bici elettrica vendita – Prezzi e offerte | E-MOTO EUROPE',
+        description: 'Bici elettrica in vendita online: prezzi da 582 €, e-MTB, trekking e pieghevoli economiche (250 W, 25 km/h, EN 15194). Spedizione UE, Svizzera e Regno Unito.'
+      },
+      'es': {
+        primary: 'comprar bicicleta electrica',
+        secondary: ['bicicleta electrica barata', 'bicicleta electrica oferta'],
+        title: 'Comprar bicicleta eléctrica – Ofertas | E-MOTO EUROPE',
+        description: 'Comprar bicicleta eléctrica barata: ofertas desde 582 €, e-MTB, trekking y plegables (250 W, 25 km/h, EN 15194). Envío a la UE, Suiza y Reino Unido.'
+      },
+      'nl': {
+        primary: 'beste koop elektrische fiets',
+        secondary: ['elektrische fiets aanbieding', 'elektrische fiets onder 1000 euro'],
+        title: 'Elektrische fiets beste koop – Aanbieding | E-MOTO EUROPE',
+        description: 'Beste koop elektrische fiets: aanbieding vanaf 582 €, ook een elektrische fiets onder 1000 euro, e-MTB en vouwfietsen (250 W, 25 km/h). Levering EU, CH en VK.'
+      },
+      'pl': {
+        primary: 'sklep rowery elektryczne',
+        secondary: ['rower elektryczny promocja', 'rowery elektryczne promocja'],
+        title: 'Sklep rowery elektryczne – Promocja | E-MOTO EUROPE',
+        description: 'Sklep rowery elektryczne: rower elektryczny w promocji od 582 €, e-MTB, trekkingowe i składane (250 W, 25 km/h, EN 15194). Wysyłka do UE, Szwajcarii i UK.'
+      },
+      'pt': {
+        primary: 'bicicleta eletrica preço',
+        secondary: ['bicicleta eletrica', 'ebike', 'bicicleta eletrica promoção'],
+        title: 'Bicicleta elétrica preço – Ebike | E-MOTO EUROPE',
+        description: 'Bicicleta elétrica: preço desde 582 €, ebike de montanha, trekking e dobrável (250 W, 25 km/h, EN 15194). Envio para a UE, Suíça e Reino Unido.'
+      },
+      'cs': {
+        primary: 'elektrokolo akce',
+        secondary: [],
+        title: 'Elektrokolo akce – Pedelecy online | E-MOTO EUROPE',
+        description: 'Elektrokolo v akci od 582 €: horská, trekingová i skládací elektrokola (250 W, 25 km/h, EN 15194). Sleva 5 % při platbě kryptem, doprava do EU, CH a UK.'
       }
     }
   },
