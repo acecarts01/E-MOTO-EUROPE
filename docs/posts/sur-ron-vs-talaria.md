@@ -8,7 +8,8 @@
 - Product-link secondaries: sur ron light bee x; talaria mx5 kaufen; talaria komodo kaufen; sur ron ultra bee preis; sur ron storm bee kaufen
 - Tags (1/10): talaria ersatzteile (30/3). Data gap of 9: no further unused qualifying DE keywords.
 - UK note: "sur ron vs talaria" (50/4/C) is held on /compare, whose primary is "sur ron vs talaria for sale". This guide is the editorial comparison; /compare is the tool.
-- Locale primaries: "sur ron vs talaria" in every locale (FR 20, no KD; IT 20/6/C).
+- Locale primaries: "sur ron vs talaria" in every locale (FR 20, no KD; IT 20/6/C), except ES and NL, where the measured primary is "sur ron vs" (ES 20/4/C, NL 20/5/C; the title and H1 start with it and the shared slug contains it).
+- Semrush pull 2026-12-23: ES secondaries "talaria vs sur ron" (20/14/C) and "talaria sting vs sur ron" (20/8/C, added to the mid-range H2); NL secondary "talaria vs sur ron" (20/3/C). PT "sur ron vs talaria" is C with KD 18 but volume below 10. PL ("sur ron vs" 20/6) and CZ ("sur ron vs" 10/10) list it only as I, so it is each post's one I keyword and the title stays.
 - Length: DE 1,587 words; other locales 1,546 to 1,891.
 
 ## Outbound links (opened and verified)

@@ -11238,7 +11238,7 @@ women,"E-bikes: women / men",NL,nl,held,"elektrische fiets dames",14800,46,,C,se
 women,"E-bikes: women / men",NL,nl,held,"elektrische fiets dames aanbieding",1900,47,,C,semrush,"kd>28 or n/a — copy/LSI only"
 women,"E-bikes: women / men",NL,nl,held,"elektrische fiets dames prijs",20,41,,T,semrush,"kd>28 or n/a — copy/LSI only"
 g-legal,"Guide: Talaria Straßenzulassung: L1e, Sur-Ron & Rechtslage 2026",DE,de,secondary,"surron straßenzulassung",210,10,refreshed,I,semrush,"the one I keyword (no further T/C at KD <=28)"
-g-legal,"Guide: Talaria Straßenzulassung: L1e, Sur-Ron & Rechtslage 2026",DE,de,tag,"sur ron l1e",210,7,refreshed,I,T,semrush,
+g-legal,"Guide: Talaria Straßenzulassung: L1e, Sur-Ron & Rechtslage 2026",DE,de,tag,"sur ron l1e",210,7,refreshed,"I,T",semrush,
 g-legal,"Guide: Talaria Straßenzulassung: L1e, Sur-Ron & Rechtslage 2026",DE,de,tag,"talaria l1e",90,3,refreshed,I,semrush,
 g-legal,"Guide: Talaria Straßenzulassung: L1e, Sur-Ron & Rechtslage 2026",DE,de,tag,"e dirt bike mit straßenzulassung",70,6,refreshed,I,semrush,
 g-akku,"Guide: Lithium Akku kaufen: 72V-Akkus, Preise & ADR-Versand",DE,de,primary,"lithium akku kaufen",30,18,refreshed,T,semrush,"blog /magazin/lithium-akku-kaufen/"
@@ -11247,17 +11247,17 @@ g-akku,"Guide: Lithium Akku kaufen: 72V-Akkus, Preise & ADR-Versand",DE,de,secon
 g-akku,"Guide: Lithium Akku kaufen: 72V-Akkus, Preise & ADR-Versand",DE,de,tag,"akku versand gefahrgut",20,21,refreshed,I,semrush,
 g-akku,"Guide: Lithium Akku kaufen: 72V-Akkus, Preise & ADR-Versand",DE,de,tag,"72v batterie",70,16,refreshed,I,semrush,
 g-akku,"Guide: Lithium Akku kaufen: 72V-Akkus, Preise & ADR-Versand",DE,de,tag,"72v ladegerät",50,5,refreshed,I,semrush,
-g-akku,"Guide: Lithium Akku kaufen: 72V-Akkus, Preise & ADR-Versand",DE,de,tag,"elektro motorrad akku",20,15,refreshed,I,T,semrush,
-g-akku,"Guide: Lithium Akku kaufen: 72V-Akkus, Preise & ADR-Versand",DE,de,tag,"72v lithium akku",20,8,refreshed,I,T,semrush,
-g-akku,"Guide: Lithium Akku kaufen: 72V-Akkus, Preise & ADR-Versand",DE,de,tag,"sur ron akku 72v",20,1,refreshed,I,T,semrush,
-g-akku,"Guide: Lithium Akku kaufen: 72V-Akkus, Preise & ADR-Versand",DE,de,tag,"72v lifepo4 akku",10,7,refreshed,I,T,semrush,
+g-akku,"Guide: Lithium Akku kaufen: 72V-Akkus, Preise & ADR-Versand",DE,de,tag,"elektro motorrad akku",20,15,refreshed,"I,T",semrush,
+g-akku,"Guide: Lithium Akku kaufen: 72V-Akkus, Preise & ADR-Versand",DE,de,tag,"72v lithium akku",20,8,refreshed,"I,T",semrush,
+g-akku,"Guide: Lithium Akku kaufen: 72V-Akkus, Preise & ADR-Versand",DE,de,tag,"sur ron akku 72v",20,1,refreshed,"I,T",semrush,
+g-akku,"Guide: Lithium Akku kaufen: 72V-Akkus, Preise & ADR-Versand",DE,de,tag,"72v lifepo4 akku",10,7,refreshed,"I,T",semrush,
 g-akku,"Guide: Lithium Akku kaufen: 72V-Akkus, Preise & ADR-Versand",DE,de,tag,"talaria sting akku",20,4,refreshed,I,semrush,
 g-vs,"Guide: Sur Ron vs Talaria: Modelle, Preise & Daten im Vergleich",DE,de,primary,"sur ron vs talaria",20,1,refreshed,C,semrush,"blog /magazin/sur-ron-vs-talaria/"
 g-vs,"Guide: Sur Ron vs Talaria: Modelle, Preise & Daten im Vergleich",DE,de,secondary,"talaria vs sur ron",20,1,refreshed,C,semrush,""
-g-vs,"Guide: Sur Ron vs Talaria: Modelle, Preise & Daten im Vergleich",DE,de,secondary,"surron oder talaria",20,4,refreshed,I,C,semrush,"the one I keyword (no further T/C at KD <=28)"
+g-vs,"Guide: Sur Ron vs Talaria: Modelle, Preise & Daten im Vergleich",DE,de,secondary,"surron oder talaria",20,4,refreshed,"I,C",semrush,"the one I keyword (no further T/C at KD <=28)"
 g-vs,"Guide: Sur Ron vs Talaria: Modelle, Preise & Daten im Vergleich",DE,de,tag,"talaria ersatzteile",30,3,refreshed,I,semrush,
 g-legal,"Guide (localized)",UK,en,primary,"talaria road legal",70,,,,semrush,"KD n/a in Semrush; intent unconfirmed"
-g-legal,"Guide (localized)",FR,fr,primary,"talaria homologué",90,7,refreshed,I,T,semrush,"no pure T/C at KD <=28"
+g-legal,"Guide (localized)",FR,fr,primary,"talaria homologué",90,7,refreshed,"I,T",semrush,"no pure T/C at KD <=28"
 g-legal,"Guide (localized)",IT,it,primary,"talaria omologata",20,,,,semrush,"no KD/intent data"
 g-akku,"Guide (localized)",UK,en,primary,"lithium batteries for sale",110,11,refreshed,T,semrush,""
 g-akku,"Guide (localized)",FR,fr,primary,"batterie lithium ion prix",20,9,refreshed,T,semrush,""
@@ -11265,18 +11265,37 @@ g-akku,"Guide (localized)",IT,it,primary,"batterie al litio prezzi",20,5,refresh
 g-vs,"Guide (localized)",UK,en,primary,"sur ron vs talaria",50,4,refreshed,C,semrush,"shared with /compare (held there); guide owns the informational comparison"
 g-vs,"Guide (localized)",FR,fr,primary,"sur ron vs talaria",20,,,,semrush,"no KD data"
 g-vs,"Guide (localized)",IT,it,primary,"sur ron vs talaria",20,6,refreshed,C,semrush,""
-g-legal,"Guide (localized)",ES,es,primary,"talaria homologada",,,,,translation,"no Semrush data pulled for this market (session expired)"
-g-legal,"Guide (localized)",PT,pt,primary,"talaria homologada",,,,,translation,"no Semrush data pulled for this market (session expired)"
-g-legal,"Guide (localized)",NL,nl,primary,"talaria wegtoelating",,,,,translation,"no Semrush data pulled for this market (session expired)"
-g-legal,"Guide (localized)",PL,pl,primary,"talaria homologacja drogowa",,,,,translation,"no Semrush data pulled for this market (session expired)"
-g-legal,"Guide (localized)",CS,cs,primary,"talaria silniční homologace",,,,,translation,"no Semrush data pulled for this market (session expired)"
-g-akku,"Guide (localized)",ES,es,primary,"baterías de litio precio",,,,,translation,"no Semrush data pulled for this market (session expired)"
-g-akku,"Guide (localized)",PT,pt,primary,"baterias de lítio preço",,,,,translation,"no Semrush data pulled for this market (session expired)"
-g-akku,"Guide (localized)",NL,nl,primary,"lithium accu kopen",,,,,translation,"no Semrush data pulled for this market (session expired)"
-g-akku,"Guide (localized)",PL,pl,primary,"akumulator litowy 72v",,,,,translation,"no Semrush data pulled for this market (session expired)"
-g-akku,"Guide (localized)",CS,cs,primary,"lithiová baterie 72v",,,,,translation,"no Semrush data pulled for this market (session expired)"
-g-vs,"Guide (localized)",ES,es,primary,"sur ron vs talaria",,,,,translation,"no Semrush data pulled for this market (session expired)"
-g-vs,"Guide (localized)",PT,pt,primary,"sur ron vs talaria",,,,,translation,"no Semrush data pulled for this market (session expired)"
-g-vs,"Guide (localized)",NL,nl,primary,"sur ron vs talaria",,,,,translation,"no Semrush data pulled for this market (session expired)"
-g-vs,"Guide (localized)",PL,pl,primary,"sur ron vs talaria",,,,,translation,"no Semrush data pulled for this market (session expired)"
-g-vs,"Guide (localized)",CS,cs,primary,"sur ron vs talaria",,,,,translation,"no Semrush data pulled for this market (session expired)"
+g-legal,"Guide (localized)",ES,es,primary,"sur-ron homologada",20,3,refreshed,"I,T",semrush,"no pure T/C legal term in ES at KD<=28, so a compound with T (same rule as FR); 'talaria sting r l1e' (TN 50/6) skipped because that model is not sold. Applied 2026-12-23"
+g-legal,"Guide (localized)",ES,es,secondary,"talaria homologada",,,,,translation,"not in the ES Semrush database (2026-12-23); kept in the body as a natural variant"
+g-legal,"Guide (localized)",ES,es,secondary,"talaria komodo matriculable",90,7,refreshed,I,semrush,"the post's one Informational keyword (body sentence)"
+g-akku,"Guide (localized)",ES,es,primary,"comprar baterias de litio",50,17,refreshed,T,semrush,"pure T; replaces the unmeasured translation 'baterías de litio precio'. Applied 2026-12-23"
+g-akku,"Guide (localized)",ES,es,secondary,"bateria de litio precio",20,13,refreshed,T,semrush,"H2 (catalogue section)"
+g-akku,"Guide (localized)",ES,es,secondary,"comprar bateria de litio",20,21,refreshed,T,semrush,"H2 (comparison section)"
+g-akku,"Guide (localized)",ES,es,secondary,"precio bateria litio moto electrica",20,5,refreshed,T,semrush,"H2 (costs section, added 2026-12-23)"
+g-vs,"Guide (localized)",ES,es,primary,"sur ron vs",20,4,refreshed,C,semrush,"pure C; title and H1 start with it and the shared slug sur-ron-vs-talaria contains it"
+g-vs,"Guide (localized)",ES,es,secondary,"talaria vs sur ron",20,14,refreshed,C,semrush,"H2 (parts section)"
+g-vs,"Guide (localized)",ES,es,secondary,"talaria sting vs sur ron",20,8,refreshed,C,semrush,"H2 (mid-range section, added 2026-12-23)"
+g-legal,"Guide (localized)",PT,pt,primary,"talaria homologada",,,,,translation,"no PT term with T/C intent and volume for this topic (2026-12-23 pull); kept"
+g-akku,"Guide (localized)",PT,pt,primary,"comprar baterias de litio",20,10,refreshed,T,semrush,"pure T; replaces the unmeasured translation 'baterias de lítio preço'. Applied 2026-12-23"
+g-akku,"Guide (localized)",PT,pt,secondary,"bateria de litio preço",10,7,refreshed,T,semrush,"H2 (catalogue section)"
+g-akku,"Guide (localized)",PT,pt,secondary,"bateria de litio",590,18,refreshed,I,semrush,"the post's one Informational keyword"
+g-vs,"Guide (localized)",PT,pt,primary,"sur ron vs talaria",,18,refreshed,C,semrush,"C, KD 18, volume below the Semrush 10 floor; no other PT comparison term; kept"
+g-legal,"Guide (localized)",NL,nl,primary,"talaria wegtoelating",,,,,translation,"no NL term with T/C intent and volume (2026-12-23 pull: 'talaria kenteken' and 'talaria legaal' are IT with no volume); kept"
+g-legal,"Guide (localized)",NL,nl,secondary,"elektrische crossmotor met kenteken",70,4,refreshed,I,semrush,"the post's one Informational keyword (body, FAQ); pure I, so not used as primary"
+g-akku,"Guide (localized)",NL,nl,primary,"lithium accu kopen",110,11,refreshed,T,semrush,"pure T; the translation is now confirmed by Semrush (2026-12-23)"
+g-akku,"Guide (localized)",NL,nl,secondary,"lithium batterij kopen",40,14,refreshed,T,semrush,"H2 (costs section, added 2026-12-23)"
+g-akku,"Guide (localized)",NL,nl,secondary,"lithium ion accu kopen",20,18,refreshed,T,semrush,"H2 (comparison section)"
+g-akku,"Guide (localized)",NL,nl,secondary,"surron accu",20,9,refreshed,C,semrush,"FAQ question (added 2026-12-23)"
+g-akku,"Guide (localized)",NL,nl,secondary,"72v accu",50,7,refreshed,I,semrush,"the post's one Informational keyword"
+g-vs,"Guide (localized)",NL,nl,primary,"sur ron vs",20,5,refreshed,C,semrush,"pure C; title and H1 start with it and the shared slug contains it"
+g-vs,"Guide (localized)",NL,nl,secondary,"talaria vs sur ron",20,3,refreshed,C,semrush,"H2 (parts section)"
+g-legal,"Guide (localized)",PL,pl,primary,"motocykl elektryczny z homologacją",20,5,refreshed,"I,T",semrush,"no pure T/C legal term in PL, so a compound with T; replaces 'talaria homologacja drogowa' (not in the PL database). Applied 2026-12-23"
+g-akku,"Guide (localized)",PL,pl,primary,"akumulatory litowe cena",10,6,refreshed,"I,T",semrush,"no pure T/C battery term in PL with volume, so a compound with T; replaces 'akumulator litowy 72v' (IT, no volume). Applied 2026-12-23"
+g-akku,"Guide (localized)",PL,pl,secondary,"akumulator litowy",390,8,refreshed,I,semrush,"the post's one Informational keyword"
+g-vs,"Guide (localized)",PL,pl,primary,"sur ron vs talaria",,,,,translation,"PL Semrush lists only 'sur ron vs' (I 20/6), no T/C comparison term (2026-12-23); kept"
+g-vs,"Guide (localized)",PL,pl,secondary,"sur ron vs",20,6,refreshed,I,semrush,"the post's one Informational keyword (start of title)"
+g-legal,"Guide (localized)",CS,cs,primary,"sur ron homologace",20,1,refreshed,"I,T",semrush,"no pure T/C legal term in CZ, so a compound with T; replaces 'talaria silniční homologace' (not in the CZ database). Applied 2026-12-23"
+g-akku,"Guide (localized)",CS,cs,primary,"baterie 72v",10,8,refreshed,"I,T",semrush,"compound with T; already inside the existing title ""Lithiová baterie 72V"", so no copy change"
+g-akku,"Guide (localized)",CS,cs,secondary,"lithiová baterie",1300,22,refreshed,I,semrush,"the post's one Informational keyword"
+g-vs,"Guide (localized)",CS,cs,primary,"sur ron vs talaria",,11,refreshed,"I,T",semrush,"IT, KD 11, volume below the Semrush 10 floor; no other CZ comparison term; kept"
+g-vs,"Guide (localized)",CS,cs,secondary,"sur ron vs",10,10,refreshed,I,semrush,"the post's one Informational keyword (start of title)"

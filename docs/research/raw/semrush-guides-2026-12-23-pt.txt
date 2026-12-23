@@ -1,0 +1,19 @@
+# Semrush PT (db=pt), Keyword Overview bulk, refreshed 2026-12-23. keyword|intent|volume|kd ; n/a volume = Semrush has no volume (<10) for PT
+sur ron|I|3600|26
+surron|I|3600|10
+talaria|N|880|n/a (not refreshed)
+bateria de litio|I|590|18
+baterias de litio|IT|590|13
+bateria litio|I|480|18
+bateria 72v|n/a|30|n/a (refresh returned nothing)
+comprar baterias de litio|T|20|10
+sur ron l1e|n/a|20|n/a (refresh returned nothing)
+bateria de litio preço|T|10|7
+baterias de litio para mota|IT|0|0
+baterias de litio preço|T|0|3
+bateria litio mota|I|n/a|10
+bateria litio preço|T|n/a|13
+bateria mota eletrica|I|n/a|10
+comprar bateria litio|T|n/a|14
+sur ron vs talaria|C|n/a|18
+# no data at all: talaria homologada, sur ron homologada, talaria matricula, sur ron matricula, talaria l1e, sur ron light bee l1e, talaria sting r l1e, talaria legal, sur ron legal, mota eletrica homologada, mota elétrica homologada, talaria komodo l3e, talaria vs sur ron, talaria vs surron, sur ron ou talaria, sur ron vs, bateria litio mota eletrica, bateria 72v litio, bateria mota elétrica, bateria sur ron, bateria talaria, talaria preço, sur ron preço

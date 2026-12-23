@@ -6708,7 +6708,7 @@ Für den Einstieg eignet sich die Sur-Ron Light Bee X: Sie ist mit 4.048 € das
     excerpt: 'Talaria Straßenzulassung: Welche Talaria und Sur-Ron eine L1e-B-Zulassung haben, was Kennzeichen, Versicherung und Führerschein kosten. Nur mit CoC.',
     category: 'Rechtsleitfaden',
     date: '2026-02-15',
-    updated: '2026-12-22',
+    updated: '2026-12-23',
     readTime: '9 Min. Lesezeit',
     image: '/images/blog/blog-talaria-strassenzulassung.webp',
     imageAlt: 'Talaria Straßenzulassung: Warnschild an einer deutschen Landstraße als Symbol für StVZO und L1e-B',
@@ -6861,7 +6861,7 @@ Ja, wenn du ohne Kennzeichen fahren willst. Pedelec-konform nach EN 15194:2017+A
     excerpt: 'Lithium Akku kaufen: 72V-Traktionsakkus mit Molicel-Zellen und Smart-BMS im Preisvergleich, UN 38.3 erklärt, Versand nach ADR Klasse 9. 5 % Krypto-Rabatt.',
     category: 'Gefahrgut & Technik',
     date: '2026-01-28',
-    updated: '2026-12-22',
+    updated: '2026-12-23',
     readTime: '8 Min. Lesezeit',
     image: '/images/blog/blog-lithium-akku-kaufen.webp',
     imageAlt: 'Lithium Akku kaufen: Lithium-Akku mit roten Ladeklemmen als Symbol für 72V-Traktionsakkus',
@@ -7001,7 +7001,7 @@ Nein. Umbauten mit 72-V-Akku sind ausschließlich für den Einsatz auf Privatgel
     excerpt: 'Sur Ron vs Talaria: Light Bee X, Ultra Bee und Storm Bee gegen XXX, MX5 und Komodo mit Preisen, Leistung und Gewicht. Welches E-Moto passt zu dir?',
     category: 'Kaufberatung',
     date: '2026-01-10',
-    updated: '2026-12-22',
+    updated: '2026-12-23',
     readTime: '7 Min. Lesezeit',
     image: '/images/blog/blog-sur-ron-vs-talaria.webp',
     imageAlt: 'Sur Ron vs Talaria: Sur-Ron Light Bee X und Talaria XXX nebeneinander auf weißem Hintergrund',
@@ -8493,20 +8493,20 @@ export const SEO = {
         description: 'Batterie al litio prezzi: batterie di trazione 72 V con celle Molicel e BMS a confronto, UN 38.3 spiegato, spedizione ADR classe 9. 5 % di sconto cripto.'
       },
       'es': {
-        title: 'Baterías de litio precio: compra una 72 V desde 1.390 €',
-        description: 'Baterías de litio precio: baterías de tracción 72 V con celdas Molicel y BMS comparadas, UN 38.3 explicado, envío ADR clase 9. 5 % de descuento cripto.'
+        title: 'Comprar baterías de litio: 72 V desde 1.390 € y envío ADR',
+        description: 'Comprar baterías de litio de 72 V: celdas Molicel y BMS comparadas, UN 38.3 explicado, envío según ADR clase 9 y 5 % de descuento por pago en cripto.'
       },
       'pt': {
-        title: 'Baterias de lítio preço: compre uma 72 V desde 1.390 €',
-        description: 'Baterias de lítio preço: baterias de tração 72 V com células Molicel e BMS comparadas, UN 38.3 explicado, envio ADR classe 9. 5 % de desconto cripto.'
+        title: 'Comprar baterias de lítio: 72 V desde 1.390 € e envio ADR',
+        description: 'Comprar baterias de lítio de 72 V: células Molicel e BMS comparadas, UN 38.3 explicado, envio segundo o ADR classe 9 e 5 % de desconto em cripto.'
       },
       'nl': {
         title: 'Lithium accu kopen: 72V-accu vanaf 1.390 € met ADR',
         description: 'Lithium accu kopen: 72V-tractieaccu\'s met Molicel-cellen en slim BMS vergeleken, UN 38.3 uitgelegd, verzending volgens ADR klasse 9. 5 % cryptokorting.'
       },
       'pl': {
-        title: 'Akumulator litowy 72V: kup od 1 390 € z wysyłką ADR',
-        description: 'Akumulator litowy 72V: akumulatory trakcyjne z ogniwami Molicel i BMS w porównaniu, UN 38.3 wyjaśnione, wysyłka ADR klasa 9. 5 % rabatu za krypto.'
+        title: 'Akumulatory litowe cena: kup 72V od 1 390 €, wysyłka ADR',
+        description: 'Akumulatory litowe cena: akumulator litowy 72V od 1 390 €, ogniwa Molicel i BMS w porównaniu, UN 38.3 wyjaśnione, wysyłka ADR klasa 9, 5 % rabatu za krypto.'
       },
       'cs': {
         title: 'Lithiová baterie 72V: kupte od 1 390 € s dopravou ADR',
@@ -8538,8 +8538,8 @@ export const SEO = {
         description: 'Talaria omologata? Quali Talaria e Sur-Ron hanno l\'omologazione L1e-B, costi di contrassegno, assicurazione e patente, e perché i MX restano off-road.'
       },
       'es': {
-        title: 'Talaria homologada 2026: compra la versión L1e correcta',
-        description: '¿Talaria homologada? Qué Talaria y Sur-Ron tienen homologación L1e-B, cuánto cuestan placa, seguro y permiso, y por qué los MX se quedan off-road.'
+        title: 'Sur-Ron homologada y Talaria 2026: compra la versión L1e',
+        description: '¿Sur-Ron homologada o Talaria? Qué modelos tienen homologación L1e-B, cuánto cuestan placa, seguro y permiso, y por qué los MX se quedan off-road.'
       },
       'pt': {
         title: 'Talaria homologada 2026: compre a versão L1e certa',
@@ -8550,12 +8550,12 @@ export const SEO = {
         description: 'Talaria wegtoelating? Welke Talaria en Sur-Ron een L1e-B-toelating hebben, wat plaatje, verzekering en rijbewijs kosten en waarom MX-modellen offroad blijven.'
       },
       'pl': {
-        title: 'Talaria homologacja drogowa 2026: kup właściwą L1e',
-        description: 'Talaria homologacja drogowa: które Talaria i Sur-Ron mają homologację L1e-B, ile kosztują tablica, OC i prawo jazdy, i dlaczego MX zostają off-road.'
+        title: 'Motocykl elektryczny z homologacją 2026: kup wersję L1e',
+        description: 'Motocykl elektryczny z homologacją: które Talaria i Sur-Ron mają homologację L1e-B, ile kosztują tablica, OC i prawo jazdy, i dlaczego MX zostają off-road.'
       },
       'cs': {
-        title: 'Talaria silniční homologace 2026: kupte správnou L1e',
-        description: 'Talaria silniční homologace: které Talaria a Sur-Ron mají homologaci L1e-B, kolik stojí značka, pojištění a řidičák a proč modely MX zůstávají off-road.'
+        title: 'Sur-Ron homologace a Talaria 2026: kupte správnou L1e',
+        description: 'Sur-Ron homologace a Talaria: které modely mají homologaci L1e-B, kolik stojí značka, pojištění a řidičák a proč modely MX zůstávají off-road.'
       }
     }
   }

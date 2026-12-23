@@ -10775,3 +10775,37 @@ NL,nl,"elektrische fiets dames kosten",secondary,women,,,,generated
 NL,nl,"elektrische fiets dames bestellen",secondary,women,,,,generated
 NL,nl,"elektrische fiets dames dealer",secondary,women,,,,generated
 NL,nl,"elektrische fiets dames te koop",secondary,women,,,,generated
+ES,es,"sur-ron homologada",primary,g-legal,20,3,"I,T",semrush
+ES,es,"talaria homologada",secondary,g-legal,,,,translation
+ES,es,"talaria komodo matriculable",secondary,g-legal,90,7,I,semrush
+ES,es,"comprar baterias de litio",primary,g-akku,50,17,T,semrush
+ES,es,"bateria de litio precio",secondary,g-akku,20,13,T,semrush
+ES,es,"comprar bateria de litio",secondary,g-akku,20,21,T,semrush
+ES,es,"precio bateria litio moto electrica",secondary,g-akku,20,5,T,semrush
+ES,es,"sur ron vs",primary,g-vs,20,4,C,semrush
+ES,es,"talaria vs sur ron",secondary,g-vs,20,14,C,semrush
+ES,es,"talaria sting vs sur ron",secondary,g-vs,20,8,C,semrush
+PT,pt,"talaria homologada",primary,g-legal,,,,translation
+PT,pt,"comprar baterias de litio",primary,g-akku,20,10,T,semrush
+PT,pt,"bateria de litio preço",secondary,g-akku,10,7,T,semrush
+PT,pt,"bateria de litio",secondary,g-akku,590,18,I,semrush
+PT,pt,"sur ron vs talaria",primary,g-vs,,18,C,semrush
+NL,nl,"talaria wegtoelating",primary,g-legal,,,,translation
+NL,nl,"elektrische crossmotor met kenteken",secondary,g-legal,70,4,I,semrush
+NL,nl,"lithium accu kopen",primary,g-akku,110,11,T,semrush
+NL,nl,"lithium batterij kopen",secondary,g-akku,40,14,T,semrush
+NL,nl,"lithium ion accu kopen",secondary,g-akku,20,18,T,semrush
+NL,nl,"surron accu",secondary,g-akku,20,9,C,semrush
+NL,nl,"72v accu",secondary,g-akku,50,7,I,semrush
+NL,nl,"sur ron vs",primary,g-vs,20,5,C,semrush
+NL,nl,"talaria vs sur ron",secondary,g-vs,20,3,C,semrush
+PL,pl,"motocykl elektryczny z homologacją",primary,g-legal,20,5,"I,T",semrush
+PL,pl,"akumulatory litowe cena",primary,g-akku,10,6,"I,T",semrush
+PL,pl,"akumulator litowy",secondary,g-akku,390,8,I,semrush
+PL,pl,"sur ron vs talaria",primary,g-vs,,,,translation
+PL,pl,"sur ron vs",secondary,g-vs,20,6,I,semrush
+CZ,cs,"sur ron homologace",primary,g-legal,20,1,"I,T",semrush
+CZ,cs,"baterie 72v",primary,g-akku,10,8,"I,T",semrush
+CZ,cs,"lithiová baterie",secondary,g-akku,1300,22,I,semrush
+CZ,cs,"sur ron vs talaria",primary,g-vs,,11,"I,T",semrush
+CZ,cs,"sur ron vs",secondary,g-vs,10,10,I,semrush

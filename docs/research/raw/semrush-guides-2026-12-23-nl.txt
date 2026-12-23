@@ -1,0 +1,38 @@
+# Semrush NL (db=nl), Keyword Overview bulk, refreshed 2026-12-23. keyword|intent|volume|kd ; n/a = Semrush has no value
+lithium batterij|IT|3600|20
+lithium accu|I|1900|26
+lithium accu kopen|T|110|11
+sur ron light bee l1e|I|110|n/a (not refreshed)
+elektrische crossmotor met kenteken|I|70|4
+sur ron l1e|I|70|4
+72v accu|I|50|7
+lithium batterij kopen|T|40|14
+accu 72v|IT|20|5
+elektrische crossmotor kenteken|I|20|3
+lithium ion accu kopen|T|20|18
+sur ron accu|n/a|20|n/a
+sur ron vs|C|20|5
+sur ron vs talaria|n/a|20|n/a
+surron accu|C|20|9
+surron kenteken|I|20|6
+talaria komodo l3e|n/a|20|n/a
+talaria l1e|n/a|20|n/a
+talaria sting r l1e|n/a|20|n/a
+talaria vs sur ron|C|20|3
+sur ron kenteken|n/a|10|n/a
+lithium accu 72v|I|0|1
+lithium accu prijs|T|0|4
+talaria vs surron|n/a|0|n/a
+72v accu kopen|T|n/a|13
+72v lithium accu|IT|n/a|10
+accu elektrische crossmotor|I|n/a|9
+lithium accu bestellen|T|n/a|12
+sur ron accu kopen|T|n/a|14
+sur ron of talaria|IT|n/a|10
+sur ron straatlegaal|I|n/a|11
+sur ron x kenteken|I|n/a|8
+talaria kenteken|IT|n/a|10
+talaria legaal|IT|n/a|11
+talaria of sur ron|IT|n/a|10
+talaria straatlegaal|I|n/a|10
+# no data: talaria op kenteken, sur ron op kenteken, sur ron legaal, talaria wegtoelating, talaria accu, talaria accu kopen

@@ -1,0 +1,30 @@
+# Semrush ES (db=es), Keyword Overview bulk, all rows refreshed 2026-12-23. keyword|intent|volume|kd
+bateria litio moto|I|260|8
+bateria litio motocicleta|I|260|8
+bateria de litio para moto|I|170|7
+baterias de litio para moto|I|170|8
+baterias de litio para motocicletas|I|170|8
+talaria komodo l3e|N|170|8
+sur-ron light bee l1e|I|140|8
+bateria 72v|I|110|7
+talaria komodo matriculable|I|90|7
+talaria sting r l3e|I|70|7
+comprar baterias de litio|T|50|17
+talaria sting r l1e|TN|50|6
+sur ron light bee l1e|I|30|7
+bateria de litio para moto precio|T|20|5
+bateria de litio precio|T|20|13
+bateria sur ron|n/a|20|n/a
+baterias de litio precio|T|20|19
+comprar bateria de litio|T|20|21
+comprar bateria de litio para motos electricas|T|20|9
+precio bateria litio moto electrica|T|20|5
+precio baterias de litio para motos electricas|T|20|5
+sur ron matriculable|I|20|6
+sur ron matriculada|I|20|8
+sur ron vs|C|20|4
+sur-ron homologada|IT|20|3
+talaria sting vs sur ron|C|20|8
+talaria vs sur ron|C|20|14
+talaria vs surron|C|20|9
+bateria 72v litio|I|10|4

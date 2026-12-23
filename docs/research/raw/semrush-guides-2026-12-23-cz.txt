@@ -1,0 +1,43 @@
+# Semrush CZ (db=cz), Keyword Overview bulk, refreshed 2026-12-23. keyword|intent|volume|kd ; n/a = Semrush has no value
+sur ron|I|9900|9
+surron|n/a|9900|n/a (refresh did not return)
+talaria|N|2400|12
+lithiová baterie|I|1300|22
+lithiové baterie|I|1300|n/a (not refreshed)
+li-ion baterie|I|720|14
+sur ron light bee l1e|I|170|3
+lithium baterie|I|110|8
+baterie sur ron|I|20|1
+lithiový akumulátor|N|20|13
+sur ron homologace|IT|20|1
+sur ron l1e|I|20|2
+baterie 72v|IT|10|8
+sur ron baterie|I|10|0
+sur ron vs|I|10|10
+akumulátor 72v|IT|0|2
+lithiová baterie cena|IT|0|5
+sur ron spz|I|0|0
+baterie 72v lithium|I|n/a|9
+baterie na elektrickou motorku|IT|n/a|11
+baterie talaria|IT|n/a|9
+elektrická motorka homologace|I|n/a|9
+elektrický pitbike s spz|IT|n/a|8
+koupit lithiovou baterii|IT|n/a|13
+lithiová baterie 72v|IT|n/a|12
+lithiová baterie na motorku|IT|n/a|12
+lithiové baterie cena|IT|n/a|13
+lithium baterie cena|IT|n/a|10
+sur ron legálně|IT|n/a|8
+sur ron na silnici|I|n/a|16
+sur ron nebo talaria|I|n/a|24
+sur ron registrace|I|n/a|8
+sur ron s spz|I|n/a|8
+sur ron technický průkaz|IT|n/a|8
+sur ron vs talaria|IT|n/a|11
+talaria homologace|I|n/a|9
+talaria komodo l3e|I|n/a|9
+talaria l1e|I|n/a|9
+talaria registrace|TN|n/a|9
+talaria spz|I|n/a|18
+talaria vs surron|IT|n/a|13
+# no data: talaria s spz, talaria sting r l1e, elektrická motorka s spz, talaria silniční homologace, talaria vs sur ron, talaria baterie

@@ -1,0 +1,39 @@
+# Semrush PL (db=pl), Keyword Overview bulk, refreshed 2026-12-23. keyword|intent|volume|kd ; n/a = Semrush has no value
+akumulator litowo jonowy|I|2400|n/a (refresh did not return KD)
+bateria litowa|I|880|27
+baterie litowe|I|880|11
+akumulator litowy|I|390|8
+akumulatory litowe|N|390|26
+bateria 72v|I|320|n/a (refresh did not return KD)
+akumulator 72v|I|110|n/a (refresh did not return KD)
+akumulator litowy do motocykla|I|20|6
+bateria litowa cena|n/a|20|n/a
+baterie litowe cena|n/a|20|n/a
+motocykl elektryczny z homologacją|IT|20|5
+sur ron vs|I|20|6
+akumulatory litowe cena|IT|10|6
+akumulator do motocykla elektrycznego|IT|0|3
+akumulator litowy 72v|IT|n/a|12
+akumulator litowy cena|I|n/a|13
+akumulator litowy sklep|C|n/a|12
+akumulator sur ron|I|n/a|9
+akumulator talaria|IT|n/a|10
+bateria sur ron|I|n/a|10
+bateria talaria|I|n/a|11
+sur ron homologacja|I|n/a|12
+sur ron homologacja drogowa|I|n/a|11
+sur ron l1e|I|n/a|13
+sur ron legalny|I|n/a|14
+sur ron na tablicach|I|n/a|28
+sur ron rejestracja|I|n/a|14
+sur ron zarejestrowany|I|n/a|29
+surron vs talaria|I|n/a|14
+talaria czy sur ron|I|n/a|11
+talaria homologacja|I|n/a|13
+talaria komodo l3e|I|n/a|11
+talaria l1e|I|n/a|13
+talaria na tablicach|I|n/a|28
+talaria sting r l1e|I|n/a|11
+talaria vs sur ron|I|n/a|10
+talaria vs surron|I|n/a|14
+# no data: talaria rejestracja, sur ron light bee l1e, talaria legalna, elektryczny cross z homologacją, cross elektryczny homologacja, talaria homologacja drogowa, sur ron vs talaria, sur ron czy talaria, kup akumulator litowy, sur ron bateria 72v
