@@ -4265,7 +4265,7 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
     excerpt: 'Pedelec S kaufen: Was für ein S-Pedelec mit 45 km/h gilt, welche Kosten dazukommen und welche kräftigen 25-km/h-Pedelecs im Katalog die Alternative sind.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-22',
+    updated: '2026-12-23',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-pedelec-s-kaufen-s-pedelec-45-kmh.webp',
     imageAlt: 'Grafik zu Pedelec S kaufen: S-Pedelec 45 km/h mit Klasse AM und Versicherungskennzeichen, Pedelec 25 km/h mit 250 W im Vergleich',
@@ -4375,7 +4375,7 @@ Die meisten Fehlkäufe entstehen, weil Käufer die Rechtsklasse nicht prüfen un
 
 ## Versand, Gewährleistung und Rückgabe {#service}
 
-Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
+Wir liefern nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 199 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
 
 Worauf du bei der Spedition achten musst, erklärt unser Beitrag zum [Versand von Lithium-Akkus als Gefahrgut ADR Klasse 9](/magazin/lithium-akku-kaufen/). Es gilt die gesetzliche Gewährleistung von zwei Jahren nach deutschem BGB. Die Rückgabe regelt unsere [Widerrufsseite](/widerruf/): Die Frist beträgt dort vierzehn Tage ab dem Tag, an dem du die Ware in Besitz genommen hast. Wir antworten gern per WhatsApp.
 
