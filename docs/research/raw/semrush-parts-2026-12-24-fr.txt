@@ -1,0 +1,47 @@
+# Semrush Keyword Overview bulk, db=fr, 2026-12-24, parts demand check (keyword|intent|volume|kd)
+chargeur velo electrique|I|1600|n/a
+chargeur 48v|I|170|n/a
+batterie sur ron light bee|I|140|4
+chargeur 36v|I|140|11
+chargeur surron|I|140|5
+chargeur stark varg|I|110|8
+batterie surron|I|90|6
+batterie talaria|I|70|n/a
+chargeur talaria|I|70|6
+batterie ultra bee|IT|40|3
+batterie sur ron|IC|30|6
+chargeur 60v|I|30|8
+chargeur 72v|I|20|6
+chargeur 84v|IC|20|6
+chargeur sur ron|n/a|20|n/a
+batterie ktm freeride e|IT|0|4
+batterie talaria mx5|I|0|4
+batterie talaria sting|I|0|1
+batterie talaria xxx|I|0|4
+chargeur ultra bee|IT|0|0
+batterie e ride pro|IT|n/a|8
+batterie hyper bee|I|n/a|9
+batterie segway x260|IT|n/a|27
+chargeur segway x260|IT|n/a|14
+batterie velo electrique|I|5400|23
+batterie 48v|I|720|n/a
+batterie 36v|I|590|12
+batterie velo electrique 36v|I|590|10
+chargeur batterie velo electrique|I|480|10
+accelerateur velo electrique|I|260|10
+batterie velo electrique 48v|I|140|9
+chargeur batterie 48v|I|140|n/a
+chargeur velo electrique 36v|I|140|17
+batterie 60v|I|110|7
+batterie bafang|I|90|11
+controleur sur ron|I|90|4
+batterie velo electrique 36v 13ah|IT|70|n/a
+chargeur batterie 36v|IC|70|10
+batterie 52v|I|50|9
+batterie hailong|I|20|8
+batterie velo electrique 52v|I|20|6
+chargeur velo electrique 48v|n/a|20|n/a
+gachette accelerateur velo electrique|n/a|20|n/a
+torp tc1000|I|10|1
+batterie velo electrique cadre|IT|0|6
+batterie ewatt|TN|n/a|8

@@ -1,0 +1,70 @@
+# Semrush Keyword Overview bulk, db=uk, 2026-12-24, parts demand check (keyword|intent|volume|kd)
+surron battery|I|1000|8
+surron charger|I|590|6
+sur ron battery|I|390|6
+talaria charger|I|170|4
+ultra bee battery|I|170|3
+sur ron light bee battery|I|140|4
+talaria sting battery|I|140|3
+talaria sting charger|I|140|3
+sur ron ultra bee battery|I|110|n/a
+ultra bee charger|IT|110|5
+talaria battery|I|70|2
+sur ron charger|I|50|3
+hyper bee battery|I|30|4
+e ride pro charger|n/a|20|n/a
+e ride pro ss battery|I|20|3
+light bee battery|I|20|3
+segway x160 battery|n/a|20|n/a
+segway x260 battery|IT|20|13
+sur ron light bee charger|I|20|2
+talaria mx4 battery|T|20|6
+talaria mx5 battery|I|20|3
+sur ron 60v battery|I|10|2
+talaria xxx battery|I|0|3
+segway x260 charger|T|n/a|20
+ebike battery|I|3600|22
+electric bike battery|I|1900|23
+48v battery|I|1600|19
+48v ebike battery|IT|1300|13
+ebike throttle|I|1300|n/a
+ebike charger|I|1000|11
+electric bike charger|I|1000|15
+52v ebike battery|I|880|24
+36v ebike battery|I|720|8
+52v battery|I|720|15
+36v battery|I|590|15
+60v battery|I|390|6
+sur ron controller|I|320|5
+48v charger|I|210|9
+thumb throttle|IT|210|8
+48v ebike charger|I|170|6
+stark varg charger|I|140|n/a
+sur ron throttle|I|140|3
+36v charger|I|110|13
+72v charger|I|110|5
+hailong battery|I|110|16
+36v ebike charger|I|90|6
+bafang battery|I|90|13
+torp tc1000|I|90|7
+60v charger|I|70|7
+talaria controller|I|70|4
+84v charger|IT|20|20
+ewatt battery|I|20|0
+ktm freeride e battery|TN|20|14
+e bike battery|I|2400|n/a
+e bike charger|I|880|16
+electric bike battery 36v|I|720|4
+ebike battery 48v|I|480|n/a
+ebike battery replacement|I|210|17
+ebike battery charger 48v|I|170|6
+talaria sting r battery|I|90|2
+sur ron light bee x battery|I|70|4
+60v battery charger|I|50|8
+downtube battery|n/a|50|n/a
+72v battery charger|I|20|3
+sur ron battery charger|T|20|2
+talaria battery charger|I|20|1
+segway x160 charger|N|n/a|22
+sur ron light bee x charger|I|n/a|6
+sur ron hyper bee battery|n/a|n/a|n/a

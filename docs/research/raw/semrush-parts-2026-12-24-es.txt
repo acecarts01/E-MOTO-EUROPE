@@ -1,0 +1,45 @@
+# Semrush Keyword Overview bulk, db=es, 2026-12-24, parts demand check (keyword|intent|volume|kd)
+cargador bicicleta electrica|I|210|14
+cargador 48v|I|70|8
+cargador 36v|I|50|9
+cargador stark varg|n/a|40|n/a
+bateria ktm freeride e|IT|20|11
+bateria sur ron|I|20|3
+bateria surron|I|20|3
+bateria talaria|TN|20|4
+cargador 60v|n/a|20|n/a
+cargador 72v|IT|20|3
+bateria talaria sting|TN|0|2
+bateria hyper bee|I|n/a|22
+bateria segway x260|IT|n/a|25
+bateria sur ron light bee|I|n/a|7
+bateria talaria mx5|TN|n/a|11
+bateria talaria xxx|IN|n/a|11
+bateria ultra bee|I|n/a|12
+cargador segway x260|I|n/a|22
+cargador sur ron|I|n/a|9
+cargador surron|I|n/a|12
+cargador talaria|TN|n/a|12
+cargador ultra bee|I|n/a|22
+bateria e ride pro|n/a|n/a|n/a
+cargador 84v|n/a|n/a|n/a
+bateria bicicleta electrica|C|720|17
+bateria 48v|I|390|13
+bateria 36v|I|140|14
+bateria 60v|I|90|7
+acelerador bicicleta electrica|I|70|8
+bateria 52v|C|30|8
+bateria bicicleta electrica 48v|IT|20|8
+cargador bateria bicicleta electrica|C|20|12
+bateria bicicleta electrica 36v|I|20|6
+cargador bicicleta electrica 48v|IT|20|8
+cargador bicicleta electrica 36v|IT|20|6
+comprar bateria bicicleta electrica|T|20|8
+torp tc1000|I|20|3
+bateria bafang|n/a|20|n/a
+bateria hailong|n/a|20|n/a
+bateria bicicleta electrica 52v|IT|0|3
+acelerador de pulgar bicicleta electrica|IT|n/a|12
+bateria bicicleta electrica cuadro|I|n/a|12
+bateria ewatt|IT|n/a|8
+controlador sur ron|n/a|n/a|n/a

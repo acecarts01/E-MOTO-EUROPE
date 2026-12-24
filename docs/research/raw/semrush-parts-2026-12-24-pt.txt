@@ -1,0 +1,34 @@
+# Semrush Keyword Overview bulk, db=pt, 2026-12-24, parts demand check (keyword|intent|volume|kd)
+bateria 48v|IT|140|8
+bateria 36v|I|90|6
+carregador bicicleta eletrica|IT|30|16
+bateria 60v|I|20|6
+bateria bicicleta eletrica|I|20|5
+carregador 48v|I|20|6
+carregador 36v|IT|10|11
+carregador 60v|IT|10|2
+bateria bicicleta eletrica 36v|IT|n/a|13
+bateria bicicleta eletrica 48v|IT|n/a|23
+bateria sur ron|I|n/a|10
+bateria surron|IT|n/a|15
+bateria talaria|N|n/a|13
+bateria talaria sting|TN|n/a|12
+bateria ultra bee|I|n/a|11
+carregador bateria bicicleta eletrica|I|n/a|15
+carregador segway x260|IT|n/a|21
+carregador stark varg|IT|n/a|19
+carregador sur ron|I|n/a|28
+carregador talaria|IT|n/a|13
+bateria segway x260|n/a|n/a|n/a
+carregador 72v|n/a|n/a|n/a
+bateria bafang|n/a|n/a|n/a
+bateria 52v|n/a|n/a|n/a
+acelerador bicicleta eletrica|IT|30|19
+bateria 72v|I|30|4
+carregador bicicleta elétrica|I|30|16
+bateria bicicleta elétrica|IT|20|5
+bateria hailong|IT|n/a|15
+bateria lítio bicicleta eletrica|IT|n/a|10
+bateria trotinete eletrica 48v|IT|n/a|12
+carregador bateria 48v|IT|n/a|12
+torp tc1000|IT|n/a|13

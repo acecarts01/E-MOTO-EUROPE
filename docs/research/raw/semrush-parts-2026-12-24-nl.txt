@@ -1,0 +1,45 @@
+# Semrush Keyword Overview bulk, db=nl, 2026-12-24, parts demand check (keyword|intent|volume|kd)
+accu elektrische fiets|C|1600|21
+bafang accu|C|1300|14
+oplader elektrische fiets|I|720|11
+e bike accu|TN|590|24
+ebike accu|N|590|25
+48v accu|I|320|10
+36v accu|I|140|9
+e bike oplader|I|110|9
+52v accu|IT|20|6
+oplader 36v|IT|20|7
+oplader 48v|I|20|5
+sur ron accu|I|20|6
+surron accu|C|20|10
+stark varg oplader|IT|10|12
+surron oplader|I|10|3
+oplader 60v|I|0|3
+accu elektrische fiets 36v|T|n/a|12
+accu elektrische fiets 48v|IT|n/a|12
+oplader 72v|IT|n/a|13
+segway x260 accu|TN|n/a|21
+segway x260 oplader|IT|n/a|23
+sur ron batterij|I|n/a|12
+sur ron oplader|IT|n/a|9
+talaria accu|IT|n/a|11
+talaria batterij|IT|n/a|9
+talaria sting accu|I|n/a|11
+ultra bee accu|I|n/a|13
+sur ron light bee accu|n/a|n/a|n/a
+talaria oplader|n/a|n/a|n/a
+bafang oplader|IT|720|11
+gashendel elektrische fiets|I|720|15
+fiets accu kopen|T|210|26
+accu elektrische fiets kopen|T|170|21
+fiets oplader|IT|170|10
+bafang accu 36v|C|30|9
+60v accu|IT|20|4
+bafang accu 48v|I|20|6
+duimgas e bike|IT|20|8
+fietsaccu 36v|C|20|11
+fietsaccu 48v|C|20|10
+hailong accu|IT|20|8
+torp tc1000|IT|20|5
+accu oplader elektrische fiets|T|n/a|12
+hailong accu 48v|IT|n/a|11

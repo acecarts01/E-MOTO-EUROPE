@@ -229,7 +229,25 @@
       "features": "Výbava",
       "certification": "Certifikace",
       "material": "Materiál",
-      "usage": "Použití"
+      "usage": "Použití",
+      "capacity": "Kapacita",
+      "cells": "Články",
+      "bms": "BMS",
+      "current": "Proud",
+      "connector": "Konektor",
+      "connectivity": "Konektivita",
+      "controller": "Řídicí jednotka",
+      "display": "Displej",
+      "output": "Výstup",
+      "input": "Vstup",
+      "dimensions": "Rozměry",
+      "included": "Obsah balení",
+      "voltageRange": "Rozsah napětí",
+      "peakPower": "Špičkový výkon",
+      "bearing": "Ložisko",
+      "cutoffSpeed": "Rychlost odpojení",
+      "sensor": "Senzor",
+      "cooling": "Chlazení"
     }
   },
   "aboutPage": {
@@ -5430,6 +5448,683 @@
         ]
       },
       "metaTitle": "Kuberg Freerider cena"
+    },
+    {
+      "slug": "sur-ron-light-bee-ladegeraet-60v-12a",
+      "name": "Nabíječka Sur-Ron Light Bee 60V 12A (originální)",
+      "shortDescription": "Nabíječka 60V: originální nabíječka 60 V / 12 A pro Sur-Ron Light Bee. Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
+      "description": "Originální nabíječka Sur-Ron s nabíjecím proudem 12 A je určena pro 60V baterii Light Bee a slouží jako náhradní nebo druhá nabíječka do garáže, dílny či dodávky. Hlavní technické údaje: Napětí 60 V; Proud 12 A; Kompatibilita Sur-Ron Light Bee · 60 V. Přepravní hmotnost je asi 2 kg; nabíjejte jen při pokojové teplotě a s originálním nabíjecím konektorem. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Objednejte Nabíječka Sur-Ron Light Bee 60V 12A (originální) u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava zdarma od 199 € (drobné díly a příslušenství).",
+      "legalNotice": "Síťová nabíječka bez baterie, není nebezpečné zboží. Používejte jen s lithium-iontovými bateriemi odpovídajícího jmenovitého napětí a nikdy nenabíjejte bez dozoru.",
+      "specs": {
+        "voltage": "60 V",
+        "current": "12 A",
+        "compatibility": "Sur-Ron Light Bee · 60 V"
+      },
+      "keywords": {
+        "primary": "nabíječka 60v",
+        "secondary": [
+          "nabíječka sur ron",
+          "nabíječka sur ron light bee cena",
+          "koupit nabíječka sur ron light bee",
+          "nabíječka sur ron light bee prodej",
+          "nabíječka sur ron light bee akce"
+        ],
+        "tags": [
+          "nabíječka sur ron light bee",
+          "nabíječka sur ron light bee náhradní díl",
+          "nabíječka sur ron light bee technické parametry",
+          "nabíječka sur ron light bee recenze",
+          "nabíječka sur ron light bee montáž",
+          "nabíječka sur ron light bee kompatibilita",
+          "nabíječka sur ron light bee obsah balení"
+        ]
+      },
+      "metaTitle": "Nabíječka 60V – Sur-Ron Light Bee 12A"
+    },
+    {
+      "slug": "sur-ron-ultra-bee-ladegeraet",
+      "name": "Nabíječka Sur-Ron Ultra Bee (originální)",
+      "shortDescription": "Nabíječka Sur-Ron Ultra Bee cena: originální nabíječka pro 74V baterii Sur-Ron Ultra Bee. Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
+      "description": "Originální nabíječka Sur-Ron Ultra Bee s ventilátorem a žebrovaným krytem nabíjí 74V baterii přímo v motorce nebo vyjmutou na pracovním stole. Hlavní technické údaje: Napětí 74 V; Kompatibilita Sur-Ron Ultra Bee · 74 V. Má síťovou zástrčku EU; používejte ji jen s baterií Ultra Bee, nikdy s 60V bateriemi Light Bee. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Objednejte Nabíječka Sur-Ron Ultra Bee (originální) u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava zdarma od 199 € (drobné díly a příslušenství).",
+      "legalNotice": "Síťová nabíječka bez baterie, není nebezpečné zboží. Používejte jen s lithium-iontovými bateriemi odpovídajícího jmenovitého napětí a nikdy nenabíjejte bez dozoru.",
+      "specs": {
+        "voltage": "74 V",
+        "compatibility": "Sur-Ron Ultra Bee · 74 V"
+      },
+      "keywords": {
+        "primary": "nabíječka sur ron ultra bee cena",
+        "secondary": [
+          "koupit nabíječka sur ron ultra bee",
+          "nabíječka sur ron ultra bee prodej",
+          "nabíječka sur ron ultra bee akce",
+          "nabíječka sur ron ultra bee e-shop",
+          "nabíječka sur ron ultra bee obchod"
+        ],
+        "tags": [
+          "nabíječka sur ron ultra bee",
+          "nabíječka sur ron ultra bee náhradní díl",
+          "nabíječka sur ron ultra bee technické parametry",
+          "nabíječka sur ron ultra bee recenze",
+          "nabíječka sur ron ultra bee montáž",
+          "nabíječka sur ron ultra bee kompatibilita",
+          "nabíječka sur ron ultra bee obsah balení"
+        ]
+      },
+      "metaTitle": "Nabíječka Sur-Ron Ultra Bee cena – 74V"
+    },
+    {
+      "slug": "sur-ron-ultra-bee-akku-74v-55ah",
+      "name": "Baterie Sur-Ron Ultra Bee 74V 55Ah (originální)",
+      "shortDescription": "Baterie Sur-Ron Ultra Bee cena: originální náhradní baterie 74 V, 55 Ah (4,07 kWh) pro Sur-Ron Ultra Bee. Doprava EU, CH a UK.",
+      "description": "Originální baterie Sur-Ron Ultra Bee 74 V a 55 Ah uloží 4,07 kWh a nahradí sériovou bez úprav; horní madlo usnadňuje výměnu. Hlavní technické údaje: Napětí 74 V; Kapacita 55 Ah · 4,07 kWh; Kompatibilita Sur-Ron Ultra Bee · 55 Ah. Tato baterie odpovídá sériové výbavě 55 Ah; před objednáním si ověřte variantu ve vaší Ultra Bee. Přepravní hmotnost je asi 20 kg. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Přeprava nebezpečného zboží podle ADR třída 9 (UN 3480 / UN 3481). Objednejte Baterie Sur-Ron Ultra Bee 74V 55Ah (originální) u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava probíhá spedicí s hydraulickým čelem.",
+      "legalNotice": "Nebezpečné zboží ADR třída 9 (UN 3480 / UN 3481): zasílání spedicí s označením nebezpečí.",
+      "specs": {
+        "voltage": "74 V",
+        "capacity": "55 Ah · 4,07 kWh",
+        "compatibility": "Sur-Ron Ultra Bee · 55 Ah"
+      },
+      "keywords": {
+        "primary": "baterie sur ron ultra bee cena",
+        "secondary": [
+          "koupit baterie sur ron ultra bee",
+          "baterie sur ron ultra bee prodej",
+          "baterie sur ron ultra bee akce",
+          "baterie sur ron ultra bee e-shop",
+          "baterie sur ron ultra bee obchod"
+        ],
+        "tags": [
+          "baterie sur ron ultra bee",
+          "baterie sur ron ultra bee náhradní díl",
+          "baterie sur ron ultra bee technické parametry",
+          "baterie sur ron ultra bee recenze",
+          "baterie sur ron ultra bee montáž",
+          "baterie sur ron ultra bee kompatibilita",
+          "baterie sur ron ultra bee obsah balení"
+        ]
+      },
+      "metaTitle": "Baterie Sur-Ron Ultra Bee cena – 74V 55Ah"
+    },
+    {
+      "slug": "sur-ron-hyper-bee-akku-50v-25ah",
+      "name": "Baterie Sur-Ron Hyper Bee 50,4V 25Ah (originální, MY2025)",
+      "shortDescription": "Baterie Sur-Ron Hyper Bee cena: originální baterie 50,4 V / 25 Ah pro Hyper Bee MY2025. Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
+      "description": "Originální baterie Sur-Ron 50,4 V a 25 Ah pohání Hyper Bee, dětskou a začátečnickou e-motorku Sur-Ron, a poslouží jako náhradní či záložní baterie pro delší tréninkové dny. Hlavní technické údaje: Napětí 50,4 V; Kapacita 25 Ah; Kompatibilita Sur-Ron Hyper Bee · MY2025. Baterie je určena pro modelový rok 2025 a není kompatibilní s Hyper Bee 2026; přepravní hmotnost je asi 13 kg. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Přeprava nebezpečného zboží podle ADR třída 9 (UN 3480 / UN 3481). Objednejte Baterie Sur-Ron Hyper Bee 50,4V 25Ah (originální, MY2025) u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava probíhá spedicí s hydraulickým čelem.",
+      "legalNotice": "Nebezpečné zboží ADR třída 9 (UN 3480 / UN 3481): zasílání spedicí s označením nebezpečí.",
+      "specs": {
+        "voltage": "50,4 V",
+        "capacity": "25 Ah",
+        "compatibility": "Sur-Ron Hyper Bee · MY2025"
+      },
+      "keywords": {
+        "primary": "baterie sur ron hyper bee cena",
+        "secondary": [
+          "koupit baterie sur ron hyper bee",
+          "baterie sur ron hyper bee prodej",
+          "baterie sur ron hyper bee akce",
+          "baterie sur ron hyper bee e-shop",
+          "baterie sur ron hyper bee obchod"
+        ],
+        "tags": [
+          "baterie sur ron hyper bee",
+          "baterie sur ron hyper bee náhradní díl",
+          "baterie sur ron hyper bee technické parametry",
+          "baterie sur ron hyper bee recenze",
+          "baterie sur ron hyper bee montáž",
+          "baterie sur ron hyper bee kompatibilita",
+          "baterie sur ron hyper bee obsah balení"
+        ]
+      },
+      "metaTitle": "Baterie Sur-Ron Hyper Bee cena – 50,4V 25Ah"
+    },
+    {
+      "slug": "torp-tc1000-controller-sur-ron-talaria",
+      "name": "Řídicí jednotka Torp TC1000 2.0 pro Sur-Ron a Talaria",
+      "shortDescription": "Torp TC1000: řídicí jednotka FOC až 50 kW s aplikací Bluetooth pro Sur-Ron a Talaria. Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
+      "description": "Torp TC1000 2.0 je sinusová řídicí jednotka s vektorovým řízením (FOC) pro systémy 60 až 80 V, zvládá až 700 A z baterie a 1000 A fázového proudu a nastavuje se přes aplikaci Bluetooth pro iOS a Android. Hlavní technické údaje: Rozsah napětí 60–80 V · 22S · 92,4 V; Proud 700 A baterie / 1000 A fáze; Špičkový výkon 50 kW; Konektivita Bluetooth · iOS / Android; Hmotnost 1,3 kg. Součástí je kabelový svazek a kryt; funkce launch a lift-assist navíc vyžadují barevný displej Torp. Nevhodné pro Light Bee 2026. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Kompatibilitu s vaším modelem rádi před odesláním ověříme. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B). Objednejte Řídicí jednotka Torp TC1000 2.0 pro Sur-Ron a Talaria u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava zdarma od 199 € (drobné díly a příslušenství).",
+      "legalNotice": "Terénní a tuningový náhradní díl. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B).",
+      "specs": {
+        "voltageRange": "60–80 V · 22S · 92,4 V",
+        "current": "700 A baterie / 1000 A fáze",
+        "peakPower": "50 kW",
+        "connectivity": "Bluetooth · iOS / Android",
+        "weight": "1,3 kg",
+        "compatibility": "Sur-Ron Light Bee (≤ MY2025), Ultra Bee · Talaria MX3, MX4, MX5",
+        "features": "Řízení FOC, rekuperace, ochrany, komunikace s BMS, IP67, −15 až 75 °C"
+      },
+      "keywords": {
+        "primary": "torp tc1000",
+        "secondary": [
+          "torp tc1000 cena",
+          "koupit torp tc1000",
+          "torp tc1000 prodej",
+          "torp tc1000 akce",
+          "torp tc1000 e-shop"
+        ],
+        "tags": [
+          "torp tc1000 náhradní díl",
+          "torp tc1000 technické parametry",
+          "torp tc1000 recenze",
+          "torp tc1000 montáž",
+          "torp tc1000 kompatibilita",
+          "torp tc1000 obsah balení",
+          "torp tc1000 záruka"
+        ]
+      },
+      "metaTitle": "Torp TC1000 – Sur-Ron & Talaria"
+    },
+    {
+      "slug": "torp-farbdisplay-tc500-tc1000",
+      "name": "Barevný displej Torp pro TC500 a TC1000",
+      "shortDescription": "Displej Torp cena: barevný displej s jízdními režimy a živými daty pro Torp TC500 a TC1000. Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
+      "description": "Barevný displej Torp se připojuje přímo k řídicí jednotce Torp a živě zobrazuje rychlost, stav baterie a data jednotky; jízdní režimy přepnete tlačítkem na řídítkách. Hlavní technické údaje: Kompatibilita Torp TC500 · Torp TC1000; Displej barevný displej, vysoký jas; Výbava jízdní režimy, živá data (rychlost, baterie, řídicí jednotka), zpátečka u Light Bee. Lze jej namontovat vlevo, uprostřed nebo vpravo na řídítka, díky vysokému jasu je čitelný i na slunci a u Sur-Ron Light Bee umožňuje zpátečku. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Kompatibilitu s vaším modelem rádi před odesláním ověříme. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B). Objednejte Barevný displej Torp pro TC500 a TC1000 u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava zdarma od 199 € (drobné díly a příslušenství).",
+      "legalNotice": "Terénní a tuningový náhradní díl. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B).",
+      "specs": {
+        "compatibility": "Torp TC500 · Torp TC1000",
+        "display": "barevný displej, vysoký jas",
+        "features": "jízdní režimy, živá data (rychlost, baterie, řídicí jednotka), zpátečka u Light Bee"
+      },
+      "keywords": {
+        "primary": "displej torp cena",
+        "secondary": [
+          "koupit displej torp",
+          "displej torp prodej",
+          "displej torp akce",
+          "displej torp e-shop",
+          "displej torp obchod"
+        ],
+        "tags": [
+          "displej torp",
+          "displej torp náhradní díl",
+          "displej torp technické parametry",
+          "displej torp recenze",
+          "displej torp montáž",
+          "displej torp kompatibilita",
+          "displej torp obsah balení"
+        ]
+      },
+      "metaTitle": "Displej Torp cena – TC500 / TC1000 &"
+    },
+    {
+      "slug": "talaria-ladegeraet-60v-12a",
+      "name": "Nabíječka Talaria 60V 12A (originální, zástrčka EU)",
+      "shortDescription": "Nabíječka Talaria: originální nabíječka 60 V, 12 A se zástrčkou EU pro Talaria Sting a X3. Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
+      "description": "Originální nabíječka Talaria 60 V a 12 A v odvětrávaném hliníkovém pouzdře nabíjí baterie řady Sting a X3 z jakékoli zásuvky 230 V. Hlavní technické údaje: Napětí 60 V; Proud 12 A; Vstup 230 V AC · EU 2-Pin; Kompatibilita Talaria Sting R MX4, Sting R L1e / L3e, X3 MX, X3 Mini, X3 Pro; Certifikace CE. Jde o verzi pro EU s dvoupólovou zástrčkou (číslo dílu 154902026) s označením CE. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Objednejte Nabíječka Talaria 60V 12A (originální, zástrčka EU) u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava zdarma od 199 € (drobné díly a příslušenství).",
+      "legalNotice": "Síťová nabíječka bez baterie, není nebezpečné zboží. Používejte jen s lithium-iontovými bateriemi odpovídajícího jmenovitého napětí a nikdy nenabíjejte bez dozoru.",
+      "specs": {
+        "voltage": "60 V",
+        "current": "12 A",
+        "input": "230 V AC · EU 2-Pin",
+        "compatibility": "Talaria Sting R MX4, Sting R L1e / L3e, X3 MX, X3 Mini, X3 Pro",
+        "certification": "CE"
+      },
+      "keywords": {
+        "primary": "nabíječka talaria",
+        "secondary": [
+          "nabíječka talaria 60v cena",
+          "koupit nabíječka talaria 60v",
+          "nabíječka talaria 60v prodej",
+          "nabíječka talaria 60v akce",
+          "nabíječka talaria 60v e-shop"
+        ],
+        "tags": [
+          "nabíječka talaria 60v",
+          "nabíječka talaria 60v náhradní díl",
+          "nabíječka talaria 60v technické parametry",
+          "nabíječka talaria 60v recenze",
+          "nabíječka talaria 60v montáž",
+          "nabíječka talaria 60v kompatibilita",
+          "nabíječka talaria 60v obsah balení"
+        ]
+      },
+      "metaTitle": "Nabíječka Talaria – Sting & X3 60V 12A"
+    },
+    {
+      "slug": "talaria-sting-r-mx4-akku-60v-43ah",
+      "name": "Baterie Talaria Sting R MX4 60V 43,2Ah (originální)",
+      "shortDescription": "Baterie Talaria: originální vyjímatelná baterie 60 V, 43,2 Ah pro Talaria Sting R MX4 a Sting R L1e. Doprava EU, CH a UK.",
+      "description": "Originální baterie Talaria 60 V a 43,2 Ah je vyjímatelná lithium-iontová baterie Sting R MX4, kterou pro nabíjení vyjmete několika úkony. Hlavní technické údaje: Napětí 60 V; Kapacita 43,2 Ah; Kompatibilita Talaria Sting R MX4 (TL4000) · Sting R L1e (TL50). Hodí se do Sting R MX4 (TL4000) a Sting R L1e (TL50); číslo dílu je 115200222, v katalogu vedená jako 60V 45Ah. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Přeprava nebezpečného zboží podle ADR třída 9 (UN 3480 / UN 3481). Objednejte Baterie Talaria Sting R MX4 60V 43,2Ah (originální) u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava probíhá spedicí s hydraulickým čelem.",
+      "legalNotice": "Nebezpečné zboží ADR třída 9 (UN 3480 / UN 3481): zasílání spedicí s označením nebezpečí.",
+      "specs": {
+        "voltage": "60 V",
+        "capacity": "43,2 Ah",
+        "compatibility": "Talaria Sting R MX4 (TL4000) · Sting R L1e (TL50)"
+      },
+      "keywords": {
+        "primary": "baterie talaria",
+        "secondary": [
+          "baterie talaria sting r cena",
+          "koupit baterie talaria sting r",
+          "baterie talaria sting r prodej",
+          "baterie talaria sting r akce",
+          "baterie talaria sting r e-shop"
+        ],
+        "tags": [
+          "baterie talaria sting r",
+          "baterie talaria sting r náhradní díl",
+          "baterie talaria sting r technické parametry",
+          "baterie talaria sting r recenze",
+          "baterie talaria sting r montáž",
+          "baterie talaria sting r kompatibilita",
+          "baterie talaria sting r obsah balení"
+        ]
+      },
+      "metaTitle": "Baterie Talaria – Sting R MX4 60V"
+    },
+    {
+      "slug": "talaria-mx5-akku-72v",
+      "name": "Baterie Talaria MX5 (Sting Pro) 72V (originální)",
+      "shortDescription": "Baterie Talaria MX5 cena: originální baterie 72 V, 2,88 kWh pro Talaria MX5 a Sting Pro. Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
+      "description": "Originální baterie Talaria 72 V a 2,88 kWh patří k MX5, známé také jako Sting Pro, a nahradí sériovou baterii bez úprav. Hlavní technické údaje: Napětí 72 V; Kapacita 2,88 kWh; Kompatibilita Talaria MX5 / Sting Pro (TL5500) · Sting Pro L1e (TL55). Hodí se do MX5/Sting Pro (TL5500) a Sting Pro L1e (TL55), číslo dílu 115200262; k nabíjení je nutná 72V nabíječka MX5, ne 60V nabíječka Sting R. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Přeprava nebezpečného zboží podle ADR třída 9 (UN 3480 / UN 3481). Objednejte Baterie Talaria MX5 (Sting Pro) 72V (originální) u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava probíhá spedicí s hydraulickým čelem.",
+      "legalNotice": "Nebezpečné zboží ADR třída 9 (UN 3480 / UN 3481): zasílání spedicí s označením nebezpečí.",
+      "specs": {
+        "voltage": "72 V",
+        "capacity": "2,88 kWh",
+        "compatibility": "Talaria MX5 / Sting Pro (TL5500) · Sting Pro L1e (TL55)"
+      },
+      "keywords": {
+        "primary": "baterie talaria mx5 cena",
+        "secondary": [
+          "koupit baterie talaria mx5",
+          "baterie talaria mx5 prodej",
+          "baterie talaria mx5 akce",
+          "baterie talaria mx5 e-shop",
+          "baterie talaria mx5 obchod"
+        ],
+        "tags": [
+          "baterie talaria mx5",
+          "baterie talaria mx5 náhradní díl",
+          "baterie talaria mx5 technické parametry",
+          "baterie talaria mx5 recenze",
+          "baterie talaria mx5 montáž",
+          "baterie talaria mx5 kompatibilita",
+          "baterie talaria mx5 obsah balení"
+        ]
+      },
+      "metaTitle": "Baterie Talaria MX5 cena – Sting Pro 72V"
+    },
+    {
+      "slug": "talaria-x3-akku-60v-40ah",
+      "name": "Baterie Talaria X3 60V 40Ah (originální)",
+      "shortDescription": "Baterie Talaria X3 cena: originální baterie 60 V, 40 Ah pro všechny verze Talaria X3. Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
+      "description": "Originální baterie Talaria X3 60 V a 40 Ah má štíhlé hliníkové pouzdro a váží 13,5 kg. Hlavní technické údaje: Napětí 60 V; Kapacita 40 Ah; Hmotnost 13,5 kg; Kompatibilita Talaria X3 MX (TL2500), X3 Mini, X3 Pro MX, X3 Pro RL, X3 RL. Hodí se do X3 MX (TL2500), X3 Mini, X3 Pro MX, X3 Pro RL a X3 RL (číslo dílu 115200233); bezpečnostní list (MSDS) je k dispozici na vyžádání. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Přeprava nebezpečného zboží podle ADR třída 9 (UN 3480 / UN 3481). Objednejte Baterie Talaria X3 60V 40Ah (originální) u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava probíhá spedicí s hydraulickým čelem.",
+      "legalNotice": "Nebezpečné zboží ADR třída 9 (UN 3480 / UN 3481): zasílání spedicí s označením nebezpečí.",
+      "specs": {
+        "voltage": "60 V",
+        "capacity": "40 Ah",
+        "weight": "13,5 kg",
+        "compatibility": "Talaria X3 MX (TL2500), X3 Mini, X3 Pro MX, X3 Pro RL, X3 RL"
+      },
+      "keywords": {
+        "primary": "baterie talaria x3 cena",
+        "secondary": [
+          "koupit baterie talaria x3",
+          "baterie talaria x3 prodej",
+          "baterie talaria x3 akce",
+          "baterie talaria x3 e-shop",
+          "baterie talaria x3 obchod"
+        ],
+        "tags": [
+          "baterie talaria x3",
+          "baterie talaria x3 náhradní díl",
+          "baterie talaria x3 technické parametry",
+          "baterie talaria x3 recenze",
+          "baterie talaria x3 montáž",
+          "baterie talaria x3 kompatibilita",
+          "baterie talaria x3 obsah balení"
+        ]
+      },
+      "metaTitle": "Baterie Talaria X3 cena – 60V 40Ah"
+    },
+    {
+      "slug": "ewatt-akku-60v-65ah-sur-ron-light-bee",
+      "name": "Baterie EWATT L6065 60V 65Ah pro Sur-Ron Light Bee",
+      "shortDescription": "Baterie EWATT Sur-Ron cena: upgrade baterie 60 V / 65 Ah s 3900 Wh pro Sur-Ron Light Bee. Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
+      "description": "EWATT L6065 posune Light Bee na 60 V a 65 Ah: 3900 Wh energie a až 19 kW špičkového výkonu bez výměny sériové řídicí jednotky. Hlavní technické údaje: Napětí 60 V; Kapacita 65 Ah · 3900 Wh; Špičkový výkon 19 kW; Hmotnost 19,5 kg; Rozměry 197 × 145 × 390 mm. Součástí je rychlonabíječka 20 A, kabel k řídicí jednotce a zvýšení sedla o 50 mm; ukazatel baterie sériového displeje pak přestane fungovat a ukazuje chybový kód, aniž by to ovlivnilo funkci. Záruka výrobce 2 roky. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B). Přeprava nebezpečného zboží podle ADR třída 9 (UN 3480 / UN 3481). Objednejte Baterie EWATT L6065 60V 65Ah pro Sur-Ron Light Bee u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava probíhá spedicí s hydraulickým čelem.",
+      "legalNotice": "Nebezpečné zboží ADR třída 9 (UN 3480 / UN 3481): zasílání spedicí s označením nebezpečí. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B).",
+      "specs": {
+        "voltage": "60 V",
+        "capacity": "65 Ah · 3900 Wh",
+        "peakPower": "19 kW",
+        "weight": "19,5 kg",
+        "dimensions": "197 × 145 × 390 mm",
+        "compatibility": "Sur-Ron Light Bee",
+        "certification": "CE",
+        "included": "rychlonabíječka 20 A, kabel řídicí jednotky, zvýšení sedla 50 mm"
+      },
+      "keywords": {
+        "primary": "baterie ewatt sur ron cena",
+        "secondary": [
+          "koupit baterie ewatt sur ron",
+          "baterie ewatt sur ron prodej",
+          "baterie ewatt sur ron akce",
+          "baterie ewatt sur ron e-shop",
+          "baterie ewatt sur ron obchod"
+        ],
+        "tags": [
+          "baterie ewatt sur ron",
+          "baterie ewatt sur ron náhradní díl",
+          "baterie ewatt sur ron technické parametry",
+          "baterie ewatt sur ron recenze",
+          "baterie ewatt sur ron montáž",
+          "baterie ewatt sur ron kompatibilita",
+          "baterie ewatt sur ron obsah balení"
+        ]
+      },
+      "metaTitle": "Baterie EWATT Sur-Ron cena – Light Bee"
+    },
+    {
+      "slug": "e-bike-akku-36v-20ah-lg-m50l",
+      "name": "Baterie pro elektrokolo 36V 20Ah do rámu (LG M50L, 720 Wh)",
+      "shortDescription": "Baterie 36V: baterie do rámu 36 V / 20 Ah s články LG M50L a nabíječkou pro přestavby elektrokol. Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
+      "description": "Tato baterie do rámu v pouzdře typu Hailong dává 36 V a 20 Ah z článků LG M50L (10S4P), tedy 720 Wh pro přestavby se středovým nebo nábojovým motorem do 500 W. Hlavní technické údaje: Napětí 36 V (konec nabíjení 42 V, odpojení 28 V); Kapacita 20 Ah · 720 Wh; Články LG M50L · 10S4P; BMS 25 A trvale / 50 A špička; Konektor XT60. BMS 25 A (špička 50 A) chrání články, konektor XT60 sedí na běžné řídicí jednotky a součástí je nabíječka 42 V / 3 A; baterie je dimenzována na nejméně 1000 cyklů. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Přeprava nebezpečného zboží podle ADR třída 9 (UN 3480 / UN 3481). Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) závisí na zvolené konfiguraci. Objednejte Baterie pro elektrokolo 36V 20Ah do rámu (LG M50L, 720 Wh) u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava probíhá spedicí s hydraulickým čelem.",
+      "legalNotice": "Nebezpečné zboží ADR třída 9 (UN 3480 / UN 3481): zasílání spedicí s označením nebezpečí. Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) jen při odpovídající konfiguraci. Výkonnější konfigurace: pouze soukromé pozemky a tratě (off-road); není povoleno v rozsahu StVZO (pokud není CoC L1e-B).",
+      "specs": {
+        "voltage": "36 V (konec nabíjení 42 V, odpojení 28 V)",
+        "capacity": "20 Ah · 720 Wh",
+        "cells": "LG M50L · 10S4P",
+        "bms": "25 A trvale / 50 A špička",
+        "connector": "XT60",
+        "weight": "3,8 kg",
+        "dimensions": "368 × 90 × 110 mm",
+        "compatibility": "pohony 36 V do 500 W (např. Bafang BBS01, sada pedelec 250 W)",
+        "included": "nabíječka 42 V / 3 A, montážní lišta s kabelem XT60"
+      },
+      "keywords": {
+        "primary": "baterie 36v",
+        "secondary": [
+          "baterie elektrokolo 36v",
+          "baterie elektrokolo 36v 20ah cena",
+          "koupit baterie elektrokolo 36v 20ah",
+          "baterie elektrokolo 36v 20ah prodej",
+          "baterie elektrokolo 36v 20ah akce"
+        ],
+        "tags": [
+          "baterie elektrokolo 36v 20ah",
+          "baterie elektrokolo 36v 20ah náhradní díl",
+          "baterie elektrokolo 36v 20ah technické parametry",
+          "baterie elektrokolo 36v 20ah recenze",
+          "baterie elektrokolo 36v 20ah montáž",
+          "baterie elektrokolo 36v 20ah kompatibilita",
+          "baterie elektrokolo 36v 20ah obsah balení"
+        ]
+      },
+      "metaTitle": "Baterie 36V – LG M50L 720 Wh 20Ah"
+    },
+    {
+      "slug": "e-bike-akku-48v-20ah-lg-m50l",
+      "name": "Baterie pro elektrokolo 48V 20Ah do rámu (LG M50L, 960 Wh)",
+      "shortDescription": "Baterie 48V: baterie do rámu 48 V / 20 Ah s články LG M50L a nabíječkou pro sady Bafang. Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
+      "description": "Baterie do rámu 48 V, 20 Ah s články LG M50L (13S4P) uloží 960 Wh a hodí se k pohonům Bafang BBS02, BBSHD a M620 i k 48V sadám s nábojovým motorem do 1500 W. Hlavní technické údaje: Napětí 48 V (konec nabíjení 54,6 V, odpojení 36,4 V); Kapacita 20 Ah · 960 Wh; Články LG M50L · 13S4P; BMS 50 A trvale / 100 A špička; Konektor XT60. BMS dodává 50 A trvale a 100 A ve špičce; nabíjení max. 3 A při 0 až 45 °C, vybíjení při −10 až 60 °C; součástí je nabíječka 54,6 V / 3 A a konektor XT60. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Přeprava nebezpečného zboží podle ADR třída 9 (UN 3480 / UN 3481). Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) závisí na zvolené konfiguraci. Objednejte Baterie pro elektrokolo 48V 20Ah do rámu (LG M50L, 960 Wh) u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava probíhá spedicí s hydraulickým čelem.",
+      "legalNotice": "Nebezpečné zboží ADR třída 9 (UN 3480 / UN 3481): zasílání spedicí s označením nebezpečí. Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) jen při odpovídající konfiguraci. Výkonnější konfigurace: pouze soukromé pozemky a tratě (off-road); není povoleno v rozsahu StVZO (pokud není CoC L1e-B).",
+      "specs": {
+        "voltage": "48 V (konec nabíjení 54,6 V, odpojení 36,4 V)",
+        "capacity": "20 Ah · 960 Wh",
+        "cells": "LG M50L · 13S4P",
+        "bms": "50 A trvale / 100 A špička",
+        "connector": "XT60",
+        "weight": "4,7 kg",
+        "dimensions": "368 × 90 × 127 mm",
+        "compatibility": "pohony 48 V do 1500 W (Bafang BBS02, BBSHD, M620, sada s nábojovým motorem)",
+        "included": "nabíječka 54,6 V / 3 A, montážní lišta s kabelem XT60"
+      },
+      "keywords": {
+        "primary": "baterie 48v",
+        "secondary": [
+          "baterie elektrokolo 48v",
+          "baterie hailong",
+          "baterie bafang",
+          "baterie elektrokolo 48v 20ah cena",
+          "koupit baterie elektrokolo 48v 20ah"
+        ],
+        "tags": [
+          "baterie elektrokolo 48v 20ah",
+          "baterie elektrokolo 48v 20ah náhradní díl",
+          "baterie elektrokolo 48v 20ah technické parametry",
+          "baterie elektrokolo 48v 20ah recenze",
+          "baterie elektrokolo 48v 20ah montáž",
+          "baterie elektrokolo 48v 20ah kompatibilita",
+          "baterie elektrokolo 48v 20ah obsah balení"
+        ]
+      },
+      "metaTitle": "Baterie 48V – LG M50L 960 Wh 20Ah"
+    },
+    {
+      "slug": "e-bike-akku-52v-17-5ah",
+      "name": "Baterie pro elektrokolo 52V 17,5Ah do rámu (Sanyo, 910 Wh)",
+      "shortDescription": "Baterie elektrokolo 52V 17.5Ah cena: baterie do rámu 52 V / 17,5 Ah s články Sanyo a nabíječkou. Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
+      "description": "Baterie do rámu 52 V, 17,5 Ah s články Sanyo (3500 mAh) dává asi 910 Wh a hodí se pro výkonné přestavby do 1500 W, jako je Bafang BBSHD nebo sada HYPER-DRIVE. Hlavní technické údaje: Napětí 52 V (konec nabíjení 58,8 V, odpojení 39,2 V); Kapacita 17,5 Ah · 910 Wh; Články Sanyo 3500 mAh; BMS 40 A; Konektor Anderson. BMS 40 A umožňuje nabíjecí proud až 5 A, konektor Anderson propojuje baterii s řídicí jednotkou a součástí je nabíječka 58,8 V / 3 A; hmotnost asi 6,5 kg. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Přeprava nebezpečného zboží podle ADR třída 9 (UN 3480 / UN 3481). Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) závisí na zvolené konfiguraci. Objednejte Baterie pro elektrokolo 52V 17,5Ah do rámu (Sanyo, 910 Wh) u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava probíhá spedicí s hydraulickým čelem.",
+      "legalNotice": "Nebezpečné zboží ADR třída 9 (UN 3480 / UN 3481): zasílání spedicí s označením nebezpečí. Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) jen při odpovídající konfiguraci. Výkonnější konfigurace: pouze soukromé pozemky a tratě (off-road); není povoleno v rozsahu StVZO (pokud není CoC L1e-B).",
+      "specs": {
+        "voltage": "52 V (konec nabíjení 58,8 V, odpojení 39,2 V)",
+        "capacity": "17,5 Ah · 910 Wh",
+        "cells": "Sanyo 3500 mAh",
+        "bms": "40 A",
+        "connector": "Anderson",
+        "weight": "6,5 kg",
+        "dimensions": "370 × 110 × 90 mm",
+        "compatibility": "pohony 52 V do 1500 W (např. HYPER-DRIVE 52 V, Bafang BBSHD)",
+        "included": "nabíječka 58,8 V / 3 A, montážní lišta s kabelem Anderson"
+      },
+      "keywords": {
+        "primary": "baterie elektrokolo 52v 17.5ah cena",
+        "secondary": [
+          "koupit baterie elektrokolo 52v 17.5ah",
+          "baterie elektrokolo 52v 17.5ah prodej",
+          "baterie elektrokolo 52v 17.5ah akce",
+          "baterie elektrokolo 52v 17.5ah e-shop",
+          "baterie elektrokolo 52v 17.5ah obchod"
+        ],
+        "tags": [
+          "baterie elektrokolo 52v 17.5ah",
+          "baterie elektrokolo 52v 17.5ah náhradní díl",
+          "baterie elektrokolo 52v 17.5ah technické parametry",
+          "baterie elektrokolo 52v 17.5ah recenze",
+          "baterie elektrokolo 52v 17.5ah montáž",
+          "baterie elektrokolo 52v 17.5ah kompatibilita",
+          "baterie elektrokolo 52v 17.5ah obsah balení"
+        ]
+      },
+      "metaTitle": "Baterie elektrokolo 52V 17.5Ah cena – 17,5Ah"
+    },
+    {
+      "slug": "akku-60v-28ah-lg-mj1",
+      "name": "Baterie 60V 28Ah (LG MJ1, 16S8P) s nabíječkou",
+      "shortDescription": "Baterie 60V 28Ah cena: bateriový pack 60 V, 28 Ah s články LG MJ1 a nabíječkou pro off-road projekty. Doprava EU, CH a UK.",
+      "description": "Tento 60V pack v odolné smršťovací fólii z PVC tvoří 128 článků LG MJ1 (16S8P) a dodává 28 Ah pro vlastní stavby a off-road přestavby do 2000 W. Hlavní technické údaje: Napětí 60 V (konec nabíjení 67,2 V, odpojení 44,8 V); Kapacita 28 Ah · ~1660 Wh; Články LG MJ1 · 16S8P; BMS 50 A trvale / 100 A špička; Konektor XT60. BMS dodává 50 A trvale a 100 A ve špičce a nabíjí se až 5 A; součástí je nabíječka 67,2 V / 3 A s konektorem DC 5521, pack váží 7 kg a měří 343 × 170 × 74 mm. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B). Přeprava nebezpečného zboží podle ADR třída 9 (UN 3480 / UN 3481). Objednejte Baterie 60V 28Ah (LG MJ1, 16S8P) s nabíječkou u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava probíhá spedicí s hydraulickým čelem.",
+      "legalNotice": "Nebezpečné zboží ADR třída 9 (UN 3480 / UN 3481): zasílání spedicí s označením nebezpečí. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B).",
+      "specs": {
+        "voltage": "60 V (konec nabíjení 67,2 V, odpojení 44,8 V)",
+        "capacity": "28 Ah · ~1660 Wh",
+        "cells": "LG MJ1 · 16S8P",
+        "bms": "50 A trvale / 100 A špička",
+        "connector": "XT60",
+        "weight": "7 kg",
+        "dimensions": "343 × 170 × 74 mm",
+        "compatibility": "pohony 60 V do 2000 W",
+        "included": "nabíječka 67,2 V / 3 A (DC 5521)"
+      },
+      "keywords": {
+        "primary": "baterie 60v 28ah cena",
+        "secondary": [
+          "koupit baterie 60v 28ah",
+          "baterie 60v 28ah prodej",
+          "baterie 60v 28ah akce",
+          "baterie 60v 28ah e-shop",
+          "baterie 60v 28ah obchod"
+        ],
+        "tags": [
+          "baterie 60v 28ah",
+          "baterie 60v 28ah náhradní díl",
+          "baterie 60v 28ah technické parametry",
+          "baterie 60v 28ah recenze",
+          "baterie 60v 28ah montáž",
+          "baterie 60v 28ah kompatibilita",
+          "baterie 60v 28ah obsah balení"
+        ]
+      },
+      "metaTitle": "Baterie 60V 28Ah cena – LG MJ1 16S8P"
+    },
+    {
+      "slug": "e-bike-ladegeraet-42v-36v",
+      "name": "Nabíječka pro elektrokolo 42V 3A pro baterie 36V (DC 5521)",
+      "shortDescription": "Nabíječka 36V: nabíječka 42 V / 3 A s konektorem DC 5521 pro 36V baterie elektrokol. Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
+      "description": "Tato nabíječka s koncovým napětím 42 V a proudem 3 A je určena pro 36V lithium-iontové baterie s deseti články v sérii (10S) a slouží jako náhradní nebo druhá nabíječka. Hlavní technické údaje: Výstup 42 V · 3 A; Konektor DC 5521; Kompatibilita Li-ion 36 V (10S). Válcový konektor DC 5521 sedí na mnoho pouzder baterií, mimo jiné S039 (Hailong), R049, R006, R007, R009, U005 a S220; před nákupem ověřte konektor a polaritu své baterie. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Objednejte Nabíječka pro elektrokolo 42V 3A pro baterie 36V (DC 5521) u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava zdarma od 199 € (drobné díly a příslušenství).",
+      "legalNotice": "Síťová nabíječka bez baterie, není nebezpečné zboží. Používejte jen s lithium-iontovými bateriemi odpovídajícího jmenovitého napětí a nikdy nenabíjejte bez dozoru.",
+      "specs": {
+        "output": "42 V · 3 A",
+        "connector": "DC 5521",
+        "compatibility": "Li-ion 36 V (10S)"
+      },
+      "keywords": {
+        "primary": "nabíječka 36v",
+        "secondary": [
+          "nabíječka 42v 3a cena",
+          "koupit nabíječka 42v 3a",
+          "nabíječka 42v 3a prodej",
+          "nabíječka 42v 3a akce",
+          "nabíječka 42v 3a e-shop"
+        ],
+        "tags": [
+          "nabíječka 42v 3a",
+          "nabíječka 42v 3a náhradní díl",
+          "nabíječka 42v 3a technické parametry",
+          "nabíječka 42v 3a recenze",
+          "nabíječka 42v 3a montáž",
+          "nabíječka 42v 3a kompatibilita",
+          "nabíječka 42v 3a obsah balení"
+        ]
+      },
+      "metaTitle": "Nabíječka 36V – DC 5521 42V 3A"
+    },
+    {
+      "slug": "e-bike-ladegeraet-54-6v-48v",
+      "name": "Nabíječka pro elektrokolo 54,6V 5A pro baterie 48V (hliník)",
+      "shortDescription": "Nabíječka 48V: rychlonabíječka 54,6 V / 5 A v hliníku pro 48V baterie elektrokol. Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
+      "description": "Nabíječka C300 v hliníkovém pouzdře nabíjí 48V lithium-iontové baterie se 13 články v sérii (13S) proudem 5 A do koncového napětí 54,6 V. Hlavní technické údaje: Výstup 54,6 V · 5 A; Vstup 200–240 V AC · 50/60 Hz; Konektor mini 3-pin (jiné konektory na vyžádání); Kompatibilita Li-ion 48 V (13S); Materiál hliníkové pouzdro. Pracuje se střídavým napětím 200–240 V (50/60 Hz) a dodává se s konektorem mini 3-pin; ověřte, že vaše baterie snese nabíjení 5 A – u 3A baterií, jako je naše baterie do rámu 48V 20Ah, použijte přiloženou 3A nabíječku. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Objednejte Nabíječka pro elektrokolo 54,6V 5A pro baterie 48V (hliník) u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava zdarma od 199 € (drobné díly a příslušenství).",
+      "legalNotice": "Síťová nabíječka bez baterie, není nebezpečné zboží. Používejte jen s lithium-iontovými bateriemi odpovídajícího jmenovitého napětí a nikdy nenabíjejte bez dozoru.",
+      "specs": {
+        "output": "54,6 V · 5 A",
+        "input": "200–240 V AC · 50/60 Hz",
+        "connector": "mini 3-pin (jiné konektory na vyžádání)",
+        "compatibility": "Li-ion 48 V (13S)",
+        "material": "hliníkové pouzdro"
+      },
+      "keywords": {
+        "primary": "nabíječka 48v",
+        "secondary": [
+          "nabíječka 48v 5a cena",
+          "koupit nabíječka 48v 5a",
+          "nabíječka 48v 5a prodej",
+          "nabíječka 48v 5a akce",
+          "nabíječka 48v 5a e-shop"
+        ],
+        "tags": [
+          "nabíječka 48v 5a",
+          "nabíječka 48v 5a náhradní díl",
+          "nabíječka 48v 5a technické parametry",
+          "nabíječka 48v 5a recenze",
+          "nabíječka 48v 5a montáž",
+          "nabíječka 48v 5a kompatibilita",
+          "nabíječka 48v 5a obsah balení"
+        ]
+      },
+      "metaTitle": "Nabíječka 48V – Aluminium C300 54,6V 5A"
+    },
+    {
+      "slug": "ladegeraet-84v-72v-xlr",
+      "name": "Nabíječka 84V 4A pro baterie 72V (XLR 3-pin)",
+      "shortDescription": "Nabíječka 72V: nabíječka 84 V / 4 A s konektorem XLR pro 72V baterie. Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
+      "description": "Tato nabíječka s koncovým napětím 84 V a proudem 4 A je určena pro 72V lithium-iontové baterie s 20 články v sérii (20S) a napěťově odpovídá trakční baterii APEX 72V i baterii sady ULTRA-DRIVE. Hlavní technické údaje: Výstup 84 V · 4 A; Konektor XLR 3-Pin; Kompatibilita Li-ion 72 V (20S). Třípólový konektor XLR je standardem u mnoha pouzder (mimo jiné S004, D034, S039, U010, P101 a A149); před objednáním ověřte konektor a zapojení pinů baterie. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Objednejte Nabíječka 84V 4A pro baterie 72V (XLR 3-pin) u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava zdarma od 199 € (drobné díly a příslušenství).",
+      "legalNotice": "Síťová nabíječka bez baterie, není nebezpečné zboží. Používejte jen s lithium-iontovými bateriemi odpovídajícího jmenovitého napětí a nikdy nenabíjejte bez dozoru.",
+      "specs": {
+        "output": "84 V · 4 A",
+        "connector": "XLR 3-Pin",
+        "compatibility": "Li-ion 72 V (20S)"
+      },
+      "keywords": {
+        "primary": "nabíječka 72v",
+        "secondary": [
+          "nabíječka 84v 4a cena",
+          "koupit nabíječka 84v 4a",
+          "nabíječka 84v 4a prodej",
+          "nabíječka 84v 4a akce",
+          "nabíječka 84v 4a e-shop"
+        ],
+        "tags": [
+          "nabíječka 84v 4a",
+          "nabíječka 84v 4a náhradní díl",
+          "nabíječka 84v 4a technické parametry",
+          "nabíječka 84v 4a recenze",
+          "nabíječka 84v 4a montáž",
+          "nabíječka 84v 4a kompatibilita",
+          "nabíječka 84v 4a obsah balení"
+        ]
+      },
+      "metaTitle": "Nabíječka 72V – XLR 3-Pin 84V 4A"
+    },
+    {
+      "slug": "bafang-daumengas",
+      "name": "Palcový plyn Bafang pro BBS01, BBS02, BBSHD a M620",
+      "shortDescription": "Palcový plyn Bafang cena: palcový plyn plug-and-play pro středové motory Bafang. Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
+      "description": "Palcový plyn Bafang se montuje vlevo nebo vpravo na řídítka a připojuje se konektorem přímo do hlavního svazku středových motorů Bafang BBS01, BBS02, BBSHD a M620. Hlavní technické údaje: Kompatibilita Bafang BBS01, BBS02, BBSHD, M620; Konektor plug-and-play do hlavního svazku Bafang; Výbava montáž vlevo nebo vpravo. Hodí se jako náhradní díl nebo doplněk přestavbové sady Bafang, například naší sady BBS02 nebo BBSHD. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Kompatibilitu s vaším modelem rádi před odesláním ověříme. Plyn, který pohání kolo bez šlapání nad rychlost asistence při vedení (6 km/h), ruší jeho zařazení jako pedelec podle EN 15194:2017+A1:2024 (250W, 25 km/h). Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B). Objednejte Palcový plyn Bafang pro BBS01, BBS02, BBSHD a M620 u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava zdarma od 199 € (drobné díly a příslušenství).",
+      "legalNotice": "Plyn, který pohání kolo bez šlapání nad rychlost asistence při vedení (6 km/h), ruší jeho zařazení jako pedelec podle EN 15194:2017+A1:2024 (250W, 25 km/h). Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B).",
+      "specs": {
+        "compatibility": "Bafang BBS01, BBS02, BBSHD, M620",
+        "connector": "plug-and-play do hlavního svazku Bafang",
+        "features": "montáž vlevo nebo vpravo"
+      },
+      "keywords": {
+        "primary": "palcový plyn bafang cena",
+        "secondary": [
+          "koupit palcový plyn bafang",
+          "palcový plyn bafang prodej",
+          "palcový plyn bafang akce",
+          "palcový plyn bafang e-shop",
+          "palcový plyn bafang obchod"
+        ],
+        "tags": [
+          "palcový plyn bafang",
+          "palcový plyn bafang náhradní díl",
+          "palcový plyn bafang technické parametry",
+          "palcový plyn bafang recenze",
+          "palcový plyn bafang montáž",
+          "palcový plyn bafang kompatibilita",
+          "palcový plyn bafang obsah balení"
+        ]
+      },
+      "metaTitle": "Palcový plyn Bafang cena – BBS02 / BBSHD"
+    },
+    {
+      "slug": "e-bike-halbgriff-gas-ft378x",
+      "name": "Poloviční otočný plyn FT378X s gripy (kompatibilní s Bafang)",
+      "shortDescription": "Poloviční otočný plyn elektrokolo cena: otočný plyn s ergonomickými gripy a konektorem Higo pro Bafang. Doprava EU, CH a UK.",
+      "description": "Poloviční otočný plyn FT378X se montuje na pravý konec řídítek, ovládá se otočením ruky a dodává se s ergonomickými gripy s opěrkou dlaně. Hlavní technické údaje: Konektor Higo 3-pin (zásuvka); Kompatibilita Bafang (Higo). Třípólový konektor Higo (zásuvka) sedí na svazky Bafang s přípojkou Higo; před nákupem ověřte konektor plynu svého motoru. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Kompatibilitu s vaším modelem rádi před odesláním ověříme. Plyn, který pohání kolo bez šlapání nad rychlost asistence při vedení (6 km/h), ruší jeho zařazení jako pedelec podle EN 15194:2017+A1:2024 (250W, 25 km/h). Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B). Objednejte Poloviční otočný plyn FT378X s gripy (kompatibilní s Bafang) u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava zdarma od 199 € (drobné díly a příslušenství).",
+      "legalNotice": "Plyn, který pohání kolo bez šlapání nad rychlost asistence při vedení (6 km/h), ruší jeho zařazení jako pedelec podle EN 15194:2017+A1:2024 (250W, 25 km/h). Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B).",
+      "specs": {
+        "connector": "Higo 3-pin (zásuvka)",
+        "compatibility": "Bafang (Higo)",
+        "included": "poloviční otočný plyn s párem ergonomických gripů"
+      },
+      "keywords": {
+        "primary": "poloviční otočný plyn elektrokolo cena",
+        "secondary": [
+          "koupit poloviční otočný plyn elektrokolo",
+          "poloviční otočný plyn elektrokolo prodej",
+          "poloviční otočný plyn elektrokolo akce",
+          "poloviční otočný plyn elektrokolo e-shop",
+          "poloviční otočný plyn elektrokolo obchod"
+        ],
+        "tags": [
+          "poloviční otočný plyn elektrokolo",
+          "poloviční otočný plyn elektrokolo náhradní díl",
+          "poloviční otočný plyn elektrokolo technické parametry",
+          "poloviční otočný plyn elektrokolo recenze",
+          "poloviční otočný plyn elektrokolo montáž",
+          "poloviční otočný plyn elektrokolo kompatibilita",
+          "poloviční otočný plyn elektrokolo obsah balení"
+        ]
+      },
+      "metaTitle": "Poloviční otočný plyn elektrokolo cena"
     }
   ],
   "posts": [

@@ -3714,6 +3714,483 @@ export const PRODUCTS = [
       "/images/products/kuberg-freerider.webp",
       "/images/products/kuberg-freerider-2.webp"
     ]
+  },
+  {
+    "slug": "sur-ron-light-bee-ladegeraet-60v-12a",
+    "name": "Sur-Ron Light Bee Ladegerät 60V 12A (Original)",
+    "price": 229.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "60V Ladegerät: Original-Ladegerät 60 V / 12 A für die Sur-Ron Light Bee. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das originale Sur-Ron Ladegerät mit 12 A Ladestrom ist für den 60-V-Akku der Light Bee ausgelegt und eignet sich als Ersatz- oder Zweitlader für Garage, Werkstatt und Transporter. Technische Eckdaten: Spannung 60 V; Strom 12 A; Kompatibilität Sur-Ron Light Bee · 60 V. Das Versandgewicht beträgt rund 2 kg; laden Sie nur bei Raumtemperatur und mit dem originalen Ladestecker. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Bei E-MOTO Europe bestellen Sie Sur-Ron Light Bee Ladegerät 60V 12A (Original) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Versandkostenfrei ab 199 € Bestellwert (Kleinteile & Zubehör).",
+    "badge": "Sur-Ron Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Netzladegerät ohne Akku, kein Gefahrgut. Nur für Lithium-Ionen-Akkus mit passender Nennspannung verwenden und nicht unbeaufsichtigt laden.",
+    "specs": {
+      "voltage": "60 V",
+      "current": "12 A",
+      "compatibility": "Sur-Ron Light Bee · 60 V"
+    },
+    "images": [
+      "/images/products/sur-ron-light-bee-ladegeraet-60v-12a.webp",
+      "/images/products/sur-ron-light-bee-ladegeraet-60v-12a-2.webp"
+    ]
+  },
+  {
+    "slug": "sur-ron-ultra-bee-ladegeraet",
+    "name": "Sur-Ron Ultra Bee Ladegerät (Original)",
+    "price": 369.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Ultra Bee Ladegerät: originales Ladegerät für den 74-V-Akku der Sur-Ron Ultra Bee. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das originale Ladegerät der Sur-Ron Ultra Bee mit Lüfter und Kühlrippen-Gehäuse lädt den 74-V-Akku direkt am Fahrzeug oder ausgebaut auf der Werkbank. Technische Eckdaten: Spannung 74 V; Kompatibilität Sur-Ron Ultra Bee · 74 V. Sie hat einen EU-Netzstecker; verwenden Sie sie nur mit dem Ultra-Bee-Akku, nie mit 60-V-Akkus der Light Bee. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Bei E-MOTO Europe bestellen Sie Sur-Ron Ultra Bee Ladegerät (Original) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Versandkostenfrei ab 199 € Bestellwert (Kleinteile & Zubehör).",
+    "badge": "Sur-Ron Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Netzladegerät ohne Akku, kein Gefahrgut. Nur für Lithium-Ionen-Akkus mit passender Nennspannung verwenden und nicht unbeaufsichtigt laden.",
+    "specs": {
+      "voltage": "74 V",
+      "compatibility": "Sur-Ron Ultra Bee · 74 V"
+    },
+    "images": [
+      "/images/products/sur-ron-ultra-bee-ladegeraet.webp",
+      "/images/products/sur-ron-ultra-bee-ladegeraet-2.webp"
+    ]
+  },
+  {
+    "slug": "sur-ron-ultra-bee-akku-74v-55ah",
+    "name": "Sur-Ron Ultra Bee Akku 74V 55Ah (Original)",
+    "price": 2790.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Sur-Ron Ultra Bee Akku: originaler 74-V-Wechselakku mit 55 Ah und 4,07 kWh für die Sur-Ron Ultra Bee. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der originale Sur-Ron Ultra Bee Akku mit 74 V und 55 Ah speichert 4,07 kWh und ersetzt den Serienakku ohne Umbau; der Tragegriff oben erleichtert den Wechsel. Technische Eckdaten: Spannung 74 V; Kapazität 55 Ah · 4,07 kWh; Kompatibilität Sur-Ron Ultra Bee · 55 Ah. Dieser Akku entspricht der 55-Ah-Serienausstattung; prüfen Sie vor der Bestellung die in Ihrer Ultra Bee verbaute Variante. Das Versandgewicht beträgt rund 20 kg. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Sur-Ron Ultra Bee Akku 74V 55Ah (Original) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Sur-Ron Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "74 V",
+      "capacity": "55 Ah · 4,07 kWh",
+      "compatibility": "Sur-Ron Ultra Bee · 55 Ah"
+    },
+    "images": [
+      "/images/products/sur-ron-ultra-bee-akku-74v-55ah.webp",
+      "/images/products/sur-ron-ultra-bee-akku-74v-55ah-2.webp"
+    ]
+  },
+  {
+    "slug": "sur-ron-hyper-bee-akku-50v-25ah",
+    "name": "Sur-Ron Hyper Bee Akku 50,4V 25Ah (Original, MY2025)",
+    "price": 1169.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Sur-Ron Hyper Bee Akku: Original-Ersatzakku 50,4 V / 25 Ah für die Hyper Bee MY2025. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der originale Sur-Ron Akku mit 50,4 V und 25 Ah versorgt die Hyper Bee, das Kinder- und Einsteiger-E-Moto von Sur-Ron, und eignet sich als Ersatz- oder Wechselakku für längere Trainingstage. Technische Eckdaten: Spannung 50,4 V; Kapazität 25 Ah; Kompatibilität Sur-Ron Hyper Bee · MY2025. Der Akku ist für das Modelljahr 2025 bestimmt und nicht mit der Hyper Bee 2026 kompatibel; das Versandgewicht beträgt rund 13 kg. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Sur-Ron Hyper Bee Akku 50,4V 25Ah (Original, MY2025) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Sur-Ron Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "50,4 V",
+      "capacity": "25 Ah",
+      "compatibility": "Sur-Ron Hyper Bee · MY2025"
+    },
+    "images": [
+      "/images/products/sur-ron-hyper-bee-akku-50v-25ah.webp",
+      "/images/products/sur-ron-hyper-bee-akku-50v-25ah-2.webp"
+    ]
+  },
+  {
+    "slug": "torp-tc1000-controller-sur-ron-talaria",
+    "name": "Torp TC1000 2.0 Controller für Sur-Ron & Talaria",
+    "price": 1099.0,
+    "category": "komponenten-drivetrain",
+    "categoryName": "Komponenten, Drivetrain & Cockpit",
+    "shortDescription": "Torp TC1000: FOC-Controller mit bis zu 50 kW und Bluetooth-App für Sur-Ron und Talaria. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der Torp TC1000 2.0 ist ein feldorientierter Sinus-Controller (FOC) für 60- bis 80-V-Systeme, der bis zu 700 A Akku- und 1.000 A Phasenstrom verarbeitet und per Bluetooth-App für iOS und Android eingestellt wird. Technische Eckdaten: Spannungsbereich 60–80 V · 22S · 92,4 V; Strom 700 A Akku / 1000 A Phase; Spitzenleistung 50 kW; Konnektivität Bluetooth · iOS / Android; Gewicht 1,3 kg. Im Lieferumfang sind Kabelbaum und Abdeckung enthalten; Launch- und Lift-Assist-Funktionen benötigen zusätzlich das Torp Farbdisplay. Nicht für die Light Bee 2026 geeignet. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Kompatibilität mit Ihrem Modell prüfen wir vor dem Versand gern mit Ihnen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Bei E-MOTO Europe bestellen Sie Torp TC1000 2.0 Controller für Sur-Ron & Talaria mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Versandkostenfrei ab 199 € Bestellwert (Kleinteile & Zubehör).",
+    "badge": "Torp",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Offroad- und Tuning-Ersatzteil. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "voltageRange": "60–80 V · 22S · 92,4 V",
+      "current": "700 A Akku / 1000 A Phase",
+      "peakPower": "50 kW",
+      "connectivity": "Bluetooth · iOS / Android",
+      "weight": "1,3 kg",
+      "compatibility": "Sur-Ron Light Bee (≤ MY2025), Ultra Bee · Talaria MX3, MX4, MX5",
+      "features": "FOC-Regelung, Rekuperation, Schutzschaltungen, BMS-Kommunikation, IP67, −15 bis 75 °C"
+    },
+    "images": [
+      "/images/products/torp-tc1000-controller-sur-ron-talaria.webp",
+      "/images/products/torp-tc1000-controller-sur-ron-talaria-2.webp"
+    ]
+  },
+  {
+    "slug": "torp-farbdisplay-tc500-tc1000",
+    "name": "Torp Farbdisplay für TC500 & TC1000",
+    "price": 159.0,
+    "category": "komponenten-drivetrain",
+    "categoryName": "Komponenten, Drivetrain & Cockpit",
+    "shortDescription": "Torp Display kaufen: Farbdisplay mit Fahrmodi und Live-Daten für Torp TC500 und TC1000. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das Torp Farbdisplay wird direkt an den Torp Controller angeschlossen und zeigt Geschwindigkeit, Akkustand und Controller-Daten live an; die Fahrmodi wechseln Sie per Taster am Lenker. Technische Eckdaten: Kompatibilität Torp TC500 · Torp TC1000; Display Vollfarb-Display, hohe Helligkeit; Ausstattung Fahrmodi, Live-Daten (Geschwindigkeit, Akku, Controller), Rückwärtsgang an der Light Bee. Es lässt sich links, mittig oder rechts am Lenker montieren, bleibt dank hoher Helligkeit auch bei Sonne ablesbar und ermöglicht an der Sur-Ron Light Bee den Rückwärtsgang. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Kompatibilität mit Ihrem Modell prüfen wir vor dem Versand gern mit Ihnen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Bei E-MOTO Europe bestellen Sie Torp Farbdisplay für TC500 & TC1000 mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Versandkostenfrei ab 199 € Bestellwert (Kleinteile & Zubehör).",
+    "badge": "Torp",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Offroad- und Tuning-Ersatzteil. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "compatibility": "Torp TC500 · Torp TC1000",
+      "display": "Vollfarb-Display, hohe Helligkeit",
+      "features": "Fahrmodi, Live-Daten (Geschwindigkeit, Akku, Controller), Rückwärtsgang an der Light Bee"
+    },
+    "images": [
+      "/images/products/torp-farbdisplay-tc500-tc1000.webp",
+      "/images/products/torp-farbdisplay-tc500-tc1000-2.webp"
+    ]
+  },
+  {
+    "slug": "talaria-ladegeraet-60v-12a",
+    "name": "Talaria Ladegerät 60V 12A (Original, EU-Stecker)",
+    "price": 229.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Talaria Ladegerät: originales 60-V-Ladegerät mit 12 A und EU-Stecker für Talaria Sting und X3. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das originale Talaria Ladegerät mit 60 V und 12 A steckt im belüfteten Aluminiumgehäuse und lädt die Akkus der Sting- und X3-Baureihe an jeder 230-V-Steckdose. Technische Eckdaten: Spannung 60 V; Strom 12 A; Eingang 230 V AC · EU 2-Pin; Kompatibilität Talaria Sting R MX4, Sting R L1e / L3e, X3 MX, X3 Mini, X3 Pro; Zertifizierung CE. Es ist die EU-Ausführung mit zweipoligem Stecker (Teilenummer 154902026) und trägt die CE-Kennzeichnung. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Bei E-MOTO Europe bestellen Sie Talaria Ladegerät 60V 12A (Original, EU-Stecker) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Versandkostenfrei ab 199 € Bestellwert (Kleinteile & Zubehör).",
+    "badge": "Talaria Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Netzladegerät ohne Akku, kein Gefahrgut. Nur für Lithium-Ionen-Akkus mit passender Nennspannung verwenden und nicht unbeaufsichtigt laden.",
+    "specs": {
+      "voltage": "60 V",
+      "current": "12 A",
+      "input": "230 V AC · EU 2-Pin",
+      "compatibility": "Talaria Sting R MX4, Sting R L1e / L3e, X3 MX, X3 Mini, X3 Pro",
+      "certification": "CE"
+    },
+    "images": [
+      "/images/products/talaria-ladegeraet-60v-12a.webp",
+      "/images/products/talaria-ladegeraet-60v-12a-2.webp"
+    ]
+  },
+  {
+    "slug": "talaria-sting-r-mx4-akku-60v-43ah",
+    "name": "Talaria Sting R MX4 Akku 60V 43,2Ah (Original)",
+    "price": 1849.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Talaria Batterie: originaler 60-V-Wechselakku mit 43,2 Ah für Talaria Sting R MX4 und Sting R L1e. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der originale Talaria Akku mit 60 V und 43,2 Ah ist der herausnehmbare Lithium-Ionen-Akku der Sting R MX4 und lässt sich zum Laden mit wenigen Handgriffen entnehmen. Technische Eckdaten: Spannung 60 V; Kapazität 43,2 Ah; Kompatibilität Talaria Sting R MX4 (TL4000) · Sting R L1e (TL50). Er passt in die Sting R MX4 (TL4000) und die Sting R L1e (TL50); die Teilenummer lautet 115200222, im Ersatzteilkatalog als 60V 45Ah geführt. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Talaria Sting R MX4 Akku 60V 43,2Ah (Original) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Talaria Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "60 V",
+      "capacity": "43,2 Ah",
+      "compatibility": "Talaria Sting R MX4 (TL4000) · Sting R L1e (TL50)"
+    },
+    "images": [
+      "/images/products/talaria-sting-r-mx4-akku-60v-43ah.webp",
+      "/images/products/talaria-sting-r-mx4-akku-60v-43ah-2.webp"
+    ]
+  },
+  {
+    "slug": "talaria-mx5-akku-72v",
+    "name": "Talaria MX5 (Sting Pro) Akku 72V (Original)",
+    "price": 2490.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Talaria MX5 Akku: originaler 72-V-Akku mit 2,88 kWh für Talaria MX5 und Sting Pro. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der originale Talaria Akku mit 72 V und 2,88 kWh gehört zur MX5, die auch als Sting Pro bekannt ist, und ersetzt den Serienakku ohne Anpassungen. Technische Eckdaten: Spannung 72 V; Kapazität 2,88 kWh; Kompatibilität Talaria MX5 / Sting Pro (TL5500) · Sting Pro L1e (TL55). Er passt in die MX5/Sting Pro (TL5500) und die Sting Pro L1e (TL55), Teilenummer 115200262; zum Laden ist das 72-V-Ladegerät der MX5 erforderlich, nicht der 60-V-Lader der Sting R. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Talaria MX5 (Sting Pro) Akku 72V (Original) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Talaria Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "72 V",
+      "capacity": "2,88 kWh",
+      "compatibility": "Talaria MX5 / Sting Pro (TL5500) · Sting Pro L1e (TL55)"
+    },
+    "images": [
+      "/images/products/talaria-mx5-akku-72v.webp",
+      "/images/products/talaria-mx5-akku-72v-2.webp"
+    ]
+  },
+  {
+    "slug": "talaria-x3-akku-60v-40ah",
+    "name": "Talaria X3 Akku 60V 40Ah (Original)",
+    "price": 1869.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Talaria X3 Akku kaufen: originaler 60-V-Akku mit 40 Ah für alle Talaria X3 Varianten. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der originale Talaria X3 Akku mit 60 V und 40 Ah steckt im schlanken Aluminiumgehäuse und wiegt 13,5 kg. Technische Eckdaten: Spannung 60 V; Kapazität 40 Ah; Gewicht 13,5 kg; Kompatibilität Talaria X3 MX (TL2500), X3 Mini, X3 Pro MX, X3 Pro RL, X3 RL. Er passt in X3 MX (TL2500), X3 Mini, X3 Pro MX, X3 Pro RL und X3 RL (Teilenummer 115200233); ein Sicherheitsdatenblatt (MSDS) ist auf Anfrage erhältlich. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Talaria X3 Akku 60V 40Ah (Original) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Talaria Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "60 V",
+      "capacity": "40 Ah",
+      "weight": "13,5 kg",
+      "compatibility": "Talaria X3 MX (TL2500), X3 Mini, X3 Pro MX, X3 Pro RL, X3 RL"
+    },
+    "images": [
+      "/images/products/talaria-x3-akku-60v-40ah.webp",
+      "/images/products/talaria-x3-akku-60v-40ah-2.webp"
+    ]
+  },
+  {
+    "slug": "ewatt-akku-60v-65ah-sur-ron-light-bee",
+    "name": "EWATT L6065 Akku 60V 65Ah für Sur-Ron Light Bee",
+    "price": 2299.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Sur-Ron Akku 60V: Upgrade-Akku 60 V / 65 Ah mit 3.900 Wh für die Sur-Ron Light Bee. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der EWATT L6065 erweitert die Light Bee auf 60 V und 65 Ah: 3.900 Wh Energie und bis zu 19 kW Spitzenleistung, ohne dass der Serien-Controller getauscht werden muss. Technische Eckdaten: Spannung 60 V; Kapazität 65 Ah · 3900 Wh; Spitzenleistung 19 kW; Gewicht 19,5 kg; Abmessungen 197 × 145 × 390 mm. Im Lieferumfang enthalten sind ein 20-A-Schnellladegerät, das Controller-Kabel und eine 50-mm-Sitzerhöhung; die Akkuanzeige des Serien-Displays funktioniert danach nicht mehr und zeigt einen Fehlercode, ohne die Funktion zu beeinträchtigen. 2 Jahre Herstellergarantie. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie EWATT L6065 Akku 60V 65Ah für Sur-Ron Light Bee mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "EWATT",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "voltage": "60 V",
+      "capacity": "65 Ah · 3900 Wh",
+      "peakPower": "19 kW",
+      "weight": "19,5 kg",
+      "dimensions": "197 × 145 × 390 mm",
+      "compatibility": "Sur-Ron Light Bee",
+      "certification": "CE",
+      "included": "20-A-Schnellladegerät, Controller-Kabel, 50-mm-Sitzerhöhung"
+    },
+    "images": [
+      "/images/products/ewatt-akku-60v-65ah-sur-ron-light-bee.webp",
+      "/images/products/ewatt-akku-60v-65ah-sur-ron-light-bee-2.webp"
+    ]
+  },
+  {
+    "slug": "e-bike-akku-36v-20ah-lg-m50l",
+    "name": "E-Bike Akku 36V 20Ah Unterrohr (LG M50L, 720 Wh)",
+    "price": 349.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "36V Akku: Unterrohr-Akku 36 V / 20 Ah mit LG-M50L-Zellen und Ladegerät für E-Bike-Umbauten. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der Unterrohr-Akku im Hailong-Gehäuse liefert 36 V und 20 Ah aus LG-M50L-Zellen (10S4P) und damit 720 Wh für Mittel- und Nabenmotor-Umbauten bis 500 W. Technische Eckdaten: Spannung 36 V (Ladeschluss 42 V, Abschaltung 28 V); Kapazität 20 Ah · 720 Wh; Zellen LG M50L · 10S4P; BMS 25 A Dauer / 50 A Spitze; Anschluss XT60. Das 25-A-BMS (50 A Spitze) schützt die Zellen, der XT60-Stecker passt an gängige Controller, und ein Ladegerät 42 V / 3 A liegt bei; ausgelegt ist der Akku auf mindestens 1.000 Ladezyklen. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Eine Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) hängt von der gewählten Konfiguration ab. Bei E-MOTO Europe bestellen Sie E-Bike Akku 36V 20Ah Unterrohr (LG M50L, 720 Wh) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "LG M50L",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung. Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur bei entsprechender Konfiguration. Leistungsstärkere Konfigurationen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "voltage": "36 V (Ladeschluss 42 V, Abschaltung 28 V)",
+      "capacity": "20 Ah · 720 Wh",
+      "cells": "LG M50L · 10S4P",
+      "bms": "25 A Dauer / 50 A Spitze",
+      "connector": "XT60",
+      "weight": "3,8 kg",
+      "dimensions": "368 × 90 × 110 mm",
+      "compatibility": "36-V-Antriebe bis 500 W (z. B. Bafang BBS01, 250-W-Pedelec-Kit)",
+      "included": "Ladegerät 42 V / 3 A, Halteschiene mit XT60-Kabel"
+    },
+    "images": [
+      "/images/products/e-bike-akku-36v-20ah-lg-m50l.webp",
+      "/images/products/e-bike-akku-36v-20ah-lg-m50l-2.webp"
+    ]
+  },
+  {
+    "slug": "e-bike-akku-48v-20ah-lg-m50l",
+    "name": "E-Bike Akku 48V 20Ah Unterrohr (LG M50L, 960 Wh)",
+    "price": 449.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "48V Akku: Unterrohr-Akku 48 V / 20 Ah mit LG-M50L-Zellen und Ladegerät für Bafang-Umbauten. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der 48-V-Unterrohr-Akku mit 20 Ah aus LG-M50L-Zellen (13S4P) speichert 960 Wh und passt zu den Bafang-Antrieben BBS02, BBSHD und M620 sowie zu 48-V-Nabenmotor-Kits bis 1.500 W. Technische Eckdaten: Spannung 48 V (Ladeschluss 54,6 V, Abschaltung 36,4 V); Kapazität 20 Ah · 960 Wh; Zellen LG M50L · 13S4P; BMS 50 A Dauer / 100 A Spitze; Anschluss XT60. Das BMS liefert 50 A Dauer- und 100 A Spitzenstrom, geladen wird mit maximal 3 A bei 0 bis 45 °C, entladen bei −10 bis 60 °C; ein Ladegerät 54,6 V / 3 A und der XT60-Anschluss gehören dazu. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Eine Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) hängt von der gewählten Konfiguration ab. Bei E-MOTO Europe bestellen Sie E-Bike Akku 48V 20Ah Unterrohr (LG M50L, 960 Wh) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "LG M50L",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung. Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur bei entsprechender Konfiguration. Leistungsstärkere Konfigurationen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "voltage": "48 V (Ladeschluss 54,6 V, Abschaltung 36,4 V)",
+      "capacity": "20 Ah · 960 Wh",
+      "cells": "LG M50L · 13S4P",
+      "bms": "50 A Dauer / 100 A Spitze",
+      "connector": "XT60",
+      "weight": "4,7 kg",
+      "dimensions": "368 × 90 × 127 mm",
+      "compatibility": "48-V-Antriebe bis 1500 W (Bafang BBS02, BBSHD, M620, Nabenmotor-Kit)",
+      "included": "Ladegerät 54,6 V / 3 A, Halteschiene mit XT60-Kabel"
+    },
+    "images": [
+      "/images/products/e-bike-akku-48v-20ah-lg-m50l.webp",
+      "/images/products/e-bike-akku-48v-20ah-lg-m50l-2.webp"
+    ]
+  },
+  {
+    "slug": "e-bike-akku-52v-17-5ah",
+    "name": "E-Bike Akku 52V 17,5Ah Unterrohr (Sanyo, 910 Wh)",
+    "price": 479.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "E-Bike Akku Rahmen: Unterrohr-Akku 52 V / 17,5 Ah mit Sanyo-Zellen und Ladegerät. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der 52-V-Unterrohr-Akku mit 17,5 Ah aus Sanyo-Zellen (3.500 mAh) liefert rund 910 Wh und eignet sich für leistungsstarke Umbauten bis 1.500 W wie den Bafang BBSHD oder das HYPER-DRIVE Kit. Technische Eckdaten: Spannung 52 V (Ladeschluss 58,8 V, Abschaltung 39,2 V); Kapazität 17,5 Ah · 910 Wh; Zellen Sanyo 3500 mAh; BMS 40 A; Anschluss Anderson. Das 40-A-BMS erlaubt Ladeströme bis 5 A, der Anderson-Stecker verbindet den Akku mit dem Controller, und ein Ladegerät 58,8 V / 3 A liegt bei; Gewicht rund 6,5 kg. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Eine Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) hängt von der gewählten Konfiguration ab. Bei E-MOTO Europe bestellen Sie E-Bike Akku 52V 17,5Ah Unterrohr (Sanyo, 910 Wh) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Sanyo",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung. Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur bei entsprechender Konfiguration. Leistungsstärkere Konfigurationen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "voltage": "52 V (Ladeschluss 58,8 V, Abschaltung 39,2 V)",
+      "capacity": "17,5 Ah · 910 Wh",
+      "cells": "Sanyo 3500 mAh",
+      "bms": "40 A",
+      "connector": "Anderson",
+      "weight": "6,5 kg",
+      "dimensions": "370 × 110 × 90 mm",
+      "compatibility": "52-V-Antriebe bis 1500 W (z. B. HYPER-DRIVE 52 V, Bafang BBSHD)",
+      "included": "Ladegerät 58,8 V / 3 A, Halteschiene mit Anderson-Kabel"
+    },
+    "images": [
+      "/images/products/e-bike-akku-52v-17-5ah.webp",
+      "/images/products/e-bike-akku-52v-17-5ah-2.webp"
+    ]
+  },
+  {
+    "slug": "akku-60v-28ah-lg-mj1",
+    "name": "Akku 60V 28Ah (LG MJ1, 16S8P) inkl. Ladegerät",
+    "price": 649.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "60V Akku: 60-V-Akkupack mit 28 Ah aus LG-MJ1-Zellen samt Ladegerät für Offroad-Umbauten. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der 60-V-Akkupack im robusten PVC-Schrumpfschlauch besteht aus 128 LG-MJ1-Zellen (16S8P) und versorgt Eigenbauten und Offroad-Umbauten bis 2.000 W mit 28 Ah. Technische Eckdaten: Spannung 60 V (Ladeschluss 67,2 V, Abschaltung 44,8 V); Kapazität 28 Ah · ~1660 Wh; Zellen LG MJ1 · 16S8P; BMS 50 A Dauer / 100 A Spitze; Anschluss XT60. Das BMS liefert 50 A Dauer- und 100 A Spitzenstrom und lädt mit bis zu 5 A; im Paket liegt ein Ladegerät 67,2 V / 3 A mit DC-5521-Stecker, der Akku wiegt 7 kg und misst 343 × 170 × 74 mm. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Akku 60V 28Ah (LG MJ1, 16S8P) inkl. Ladegerät mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "LG MJ1",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "voltage": "60 V (Ladeschluss 67,2 V, Abschaltung 44,8 V)",
+      "capacity": "28 Ah · ~1660 Wh",
+      "cells": "LG MJ1 · 16S8P",
+      "bms": "50 A Dauer / 100 A Spitze",
+      "connector": "XT60",
+      "weight": "7 kg",
+      "dimensions": "343 × 170 × 74 mm",
+      "compatibility": "60-V-Antriebe bis 2000 W",
+      "included": "Ladegerät 67,2 V / 3 A (DC 5521)"
+    },
+    "images": [
+      "/images/products/akku-60v-28ah-lg-mj1.webp",
+      "/images/products/akku-60v-28ah-lg-mj1-2.webp"
+    ]
+  },
+  {
+    "slug": "e-bike-ladegeraet-42v-36v",
+    "name": "E-Bike Ladegerät 42V 3A für 36V Akkus (DC 5521)",
+    "price": 49.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "36V Ladegerät: Ladegerät 42 V / 3 A mit DC-5521-Stecker für 36-V-E-Bike-Akkus. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das Ladegerät mit 42 V Ladeschlussspannung und 3 A Ladestrom ist für 36-V-Lithium-Ionen-Akkus mit zehn Zellen in Reihe (10S) ausgelegt und dient als Ersatz- oder Zweitlader. Technische Eckdaten: Ausgang 42 V · 3 A; Anschluss DC 5521; Kompatibilität Li-ion 36 V (10S). Der Rundstecker DC 5521 passt an viele Akkugehäuse, darunter die Bauformen S039 (Hailong), R049, R006, R007, R009, U005 und S220; prüfen Sie vor dem Kauf Stecker und Polung Ihres Akkus. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Bei E-MOTO Europe bestellen Sie E-Bike Ladegerät 42V 3A für 36V Akkus (DC 5521) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Versandkostenfrei ab 199 € Bestellwert (Kleinteile & Zubehör).",
+    "badge": "36V",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Netzladegerät ohne Akku, kein Gefahrgut. Nur für Lithium-Ionen-Akkus mit passender Nennspannung verwenden und nicht unbeaufsichtigt laden.",
+    "specs": {
+      "output": "42 V · 3 A",
+      "connector": "DC 5521",
+      "compatibility": "Li-ion 36 V (10S)"
+    },
+    "images": [
+      "/images/products/e-bike-ladegeraet-42v-36v.webp",
+      "/images/products/e-bike-ladegeraet-42v-36v-2.webp"
+    ]
+  },
+  {
+    "slug": "e-bike-ladegeraet-54-6v-48v",
+    "name": "E-Bike Ladegerät 54,6V 5A für 48V Akkus (Aluminium)",
+    "price": 89.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "48V Ladegerät: Schnellladegerät 54,6 V / 5 A im Aluminiumgehäuse für 48-V-E-Bike-Akkus. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das Ladegerät C300 im Aluminiumgehäuse lädt 48-V-Lithium-Ionen-Akkus mit 13 Zellen in Reihe (13S) mit 5 A bis zur Ladeschlussspannung von 54,6 V. Technische Eckdaten: Ausgang 54,6 V · 5 A; Eingang 200–240 V AC · 50/60 Hz; Anschluss Mini-3-Pin (andere Stecker auf Anfrage); Kompatibilität Li-ion 48 V (13S); Material Aluminiumgehäuse. Sie arbeitet an 200–240 V Wechselstrom (50/60 Hz) und wird mit Mini-3-Pin-Stecker geliefert; achten Sie darauf, dass Ihr Akku einen Ladestrom von 5 A zulässt – bei 3-A-Akkus wie unserem 48V 20Ah Unterrohr-Akku nutzen Sie den beiliegenden 3-A-Lader. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Bei E-MOTO Europe bestellen Sie E-Bike Ladegerät 54,6V 5A für 48V Akkus (Aluminium) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Versandkostenfrei ab 199 € Bestellwert (Kleinteile & Zubehör).",
+    "badge": "48V · 5A",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Netzladegerät ohne Akku, kein Gefahrgut. Nur für Lithium-Ionen-Akkus mit passender Nennspannung verwenden und nicht unbeaufsichtigt laden.",
+    "specs": {
+      "output": "54,6 V · 5 A",
+      "input": "200–240 V AC · 50/60 Hz",
+      "connector": "Mini-3-Pin (andere Stecker auf Anfrage)",
+      "compatibility": "Li-ion 48 V (13S)",
+      "material": "Aluminiumgehäuse"
+    },
+    "images": [
+      "/images/products/e-bike-ladegeraet-54-6v-48v.webp",
+      "/images/products/e-bike-ladegeraet-54-6v-48v-2.webp"
+    ]
+  },
+  {
+    "slug": "ladegeraet-84v-72v-xlr",
+    "name": "Ladegerät 84V 4A für 72V Akkus (XLR 3-Pin)",
+    "price": 79.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "84V Ladegerät: Ladegerät 84 V / 4 A mit XLR-Stecker für 72-V-Akkus. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das Ladegerät mit 84 V Ladeschlussspannung und 4 A Ladestrom ist für 72-V-Lithium-Ionen-Akkus mit 20 Zellen in Reihe (20S) bestimmt und passt von der Spannung her zum APEX 72V Traktionsakku und zum Akku des ULTRA-DRIVE Kits. Technische Eckdaten: Ausgang 84 V · 4 A; Anschluss XLR 3-Pin; Kompatibilität Li-ion 72 V (20S). Der dreipolige XLR-Stecker ist bei vielen Akkugehäusen Standard (u. a. S004, D034, S039, U010, P101, A149); prüfen Sie vor der Bestellung Stecker und Pinbelegung Ihres Akkus. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Bei E-MOTO Europe bestellen Sie Ladegerät 84V 4A für 72V Akkus (XLR 3-Pin) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Versandkostenfrei ab 199 € Bestellwert (Kleinteile & Zubehör).",
+    "badge": "72V",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Netzladegerät ohne Akku, kein Gefahrgut. Nur für Lithium-Ionen-Akkus mit passender Nennspannung verwenden und nicht unbeaufsichtigt laden.",
+    "specs": {
+      "output": "84 V · 4 A",
+      "connector": "XLR 3-Pin",
+      "compatibility": "Li-ion 72 V (20S)"
+    },
+    "images": [
+      "/images/products/ladegeraet-84v-72v-xlr.webp",
+      "/images/products/ladegeraet-84v-72v-xlr-2.webp"
+    ]
+  },
+  {
+    "slug": "bafang-daumengas",
+    "name": "Bafang Daumengas für BBS01, BBS02, BBSHD & M620",
+    "price": 29.0,
+    "category": "e-bike-umbausaetze",
+    "categoryName": "E-Bike Umbausätze & Motoren",
+    "shortDescription": "E-Bike Daumengas: Daumengas mit Plug-and-Play-Stecker für Bafang Mittelmotoren. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das Bafang Daumengas wird am Lenker links oder rechts montiert und per Stecker direkt an den Hauptkabelbaum der Bafang Mittelmotoren BBS01, BBS02, BBSHD und M620 angeschlossen. Technische Eckdaten: Kompatibilität Bafang BBS01, BBS02, BBSHD, M620; Anschluss Plug-and-Play an den Bafang-Hauptkabelbaum; Ausstattung Montage links oder rechts. Es eignet sich als Ersatzteil oder zur Nachrüstung eines Bafang Umbausatzes, etwa unseres BBS02- oder BBSHD-Kits. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Kompatibilität mit Ihrem Modell prüfen wir vor dem Versand gern mit Ihnen. Ein Gasgriff, der das Rad über die Schiebehilfe (6 km/h) hinaus ohne Treten antreibt, hebt die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) auf. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Bei E-MOTO Europe bestellen Sie Bafang Daumengas für BBS01, BBS02, BBSHD & M620 mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Versandkostenfrei ab 199 € Bestellwert (Kleinteile & Zubehör).",
+    "badge": "Bafang",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ein Gasgriff, der das Rad über die Schiebehilfe (6 km/h) hinaus ohne Treten antreibt, hebt die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) auf. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "compatibility": "Bafang BBS01, BBS02, BBSHD, M620",
+      "connector": "Plug-and-Play an den Bafang-Hauptkabelbaum",
+      "features": "Montage links oder rechts"
+    },
+    "images": [
+      "/images/products/bafang-daumengas.webp",
+      "/images/products/bafang-daumengas-2.webp"
+    ]
+  },
+  {
+    "slug": "e-bike-halbgriff-gas-ft378x",
+    "name": "FT378X Halbgriff-Gas mit Griffen (Bafang-kompatibel)",
+    "price": 49.0,
+    "category": "e-bike-umbausaetze",
+    "categoryName": "E-Bike Umbausätze & Motoren",
+    "shortDescription": "Halbgriff Gas E-Bike kaufen: Halbgriff-Drehgas mit Ergo-Griffen und Higo-Stecker für Bafang. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das FT378X Halbgriff-Drehgas wird am rechten Lenkerende montiert, mit der Hand gedreht und kommt mit ergonomischen Griffen mit Handballenauflage. Technische Eckdaten: Anschluss Higo 3-Pin (Buchse); Kompatibilität Bafang (Higo). Der dreipolige Higo-Stecker (Buchse) passt an Bafang-Kabelbäume mit Higo-Anschluss; prüfen Sie vor dem Kauf den Gasgriff-Anschluss Ihres Motors. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Kompatibilität mit Ihrem Modell prüfen wir vor dem Versand gern mit Ihnen. Ein Gasgriff, der das Rad über die Schiebehilfe (6 km/h) hinaus ohne Treten antreibt, hebt die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) auf. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Bei E-MOTO Europe bestellen Sie FT378X Halbgriff-Gas mit Griffen (Bafang-kompatibel) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Versandkostenfrei ab 199 € Bestellwert (Kleinteile & Zubehör).",
+    "badge": "Higo 3-Pin",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ein Gasgriff, der das Rad über die Schiebehilfe (6 km/h) hinaus ohne Treten antreibt, hebt die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) auf. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "connector": "Higo 3-Pin (Buchse)",
+      "compatibility": "Bafang (Higo)",
+      "included": "Halbgriff-Drehgas mit ergonomischem Griffpaar"
+    },
+    "images": [
+      "/images/products/e-bike-halbgriff-gas-ft378x.webp",
+      "/images/products/e-bike-halbgriff-gas-ft378x-2.webp"
+    ]
   }
 ]
 

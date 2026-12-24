@@ -1,4 +1,4 @@
-# Product keyword map (148 products × 11 markets)
+# Product keyword map (168 products × 11 markets)
 
 Source: Semrush bulk pulls, Dec 2026, all rows bulk-refreshed (volume ≥20). KD ≤28 only. Primary = Transactional first, else Commercial, else the model name. `proxy-XX` = KD borrowed from the same keyword in a sibling DACH market.
 
@@ -1915,3 +1915,308 @@ Semrush bulk pulls of 2026-12-24 (raw: docs/research/raw/semrush-products-2026-1
 | pl | **torp tc500 cena** _[generated]_ | – ⚠ 0/5 | – |
 | pt | **torp tc500 preço** _[generated]_ | – ⚠ 0/5 | – |
 | cs | **torp tc500 cena** _[generated]_ | – ⚠ 0/5 | – |
+
+## New batteries, chargers & parts (product-149 to product-168, 24 Dec 2026, provisional)
+
+Keywords from the 24 Dec 2026 parts-demand pull (9 markets). These are provisional: the full Semrush run for these
+20 pages comes next and may change the primaries. AT and CH reuse the DE keywords until they are measured.
+
+### Sur-Ron Light Bee Ladegerät 60V 12A (Original) (product-149, Chargers)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **60v ladegerät 50/7** | sur ron ladegerät –/7; surron ladegerät –/8; sur ron light bee ladegerät –/5 ⚠ 3/5 | – |
+| de-CH | **60v ladegerät** _[generated]_ | ⚠ 0/5 | – |
+| en | **sur ron battery charger 20/2** | surron charger 590/6; sur ron charger 50/3; sur ron light bee charger 20/2; sur ron light bee x charger –/6; 60v charger 70/7  | – |
+| fr | **chargeur surron 140/5** _(I measured; no T/C with volume at KD ≤28 yet)_ | chargeur 60v 30/8 ⚠ 1/5 | chargeur sur ron 20/– |
+| it | **caricabatterie surron –/13** | caricabatterie sur ron –/12; caricabatterie 60v 0/6 ⚠ 2/5 | – |
+| es | **cargador sur ron –/9** _(I measured; no T/C with volume at KD ≤28 yet)_ | cargador surron –/12 ⚠ 1/5 | cargador 60v 20/– |
+| nl | **surron oplader 10/3** _(I measured; no T/C with volume at KD ≤28 yet)_ | sur ron oplader –/9; oplader 60v 0/3 ⚠ 2/5 | – |
+| pl | **ładowarka 60v 30/13** | ⚠ 0/5 | – |
+| pt | **carregador sur ron –/28** _(I measured; no T/C with volume at KD ≤28 yet)_ | carregador 60v 10/2 ⚠ 1/5 | – |
+| cs | **nabíječka 60v 20/2** | nabíječka sur ron –/8 ⚠ 1/5 | – |
+
+### Sur-Ron Ultra Bee Ladegerät (Original) (product-150, Chargers)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **ultra bee ladegerät –/9** | sur ron ultra bee ladegerät 0/0 ⚠ 1/5 | – |
+| de-CH | **ultra bee ladegerät** _[generated]_ | ⚠ 0/5 | – |
+| en | **ultra bee charger 110/5** | ⚠ 0/5 | – |
+| fr | **chargeur ultra bee 0/0** | ⚠ 0/5 | – |
+| it | **caricabatterie ultra bee –/11** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| es | **cargador ultra bee –/22** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| nl | **sur ron ultra bee oplader kopen** _[generated]_ | ⚠ 0/5 | – |
+| pl | **ładowarka sur ron ultra bee cena** _[generated]_ | ⚠ 0/5 | – |
+| pt | **carregador sur ron ultra bee preço** _[generated]_ | ⚠ 0/5 | – |
+| cs | **nabíječka sur ron ultra bee cena** _[generated]_ | ⚠ 0/5 | – |
+
+### Sur-Ron Ultra Bee Akku 74V 55Ah (Original) (product-151, Batteries)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **sur ron ultra bee akku 110/8** | ultra bee akku 30/3 ⚠ 1/5 | – |
+| de-CH | **sur ron ultra bee akku** _[generated]_ | ⚠ 0/5 | – |
+| en | **ultra bee battery 170/3** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | sur ron ultra bee battery 110/– |
+| fr | **batterie ultra bee 40/3** | ⚠ 0/5 | – |
+| it | **batteria ultra bee –/10** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| es | **bateria ultra bee –/12** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| nl | **ultra bee accu –/13** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| pl | **akumulator sur ron ultra bee cena** _[generated]_ | ⚠ 0/5 | – |
+| pt | **bateria ultra bee –/11** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| cs | **baterie sur ron ultra bee cena** _[generated]_ | ⚠ 0/5 | – |
+
+### Sur-Ron Hyper Bee Akku 50,4V 25Ah (Original, MY2025) (product-152, Batteries)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **sur ron hyper bee akku –/10** | ⚠ 0/5 | – |
+| de-CH | **sur ron hyper bee akku** _[generated]_ | ⚠ 0/5 | – |
+| en | **hyper bee battery 30/4** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| fr | **batterie hyper bee –/9** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| it | **batteria hyper bee –/16** | ⚠ 0/5 | – |
+| es | **bateria hyper bee –/22** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| nl | **sur ron hyper bee accu kopen** _[generated]_ | ⚠ 0/5 | – |
+| pl | **akumulator sur ron hyper bee cena** _[generated]_ | ⚠ 0/5 | – |
+| pt | **bateria sur ron hyper bee preço** _[generated]_ | ⚠ 0/5 | – |
+| cs | **baterie sur ron hyper bee cena** _[generated]_ | ⚠ 0/5 | – |
+
+### Torp TC1000 2.0 Controller für Sur-Ron & Talaria (product-153, Components)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **torp tc1000 30/0** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| de-CH | **torp tc1000** _[generated]_ | ⚠ 0/5 | – |
+| en | **torp tc1000 90/7** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| fr | **torp tc1000 10/1** _(I measured; no T/C with volume at KD ≤28 yet)_ | controleur sur ron 90/4 ⚠ 1/5 | – |
+| it | **torp tc1000 20/4** | ⚠ 0/5 | – |
+| es | **torp tc1000 20/3** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| nl | **torp tc1000 20/5** | ⚠ 0/5 | – |
+| pl | **torp tc1000 –/7** | ⚠ 0/5 | – |
+| pt | **torp tc1000 –/13** | ⚠ 0/5 | – |
+| cs | **torp tc1000 –/13** | ⚠ 0/5 | – |
+
+### Torp Farbdisplay für TC500 & TC1000 (product-154, Components)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **torp display kaufen** _[generated]_ | ⚠ 0/5 | – |
+| de-CH | **torp display kaufen** _[generated]_ | ⚠ 0/5 | – |
+| en | **torp display for sale** _[generated]_ | ⚠ 0/5 | – |
+| fr | **écran torp prix** _[generated]_ | ⚠ 0/5 | – |
+| it | **display torp prezzo** _[generated]_ | ⚠ 0/5 | – |
+| es | **pantalla torp precio** _[generated]_ | ⚠ 0/5 | – |
+| nl | **torp display kopen** _[generated]_ | ⚠ 0/5 | – |
+| pl | **wyświetlacz torp cena** _[generated]_ | ⚠ 0/5 | – |
+| pt | **ecrã torp preço** _[generated]_ | ⚠ 0/5 | – |
+| cs | **displej torp cena** _[generated]_ | ⚠ 0/5 | – |
+
+### Talaria Ladegerät 60V 12A (Original, EU-Stecker) (product-155, Chargers)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **talaria ladegerät –/12** | talaria sting ladegerät –/11; ladegerät 60v 12a –/11 ⚠ 2/5 | – |
+| de-CH | **talaria ladegerät** _[generated]_ | ⚠ 0/5 | – |
+| en | **talaria charger 170/4** _(I measured; no T/C with volume at KD ≤28 yet)_ | talaria sting charger 140/3; talaria battery charger 20/1; 60v battery charger 50/8 ⚠ 3/5 | – |
+| fr | **chargeur talaria 70/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| it | **caricabatterie talaria –/16** | ⚠ 0/5 | – |
+| es | **cargador talaria –/12** | ⚠ 0/5 | – |
+| nl | **talaria oplader** _[generated]_ | ⚠ 0/5 | – |
+| pl | **ładowarka talaria –/11** | ⚠ 0/5 | – |
+| pt | **carregador talaria –/13** | ⚠ 0/5 | – |
+| cs | **nabíječka talaria –/9** | ⚠ 0/5 | – |
+
+### Talaria Sting R MX4 Akku 60V 43,2Ah (Original) (product-156, Batteries)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **talaria batterie 20/3** _(I measured; no T/C with volume at KD ≤28 yet)_ | talaria akku 20/5; talaria mx4 akku –/18; talaria ersatzakku –/9 ⚠ 3/5 | – |
+| de-CH | **talaria batterie** _[generated]_ | ⚠ 0/5 | – |
+| en | **talaria mx4 battery 20/6** | talaria sting battery 140/3; talaria sting r battery 90/2; talaria battery 70/2 ⚠ 3/5 | – |
+| fr | **batterie talaria sting r prix** _[generated]_ | batterie talaria sting 0/1 ⚠ 1/5 | batterie talaria 70/– |
+| it | **batteria talaria sting 20/8** _(I measured; no T/C with volume at KD ≤28 yet)_ | batteria talaria 20/9 ⚠ 1/5 | – |
+| es | **bateria talaria 20/4** | bateria talaria sting 0/2 ⚠ 1/5 | – |
+| nl | **talaria sting accu –/11** _(I measured; no T/C with volume at KD ≤28 yet)_ | talaria accu –/11; talaria batterij –/9 ⚠ 2/5 | – |
+| pl | **akumulator talaria –/8** | bateria talaria –/11 ⚠ 1/5 | – |
+| pt | **bateria talaria sting –/12** | bateria talaria –/13 ⚠ 1/5 | – |
+| cs | **baterie talaria –/9** | ⚠ 0/5 | – |
+
+### Talaria MX5 (Sting Pro) Akku 72V (Original) (product-157, Batteries)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **talaria mx5 akku 30/6** | ⚠ 0/5 | – |
+| de-CH | **talaria mx5 akku** _[generated]_ | ⚠ 0/5 | – |
+| en | **talaria mx5 battery 20/3** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| fr | **batterie talaria mx5 72v prix** _[generated]_ | batterie talaria mx5 0/4 ⚠ 1/5 | – |
+| it | **batteria talaria mx5 prezzo** _[generated]_ | ⚠ 0/5 | – |
+| es | **bateria talaria mx5 –/11** | ⚠ 0/5 | – |
+| nl | **talaria mx5 accu kopen** _[generated]_ | ⚠ 0/5 | – |
+| pl | **akumulator talaria mx5 cena** _[generated]_ | ⚠ 0/5 | – |
+| pt | **bateria talaria mx5 preço** _[generated]_ | ⚠ 0/5 | – |
+| cs | **baterie talaria mx5 cena** _[generated]_ | ⚠ 0/5 | – |
+
+### Talaria X3 Akku 60V 40Ah (Original) (product-158, Batteries)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **talaria x3 akku kaufen** _[generated]_ | ⚠ 0/5 | – |
+| de-CH | **talaria x3 akku kaufen** _[generated]_ | ⚠ 0/5 | – |
+| en | **talaria x3 battery for sale** _[generated]_ | ⚠ 0/5 | – |
+| fr | **batterie talaria x3 prix** _[generated]_ | ⚠ 0/5 | – |
+| it | **batteria talaria x3 prezzo** _[generated]_ | ⚠ 0/5 | – |
+| es | **bateria talaria x3 precio** _[generated]_ | ⚠ 0/5 | – |
+| nl | **talaria x3 accu kopen** _[generated]_ | ⚠ 0/5 | – |
+| pl | **akumulator talaria x3 cena** _[generated]_ | ⚠ 0/5 | – |
+| pt | **bateria talaria x3 preço** _[generated]_ | ⚠ 0/5 | – |
+| cs | **baterie talaria x3 cena** _[generated]_ | ⚠ 0/5 | – |
+
+### EWATT L6065 Akku 60V 65Ah für Sur-Ron Light Bee (product-159, Batteries)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **sur ron akku 60v 20/2** | ewatt akku –/8; sur ron ersatzakku –/9 ⚠ 2/5 | – |
+| de-CH | **sur ron akku 60v** _[generated]_ | ⚠ 0/5 | – |
+| en | **ewatt battery 20/0** _(I measured; no T/C with volume at KD ≤28 yet)_ | sur ron 60v battery 10/2; light bee battery 20/3 ⚠ 2/5 | – |
+| fr | **batterie ewatt –/8** | ⚠ 0/5 | – |
+| it | **batteria ewatt –/16** | ⚠ 0/5 | – |
+| es | **bateria ewatt –/8** | ⚠ 0/5 | – |
+| nl | **ewatt accu sur ron kopen** _[generated]_ | ⚠ 0/5 | – |
+| pl | **akumulator ewatt sur ron cena** _[generated]_ | ⚠ 0/5 | – |
+| pt | **bateria ewatt sur ron preço** _[generated]_ | ⚠ 0/5 | – |
+| cs | **baterie ewatt sur ron cena** _[generated]_ | ⚠ 0/5 | – |
+
+### E-Bike Akku 36V 20Ah Unterrohr (LG M50L, 720 Wh) (product-160, Batteries)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **36v akku 590/22** _(I measured; no T/C with volume at KD ≤28 yet)_ | unterrohr akku e bike –/12 ⚠ 1/5 | – |
+| de-CH | **36v akku** _[generated]_ | ⚠ 0/5 | – |
+| en | **36v ebike battery 720/8** _(I measured; no T/C with volume at KD ≤28 yet)_ | electric bike battery 36v 720/4; 36v battery 590/15 ⚠ 2/5 | – |
+| fr | **batterie 36v 590/12** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| it | **batteria 36v 210/10** | ⚠ 0/5 | – |
+| es | **bateria 36v 140/14** _(I measured; no T/C with volume at KD ≤28 yet)_ | bateria bicicleta electrica 36v 20/6 ⚠ 1/5 | – |
+| nl | **bafang accu 36v 30/9** | 36v accu 140/9; accu elektrische fiets 36v –/12; fietsaccu 36v 20/11 ⚠ 3/5 | – |
+| pl | **bateria 36v 170/12** _(I measured; no T/C with volume at KD ≤28 yet)_ | akumulator do roweru elektrycznego 36v 20/13 ⚠ 1/5 | akumulator 36v 390/– |
+| pt | **bateria 36v 90/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | bateria bicicleta eletrica 36v –/13 ⚠ 1/5 | – |
+| cs | **baterie 36v 210/8** _(I measured; no T/C with volume at KD ≤28 yet)_ | baterie elektrokolo 36v 20/5 ⚠ 1/5 | – |
+
+### E-Bike Akku 48V 20Ah Unterrohr (LG M50L, 960 Wh) (product-161, Batteries)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **48v akku 720/12** _(I measured; no T/C with volume at KD ≤28 yet)_ | bafang akku 210/10; hailong akku 50/9; e bike ersatzakku 480/13 ⚠ 3/5 | – |
+| de-CH | **48v akku** _[generated]_ | ⚠ 0/5 | – |
+| en | **48v ebike battery 1,300/13** | 48v battery 1,600/19; hailong battery 110/16; bafang battery 90/13 ⚠ 3/5 | – |
+| fr | **batterie bafang 90/11** _(I measured; no T/C with volume at KD ≤28 yet)_ | batterie hailong 20/8 ⚠ 1/5 | batterie 48v 720/– |
+| it | **batteria 48v 390/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | batteria bafang 20/10 ⚠ 1/5 | – |
+| es | **bateria 48v 390/13** _(I measured; no T/C with volume at KD ≤28 yet)_ | bateria bicicleta electrica 48v 20/8 ⚠ 1/5 | bateria hailong 20/–; bateria bafang 20/– |
+| nl | **bafang accu 1,300/14** | 48v accu 320/10; hailong accu 20/8; accu elektrische fiets 48v –/12; fietsaccu 48v 20/10; bafang accu 48v 20/6  | – |
+| pl | **akumulator 48v 720/9** _(I measured; no T/C with volume at KD ≤28 yet)_ | bateria 48v –/15; akumulator do roweru elektrycznego 48v 20/7; bateria bafang 90/9 ⚠ 3/5 | bateria hailong 30/– |
+| pt | **bateria 48v 140/8** | bateria bicicleta eletrica 48v –/23; bateria hailong –/15; bateria lítio bicicleta eletrica –/10 ⚠ 3/5 | – |
+| cs | **baterie 48v 320/9** _(I measured; no T/C with volume at KD ≤28 yet)_ | baterie elektrokolo 48v 10/2; baterie hailong –/16; baterie bafang 0/3 ⚠ 3/5 | – |
+
+### E-Bike Akku 52V 17,5Ah Unterrohr (Sanyo, 910 Wh) (product-162, Batteries)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **e bike akku rahmen 20/18** | ⚠ 0/5 | – |
+| de-CH | **e bike akku rahmen** _[generated]_ | ⚠ 0/5 | – |
+| en | **ebike battery 52v 17.5ah for sale** _[generated]_ | ⚠ 0/5 | – |
+| fr | **batterie velo electrique 52v 20/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | batterie velo electrique cadre 0/6 ⚠ 1/5 | – |
+| it | **batteria bici elettrica 52v –/10** _(I measured; no T/C with volume at KD ≤28 yet)_ | batteria bici elettrica telaio –/11 ⚠ 1/5 | – |
+| es | **bateria 52v 30/8** | bateria bicicleta electrica 52v 0/3; bateria bicicleta electrica cuadro –/12 ⚠ 2/5 | – |
+| nl | **e-bike accu 52v 17.5ah kopen** _[generated]_ | ⚠ 0/5 | – |
+| pl | **bateria 52v 140/9** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| pt | **bateria 52v** _[generated]_ | ⚠ 0/5 | – |
+| cs | **baterie elektrokolo 52v 17.5ah cena** _[generated]_ | ⚠ 0/5 | – |
+
+### Akku 60V 28Ah (LG MJ1, 16S8P) inkl. Ladegerät (product-163, Batteries)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **60v akku 170/24** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| de-CH | **60v akku** _[generated]_ | ⚠ 0/5 | – |
+| en | **60v battery 390/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| fr | **batterie 60v 110/7** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| it | **batteria 60v 20/6** | ⚠ 0/5 | – |
+| es | **bateria 60v 90/7** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| nl | **60v accu 20/4** | ⚠ 0/5 | – |
+| pl | **bateria 60v 210/11** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| pt | **bateria 60v 20/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| cs | **baterie 60v 28ah cena** _[generated]_ | ⚠ 0/5 | – |
+
+### E-Bike Ladegerät 42V 3A für 36V Akkus (DC 5521) (product-164, Chargers)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **36v ladegerät 170/11** _(I measured; no T/C with volume at KD ≤28 yet)_ | e bike ladegerät 36v 90/9; 42v ladegerät 20/8 ⚠ 2/5 | – |
+| de-CH | **36v ladegerät** _[generated]_ | ⚠ 0/5 | – |
+| en | **36v ebike charger 90/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | 36v charger 110/13 ⚠ 1/5 | – |
+| fr | **chargeur 36v 140/11** _(I measured; no T/C with volume at KD ≤28 yet)_ | chargeur velo electrique 36v 140/17; chargeur batterie 36v 70/10 ⚠ 2/5 | – |
+| it | **caricabatterie bici elettrica 36v 40/8** | caricabatterie 36v 30/8 ⚠ 1/5 | – |
+| es | **cargador 36v 50/9** _(I measured; no T/C with volume at KD ≤28 yet)_ | cargador bicicleta electrica 36v 20/6 ⚠ 1/5 | – |
+| nl | **oplader 36v 20/7** | ⚠ 0/5 | – |
+| pl | **ładowarka 36v 210/7** | ładowarka do roweru elektrycznego 36v 210/8 ⚠ 1/5 | – |
+| pt | **carregador 36v 10/11** | ⚠ 0/5 | – |
+| cs | **nabíječka 36v 110/7** | ⚠ 0/5 | – |
+
+### E-Bike Ladegerät 54,6V 5A für 48V Akkus (Aluminium) (product-165, Chargers)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **48v ladegerät 320/10** _(I measured; no T/C with volume at KD ≤28 yet)_ | 54.6v ladegerät 20/22 ⚠ 1/5 | – |
+| de-CH | **48v ladegerät** _[generated]_ | ⚠ 0/5 | – |
+| en | **48v ebike charger 170/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | 48v charger 210/9; ebike battery charger 48v 170/6 ⚠ 2/5 | – |
+| fr | **chargeur batterie velo electrique 480/10** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | chargeur 48v 170/–; chargeur batterie 48v 140/– |
+| it | **caricabatterie bici elettrica 48v 140/8** | ⚠ 0/5 | caricabatterie 48v 90/– |
+| es | **cargador 48v 70/8** _(I measured; no T/C with volume at KD ≤28 yet)_ | cargador bicicleta electrica 48v 20/8; cargador bateria bicicleta electrica 20/12 ⚠ 2/5 | – |
+| nl | **bafang oplader 720/11** | oplader 48v 20/5; fiets oplader 170/10; accu oplader elektrische fiets –/12 ⚠ 3/5 | – |
+| pl | **ładowarka 48v 320/7** _(I measured; no T/C with volume at KD ≤28 yet)_ | ładowarka do roweru elektrycznego 48v 10/5; ładowarka bafang –/10 ⚠ 2/5 | – |
+| pt | **carregador 48v 20/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | carregador bateria 48v –/12 ⚠ 1/5 | – |
+| cs | **nabíječka 48v 170/7** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+
+### Ladegerät 84V 4A für 72V Akkus (XLR 3-Pin) (product-166, Chargers)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **84v ladegerät –/10** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| de-CH | **84v ladegerät** _[generated]_ | ⚠ 0/5 | – |
+| en | **72v charger 110/5** _(I measured; no T/C with volume at KD ≤28 yet)_ | 72v battery charger 20/3; 84v charger 20/20 ⚠ 2/5 | – |
+| fr | **chargeur 72v 20/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | chargeur 84v 20/6 ⚠ 1/5 | – |
+| it | **caricabatterie 84v –/13** | ⚠ 0/5 | caricabatterie 72v 0/– |
+| es | **cargador 72v 20/3** | ⚠ 0/5 | – |
+| nl | **oplader 72v –/13** | ⚠ 0/5 | – |
+| pl | **ładowarka 72v 20/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| pt | **carregador 72v** _[generated]_ | ⚠ 0/5 | – |
+| cs | **nabíječka 72v –/10** | ⚠ 0/5 | – |
+
+### Bafang Daumengas für BBS01, BBS02, BBSHD & M620 (product-167, Conversion Kits & Motors)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **e bike daumengas 90/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| de-CH | **e bike daumengas** _[generated]_ | ⚠ 0/5 | – |
+| en | **thumb throttle 210/8** | ⚠ 0/5 | – |
+| fr | **accelerateur pouce bafang prix** _[generated]_ | ⚠ 0/5 | gachette accelerateur velo electrique 20/– |
+| it | **acceleratore pollice bici elettrica –/7** | ⚠ 0/5 | – |
+| es | **acelerador de pulgar bicicleta electrica –/12** | ⚠ 0/5 | – |
+| nl | **duimgas e bike 20/8** | ⚠ 0/5 | – |
+| pl | **manetka gazu do roweru elektrycznego 210/19** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| pt | **acelerador polegar bafang preço** _[generated]_ | ⚠ 0/5 | – |
+| cs | **palcový plyn bafang cena** _[generated]_ | ⚠ 0/5 | – |
+
+### FT378X Halbgriff-Gas mit Griffen (Bafang-kompatibel) (product-168, Conversion Kits & Motors)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **halbgriff gas e bike kaufen** _[generated]_ | ⚠ 0/5 | – |
+| de-CH | **halbgriff gas e bike kaufen** _[generated]_ | ⚠ 0/5 | – |
+| en | **half twist throttle ebike for sale** _[generated]_ | ⚠ 0/5 | – |
+| fr | **accelerateur velo electrique 260/10** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| it | **acceleratore mezza manopola e-bike prezzo** _[generated]_ | ⚠ 0/5 | – |
+| es | **acelerador bicicleta electrica 70/8** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| nl | **half draaigas e-bike kopen** _[generated]_ | ⚠ 0/5 | – |
+| pl | **manetka półobrotowa rower elektryczny cena** _[generated]_ | ⚠ 0/5 | – |
+| pt | **acelerador bicicleta eletrica 30/19** | ⚠ 0/5 | – |
+| cs | **poloviční otočný plyn elektrokolo cena** _[generated]_ | ⚠ 0/5 | – |

@@ -1,0 +1,46 @@
+# Semrush Keyword Overview bulk, db=it, 2026-12-24, parts demand check (keyword|intent|volume|kd)
+caricabatterie 48v|IT|90|n/a
+batteria sur ron|IT|20|6
+batteria surron|IT|20|7
+batteria talaria|IT|20|9
+batteria talaria sting|I|20|8
+caricabatterie 60v|I|0|6
+caricabatterie 72v|n/a|0|n/a
+batteria e ride pro|I|n/a|11
+batteria hyper bee|IT|n/a|16
+batteria ktm freeride e|IT|n/a|15
+batteria segway x260|IT|n/a|26
+batteria sur ron light bee|I|n/a|10
+batteria talaria xxx|I|n/a|17
+batteria ultra bee|I|n/a|10
+caricabatterie 84v|IT|n/a|13
+caricabatterie segway x260|IT|n/a|22
+caricabatterie stark varg|IT|n/a|19
+caricabatterie sur ron|I|n/a|12
+caricabatterie surron|IT|n/a|13
+caricabatterie talaria|IT|n/a|16
+caricabatterie ultra bee|I|n/a|11
+batteria talaria mx5|n/a|n/a|n/a
+batteria bici elettrica|I|2400|15
+acceleratore bici elettrica|I|1600|17
+batteria per bici elettrica|I|880|13
+batteria bici elettrica 36v|I|480|12
+batteria 48v|I|390|6
+caricabatterie bici elettrica|IT|320|8
+batteria bici elettrica 48v|I|260|11
+batteria 36v|IT|210|10
+caricabatterie bici elettrica 48v|IT|140|8
+batteria bici elettrica 36v 13ah|I|40|8
+caricabatterie bici elettrica 36v|IT|40|8
+caricabatterie 36v|I|30|8
+batteria 52v|I|20|8
+batteria 60v|IT|20|6
+batteria bafang|N|20|10
+torp tc1000|IT|20|4
+acceleratore pollice bici elettrica|IT|n/a|7
+batteria bici elettrica 52v|I|n/a|10
+batteria bici elettrica telaio|IT|n/a|11
+batteria ewatt|IT|n/a|16
+batteria hailong|n/a|n/a|n/a
+caricabatterie batteria bici elettrica|n/a|n/a|n/a
+centralina sur ron|IT|n/a|13

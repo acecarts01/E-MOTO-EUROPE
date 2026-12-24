@@ -1,0 +1,36 @@
+# Semrush Keyword Overview bulk, db=pl, 2026-12-24, parts demand check (keyword|intent|volume|kd)
+bateria do roweru elektrycznego|I|3600|12
+ładowarka do roweru elektrycznego|I|1300|11
+akumulator 48v|I|720|9
+bateria do roweru elektrycznego 36v|I|720|11
+bateria do roweru elektrycznego 48v|I|320|11
+ładowarka 48v|I|320|7
+ładowarka 36v|IT|210|7
+ładowarka do roweru elektrycznego 36v|I|210|8
+bateria bafang|I|90|9
+ładowarka 60v|IT|30|13
+ładowarka 72v|I|20|6
+ładowarka do roweru elektrycznego 48v|C|10|5
+akumulator sur ron|I|n/a|11
+akumulator talaria|IT|n/a|8
+bateria sur ron|I|n/a|11
+bateria surron|I|n/a|13
+bateria talaria|I|n/a|11
+ładowarka stark varg|IT|n/a|17
+ładowarka sur ron|I|n/a|29
+ładowarka talaria|IT|n/a|11
+bateria segway x260|n/a|n/a|n/a
+akumulator do roweru elektrycznego|I|480|10
+akumulator 36v|IT|390|n/a
+bateria 60v|I|210|11
+manetka gazu do roweru elektrycznego|I|210|19
+bateria 36v|I|170|12
+bateria 52v|I|140|9
+manetka gazu rower elektryczny|IT|90|19
+bateria hailong|I|30|n/a
+akumulator do roweru elektrycznego 36v|I|20|13
+akumulator do roweru elektrycznego 48v|I|20|7
+bateria 48v|I|n/a|15
+bateria do roweru elektrycznego bafang|I|n/a|14
+torp tc1000|IT|n/a|7
+ładowarka bafang|IT|n/a|10

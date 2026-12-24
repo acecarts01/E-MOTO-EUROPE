@@ -229,7 +229,25 @@
       "features": "Équipement",
       "certification": "Certification",
       "material": "Matériau",
-      "usage": "Usage"
+      "usage": "Usage",
+      "capacity": "Capacité",
+      "cells": "Cellules",
+      "bms": "BMS",
+      "current": "Courant",
+      "connector": "Connecteur",
+      "connectivity": "Connectivité",
+      "controller": "Contrôleur",
+      "display": "Écran",
+      "output": "Sortie",
+      "input": "Entrée",
+      "dimensions": "Dimensions",
+      "included": "Contenu",
+      "voltageRange": "Plage de tension",
+      "peakPower": "Puissance de pointe",
+      "bearing": "Roulement",
+      "cutoffSpeed": "Vitesse de coupure",
+      "sensor": "Capteur",
+      "cooling": "Refroidissement"
     }
   },
   "aboutPage": {
@@ -5427,6 +5445,683 @@
         ]
       },
       "metaTitle": "Kuberg Freerider"
+    },
+    {
+      "slug": "sur-ron-light-bee-ladegeraet-60v-12a",
+      "name": "Chargeur Sur-Ron Light Bee 60V 12A (d'origine)",
+      "shortDescription": "Chargeur Surron: chargeur d'origine 60 V / 12 A pour Sur-Ron Light Bee. Achetez chez E-MOTO Europe – livraison UE, Suisse et Royaume-Uni.",
+      "description": "Le chargeur Sur-Ron d'origine avec un courant de charge de 12 A est conçu pour la batterie 60 V de la Light Bee et sert de chargeur de remplacement ou d'appoint au garage, à l'atelier ou dans le fourgon. Caractéristiques clés : Tension 60 V; Courant 12 A; Compatibilité Sur-Ron Light Bee · 60 V. Le poids d'expédition est d'environ 2 kg ; chargez uniquement à température ambiante et avec la fiche de charge d'origine. Données constructeur ; les valeurs peuvent varier selon la version et l'année-modèle. Commandez Chargeur Sur-Ron Light Bee 60V 12A (d'origine) chez E-MOTO Europe avec livraison en Allemagne, dans les 27 pays de l'UE, en Suisse et au Royaume-Uni. Paiement par virement SEPA, Klarna, iDEAL, BLIK ou crypto (5 % de remise avec BTC et USDT). Livraison gratuite dès 199 € d'achat (petites pièces et accessoires).",
+      "legalNotice": "Chargeur secteur sans batterie, hors marchandises dangereuses. À utiliser uniquement avec des batteries lithium-ion de tension nominale adaptée ; ne jamais charger sans surveillance.",
+      "specs": {
+        "voltage": "60 V",
+        "current": "12 A",
+        "compatibility": "Sur-Ron Light Bee · 60 V"
+      },
+      "keywords": {
+        "primary": "chargeur surron",
+        "secondary": [
+          "chargeur 60v",
+          "chargeur sur ron light bee prix",
+          "acheter chargeur sur ron light bee",
+          "chargeur sur ron light bee pas cher",
+          "chargeur sur ron light bee promo"
+        ],
+        "tags": [
+          "chargeur sur ron light bee",
+          "chargeur sur ron light bee pièce détachée",
+          "chargeur sur ron light bee fiche technique",
+          "chargeur sur ron light bee avis",
+          "chargeur sur ron light bee montage",
+          "chargeur sur ron light bee compatibilité",
+          "chargeur sur ron light bee contenu"
+        ]
+      },
+      "metaTitle": "Chargeur Surron – Sur-Ron Light Bee 60V 12A"
+    },
+    {
+      "slug": "sur-ron-ultra-bee-ladegeraet",
+      "name": "Chargeur Sur-Ron Ultra Bee (d'origine)",
+      "shortDescription": "Chargeur Ultra Bee: chargeur d'origine pour la batterie 74 V de la Sur-Ron Ultra Bee. Achetez chez E-MOTO Europe – livraison UE, Suisse et Royaume-Uni.",
+      "description": "Le chargeur d'origine de la Sur-Ron Ultra Bee, avec ventilateur et boîtier à ailettes, recharge la batterie 74 V sur la moto ou démontée sur l'établi. Caractéristiques clés : Tension 74 V; Compatibilité Sur-Ron Ultra Bee · 74 V. Il est livré avec une fiche secteur UE ; à utiliser uniquement avec la batterie Ultra Bee, jamais avec les batteries 60 V de la Light Bee. Données constructeur ; les valeurs peuvent varier selon la version et l'année-modèle. Commandez Chargeur Sur-Ron Ultra Bee (d'origine) chez E-MOTO Europe avec livraison en Allemagne, dans les 27 pays de l'UE, en Suisse et au Royaume-Uni. Paiement par virement SEPA, Klarna, iDEAL, BLIK ou crypto (5 % de remise avec BTC et USDT). Livraison gratuite dès 199 € d'achat (petites pièces et accessoires).",
+      "legalNotice": "Chargeur secteur sans batterie, hors marchandises dangereuses. À utiliser uniquement avec des batteries lithium-ion de tension nominale adaptée ; ne jamais charger sans surveillance.",
+      "specs": {
+        "voltage": "74 V",
+        "compatibility": "Sur-Ron Ultra Bee · 74 V"
+      },
+      "keywords": {
+        "primary": "chargeur ultra bee",
+        "secondary": [
+          "chargeur sur ron ultra bee prix",
+          "acheter chargeur sur ron ultra bee",
+          "chargeur sur ron ultra bee pas cher",
+          "chargeur sur ron ultra bee promo",
+          "chargeur sur ron ultra bee en vente"
+        ],
+        "tags": [
+          "chargeur sur ron ultra bee",
+          "chargeur sur ron ultra bee pièce détachée",
+          "chargeur sur ron ultra bee fiche technique",
+          "chargeur sur ron ultra bee avis",
+          "chargeur sur ron ultra bee montage",
+          "chargeur sur ron ultra bee compatibilité",
+          "chargeur sur ron ultra bee contenu"
+        ]
+      },
+      "metaTitle": "Chargeur Ultra Bee – Sur-Ron 74V"
+    },
+    {
+      "slug": "sur-ron-ultra-bee-akku-74v-55ah",
+      "name": "Batterie Sur-Ron Ultra Bee 74V 55Ah (d'origine)",
+      "shortDescription": "Batterie Ultra Bee: batterie de rechange d'origine 74 V, 55 Ah (4,07 kWh) pour Sur-Ron Ultra Bee. Achetez chez E-MOTO Europe – livraison UE, Suisse et Royaume-Uni.",
+      "description": "La batterie Sur-Ron Ultra Bee d'origine de 74 V et 55 Ah stocke 4,07 kWh et remplace la batterie de série sans modification ; la poignée supérieure facilite l'échange. Caractéristiques clés : Tension 74 V; Capacité 55 Ah · 4,07 kWh; Compatibilité Sur-Ron Ultra Bee · 55 Ah. Cette batterie correspond à l'équipement de série 55 Ah ; vérifiez la variante montée sur votre Ultra Bee avant de commander. Le poids d'expédition est d'environ 20 kg. Données constructeur ; les valeurs peuvent varier selon la version et l'année-modèle. Transport de marchandises dangereuses selon ADR classe 9 (UN 3480 / UN 3481). Commandez Batterie Sur-Ron Ultra Bee 74V 55Ah (d'origine) chez E-MOTO Europe avec livraison en Allemagne, dans les 27 pays de l'UE, en Suisse et au Royaume-Uni. Paiement par virement SEPA, Klarna, iDEAL, BLIK ou crypto (5 % de remise avec BTC et USDT). La livraison se fait par transporteur avec hayon élévateur.",
+      "legalNotice": "Marchandise dangereuse ADR classe 9 (UN 3480 / UN 3481) : expédition par transporteur avec étiquetage de danger.",
+      "specs": {
+        "voltage": "74 V",
+        "capacity": "55 Ah · 4,07 kWh",
+        "compatibility": "Sur-Ron Ultra Bee · 55 Ah"
+      },
+      "keywords": {
+        "primary": "batterie ultra bee",
+        "secondary": [
+          "batterie sur ron ultra bee prix",
+          "acheter batterie sur ron ultra bee",
+          "batterie sur ron ultra bee pas cher",
+          "batterie sur ron ultra bee promo",
+          "batterie sur ron ultra bee en vente"
+        ],
+        "tags": [
+          "batterie sur ron ultra bee",
+          "batterie sur ron ultra bee pièce détachée",
+          "batterie sur ron ultra bee fiche technique",
+          "batterie sur ron ultra bee avis",
+          "batterie sur ron ultra bee montage",
+          "batterie sur ron ultra bee compatibilité",
+          "batterie sur ron ultra bee contenu"
+        ]
+      },
+      "metaTitle": "Batterie Ultra Bee – Sur-Ron 74V 55Ah"
+    },
+    {
+      "slug": "sur-ron-hyper-bee-akku-50v-25ah",
+      "name": "Batterie Sur-Ron Hyper Bee 50,4V 25Ah (d'origine, MY2025)",
+      "shortDescription": "Batterie Hyper Bee: batterie d'origine 50,4 V / 25 Ah pour Hyper Bee MY2025. Achetez chez E-MOTO Europe – livraison UE, Suisse et Royaume-Uni.",
+      "description": "La batterie Sur-Ron d'origine de 50,4 V et 25 Ah alimente la Hyper Bee, l'e-moto Sur-Ron pour enfants et débutants, et sert de batterie de rechange ou de secours pour les longues journées d'entraînement. Caractéristiques clés : Tension 50,4 V; Capacité 25 Ah; Compatibilité Sur-Ron Hyper Bee · MY2025. La batterie est destinée au millésime 2025 et n'est pas compatible avec la Hyper Bee 2026 ; le poids d'expédition est d'environ 13 kg. Données constructeur ; les valeurs peuvent varier selon la version et l'année-modèle. Transport de marchandises dangereuses selon ADR classe 9 (UN 3480 / UN 3481). Commandez Batterie Sur-Ron Hyper Bee 50,4V 25Ah (d'origine, MY2025) chez E-MOTO Europe avec livraison en Allemagne, dans les 27 pays de l'UE, en Suisse et au Royaume-Uni. Paiement par virement SEPA, Klarna, iDEAL, BLIK ou crypto (5 % de remise avec BTC et USDT). La livraison se fait par transporteur avec hayon élévateur.",
+      "legalNotice": "Marchandise dangereuse ADR classe 9 (UN 3480 / UN 3481) : expédition par transporteur avec étiquetage de danger.",
+      "specs": {
+        "voltage": "50,4 V",
+        "capacity": "25 Ah",
+        "compatibility": "Sur-Ron Hyper Bee · MY2025"
+      },
+      "keywords": {
+        "primary": "batterie hyper bee",
+        "secondary": [
+          "batterie sur ron hyper bee prix",
+          "acheter batterie sur ron hyper bee",
+          "batterie sur ron hyper bee pas cher",
+          "batterie sur ron hyper bee promo",
+          "batterie sur ron hyper bee en vente"
+        ],
+        "tags": [
+          "batterie sur ron hyper bee",
+          "batterie sur ron hyper bee pièce détachée",
+          "batterie sur ron hyper bee fiche technique",
+          "batterie sur ron hyper bee avis",
+          "batterie sur ron hyper bee montage",
+          "batterie sur ron hyper bee compatibilité",
+          "batterie sur ron hyper bee contenu"
+        ]
+      },
+      "metaTitle": "Batterie Hyper Bee – Sur-Ron 50,4V 25Ah"
+    },
+    {
+      "slug": "torp-tc1000-controller-sur-ron-talaria",
+      "name": "Contrôleur Torp TC1000 2.0 pour Sur-Ron et Talaria",
+      "shortDescription": "Torp TC1000: contrôleur FOC jusqu'à 50 kW avec appli Bluetooth pour Sur-Ron et Talaria. Achetez chez E-MOTO Europe – livraison UE, Suisse et Royaume-Uni.",
+      "description": "Le Torp TC1000 2.0 est un contrôleur sinusoïdal à commande vectorielle (FOC) pour systèmes de 60 à 80 V, qui gère jusqu'à 700 A côté batterie et 1 000 A de courant de phase et se règle via une appli Bluetooth pour iOS et Android. Caractéristiques clés : Plage de tension 60–80 V · 22S · 92,4 V; Courant 700 A batterie / 1000 A phase; Puissance de pointe 50 kW; Connectivité Bluetooth · iOS / Android; Poids 1,3 kg. Le faisceau de câbles et le capot sont fournis ; les fonctions launch et lift-assist nécessitent en plus l'écran couleur Torp. Non adapté à la Light Bee 2026. Données constructeur ; les valeurs peuvent varier selon la version et l'année-modèle. Nous vérifions volontiers la compatibilité avec votre modèle avant l'expédition. Réservé à un usage sur terrain privé et circuits (off-road uniquement). Non autorisé dans le champ d'application de la StVZO allemande (sauf CoC L1e-B). Commandez Contrôleur Torp TC1000 2.0 pour Sur-Ron et Talaria chez E-MOTO Europe avec livraison en Allemagne, dans les 27 pays de l'UE, en Suisse et au Royaume-Uni. Paiement par virement SEPA, Klarna, iDEAL, BLIK ou crypto (5 % de remise avec BTC et USDT). Livraison gratuite dès 199 € d'achat (petites pièces et accessoires).",
+      "legalNotice": "Pièce de rechange et de tuning off-road. Réservé à un usage sur terrain privé et circuits (off-road uniquement). Non autorisé dans le champ d'application de la StVZO allemande (sauf CoC L1e-B).",
+      "specs": {
+        "voltageRange": "60–80 V · 22S · 92,4 V",
+        "current": "700 A batterie / 1000 A phase",
+        "peakPower": "50 kW",
+        "connectivity": "Bluetooth · iOS / Android",
+        "weight": "1,3 kg",
+        "compatibility": "Sur-Ron Light Bee (≤ MY2025), Ultra Bee · Talaria MX3, MX4, MX5",
+        "features": "Commande FOC, récupération d’énergie, protections, communication BMS, IP67, −15 à 75 °C"
+      },
+      "keywords": {
+        "primary": "torp tc1000",
+        "secondary": [
+          "controleur sur ron",
+          "torp tc1000 prix",
+          "acheter torp tc1000",
+          "torp tc1000 pas cher",
+          "torp tc1000 promo"
+        ],
+        "tags": [
+          "torp tc1000 pièce détachée",
+          "torp tc1000 fiche technique",
+          "torp tc1000 avis",
+          "torp tc1000 montage",
+          "torp tc1000 compatibilité",
+          "torp tc1000 contenu",
+          "torp tc1000 garantie"
+        ]
+      },
+      "metaTitle": "Torp TC1000 – Sur-Ron & Talaria"
+    },
+    {
+      "slug": "torp-farbdisplay-tc500-tc1000",
+      "name": "Écran couleur Torp pour TC500 et TC1000",
+      "shortDescription": "Écran Torp prix: écran couleur avec modes de conduite et données en direct pour Torp TC500 et TC1000. Livraison UE, Suisse, R.-U.",
+      "description": "L'écran couleur Torp se branche directement sur le contrôleur Torp et affiche en direct la vitesse, le niveau de batterie et les données du contrôleur ; les modes de conduite se changent avec le bouton au guidon. Caractéristiques clés : Compatibilité Torp TC500 · Torp TC1000; Écran écran couleur, haute luminosité; Équipement modes de conduite, données en direct (vitesse, batterie, contrôleur), marche arrière sur Light Bee. Il se monte à gauche, au centre ou à droite du guidon, reste lisible au soleil grâce à sa forte luminosité et active la marche arrière sur la Sur-Ron Light Bee. Données constructeur ; les valeurs peuvent varier selon la version et l'année-modèle. Nous vérifions volontiers la compatibilité avec votre modèle avant l'expédition. Réservé à un usage sur terrain privé et circuits (off-road uniquement). Non autorisé dans le champ d'application de la StVZO allemande (sauf CoC L1e-B). Commandez Écran couleur Torp pour TC500 et TC1000 chez E-MOTO Europe avec livraison en Allemagne, dans les 27 pays de l'UE, en Suisse et au Royaume-Uni. Paiement par virement SEPA, Klarna, iDEAL, BLIK ou crypto (5 % de remise avec BTC et USDT). Livraison gratuite dès 199 € d'achat (petites pièces et accessoires).",
+      "legalNotice": "Pièce de rechange et de tuning off-road. Réservé à un usage sur terrain privé et circuits (off-road uniquement). Non autorisé dans le champ d'application de la StVZO allemande (sauf CoC L1e-B).",
+      "specs": {
+        "compatibility": "Torp TC500 · Torp TC1000",
+        "display": "écran couleur, haute luminosité",
+        "features": "modes de conduite, données en direct (vitesse, batterie, contrôleur), marche arrière sur Light Bee"
+      },
+      "keywords": {
+        "primary": "écran torp prix",
+        "secondary": [
+          "acheter écran torp",
+          "écran torp pas cher",
+          "écran torp promo",
+          "écran torp en vente",
+          "écran torp boutique"
+        ],
+        "tags": [
+          "écran torp",
+          "écran torp pièce détachée",
+          "écran torp fiche technique",
+          "écran torp avis",
+          "écran torp montage",
+          "écran torp compatibilité",
+          "écran torp contenu"
+        ]
+      },
+      "metaTitle": "Écran Torp prix – TC500 / TC1000 &"
+    },
+    {
+      "slug": "talaria-ladegeraet-60v-12a",
+      "name": "Chargeur Talaria 60V 12A (d'origine, prise UE)",
+      "shortDescription": "Chargeur Talaria: chargeur d'origine 60 V, 12 A avec prise UE pour Talaria Sting et X3. Achetez chez E-MOTO Europe – livraison UE, Suisse et Royaume-Uni.",
+      "description": "Le chargeur Talaria d'origine 60 V, 12 A est logé dans un boîtier en aluminium ventilé et recharge les batteries des gammes Sting et X3 sur n'importe quelle prise 230 V. Caractéristiques clés : Tension 60 V; Courant 12 A; Entrée 230 V AC · EU 2-Pin; Compatibilité Talaria Sting R MX4, Sting R L1e / L3e, X3 MX, X3 Mini, X3 Pro; Certification CE. Il s'agit de la version UE avec fiche bipolaire (référence 154902026), marquée CE. Données constructeur ; les valeurs peuvent varier selon la version et l'année-modèle. Commandez Chargeur Talaria 60V 12A (d'origine, prise UE) chez E-MOTO Europe avec livraison en Allemagne, dans les 27 pays de l'UE, en Suisse et au Royaume-Uni. Paiement par virement SEPA, Klarna, iDEAL, BLIK ou crypto (5 % de remise avec BTC et USDT). Livraison gratuite dès 199 € d'achat (petites pièces et accessoires).",
+      "legalNotice": "Chargeur secteur sans batterie, hors marchandises dangereuses. À utiliser uniquement avec des batteries lithium-ion de tension nominale adaptée ; ne jamais charger sans surveillance.",
+      "specs": {
+        "voltage": "60 V",
+        "current": "12 A",
+        "input": "230 V AC · EU 2-Pin",
+        "compatibility": "Talaria Sting R MX4, Sting R L1e / L3e, X3 MX, X3 Mini, X3 Pro",
+        "certification": "CE"
+      },
+      "keywords": {
+        "primary": "chargeur talaria",
+        "secondary": [
+          "chargeur talaria 60v prix",
+          "acheter chargeur talaria 60v",
+          "chargeur talaria 60v pas cher",
+          "chargeur talaria 60v promo",
+          "chargeur talaria 60v en vente"
+        ],
+        "tags": [
+          "chargeur talaria 60v",
+          "chargeur talaria 60v pièce détachée",
+          "chargeur talaria 60v fiche technique",
+          "chargeur talaria 60v avis",
+          "chargeur talaria 60v montage",
+          "chargeur talaria 60v compatibilité",
+          "chargeur talaria 60v contenu"
+        ]
+      },
+      "metaTitle": "Chargeur Talaria – Sting & X3 60V 12A"
+    },
+    {
+      "slug": "talaria-sting-r-mx4-akku-60v-43ah",
+      "name": "Batterie Talaria Sting R MX4 60V 43,2Ah (d'origine)",
+      "shortDescription": "Batterie Talaria Sting R prix: batterie amovible d'origine 60 V, 43,2 Ah pour Talaria Sting R MX4 et Sting R L1e. Livraison UE, Suisse, R.-U.",
+      "description": "La batterie Talaria d'origine 60 V, 43,2 Ah est la batterie lithium-ion amovible de la Sting R MX4 et se retire en quelques gestes pour la recharge. Caractéristiques clés : Tension 60 V; Capacité 43,2 Ah; Compatibilité Talaria Sting R MX4 (TL4000) · Sting R L1e (TL50). Elle convient à la Sting R MX4 (TL4000) et à la Sting R L1e (TL50) ; la référence est 115200222, listée au catalogue comme 60V 45Ah. Données constructeur ; les valeurs peuvent varier selon la version et l'année-modèle. Transport de marchandises dangereuses selon ADR classe 9 (UN 3480 / UN 3481). Commandez Batterie Talaria Sting R MX4 60V 43,2Ah (d'origine) chez E-MOTO Europe avec livraison en Allemagne, dans les 27 pays de l'UE, en Suisse et au Royaume-Uni. Paiement par virement SEPA, Klarna, iDEAL, BLIK ou crypto (5 % de remise avec BTC et USDT). La livraison se fait par transporteur avec hayon élévateur.",
+      "legalNotice": "Marchandise dangereuse ADR classe 9 (UN 3480 / UN 3481) : expédition par transporteur avec étiquetage de danger.",
+      "specs": {
+        "voltage": "60 V",
+        "capacity": "43,2 Ah",
+        "compatibility": "Talaria Sting R MX4 (TL4000) · Sting R L1e (TL50)"
+      },
+      "keywords": {
+        "primary": "batterie talaria sting r prix",
+        "secondary": [
+          "batterie talaria sting",
+          "acheter batterie talaria sting r",
+          "batterie talaria sting r pas cher",
+          "batterie talaria sting r promo",
+          "batterie talaria sting r en vente"
+        ],
+        "tags": [
+          "batterie talaria sting r",
+          "batterie talaria sting r pièce détachée",
+          "batterie talaria sting r fiche technique",
+          "batterie talaria sting r avis",
+          "batterie talaria sting r montage",
+          "batterie talaria sting r compatibilité",
+          "batterie talaria sting r contenu"
+        ]
+      },
+      "metaTitle": "Batterie Talaria Sting R prix – MX4 60V"
+    },
+    {
+      "slug": "talaria-mx5-akku-72v",
+      "name": "Batterie Talaria MX5 (Sting Pro) 72V (d'origine)",
+      "shortDescription": "Batterie Talaria MX5 72V prix: batterie d'origine 72 V, 2,88 kWh pour Talaria MX5 et Sting Pro. Achetez chez E-MOTO Europe – livraison UE, Suisse et Royaume-Uni.",
+      "description": "La batterie Talaria d'origine 72 V, 2,88 kWh équipe la MX5, également appelée Sting Pro, et remplace la batterie de série sans adaptation. Caractéristiques clés : Tension 72 V; Capacité 2,88 kWh; Compatibilité Talaria MX5 / Sting Pro (TL5500) · Sting Pro L1e (TL55). Elle convient à la MX5/Sting Pro (TL5500) et à la Sting Pro L1e (TL55), référence 115200262 ; la recharge exige le chargeur 72 V de la MX5, pas le chargeur 60 V de la Sting R. Données constructeur ; les valeurs peuvent varier selon la version et l'année-modèle. Transport de marchandises dangereuses selon ADR classe 9 (UN 3480 / UN 3481). Commandez Batterie Talaria MX5 (Sting Pro) 72V (d'origine) chez E-MOTO Europe avec livraison en Allemagne, dans les 27 pays de l'UE, en Suisse et au Royaume-Uni. Paiement par virement SEPA, Klarna, iDEAL, BLIK ou crypto (5 % de remise avec BTC et USDT). La livraison se fait par transporteur avec hayon élévateur.",
+      "legalNotice": "Marchandise dangereuse ADR classe 9 (UN 3480 / UN 3481) : expédition par transporteur avec étiquetage de danger.",
+      "specs": {
+        "voltage": "72 V",
+        "capacity": "2,88 kWh",
+        "compatibility": "Talaria MX5 / Sting Pro (TL5500) · Sting Pro L1e (TL55)"
+      },
+      "keywords": {
+        "primary": "batterie talaria mx5 72v prix",
+        "secondary": [
+          "batterie talaria mx5",
+          "acheter batterie talaria mx5 72v",
+          "batterie talaria mx5 72v pas cher",
+          "batterie talaria mx5 72v promo",
+          "batterie talaria mx5 72v en vente"
+        ],
+        "tags": [
+          "batterie talaria mx5 72v",
+          "batterie talaria mx5 72v pièce détachée",
+          "batterie talaria mx5 72v fiche technique",
+          "batterie talaria mx5 72v avis",
+          "batterie talaria mx5 72v montage",
+          "batterie talaria mx5 72v compatibilité",
+          "batterie talaria mx5 72v contenu"
+        ]
+      },
+      "metaTitle": "Batterie Talaria MX5 72V prix – Sting Pro"
+    },
+    {
+      "slug": "talaria-x3-akku-60v-40ah",
+      "name": "Batterie Talaria X3 60V 40Ah (d'origine)",
+      "shortDescription": "Batterie Talaria X3 prix: batterie d'origine 60 V, 40 Ah pour toutes les Talaria X3. Achetez chez E-MOTO Europe – livraison UE, Suisse et Royaume-Uni.",
+      "description": "La batterie Talaria X3 d'origine de 60 V et 40 Ah est logée dans un boîtier en aluminium élancé et pèse 13,5 kg. Caractéristiques clés : Tension 60 V; Capacité 40 Ah; Poids 13,5 kg; Compatibilité Talaria X3 MX (TL2500), X3 Mini, X3 Pro MX, X3 Pro RL, X3 RL. Elle convient aux X3 MX (TL2500), X3 Mini, X3 Pro MX, X3 Pro RL et X3 RL (référence 115200233) ; une fiche de données de sécurité (MSDS) est disponible sur demande. Données constructeur ; les valeurs peuvent varier selon la version et l'année-modèle. Transport de marchandises dangereuses selon ADR classe 9 (UN 3480 / UN 3481). Commandez Batterie Talaria X3 60V 40Ah (d'origine) chez E-MOTO Europe avec livraison en Allemagne, dans les 27 pays de l'UE, en Suisse et au Royaume-Uni. Paiement par virement SEPA, Klarna, iDEAL, BLIK ou crypto (5 % de remise avec BTC et USDT). La livraison se fait par transporteur avec hayon élévateur.",
+      "legalNotice": "Marchandise dangereuse ADR classe 9 (UN 3480 / UN 3481) : expédition par transporteur avec étiquetage de danger.",
+      "specs": {
+        "voltage": "60 V",
+        "capacity": "40 Ah",
+        "weight": "13,5 kg",
+        "compatibility": "Talaria X3 MX (TL2500), X3 Mini, X3 Pro MX, X3 Pro RL, X3 RL"
+      },
+      "keywords": {
+        "primary": "batterie talaria x3 prix",
+        "secondary": [
+          "acheter batterie talaria x3",
+          "batterie talaria x3 pas cher",
+          "batterie talaria x3 promo",
+          "batterie talaria x3 en vente",
+          "batterie talaria x3 boutique"
+        ],
+        "tags": [
+          "batterie talaria x3",
+          "batterie talaria x3 pièce détachée",
+          "batterie talaria x3 fiche technique",
+          "batterie talaria x3 avis",
+          "batterie talaria x3 montage",
+          "batterie talaria x3 compatibilité",
+          "batterie talaria x3 contenu"
+        ]
+      },
+      "metaTitle": "Batterie Talaria X3 prix – 60V 40Ah"
+    },
+    {
+      "slug": "ewatt-akku-60v-65ah-sur-ron-light-bee",
+      "name": "Batterie EWATT L6065 60V 65Ah pour Sur-Ron Light Bee",
+      "shortDescription": "Batterie EWATT: batterie d'upgrade 60 V / 65 Ah de 3 900 Wh pour Sur-Ron Light Bee. Achetez chez E-MOTO Europe – livraison UE, Suisse et Royaume-Uni.",
+      "description": "L'EWATT L6065 porte la Light Bee à 60 V et 65 Ah : 3 900 Wh d'énergie et jusqu'à 19 kW de puissance de pointe, sans changer le contrôleur de série. Caractéristiques clés : Tension 60 V; Capacité 65 Ah · 3900 Wh; Puissance de pointe 19 kW; Poids 19,5 kg; Dimensions 197 × 145 × 390 mm. Un chargeur rapide 20 A, le câble contrôleur et une rehausse de selle de 50 mm sont fournis ; la jauge de batterie de l'écran de série ne fonctionne ensuite plus et affiche un code d'erreur sans affecter le fonctionnement. Garantie constructeur de 2 ans. Données constructeur ; les valeurs peuvent varier selon la version et l'année-modèle. Réservé à un usage sur terrain privé et circuits (off-road uniquement). Non autorisé dans le champ d'application de la StVZO allemande (sauf CoC L1e-B). Transport de marchandises dangereuses selon ADR classe 9 (UN 3480 / UN 3481). Commandez Batterie EWATT L6065 60V 65Ah pour Sur-Ron Light Bee chez E-MOTO Europe avec livraison en Allemagne, dans les 27 pays de l'UE, en Suisse et au Royaume-Uni. Paiement par virement SEPA, Klarna, iDEAL, BLIK ou crypto (5 % de remise avec BTC et USDT). La livraison se fait par transporteur avec hayon élévateur.",
+      "legalNotice": "Marchandise dangereuse ADR classe 9 (UN 3480 / UN 3481) : expédition par transporteur avec étiquetage de danger. Réservé à un usage sur terrain privé et circuits (off-road uniquement). Non autorisé dans le champ d'application de la StVZO allemande (sauf CoC L1e-B).",
+      "specs": {
+        "voltage": "60 V",
+        "capacity": "65 Ah · 3900 Wh",
+        "peakPower": "19 kW",
+        "weight": "19,5 kg",
+        "dimensions": "197 × 145 × 390 mm",
+        "compatibility": "Sur-Ron Light Bee",
+        "certification": "CE",
+        "included": "chargeur rapide 20 A, câble contrôleur, rehausse de selle 50 mm"
+      },
+      "keywords": {
+        "primary": "batterie ewatt",
+        "secondary": [
+          "batterie ewatt sur ron prix",
+          "acheter batterie ewatt sur ron",
+          "batterie ewatt sur ron pas cher",
+          "batterie ewatt sur ron promo",
+          "batterie ewatt sur ron en vente"
+        ],
+        "tags": [
+          "batterie ewatt sur ron",
+          "batterie ewatt sur ron pièce détachée",
+          "batterie ewatt sur ron fiche technique",
+          "batterie ewatt sur ron avis",
+          "batterie ewatt sur ron montage",
+          "batterie ewatt sur ron compatibilité",
+          "batterie ewatt sur ron contenu"
+        ]
+      },
+      "metaTitle": "Batterie EWATT – Sur-Ron Light Bee 60V 65Ah"
+    },
+    {
+      "slug": "e-bike-akku-36v-20ah-lg-m50l",
+      "name": "Batterie vélo électrique 36V 20Ah cadre (LG M50L, 720 Wh)",
+      "shortDescription": "Batterie 36V: batterie de cadre 36 V / 20 Ah avec cellules LG M50L et chargeur pour conversions VAE. Livraison UE, Suisse, R.-U.",
+      "description": "Cette batterie de cadre au format Hailong fournit 36 V et 20 Ah à partir de cellules LG M50L (10S4P), soit 720 Wh pour les conversions à moteur pédalier ou moyeu jusqu'à 500 W. Caractéristiques clés : Tension 36 V (fin de charge 42 V, coupure 28 V); Capacité 20 Ah · 720 Wh; Cellules LG M50L · 10S4P; BMS 25 A continu / 50 A en pointe; Connecteur XT60. Le BMS 25 A (50 A en pointe) protège les cellules, la fiche XT60 s'adapte aux contrôleurs courants et un chargeur 42 V / 3 A est fourni ; la batterie est prévue pour au moins 1 000 cycles. Données constructeur ; les valeurs peuvent varier selon la version et l'année-modèle. Transport de marchandises dangereuses selon ADR classe 9 (UN 3480 / UN 3481). Le classement comme pedelec selon EN 15194:2017+A1:2024 (250 W, 25 km/h) dépend de la configuration choisie. Commandez Batterie vélo électrique 36V 20Ah cadre (LG M50L, 720 Wh) chez E-MOTO Europe avec livraison en Allemagne, dans les 27 pays de l'UE, en Suisse et au Royaume-Uni. Paiement par virement SEPA, Klarna, iDEAL, BLIK ou crypto (5 % de remise avec BTC et USDT). La livraison se fait par transporteur avec hayon élévateur.",
+      "legalNotice": "Marchandise dangereuse ADR classe 9 (UN 3480 / UN 3481) : expédition par transporteur avec étiquetage de danger. Classement pedelec selon EN 15194:2017+A1:2024 (250 W, 25 km/h) uniquement avec la configuration correspondante. Configurations plus puissantes : terrain privé et circuits uniquement (off-road) ; non autorisées dans le champ d'application de la StVZO (sauf CoC L1e-B).",
+      "specs": {
+        "voltage": "36 V (fin de charge 42 V, coupure 28 V)",
+        "capacity": "20 Ah · 720 Wh",
+        "cells": "LG M50L · 10S4P",
+        "bms": "25 A continu / 50 A en pointe",
+        "connector": "XT60",
+        "weight": "3,8 kg",
+        "dimensions": "368 × 90 × 110 mm",
+        "compatibility": "moteurs 36 V jusqu’à 500 W (p. ex. Bafang BBS01, kit pedelec 250 W)",
+        "included": "chargeur 42 V / 3 A, rail de fixation avec câble XT60"
+      },
+      "keywords": {
+        "primary": "batterie 36v",
+        "secondary": [
+          "batterie velo electrique 36v 20ah prix",
+          "acheter batterie velo electrique 36v 20ah",
+          "batterie velo electrique 36v 20ah pas cher",
+          "batterie velo electrique 36v 20ah promo",
+          "batterie velo electrique 36v 20ah en vente"
+        ],
+        "tags": [
+          "batterie velo electrique 36v 20ah",
+          "batterie velo electrique 36v 20ah pièce détachée",
+          "batterie velo electrique 36v 20ah fiche technique",
+          "batterie velo electrique 36v 20ah avis",
+          "batterie velo electrique 36v 20ah montage",
+          "batterie velo electrique 36v 20ah compatibilité",
+          "batterie velo electrique 36v 20ah contenu"
+        ]
+      },
+      "metaTitle": "Batterie 36V – LG M50L 720 Wh 20Ah"
+    },
+    {
+      "slug": "e-bike-akku-48v-20ah-lg-m50l",
+      "name": "Batterie vélo électrique 48V 20Ah cadre (LG M50L, 960 Wh)",
+      "shortDescription": "Batterie Bafang: batterie de cadre 48 V / 20 Ah avec cellules LG M50L et chargeur pour kits Bafang. Achetez chez E-MOTO Europe – livraison UE, Suisse et Royaume-Uni.",
+      "description": "La batterie de cadre 48 V de 20 Ah en cellules LG M50L (13S4P) stocke 960 Wh et convient aux moteurs Bafang BBS02, BBSHD et M620 ainsi qu'aux kits moyeu 48 V jusqu'à 1 500 W. Caractéristiques clés : Tension 48 V (fin de charge 54,6 V, coupure 36,4 V); Capacité 20 Ah · 960 Wh; Cellules LG M50L · 13S4P; BMS 50 A continu / 100 A en pointe; Connecteur XT60. Le BMS délivre 50 A en continu et 100 A en pointe ; charge à 3 A maximum entre 0 et 45 °C, décharge entre −10 et 60 °C ; un chargeur 54,6 V / 3 A et la fiche XT60 sont fournis. Données constructeur ; les valeurs peuvent varier selon la version et l'année-modèle. Transport de marchandises dangereuses selon ADR classe 9 (UN 3480 / UN 3481). Le classement comme pedelec selon EN 15194:2017+A1:2024 (250 W, 25 km/h) dépend de la configuration choisie. Commandez Batterie vélo électrique 48V 20Ah cadre (LG M50L, 960 Wh) chez E-MOTO Europe avec livraison en Allemagne, dans les 27 pays de l'UE, en Suisse et au Royaume-Uni. Paiement par virement SEPA, Klarna, iDEAL, BLIK ou crypto (5 % de remise avec BTC et USDT). La livraison se fait par transporteur avec hayon élévateur.",
+      "legalNotice": "Marchandise dangereuse ADR classe 9 (UN 3480 / UN 3481) : expédition par transporteur avec étiquetage de danger. Classement pedelec selon EN 15194:2017+A1:2024 (250 W, 25 km/h) uniquement avec la configuration correspondante. Configurations plus puissantes : terrain privé et circuits uniquement (off-road) ; non autorisées dans le champ d'application de la StVZO (sauf CoC L1e-B).",
+      "specs": {
+        "voltage": "48 V (fin de charge 54,6 V, coupure 36,4 V)",
+        "capacity": "20 Ah · 960 Wh",
+        "cells": "LG M50L · 13S4P",
+        "bms": "50 A continu / 100 A en pointe",
+        "connector": "XT60",
+        "weight": "4,7 kg",
+        "dimensions": "368 × 90 × 127 mm",
+        "compatibility": "moteurs 48 V jusqu’à 1500 W (Bafang BBS02, BBSHD, M620, kit moyeu)",
+        "included": "chargeur 54,6 V / 3 A, rail de fixation avec câble XT60"
+      },
+      "keywords": {
+        "primary": "batterie bafang",
+        "secondary": [
+          "batterie hailong",
+          "batterie velo electrique 48v 20ah prix",
+          "acheter batterie velo electrique 48v 20ah",
+          "batterie velo electrique 48v 20ah pas cher",
+          "batterie velo electrique 48v 20ah promo"
+        ],
+        "tags": [
+          "batterie velo electrique 48v 20ah",
+          "batterie velo electrique 48v 20ah pièce détachée",
+          "batterie velo electrique 48v 20ah fiche technique",
+          "batterie velo electrique 48v 20ah avis",
+          "batterie velo electrique 48v 20ah montage",
+          "batterie velo electrique 48v 20ah compatibilité",
+          "batterie velo electrique 48v 20ah contenu"
+        ]
+      },
+      "metaTitle": "Batterie Bafang – LG M50L 960 Wh 48V 20Ah"
+    },
+    {
+      "slug": "e-bike-akku-52v-17-5ah",
+      "name": "Batterie vélo électrique 52V 17,5Ah cadre (Sanyo, 910 Wh)",
+      "shortDescription": "Batterie velo electrique 52V: batterie de cadre 52 V / 17,5 Ah, cellules Sanyo, chargeur inclus. Achetez chez E-MOTO Europe – livraison UE, Suisse et Royaume-Uni.",
+      "description": "La batterie de cadre 52 V de 17,5 Ah en cellules Sanyo (3 500 mAh) fournit environ 910 Wh et convient aux conversions puissantes jusqu'à 1 500 W comme le Bafang BBSHD ou le kit HYPER-DRIVE. Caractéristiques clés : Tension 52 V (fin de charge 58,8 V, coupure 39,2 V); Capacité 17,5 Ah · 910 Wh; Cellules Sanyo 3500 mAh; BMS 40 A; Connecteur Anderson. Le BMS 40 A accepte des courants de charge jusqu'à 5 A, la fiche Anderson relie batterie et contrôleur et un chargeur 58,8 V / 3 A est fourni ; poids d'environ 6,5 kg. Données constructeur ; les valeurs peuvent varier selon la version et l'année-modèle. Transport de marchandises dangereuses selon ADR classe 9 (UN 3480 / UN 3481). Le classement comme pedelec selon EN 15194:2017+A1:2024 (250 W, 25 km/h) dépend de la configuration choisie. Commandez Batterie vélo électrique 52V 17,5Ah cadre (Sanyo, 910 Wh) chez E-MOTO Europe avec livraison en Allemagne, dans les 27 pays de l'UE, en Suisse et au Royaume-Uni. Paiement par virement SEPA, Klarna, iDEAL, BLIK ou crypto (5 % de remise avec BTC et USDT). La livraison se fait par transporteur avec hayon élévateur.",
+      "legalNotice": "Marchandise dangereuse ADR classe 9 (UN 3480 / UN 3481) : expédition par transporteur avec étiquetage de danger. Classement pedelec selon EN 15194:2017+A1:2024 (250 W, 25 km/h) uniquement avec la configuration correspondante. Configurations plus puissantes : terrain privé et circuits uniquement (off-road) ; non autorisées dans le champ d'application de la StVZO (sauf CoC L1e-B).",
+      "specs": {
+        "voltage": "52 V (fin de charge 58,8 V, coupure 39,2 V)",
+        "capacity": "17,5 Ah · 910 Wh",
+        "cells": "Sanyo 3500 mAh",
+        "bms": "40 A",
+        "connector": "Anderson",
+        "weight": "6,5 kg",
+        "dimensions": "370 × 110 × 90 mm",
+        "compatibility": "moteurs 52 V jusqu’à 1500 W (p. ex. HYPER-DRIVE 52 V, Bafang BBSHD)",
+        "included": "chargeur 58,8 V / 3 A, rail de fixation avec câble Anderson"
+      },
+      "keywords": {
+        "primary": "batterie velo electrique 52v",
+        "secondary": [
+          "batterie velo electrique cadre",
+          "batterie velo electrique 52v 17.5ah prix",
+          "acheter batterie velo electrique 52v 17.5ah",
+          "batterie velo electrique 52v 17.5ah pas cher",
+          "batterie velo electrique 52v 17.5ah promo"
+        ],
+        "tags": [
+          "batterie velo electrique 52v 17.5ah",
+          "batterie velo electrique 52v 17.5ah pièce détachée",
+          "batterie velo electrique 52v 17.5ah fiche technique",
+          "batterie velo electrique 52v 17.5ah avis",
+          "batterie velo electrique 52v 17.5ah montage",
+          "batterie velo electrique 52v 17.5ah compatibilité",
+          "batterie velo electrique 52v 17.5ah contenu"
+        ]
+      },
+      "metaTitle": "Batterie velo electrique 52V – Sanyo 910 Wh"
+    },
+    {
+      "slug": "akku-60v-28ah-lg-mj1",
+      "name": "Batterie 60V 28Ah (LG MJ1, 16S8P) avec chargeur",
+      "shortDescription": "Batterie 60V: pack batterie 60 V, 28 Ah en cellules LG MJ1 avec chargeur pour projets off-road. Achetez chez E-MOTO Europe – livraison UE, Suisse et Royaume-Uni.",
+      "description": "Ce pack 60 V sous gaine PVC résistante réunit 128 cellules LG MJ1 (16S8P) et fournit 28 Ah aux montages personnels et conversions off-road jusqu'à 2 000 W. Caractéristiques clés : Tension 60 V (fin de charge 67,2 V, coupure 44,8 V); Capacité 28 Ah · ~1660 Wh; Cellules LG MJ1 · 16S8P; BMS 50 A continu / 100 A en pointe; Connecteur XT60. Le BMS délivre 50 A en continu et 100 A en pointe et accepte jusqu’à 5 A en charge ; un chargeur 67,2 V / 3 A avec fiche DC 5521 est fourni, le pack pèse 7 kg et mesure 343 × 170 × 74 mm. Données constructeur ; les valeurs peuvent varier selon la version et l'année-modèle. Réservé à un usage sur terrain privé et circuits (off-road uniquement). Non autorisé dans le champ d'application de la StVZO allemande (sauf CoC L1e-B). Transport de marchandises dangereuses selon ADR classe 9 (UN 3480 / UN 3481). Commandez Batterie 60V 28Ah (LG MJ1, 16S8P) avec chargeur chez E-MOTO Europe avec livraison en Allemagne, dans les 27 pays de l'UE, en Suisse et au Royaume-Uni. Paiement par virement SEPA, Klarna, iDEAL, BLIK ou crypto (5 % de remise avec BTC et USDT). La livraison se fait par transporteur avec hayon élévateur.",
+      "legalNotice": "Marchandise dangereuse ADR classe 9 (UN 3480 / UN 3481) : expédition par transporteur avec étiquetage de danger. Réservé à un usage sur terrain privé et circuits (off-road uniquement). Non autorisé dans le champ d'application de la StVZO allemande (sauf CoC L1e-B).",
+      "specs": {
+        "voltage": "60 V (fin de charge 67,2 V, coupure 44,8 V)",
+        "capacity": "28 Ah · ~1660 Wh",
+        "cells": "LG MJ1 · 16S8P",
+        "bms": "50 A continu / 100 A en pointe",
+        "connector": "XT60",
+        "weight": "7 kg",
+        "dimensions": "343 × 170 × 74 mm",
+        "compatibility": "moteurs 60 V jusqu’à 2000 W",
+        "included": "chargeur 67,2 V / 3 A (DC 5521)"
+      },
+      "keywords": {
+        "primary": "batterie 60v",
+        "secondary": [
+          "batterie 60v 28ah prix",
+          "acheter batterie 60v 28ah",
+          "batterie 60v 28ah pas cher",
+          "batterie 60v 28ah promo",
+          "batterie 60v 28ah en vente"
+        ],
+        "tags": [
+          "batterie 60v 28ah",
+          "batterie 60v 28ah pièce détachée",
+          "batterie 60v 28ah fiche technique",
+          "batterie 60v 28ah avis",
+          "batterie 60v 28ah montage",
+          "batterie 60v 28ah compatibilité",
+          "batterie 60v 28ah contenu"
+        ]
+      },
+      "metaTitle": "Batterie 60V – LG MJ1 16S8P 28Ah"
+    },
+    {
+      "slug": "e-bike-ladegeraet-42v-36v",
+      "name": "Chargeur vélo électrique 42V 3A pour batteries 36V (DC 5521)",
+      "shortDescription": "Chargeur 36V: chargeur 42 V / 3 A avec fiche DC 5521 pour batteries VAE 36 V. Achetez chez E-MOTO Europe – livraison UE, Suisse et Royaume-Uni.",
+      "description": "Ce chargeur à tension de fin de charge de 42 V et courant de 3 A est conçu pour les batteries lithium-ion 36 V à dix cellules en série (10S) et sert de chargeur de remplacement ou d'appoint. Caractéristiques clés : Sortie 42 V · 3 A; Connecteur DC 5521; Compatibilité Li-ion 36 V (10S). La fiche ronde DC 5521 convient à de nombreux boîtiers de batterie, dont les formats S039 (Hailong), R049, R006, R007, R009, U005 et S220 ; vérifiez la fiche et la polarité de votre batterie avant l'achat. Données constructeur ; les valeurs peuvent varier selon la version et l'année-modèle. Commandez Chargeur vélo électrique 42V 3A pour batteries 36V (DC 5521) chez E-MOTO Europe avec livraison en Allemagne, dans les 27 pays de l'UE, en Suisse et au Royaume-Uni. Paiement par virement SEPA, Klarna, iDEAL, BLIK ou crypto (5 % de remise avec BTC et USDT). Livraison gratuite dès 199 € d'achat (petites pièces et accessoires).",
+      "legalNotice": "Chargeur secteur sans batterie, hors marchandises dangereuses. À utiliser uniquement avec des batteries lithium-ion de tension nominale adaptée ; ne jamais charger sans surveillance.",
+      "specs": {
+        "output": "42 V · 3 A",
+        "connector": "DC 5521",
+        "compatibility": "Li-ion 36 V (10S)"
+      },
+      "keywords": {
+        "primary": "chargeur 36v",
+        "secondary": [
+          "chargeur velo electrique 36v",
+          "chargeur batterie 36v",
+          "chargeur 42v 3a prix",
+          "acheter chargeur 42v 3a",
+          "chargeur 42v 3a pas cher"
+        ],
+        "tags": [
+          "chargeur 42v 3a",
+          "chargeur 42v 3a pièce détachée",
+          "chargeur 42v 3a fiche technique",
+          "chargeur 42v 3a avis",
+          "chargeur 42v 3a montage",
+          "chargeur 42v 3a compatibilité",
+          "chargeur 42v 3a contenu"
+        ]
+      },
+      "metaTitle": "Chargeur 36V – DC 5521 42V 3A"
+    },
+    {
+      "slug": "e-bike-ladegeraet-54-6v-48v",
+      "name": "Chargeur vélo électrique 54,6V 5A pour batteries 48V (aluminium)",
+      "shortDescription": "Chargeur batterie velo electrique: chargeur rapide 54,6 V / 5 A en aluminium pour batteries VAE 48 V. Livraison UE, Suisse, R.-U.",
+      "description": "Le chargeur C300 en boîtier aluminium recharge les batteries lithium-ion 48 V à 13 cellules en série (13S) sous 5 A jusqu’à la tension de fin de charge de 54,6 V. Caractéristiques clés : Sortie 54,6 V · 5 A; Entrée 200–240 V AC · 50/60 Hz; Connecteur mini 3 broches (autres fiches sur demande); Compatibilité Li-ion 48 V (13S); Matériau boîtier aluminium. Il fonctionne sur 200–240 V alternatif (50/60 Hz) et est livré avec une fiche mini 3 broches ; vérifiez que votre batterie accepte 5 A en charge – pour les batteries limitées à 3 A comme notre batterie de cadre 48V 20Ah, utilisez le chargeur 3 A fourni. Données constructeur ; les valeurs peuvent varier selon la version et l'année-modèle. Commandez Chargeur vélo électrique 54,6V 5A pour batteries 48V (aluminium) chez E-MOTO Europe avec livraison en Allemagne, dans les 27 pays de l'UE, en Suisse et au Royaume-Uni. Paiement par virement SEPA, Klarna, iDEAL, BLIK ou crypto (5 % de remise avec BTC et USDT). Livraison gratuite dès 199 € d'achat (petites pièces et accessoires).",
+      "legalNotice": "Chargeur secteur sans batterie, hors marchandises dangereuses. À utiliser uniquement avec des batteries lithium-ion de tension nominale adaptée ; ne jamais charger sans surveillance.",
+      "specs": {
+        "output": "54,6 V · 5 A",
+        "input": "200–240 V AC · 50/60 Hz",
+        "connector": "mini 3 broches (autres fiches sur demande)",
+        "compatibility": "Li-ion 48 V (13S)",
+        "material": "boîtier aluminium"
+      },
+      "keywords": {
+        "primary": "chargeur batterie velo electrique",
+        "secondary": [
+          "chargeur 48v 5a prix",
+          "acheter chargeur 48v 5a",
+          "chargeur 48v 5a pas cher",
+          "chargeur 48v 5a promo",
+          "chargeur 48v 5a en vente"
+        ],
+        "tags": [
+          "chargeur 48v 5a",
+          "chargeur 48v 5a pièce détachée",
+          "chargeur 48v 5a fiche technique",
+          "chargeur 48v 5a avis",
+          "chargeur 48v 5a montage",
+          "chargeur 48v 5a compatibilité",
+          "chargeur 48v 5a contenu"
+        ]
+      },
+      "metaTitle": "Chargeur batterie velo electrique – 54,6V 5A"
+    },
+    {
+      "slug": "ladegeraet-84v-72v-xlr",
+      "name": "Chargeur 84V 4A pour batteries 72V (XLR 3 broches)",
+      "shortDescription": "Chargeur 72V: chargeur 84 V / 4 A avec fiche XLR pour batteries 72 V. Achetez chez E-MOTO Europe – livraison UE, Suisse et Royaume-Uni.",
+      "description": "Ce chargeur à 84 V de fin de charge et 4 A est destiné aux batteries lithium-ion 72 V à 20 cellules en série (20S) et correspond en tension à la batterie de traction APEX 72V et à la batterie du kit ULTRA-DRIVE. Caractéristiques clés : Sortie 84 V · 4 A; Connecteur XLR 3-Pin; Compatibilité Li-ion 72 V (20S). La fiche XLR à trois broches est standard sur de nombreux boîtiers (dont S004, D034, S039, U010, P101 et A149) ; vérifiez la fiche et le brochage de votre batterie avant de commander. Données constructeur ; les valeurs peuvent varier selon la version et l'année-modèle. Commandez Chargeur 84V 4A pour batteries 72V (XLR 3 broches) chez E-MOTO Europe avec livraison en Allemagne, dans les 27 pays de l'UE, en Suisse et au Royaume-Uni. Paiement par virement SEPA, Klarna, iDEAL, BLIK ou crypto (5 % de remise avec BTC et USDT). Livraison gratuite dès 199 € d'achat (petites pièces et accessoires).",
+      "legalNotice": "Chargeur secteur sans batterie, hors marchandises dangereuses. À utiliser uniquement avec des batteries lithium-ion de tension nominale adaptée ; ne jamais charger sans surveillance.",
+      "specs": {
+        "output": "84 V · 4 A",
+        "connector": "XLR 3-Pin",
+        "compatibility": "Li-ion 72 V (20S)"
+      },
+      "keywords": {
+        "primary": "chargeur 72v",
+        "secondary": [
+          "chargeur 84v",
+          "chargeur 84v 4a prix",
+          "acheter chargeur 84v 4a",
+          "chargeur 84v 4a pas cher",
+          "chargeur 84v 4a promo"
+        ],
+        "tags": [
+          "chargeur 84v 4a",
+          "chargeur 84v 4a pièce détachée",
+          "chargeur 84v 4a fiche technique",
+          "chargeur 84v 4a avis",
+          "chargeur 84v 4a montage",
+          "chargeur 84v 4a compatibilité",
+          "chargeur 84v 4a contenu"
+        ]
+      },
+      "metaTitle": "Chargeur 72V – XLR 3-Pin 84V 4A"
+    },
+    {
+      "slug": "bafang-daumengas",
+      "name": "Gâchette d'accélérateur Bafang pour BBS01, BBS02, BBSHD et M620",
+      "shortDescription": "Accelerateur pouce Bafang prix: gâchette d'accélérateur plug-and-play pour moteurs pédaliers Bafang. Livraison UE, Suisse, R.-U.",
+      "description": "La gâchette d'accélérateur Bafang se monte à gauche ou à droite du guidon et se branche directement sur le faisceau principal des moteurs pédaliers Bafang BBS01, BBS02, BBSHD et M620. Caractéristiques clés : Compatibilité Bafang BBS01, BBS02, BBSHD, M620; Connecteur plug-and-play sur le faisceau principal Bafang; Équipement montage à gauche ou à droite. Elle sert de pièce de rechange ou d'ajout à un kit de conversion Bafang, comme nos kits BBS02 ou BBSHD. Données constructeur ; les valeurs peuvent varier selon la version et l'année-modèle. Nous vérifions volontiers la compatibilité avec votre modèle avant l'expédition. Un accélérateur qui propulse le vélo au-delà de l'aide à la marche (6 km/h) sans pédaler lui fait perdre le statut de VAE selon EN 15194:2017+A1:2024 (250W, 25 km/h). Réservé à un usage sur terrain privé et circuits (off-road uniquement). Non autorisé dans le champ d'application de la StVZO allemande (sauf CoC L1e-B). Commandez Gâchette d'accélérateur Bafang pour BBS01, BBS02, BBSHD et M620 chez E-MOTO Europe avec livraison en Allemagne, dans les 27 pays de l'UE, en Suisse et au Royaume-Uni. Paiement par virement SEPA, Klarna, iDEAL, BLIK ou crypto (5 % de remise avec BTC et USDT). Livraison gratuite dès 199 € d'achat (petites pièces et accessoires).",
+      "legalNotice": "Un accélérateur qui propulse le vélo au-delà de l'aide à la marche (6 km/h) sans pédaler lui fait perdre le statut de VAE selon EN 15194:2017+A1:2024 (250W, 25 km/h). Réservé à un usage sur terrain privé et circuits (off-road uniquement). Non autorisé dans le champ d'application de la StVZO allemande (sauf CoC L1e-B).",
+      "specs": {
+        "compatibility": "Bafang BBS01, BBS02, BBSHD, M620",
+        "connector": "plug-and-play sur le faisceau principal Bafang",
+        "features": "montage à gauche ou à droite"
+      },
+      "keywords": {
+        "primary": "accelerateur pouce bafang prix",
+        "secondary": [
+          "acheter accelerateur pouce bafang",
+          "accelerateur pouce bafang pas cher",
+          "accelerateur pouce bafang promo",
+          "accelerateur pouce bafang en vente",
+          "accelerateur pouce bafang boutique"
+        ],
+        "tags": [
+          "accelerateur pouce bafang",
+          "accelerateur pouce bafang pièce détachée",
+          "accelerateur pouce bafang fiche technique",
+          "accelerateur pouce bafang avis",
+          "accelerateur pouce bafang montage",
+          "accelerateur pouce bafang compatibilité",
+          "accelerateur pouce bafang contenu"
+        ]
+      },
+      "metaTitle": "Accelerateur pouce Bafang prix – M620"
+    },
+    {
+      "slug": "e-bike-halbgriff-gas-ft378x",
+      "name": "Accélérateur demi-poignée FT378X avec poignées (compatible Bafang)",
+      "shortDescription": "Accelerateur velo electrique: demi-poignée avec poignées ergonomiques et fiche Higo, pour Bafang. Achetez chez E-MOTO Europe – livraison UE, Suisse et Royaume-Uni.",
+      "description": "L'accélérateur demi-poignée FT378X se monte à l'extrémité droite du guidon, s'actionne en tournant la main et est livré avec des poignées ergonomiques à repose-paume. Caractéristiques clés : Connecteur Higo 3 broches (femelle); Compatibilité Bafang (Higo). La fiche Higo à trois broches (femelle) convient aux faisceaux Bafang équipés d'une prise Higo ; vérifiez le connecteur d'accélérateur de votre moteur avant l'achat. Données constructeur ; les valeurs peuvent varier selon la version et l'année-modèle. Nous vérifions volontiers la compatibilité avec votre modèle avant l'expédition. Un accélérateur qui propulse le vélo au-delà de l'aide à la marche (6 km/h) sans pédaler lui fait perdre le statut de VAE selon EN 15194:2017+A1:2024 (250W, 25 km/h). Réservé à un usage sur terrain privé et circuits (off-road uniquement). Non autorisé dans le champ d'application de la StVZO allemande (sauf CoC L1e-B). Commandez Accélérateur demi-poignée FT378X avec poignées (compatible Bafang) chez E-MOTO Europe avec livraison en Allemagne, dans les 27 pays de l'UE, en Suisse et au Royaume-Uni. Paiement par virement SEPA, Klarna, iDEAL, BLIK ou crypto (5 % de remise avec BTC et USDT). Livraison gratuite dès 199 € d'achat (petites pièces et accessoires).",
+      "legalNotice": "Un accélérateur qui propulse le vélo au-delà de l'aide à la marche (6 km/h) sans pédaler lui fait perdre le statut de VAE selon EN 15194:2017+A1:2024 (250W, 25 km/h). Réservé à un usage sur terrain privé et circuits (off-road uniquement). Non autorisé dans le champ d'application de la StVZO allemande (sauf CoC L1e-B).",
+      "specs": {
+        "connector": "Higo 3 broches (femelle)",
+        "compatibility": "Bafang (Higo)",
+        "included": "accélérateur demi-poignée avec paire de poignées ergonomiques"
+      },
+      "keywords": {
+        "primary": "accelerateur velo electrique",
+        "secondary": [
+          "accelerateur demi poignee velo electrique prix",
+          "acheter accelerateur demi poignee velo electrique",
+          "accelerateur demi poignee velo electrique pas cher",
+          "accelerateur demi poignee velo electrique promo",
+          "accelerateur demi poignee velo electrique en vente"
+        ],
+        "tags": [
+          "accelerateur demi poignee velo electrique",
+          "accelerateur demi poignee velo electrique pièce détachée",
+          "accelerateur demi poignee velo electrique fiche technique",
+          "accelerateur demi poignee velo electrique avis",
+          "accelerateur demi poignee velo electrique montage",
+          "accelerateur demi poignee velo electrique compatibilité",
+          "accelerateur demi poignee velo electrique contenu"
+        ]
+      },
+      "metaTitle": "Accelerateur velo electrique – Higo 3-Pin"
     }
   ],
   "posts": [

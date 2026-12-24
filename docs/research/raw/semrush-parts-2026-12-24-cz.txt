@@ -1,0 +1,27 @@
+# Semrush Keyword Overview bulk, db=cz, 2026-12-24, parts demand check (keyword|intent|volume|kd)
+baterie do elektrokola|I|390|12
+baterie 48v|I|320|9
+baterie na elektrokolo|I|320|13
+nabíječka na elektrokolo|I|320|10
+baterie 36v|I|210|8
+nabíječka 48v|I|170|7
+baterie elektrokolo|IT|140|12
+nabíječka 36v|IT|110|7
+nabíječka elektrokolo|I|110|13
+baterie 52v|I|20|14
+baterie elektrokolo 36v|I|20|5
+baterie sur ron|I|20|1
+nabíječka 60v|IT|20|2
+baterie elektrokolo 48v|IT|10|2
+baterie bafang|I|0|3
+plyn elektrokolo|n/a|0|n/a
+akumulátor elektrokolo|I|n/a|18
+baterie hailong|I|n/a|16
+baterie segway x260|I|n/a|13
+baterie surron|N|n/a|10
+baterie talaria|IT|n/a|9
+nabíječka 72v|IT|n/a|10
+nabíječka stark varg|I|n/a|9
+nabíječka sur ron|I|n/a|8
+nabíječka talaria|IT|n/a|9
+torp tc1000|IT|n/a|13

@@ -1,0 +1,78 @@
+# Semrush Keyword Overview bulk, db=de, 2026-12-24, parts demand check (keyword|intent|volume|kd)
+surron akku|I|170|6
+sur ron akku|I|140|3
+sur ron light bee akku|I|140|5
+sur ron ultra bee akku|IT|110|8
+talaria mx5 akku|IC|30|6
+torp tc1000|I|30|0
+ultra bee akku|I|30|3
+60v|I|20|9
+sur ron akku 60v|IT|20|2
+talaria akku|I|20|5
+talaria batterie|I|20|3
+talaria sting akku|I|20|4
+sur ron batterie|I|0|0
+sur ron ultra bee ladegerät|T|0|0
+talaria xxx akku|I|0|5
+e ride pro ladegerät|I|n/a|6
+e ride pro ss akku|I|n/a|5
+ewatt akku|I|n/a|8
+segway x160 akku|T|n/a|19
+segway x260 akku|T|n/a|20
+segway x260 ladegerät|IT|n/a|20
+sur ron hyper bee akku|IT|n/a|10
+sur ron ladegerät|I|n/a|7
+sur ron light bee ladegerät|I|n/a|5
+surron ladegerät|I|n/a|8
+talaria ladegerät|IT|n/a|12
+talaria mx4 akku|I|n/a|18
+e bike akku|IC|2900|27
+e bike ladegerät|I|880|18
+48v akku|I|720|12
+36v akku|I|590|22
+e bike ersatzakku|I|480|13
+48v ladegerät|I|320|10
+e bike akku kaufen|T|260|22
+bafang akku|I|210|10
+e bike akku 36v|I|210|18
+stark varg ladegerät|IT|210|5
+36v ladegerät|I|170|11
+60v akku|I|170|24
+pedelec akku|I|140|28
+e bike akku 48v|I|90|9
+e bike ladegerät 36v|IT|90|9
+60v ladegerät|IT|50|7
+72v ladegerät|IT|50|10
+ktm freeride e akku|I|50|8
+52v akku|I|30|22
+e bike akku 52v|IT|20|6
+e bike akku nachrüsten|I|20|12
+e bike akku rahmen|IT|20|18
+e bike ladegerät 48v|IT|20|8
+sur ron gasgriff|IT|20|6
+zero fx akku|I|20|8
+84v ladegerät|I|n/a|10
+sur ron ersatzakku|I|n/a|9
+sur ron kabel|IT|n/a|7
+talaria ersatzakku|IT|n/a|9
+e bike daumengas|I|90|6
+sur ron controller|I|70|2
+hailong akku|IT|50|9
+42v ladegerät|I|20|8
+54.6v ladegerät|I|20|22
+e bike akku 36v 13ah|IT|20|6
+e bike akku 48v 17ah|I|20|3
+talaria controller|IT|20|3
+e ride pro akku|I|10|0
+58.8v ladegerät|I|n/a|13
+67.2v ladegerät|IT|n/a|13
+84v 10a ladegerät|IT|n/a|20
+gepäckträger akku e bike|IT|n/a|12
+ladegerät 60v 12a|IT|n/a|11
+light bee akku|I|n/a|9
+segway x260 batterie|IT|n/a|22
+sur ron light bee x akku|I|n/a|7
+talaria sting ladegerät|IT|n/a|11
+ultra bee ladegerät|IT|n/a|9
+unterrohr akku e bike|IT|n/a|12
+e bike ladegerät 52v|n/a|n/a|n/a
