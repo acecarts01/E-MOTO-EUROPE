@@ -219,7 +219,7 @@ export const PRODUCTS = [
     badge: 'Bestseller',
     featured: true,
     isStVZO: false,
-    legalNotice: 'Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO.',
+    legalNotice: 'Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO.',
     specs: {
       power: '2000 Watt Peak / 1500W Nennleistung',
       torque: '125 Nm Drehmoment',
