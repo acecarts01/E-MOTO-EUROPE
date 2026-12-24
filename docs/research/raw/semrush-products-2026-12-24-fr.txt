@@ -1,0 +1,35 @@
+# Semrush Keyword Overview bulk, db=fr, bulk-refreshed 2026-12-24 (keyword|intent|volume|kd)
+kit electrique velo|I|1900|35
+dirt bike electrique|I|1000|12
+kit conversion velo electrique|I|880|36
+poignee accelerateur|I|390|12
+accelerateur velo electrique|I|260|10
+batterie 72v|I|210|9
+kit velo electrique avec batterie|I|210|36
+etm rtr|I|140|9
+kit velo electrique 3000w|IC|110|25
+controleur sur ron|I|90|4
+kit velo electrique 2000w avec batterie|IC|90|8
+strike shadow|I|90|11
+torp tc500|I|90|3
+batterie 52v|I|50|7
+kit velo electrique 3000w avec batterie|IC|50|23
+batterie velo electrique 52v|IT|20|6
+controleur talaria|I|20|2
+kit velo electrique 2000w|IC|20|7
+kit velo electrique 250w|IT|20|7
+moteur 3000w velo|IC|20|24
+sur ron vs talaria|C|20|6
+batterie 72v lithium|I|0|3
+moteur 2000w velo|IT|0|5
+accelerateur cnc|IT|n/a|21
+accelerateur sur ron|IT|n/a|7
+acheter batterie 72v|T|n/a|15
+batterie 72v 42ah|I|n/a|13
+batterie 72v velo electrique|IT|n/a|20
+dirt bike electrique 72v|IT|n/a|14
+kit 2000w velo electrique|I|n/a|12
+moteur roue 3000w|n/a|n/a|n/a
+moto cross electrique 72v|I|n/a|11
+poignee gaz sur ron|IT|n/a|6
+torp controleur|IT|n/a|9

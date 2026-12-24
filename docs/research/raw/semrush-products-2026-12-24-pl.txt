@@ -1,0 +1,30 @@
+# Semrush Keyword Overview bulk, db=pl, bulk-refreshed 2026-12-24 (keyword|intent|volume|kd)
+cross elektryczny|I|12100|27
+elektryczny cross|I|4400|13
+manetka gazu|I|1300|6
+silnik do roweru elektrycznego|IT|880|11
+zestaw do roweru elektrycznego|I|720|20
+strike shadow|I|590|21
+pit bike elektryczny|IT|480|n/a (refresh did not finish)
+bateria 72v|I|320|8
+motocykl crossowy elektryczny|IT|320|16
+zestaw do przerobienia roweru na elektryczny|I|320|19
+akumulator 72v|I|110|10
+zestaw do konwersji roweru elektrycznego|I|110|5
+manetka gazu rower elektryczny|IT|90|19
+silnik do roweru 2000w|I|30|12
+sterownik 72v|IT|20|17
+zestaw rower elektryczny 3000w|I|20|14
+akumulator 52v|I|n/a|23
+cross elektryczny 72v|IT|n/a|18
+manetka sur ron|I|n/a|9
+silnik 2000w rower|I|n/a|17
+silnik 3000w rower|I|n/a|29
+sterownik sur ron|IT|n/a|10
+sterownik talaria|IT|n/a|9
+zestaw rower elektryczny 250w|I|n/a|9
+akumulator 72v do roweru|n/a|n/a|n/a
+akumulator litowy 72v|n/a|n/a|n/a
+etm rtr|n/a|n/a|n/a
+torp tc500|n/a|n/a|n/a
+torp controller|n/a|n/a|n/a

@@ -1,4 +1,4 @@
-# Product keyword map (140 products × 11 markets)
+# Product keyword map (148 products × 11 markets)
 
 Source: Semrush bulk pulls, Dec 2026, all rows bulk-refreshed (volume ≥20). KD ≤28 only. Primary = Transactional first, else Commercial, else the model name. `proxy-XX` = KD borrowed from the same keyword in a sibling DACH market.
 
@@ -1790,3 +1790,128 @@ Source: Semrush bulk pulls, Dec 2026, all rows bulk-refreshed (volume ≥20). KD
 | it | **kuberg freerider 20/6** _(no T/C at KD ≤28: model name)_ | – ⚠ 0/5 | – |
 | es | ⚠ none at KD ≤28 | – | kuberg freerider 20/– |
 | nl | ⚠ none at KD ≤28 | – | kuberg freerider 20/– |
+
+
+## Added 2026-12-24: the 8 products that had no keywords
+
+Semrush bulk pulls of 2026-12-24 (raw: docs/research/raw/semrush-products-2026-12-24-*.txt), all rows bulk-refreshed. Secondaries listed here are the measured T, C or N ones; the rest of each 5 are [generated] modifiers, and measured I or compound terms went to the tags. Full sets in keyword-map-all-pages.csv and tags-all-pages.csv.
+
+### HYPER-DRIVE 2000W Kit + 52V Battery (product-141, Conversion kits)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **e bike umbausatz 2000w kaufen –/12** _(T measured, no volume in Semrush; nothing with volume qualifies at KD ≤28)_ | 52v akku kaufen –/16 ⚠ 1/5 | – |
+| de-CH | **e bike umbausatz 2000w kaufen** _[generated]_ | – ⚠ 0/5 | – |
+| en | **2000w hub motor kit 20/0** | – ⚠ 0/5 | – |
+| fr | **kit vélo électrique 2000w prix** _[generated]_ | – ⚠ 0/5 | – |
+| it | **kit bici elettrica 2000w prezzo** _[generated]_ | – ⚠ 0/5 | – |
+| es | **kit bicicleta eléctrica 2000w precio** _[generated]_ | – ⚠ 0/5 | – |
+| nl | **e bike ombouwset 2000w kopen** _[generated]_ | – ⚠ 0/5 | – |
+| pl | **zestaw do e-roweru 2000w cena** _[generated]_ | – ⚠ 0/5 | – |
+| pt | **kit bicicleta elétrica 2000w preço** _[generated]_ | – ⚠ 0/5 | – |
+| cs | **sada pro elektrokolo 2000w cena** _[generated]_ | – ⚠ 0/5 | – |
+
+### ETM RTR SPORT 2026 (product-142, E-Dirt-Bikes)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **etm rtr sport kaufen** _[generated]_ | – ⚠ 0/5 | – |
+| de-CH | **etm rtr sport kaufen** _[generated]_ | – ⚠ 0/5 | – |
+| en | **etm rtr sport for sale** _[generated]_ | – ⚠ 0/5 | – |
+| fr | **etm rtr sport prix** _[generated]_ | – ⚠ 0/5 | – |
+| it | **etm rtr sport prezzo** _[generated]_ | – ⚠ 0/5 | – |
+| es | **etm rtr sport precio** _[generated]_ | – ⚠ 0/5 | – |
+| nl | **etm rtr sport kopen** _[generated]_ | – ⚠ 0/5 | – |
+| pl | **etm rtr sport cena** _[generated]_ | – ⚠ 0/5 | – |
+| pt | **etm rtr sport preço** _[generated]_ | – ⚠ 0/5 | – |
+| cs | **etm rtr sport cena** _[generated]_ | – ⚠ 0/5 | – |
+
+### Strike Cycles SHADOW 72V (product-143, E-Dirt-Bikes)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **strike shadow kaufen** _[generated]_ | – ⚠ 0/5 | – |
+| de-CH | **strike shadow kaufen** _[generated]_ | – ⚠ 0/5 | – |
+| en | **strike shadow for sale** _[generated]_ | – ⚠ 0/5 | – |
+| fr | **strike shadow prix** _[generated]_ | – ⚠ 0/5 | – |
+| it | **strike shadow 50/15** _(no T/C at KD ≤28: model name)_ | – ⚠ 0/5 | – |
+| es | **strike shadow precio** _[generated]_ | – ⚠ 0/5 | – |
+| nl | **strike shadow kopen** _[generated]_ | – ⚠ 0/5 | – |
+| pl | **strike shadow cena** _[generated]_ | – ⚠ 0/5 | – |
+| pt | **strike shadow preço** _[generated]_ | – ⚠ 0/5 | – |
+| cs | **strike shadow cena** _[generated]_ | – ⚠ 0/5 | – |
+
+### ULTRA-DRIVE 3000W Kit + 72V Battery (product-144, Conversion kits)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **e bike umbausatz 3000w kaufen** _[generated]_ | – ⚠ 0/5 | – |
+| de-CH | **e bike umbausatz 3000w kaufen** _[generated]_ | – ⚠ 0/5 | – |
+| en | **3000w hub motor 90/2** | – ⚠ 0/5 | – |
+| fr | **kit vélo électrique 3000w prix** _[generated]_ | – ⚠ 0/5 | – |
+| it | **kit bici elettrica 3000w prezzo** _[generated]_ | – ⚠ 0/5 | – |
+| es | **kit bicicleta eléctrica 3000w precio** _[generated]_ | – ⚠ 0/5 | – |
+| nl | **e bike ombouwset 3000w kopen** _[generated]_ | – ⚠ 0/5 | – |
+| pl | **zestaw do e-roweru 3000w cena** _[generated]_ | – ⚠ 0/5 | – |
+| pt | **kit bicicleta elétrica 3000w preço** _[generated]_ | – ⚠ 0/5 | – |
+| cs | **sada pro elektrokolo 3000w cena** _[generated]_ | – ⚠ 0/5 | – |
+
+### Genuine FX CNC Throttle Grip (product-145, Components)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **cnc gasgriff kaufen** _[generated]_ | gasgriff kaufen –/16 ⚠ 1/5 | – |
+| de-CH | **cnc gasgriff kaufen** _[generated]_ | – ⚠ 0/5 | – |
+| en | **cnc throttle for sale** _[generated]_ | – ⚠ 0/5 | – |
+| fr | **poignée d'accélérateur cnc prix** _[generated]_ | – ⚠ 0/5 | – |
+| it | **manopola acceleratore 50/20** | – ⚠ 0/5 | – |
+| es | **acelerador cnc precio** _[generated]_ | – ⚠ 0/5 | – |
+| nl | **cnc gashendel kopen** _[generated]_ | – ⚠ 0/5 | – |
+| pl | **manetka gazu cnc cena** _[generated]_ | – ⚠ 0/5 | – |
+| pt | **acelerador cnc preço** _[generated]_ | – ⚠ 0/5 | – |
+| cs | **cnc plynová rukojeť cena** _[generated]_ | – ⚠ 0/5 | – |
+
+### 250W Pedelec Kit EN 15194 (product-146, Conversion kits)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **pedelec umbausatz kaufen 0/3** _(T measured, volume 0; nothing with volume qualifies at KD ≤28)_ | – ⚠ 0/5 | – |
+| de-CH | **pedelec umbausatz 250w kaufen** _[generated]_ | – ⚠ 0/5 | – |
+| en | **250w ebike conversion kit for sale** _[generated]_ | – ⚠ 0/5 | – |
+| fr | **kit vélo électrique 250w prix** _[generated]_ | – ⚠ 0/5 | – |
+| it | **kit bici elettrica 250w prezzo** _[generated]_ | – ⚠ 0/5 | – |
+| es | **kit bicicleta eléctrica 250w precio** _[generated]_ | – ⚠ 0/5 | – |
+| nl | **ombouwset elektrische fiets 250w kopen** _[generated]_ | – ⚠ 0/5 | – |
+| pl | **zestaw pedelec 250w cena** _[generated]_ | – ⚠ 0/5 | – |
+| pt | **kit bicicleta elétrica 250w preço** _[generated]_ | – ⚠ 0/5 | – |
+| cs | **sada pedelec 250w cena** _[generated]_ | – ⚠ 0/5 | – |
+
+### APEX 72V 42Ah Traction Battery (product-147, Batteries)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **72v akku 42ah kaufen –/6** _(T measured, no volume in Semrush; nothing with volume qualifies at KD ≤28)_ | 72v batterie kaufen –/23 ⚠ 1/5 | – |
+| de-CH | **72v akku 42ah kaufen** _[generated]_ | – ⚠ 0/5 | – |
+| en | **72v battery for sale 10/13** | – ⚠ 0/5 | – |
+| fr | **acheter batterie 72v –/15** _(T measured, no volume in Semrush; nothing with volume qualifies at KD ≤28)_ | – ⚠ 0/5 | – |
+| it | **acquista batteria 72v –/11** _(T measured, no volume in Semrush; nothing with volume qualifies at KD ≤28)_ | – ⚠ 0/5 | – |
+| es | **comprar batería 72v –/12** _(T measured, no volume in Semrush; nothing with volume qualifies at KD ≤28)_ | – ⚠ 0/5 | – |
+| nl | **72v accu kopen –/13** _(T measured, no volume in Semrush; nothing with volume qualifies at KD ≤28)_ | – ⚠ 0/5 | – |
+| pl | **akumulator 72v 42ah cena** _[generated]_ | – ⚠ 0/5 | – |
+| pt | **comprar bateria 72v –/10** _(T measured, no volume in Semrush; nothing with volume qualifies at KD ≤28)_ | – ⚠ 0/5 | – |
+| cs | **baterie 72v 42ah cena** _[generated]_ | – ⚠ 0/5 | – |
+
+### Torp TC500 Controller (product-148, Components)
+
+| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+|---|---|---|---|
+| de | **torp controller 110/1** _(no T/C at KD ≤28: model name)_ | torp tc500 kaufen –/7; torp tc500 preis –/7 ⚠ 2/5 | – |
+| de-CH | **torp tc500 kaufen** _[generated]_ | – ⚠ 0/5 | – |
+| en | **torp tc500 for sale 20/8** | – ⚠ 0/5 | – |
+| fr | **torp tc500 prix** _[generated]_ | – ⚠ 0/5 | – |
+| it | **torp tc500 prezzo** _[generated]_ | – ⚠ 0/5 | – |
+| es | **torp tc500 precio** _[generated]_ | – ⚠ 0/5 | – |
+| nl | **torp controller 40/3** _(no T/C at KD ≤28: model name)_ | – ⚠ 0/5 | – |
+| pl | **torp tc500 cena** _[generated]_ | – ⚠ 0/5 | – |
+| pt | **torp tc500 preço** _[generated]_ | – ⚠ 0/5 | – |
+| cs | **torp tc500 cena** _[generated]_ | – ⚠ 0/5 | – |

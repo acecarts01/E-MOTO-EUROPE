@@ -1,0 +1,43 @@
+# Semrush Keyword Overview bulk, db=it, bulk-refreshed 2026-12-24 (keyword|intent|volume|kd)
+kit bici elettrica|I|1900|12
+moto cross elettrica|I|1900|10
+acceleratore bici elettrica|I|1600|10
+kit conversione bici elettrica|I|1000|11
+pit bike elettrica|I|720|9
+kit trasformazione bici elettrica|I|480|13
+dirt bike elettrica|I|260|8
+kit bici elettrica con batteria|I|260|9
+kit pedalata assistita|I|140|13
+etm rtr|I|90|8
+batteria 72v|I|70|8
+moto elettrica omologata|I|70|7
+manopola acceleratore|T|50|20
+strike shadow|N|50|15
+kit bici elettrica 250w|I|30|17
+kit bici pedalata assistita|I|30|6
+batteria 52v|I|20|6
+batteria litio 72v|I|20|5
+centralina talaria|I|20|6
+controller sur ron|I|20|4
+kit bici elettrica 2000w|I|20|18
+kit bici elettrica 3000w|I|20|13
+sur ron omologata|I|20|7
+talaria omologata|N|20|9
+talaria sting omologata|I|20|8
+torp controller|IT|20|5
+torp tc500|I|20|5
+manopola gas bici elettrica|I|0|16
+acceleratore cnc|I|n/a|13
+acceleratore sur ron|I|n/a|15
+acquista batteria 72v|T|n/a|11
+batteria 72v 42ah|I|n/a|11
+batteria 72v bici elettrica|IT|n/a|12
+batteria 72v litio|I|n/a|11
+batteria bici elettrica 52v|IT|n/a|9
+centralina sur ron|IT|n/a|13
+kit 2000w bici elettrica|I|n/a|24
+moto cross elettrica 72v|IT|n/a|13
+motore 2000w bici elettrica|I|n/a|19
+motore 3000w bici elettrica|C|n/a|22
+sur ron omologata prezzo|T|n/a|16
+talaria omologata prezzo|T|n/a|15

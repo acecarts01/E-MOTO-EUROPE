@@ -1,0 +1,88 @@
+# Semrush Keyword Overview bulk, db=de, bulk-refreshed 2026-12-24 (keyword|intent|volume|kd)
+e bike gasgriff|I|1600|26
+e dirt bike|I|1600|12
+e bike nachrüstsatz|I|880|15
+e bike umbausatz|IT|720|20
+elektro dirt bike|I|720|16
+e bike umbausatz mit akku|I|390|9
+72v akku|I|320|16
+elektro dirtbike|I|320|8
+gasgriff e bike|I|170|23
+torp controller|N|110|1
+torp tc500|I|110|1
+e bike daumengas|I|90|6
+72v batterie|I|70|16
+pedelec nachrüstsatz|I|70|19
+pedelec umbausatz|IT|70|20
+sur ron controller|I|70|3
+etm rtr sport|I|50|4
+umbausatz pedelec|I|40|19
+52v akku|I|30|13
+72v akku e bike|IT|20|8
+72v dirt bike|n/a|20|n/a
+72v lithium akku|I|20|8
+cnc gasgriff|IT|20|5
+e bike motor 3000w|I|20|2
+e bike umbausatz 2000w|n/a|20|n/a
+e bike umbausatz 250w|I|20|6
+e bike umbausatz 3000w|I|20|11
+e bike umbausatz kaufen|T|20|10
+e dirt bike kaufen|T|20|7
+etm dirt bike|IT|20|9
+sur ron gasgriff|I|20|6
+talaria controller|IT|20|3
+tc500 controller|IT|20|0
+250w umbausatz|I|0|0
+e bike umbausatz 2000w mit akku|n/a|0|n/a
+ebike umbausatz 2000w|n/a|0|n/a
+ebike umbausatz 3000w|I|0|17
+elektro dirt bike kaufen|T|0|4
+pedelec umbausatz kaufen|T|0|3
+2000w e bike umbausatz|I|n/a|20
+3000w e bike umbausatz|I|n/a|9
+3000w nabenmotor|IT|n/a|20
+52v e bike akku|IT|n/a|12
+72v akku 42ah|I|n/a|7
+72v akku kaufen|T|n/a|30
+72v e bike umbausatz|I|n/a|9
+72v traktionsakku|IT|n/a|13
+elektro dirt bike 72v|IT|n/a|17
+gasgriff kaufen|T|n/a|16
+strike cycles|N|n/a|19
+strike cycles shadow|I|n/a|13
+sur ron gas|IT|n/a|8
+talaria gasgriff|I|n/a|10
+torp tc500 kaufen|T|n/a|7
+# second bulk, db=de, bulk-refreshed 2026-12-24
+etm rtr|I|320|10
+strike shadow|I|170|12
+e bike 2000w|IT|110|5
+e dirt bike 72v|I|40|4
+pedelec nachrüsten|IT|40|19
+2000w e bike kit|I|20|2
+3000w e bike|n/a|20|n/a
+e bike akku 52v|IT|20|6
+e bike motor 2000w|n/a|20|n/a
+e bike umbausatz 250w mit akku|IT|20|5
+pedelec umbausatz 250w|I|20|4
+torp tc500 controller|I|10|0
+72v e bike akku|IT|0|5
+52v akku kaufen|T|n/a|16
+52v e bike umbausatz|IT|n/a|18
+72v akku 42ah kaufen|T|n/a|6
+72v akku e motorrad|IT|n/a|13
+72v batterie kaufen|T|n/a|23
+cnc gasgriff e bike|IT|n/a|13
+e bike umbausatz 2000w kaufen|T|n/a|12
+e motocross 72v|I|n/a|9
+etm e dirt bike|IT|n/a|14
+strike cycles dirt bike|IT|n/a|13
+torp tc500 preis|T|n/a|7
+2000w nabenmotor|n/a|n/a|n/a
+shadow dirt bike|n/a|n/a|n/a
+72v elektro dirt bike|n/a|n/a|n/a
+elektro motocross 72v|n/a|n/a|n/a
+e bike umbausatz 3000w kaufen|n/a|n/a|n/a
+e bike motor 3000w kaufen|n/a|n/a|n/a
+gasgriff sur ron|n/a|n/a|n/a
+e motorrad akku 72v|n/a|n/a|n/a

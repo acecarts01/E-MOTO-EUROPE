@@ -1,0 +1,37 @@
+# Semrush Keyword Overview bulk, db=es, bulk-refreshed 2026-12-24 (keyword|intent|volume|kd)
+kit bicicleta electrica|I|1600|22
+moto cross electrica|I|1000|8
+pit bike electrica|T|390|8
+bateria 72v|I|110|7
+dirt bike electrica|IT|90|8
+etm rtr|I|90|4
+kit conversion bicicleta electrica|I|90|17
+acelerador bicicleta electrica|I|70|8
+kit bicicleta electrica con bateria|I|50|8
+kit motor bicicleta electrica|I|40|7
+strike shadow|IT|40|18
+bateria 52v|I|30|6
+bateria litio 72v|I|20|5
+kit bicicleta electrica 2000w|IT|20|6
+kit bicicleta electrica 250w|IT|20|8
+kit bicicleta electrica 3000w|I|20|25
+kit pedaleo asistido|I|20|8
+puño acelerador|IT|20|6
+puño acelerador bicicleta electrica|IT|20|7
+torp controller|IT|20|5
+bateria 72v litio|I|10|4
+torp tc500|I|10|18
+motor 2000w bicicleta|IT|0|4
+acelerador cnc|I|n/a|9
+acelerador sur ron|IT|n/a|10
+bateria 52v bicicleta electrica|IC|n/a|11
+bateria 72v 42ah|I|n/a|30
+bateria 72v moto electrica|I|n/a|11
+centralita sur ron|I|n/a|10
+comprar bateria 72v|T|n/a|12
+controlador sur ron|IT|n/a|12
+controlador talaria|TN|n/a|12
+kit 2000w bicicleta electrica|IT|n/a|12
+moto cross electrica 72v|IT|n/a|8
+motor 3000w bicicleta electrica|IT|n/a|28
+sur ron controlador|IT|n/a|10

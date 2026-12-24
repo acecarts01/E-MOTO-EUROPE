@@ -1,0 +1,43 @@
+# Guide primary re-checks, Semrush Keyword Overview bulk, bulk-refreshed 2026-12-24 (keyword|intent|volume|kd)
+# FR (db=fr) - from the FR product bulk
+sur ron vs talaria|C|20|6
+# UK (db=uk)
+road legal electric bike|IC|1000|17
+road legal electric motorbike|I|880|17
+electric motorbike road legal|I|720|17
+electric moped road legal|I|480|16
+electric road legal motorbike|I|480|17
+road legal electric bike uk|IC|480|9
+sur ron road legal|I|390|n/a (refresh did not finish)
+road legal electric motorcycle|I|320|19
+road legal electric bikes|IC|260|18
+road legal electric dirt bike|I|170|6
+best road legal electric bike uk|C|140|19
+road legal sur ron|I|140|n/a (refresh did not finish)
+talaria road legal|I|70|7
+road legal electric motorbike for sale|T|0|9
+buy road legal electric motorbike|T|n/a|18
+electric road legal motorbikes for sale|T|n/a|22
+road legal electric bikes for sale|T|n/a|31
+road legal electric dirt bike for sale|T|n/a|11
+# IT (db=it) - from the IT product bulk
+talaria omologata|N|20|9
+sur ron omologata|I|20|7
+moto elettrica omologata|I|70|7
+talaria sting omologata|I|20|8
+talaria omologata prezzo|T|n/a|15
+sur ron omologata prezzo|T|n/a|16
+# IT (db=it) - second bulk, bulk-refreshed 2026-12-24
+bici elettrica omologata|I|70|9
+bici elettriche omologate|I|70|n/a (refresh did not finish)
+moto elettrica omologata per strada|IC|70|8
+moto elettriche omologate|I|40|7
+moto cross elettrica omologata|C|20|7
+acquista moto elettrica omologata|T|n/a|13
+miglior moto elettrica omologata|C|n/a|15
+moto elettrica omologata in vendita|T|n/a|12
+moto elettrica omologata offerta|IC|n/a|13
+sur ron omologata in vendita|T|n/a|19
+moto elettrica omologata prezzo|n/a|n/a|n/a
+talaria omologata in vendita|n/a|n/a|n/a
+talaria sting omologata prezzo|n/a|n/a|n/a

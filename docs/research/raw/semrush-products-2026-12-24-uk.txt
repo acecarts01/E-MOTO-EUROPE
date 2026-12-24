@@ -1,0 +1,43 @@
+# Semrush Keyword Overview bulk, db=uk, bulk-refreshed 2026-12-24 (keyword|intent|volume|kd)
+ebike conversion kit|I|8100|36
+ebike conversion kit with battery|I|2400|36
+72v battery|I|1300|5
+ebike throttle|I|1300|9
+72v ebike battery|I|1000|3
+etm rtr|I|1000|9
+52v ebike battery|I|880|24
+52v battery|I|720|15
+2000w ebike kit|I|590|6
+strike shadow|I|480|19
+3000w ebike kit|I|390|3
+2000w ebike conversion kit|I|320|3
+electric dirt bike for sale|T|260|16
+250w ebike conversion kit|I|210|6
+3000w ebike conversion kit|I|170|2
+72v ebike conversion kit|I|170|2
+torp tc500|I|170|8
+72v electric dirt bike|I|140|9
+sur ron throttle|I|140|3
+torp controller|IT|110|3
+twist throttle ebike|I|110|3
+3000w hub motor|T|90|2
+etm rtr sport|I|90|5
+talaria throttle|I|90|3
+cnc throttle|IT|70|2
+talaria controller|n/a|70|n/a
+talaria road legal|n/a|70|n/a
+250w ebike kit|I|50|3
+72v lithium battery|I|30|2
+2000w electric bike conversion kit|IT|20|0
+2000w hub motor kit|T|20|0
+3000w electric bike conversion kit|I|20|0
+72v 42ah battery|I|20|3
+etm electric dirt bike|I|20|6
+pedelec conversion kit|IC|20|34
+strike cycles|C|20|53
+tc500 controller|I|20|6
+torp tc500 for sale|T|20|8
+72v battery for sale|T|10|13
+ebike conversion kit 250w|IT|10|3
+strike cycles shadow|I|n/a|19
+sur ron throttle for sale|T|n/a|6

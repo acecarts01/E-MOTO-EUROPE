@@ -1,0 +1,29 @@
+# Semrush Keyword Overview bulk, db=cz, bulk-refreshed 2026-12-24 (keyword|intent|volume|kd)
+elektricka motorka|I|6600|8
+motor na kolo|I|1000|7
+elektro cross|I|320|5
+přestavba kola na elektrokolo|N|140|17
+elektrická motorka cross|IT|110|4
+motor na elektrokolo|IT|110|8
+sada na elektrokolo|I|90|13
+elektrokolo 2000w|I|70|8
+elektrokolo 250w|I|30|13
+baterie 52v|I|20|14
+motor 3000w|IT|20|3
+plyn na elektrokolo|IT|20|4
+sada pro přestavbu na elektrokolo|I|20|9
+baterie 72v|n/a|10|n/a
+motor 2000w|n/a|10|n/a
+plynová rukojeť|I|10|2
+baterie 72v elektrokolo|IT|n/a|15
+elektrický cross|I|n/a|11
+etm rtr|I|n/a|18
+lithiova baterie 72v|I|n/a|12
+pitbike elektrický|I|n/a|10
+sur ron controller|I|n/a|14
+sur ron plyn|I|n/a|8
+talaria controller|I|n/a|10
+řídicí jednotka sur ron|IT|n/a|8
+strike shadow|n/a|n/a|n/a
+torp tc500|n/a|n/a|n/a
+torp controller|n/a|n/a|n/a

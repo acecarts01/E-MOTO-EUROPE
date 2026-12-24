@@ -1,0 +1,31 @@
+# Semrush Keyword Overview bulk, db=nl, bulk-refreshed 2026-12-24 (keyword|intent|volume|kd)
+elektrische crossmotor|C|3600|15
+ombouwset elektrische fiets|C|880|16
+fiets ombouwen naar elektrisch|I|720|18
+gashendel elektrische fiets|I|720|15
+elektrische dirt bike|C|260|10
+elektrische pitbike|C|260|14
+etm rtr|I|210|18
+e bike ombouwset|C|140|7
+strike shadow|I|90|18
+72v accu|I|50|10
+gashendel e bike|I|50|12
+torp controller|N|40|3
+52v accu|I|20|7
+duimgas e bike|IT|20|8
+ombouwset e bike|C|20|5
+talaria controller|IT|20|7
+torp tc500|TN|20|5
+sur ron controller|n/a|10|n/a
+72v accu e bike|IT|n/a|10
+72v accu kopen|T|n/a|13
+72v batterij|IT|n/a|11
+72v lithium accu|I|n/a|11
+e bike ombouwset 3000w|I|n/a|13
+elektrische crossmotor 72v|I|n/a|9
+ombouwset 2000w|I|n/a|11
+ombouwset 250w|IT|n/a|9
+ombouwset 3000w|I|n/a|27
+ombouwset elektrische fiets 250w|IT|n/a|6
+ombouwset elektrische fiets met accu|IT|n/a|10
+sur ron gashendel|IT|n/a|11

@@ -6708,7 +6708,7 @@ Für den Einstieg eignet sich die Sur-Ron Light Bee X: Sie ist mit 4.048 € das
     excerpt: 'Talaria Straßenzulassung: Welche Talaria und Sur-Ron eine L1e-B-Zulassung haben, was Kennzeichen, Versicherung und Führerschein kosten. Nur mit CoC.',
     category: 'Rechtsleitfaden',
     date: '2026-02-15',
-    updated: '2026-12-23',
+    updated: '2026-12-24',
     readTime: '9 Min. Lesezeit',
     image: '/images/blog/blog-talaria-strassenzulassung.webp',
     imageAlt: 'Talaria Straßenzulassung: Warnschild an einer deutschen Landstraße als Symbol für StVZO und L1e-B',
@@ -8526,16 +8526,16 @@ export const SEO = {
         description: 'Talaria Strassenzulassung: Welche Talaria und Sur-Ron eine L1e-B-Zulassung haben, was Kennzeichen, Versicherung und Führerschein kosten. Nur mit CoC.'
       },
       'en': {
-        title: 'Talaria Road Legal 2026: Buy the Right L1e Version',
-        description: 'Is a Talaria road legal? Which Talaria and Sur-Ron models have L1e-B approval, what plates, insurance and licence cost, and why MX models stay off-road.'
+        title: 'Best Road Legal Electric Bike UK? Buy the Right Class',
+        description: 'Best road legal electric bike UK? EAPC pedelec, L1e moped or A1 bike: licence, CBT and insurance, plus why Sur-Ron and Talaria MX models stay off-road.'
       },
       'fr': {
         title: 'Talaria homologué 2026 : acheter la bonne version L1e',
         description: 'Talaria homologué ? Quels Talaria et Sur-Ron ont une réception L1e-B, ce que coûtent plaque, assurance et permis, et pourquoi les MX restent off-road.'
       },
       'it': {
-        title: 'Talaria omologata 2026: compra la versione L1e giusta',
-        description: 'Talaria omologata? Quali Talaria e Sur-Ron hanno l\'omologazione L1e-B, costi di contrassegno, assicurazione e patente, e perché i MX restano off-road.'
+        title: 'Moto cross elettrica omologata 2026: compra la L1e giusta',
+        description: 'Moto cross elettrica omologata? Quali Talaria e Sur-Ron hanno l\'omologazione L1e-B, costi di targa, assicurazione e patente, e perché i MX restano off-road.'
       },
       'es': {
         title: 'Sur-Ron homologada y Talaria 2026: compra la versión L1e',
