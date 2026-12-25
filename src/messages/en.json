@@ -451,8 +451,6 @@
     "productCol": "ITEM & SPECIFICATION",
     "totalCol": "TOTAL",
     "cryptoNotice": "5% Crypto Discount Applied",
-    "sepaBankName": "BANK",
-    "sepaHolder": "HOLDER",
     "inquiryTitle": "Thank You for Your Inquiry!",
     "inquirySubtitle": "Ticket successfully opened.",
     "b2bTitle": "Welcome to the Dealer Network!",
@@ -6418,7 +6416,7 @@
   "payMethods": {
     "sepa-vorkasse": {
       "name": "SEPA bank transfer (prepayment)",
-      "note": "Instant invoice with IBAN/BIC"
+      "note": "Bank details by email after we check your order"
     },
     "crypto-btc": {
       "name": "Cryptocurrency (Bitcoin BTC)",
@@ -6458,8 +6456,6 @@
     "u10": "Statutory VAT (19%)",
     "u11": "TOTAL PAYABLE AMOUNT",
     "u12": "2. Payment Instructions",
-    "u13": "Please send the discounted total to one of the addresses below. Mention your order reference in the memo.",
-    "u14": "Transfer the total amount to our German business account. SEPA Instant payments are processed same-day.",
     "u15": "PAYMENT REFERENCE (REQUIRED):",
     "u16": "Direct Engineering Concierge",
     "u17": "Verify Order via WhatsApp",
@@ -6565,7 +6561,6 @@
     "tpOn": "on Trustpilot",
     "tpNav": "4.9 / 5.0 Trustpilot ({n}+ reviews)",
     "tpAnnounce": "Trustpilot: 4.9 / 5.0 Excellent ({n}+ verified workshop & customer reviews)",
-    "sepaBankTitle": "SEPA BANK TRANSFER / INSTANT TRANSFER",
     "searchPlaceholder": "Search product, 2000W kit, 72V battery, StVZO or model …",
     "allSystems": "All systems",
     "allCategories": "All categories",
@@ -6585,7 +6580,10 @@
     "waFast": "WhatsApp direct line",
     "defCompany": "Your company",
     "defName": "Inquirer",
-    "sendError": "Connection error while sending. Please try again."
+    "sendError": "Connection error while sending. Please try again.",
+    "payTitle": "We will email you the payment details",
+    "payText": "We are checking your order now and will email you the payment details shortly. Please wait to pay until you have received that email. Check your spam folder too.",
+    "payMethod": "Payment method"
   },
   "metaPages": {
     "about": {

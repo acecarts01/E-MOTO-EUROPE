@@ -428,8 +428,6 @@
     "productCol": "POSITION",
     "totalCol": "BETRAG",
     "cryptoNotice": "5% Krypto-Sofortrabatt",
-    "sepaBankName": "BANK",
-    "sepaHolder": "KONTOINHABER",
     "inquiryTitle": "Vielen Dank für Ihre Anfrage!",
     "inquirySubtitle": "Ticket erfolgreich eröffnet.",
     "b2bTitle": "Willkommen im Händlernetzwerk!",
@@ -6287,8 +6285,6 @@
     "u10": "Gesetzliche MwSt. (19%)",
     "u11": "ENDGÜLTIGER ZAHLBETRAG",
     "u12": "2. Zahlungsanweisung",
-    "u13": "Bitte senden Sie den rabattierten Betrag an eine der untenstehenden Adressen. Geben Sie Ihre Auftragsnummer im Memo an.",
-    "u14": "Überweisen Sie den Rechnungsbetrag auf unser deutsches Geschäftskonto. Bei SEPA Instant erfolgt die Freigabe noch heute.",
     "u15": "VERWENDUNGSZWECK (WICHTIG):",
     "u16": "Direkter Meister-Concierge",
     "u17": "Bestellung per WhatsApp verifizieren",
@@ -6394,7 +6390,6 @@
     "tpOn": "auf Trustpilot",
     "tpNav": "4,9 / 5,0 Trustpilot ({n}+ Bewertungen)",
     "tpAnnounce": "Trustpilot: 4,9 / 5,0 Hervorragend ({n}+ verifizierte Werkstatt- & Kundenbewertungen)",
-    "sepaBankTitle": "SEPA-BANKÜBERWEISUNG / INSTANT-ÜBERWEISUNG",
     "searchPlaceholder": "Produkt, 2000W-Kit, 72V-Akku, StVZO oder Modell suchen …",
     "allSystems": "Alle Systeme",
     "allCategories": "Alle Kategorien",
@@ -6414,7 +6409,10 @@
     "waFast": "WhatsApp-Direktkontakt",
     "defCompany": "Ihr Unternehmen",
     "defName": "Interessent",
-    "sendError": "Verbindungsfehler beim Absenden. Bitte versuchen Sie es erneut."
+    "sendError": "Verbindungsfehler beim Absenden. Bitte versuchen Sie es erneut.",
+    "payTitle": "Wir senden Ihnen die Zahlungsdaten per E-Mail",
+    "payText": "Wir prüfen Ihre Bestellung jetzt und senden Ihnen die Zahlungsdaten in Kürze per E-Mail. Bitte warten Sie mit der Zahlung, bis Sie diese E-Mail erhalten haben. Schauen Sie auch in Ihrem Spam-Ordner nach.",
+    "payMethod": "Zahlungsart"
   },
   "metaPages": {
     "about": {
@@ -6523,7 +6521,7 @@
   "payMethods": {
     "sepa-vorkasse": {
       "name": "SEPA Vorkasse / Überweisung",
-      "note": "Sofortige Rechnung mit IBAN/BIC"
+      "note": "Bankdaten per E-Mail nach Prüfung der Bestellung"
     },
     "crypto-btc": {
       "name": "Kryptowährung (Bitcoin BTC)",

@@ -451,8 +451,6 @@
     "productCol": "POSIZIONE",
     "totalCol": "IMPORTO",
     "cryptoNotice": "Sconto Crypto 5%",
-    "sepaBankName": "BANQUE",
-    "sepaHolder": "TITULAIRE",
     "inquiryTitle": "Grazie per la tua richiesta!",
     "inquirySubtitle": "Ticket aperto con successo.",
     "b2bTitle": "Benvenuti nella rete dei rivenditori!",
@@ -6406,7 +6404,7 @@
   "payMethods": {
     "sepa-vorkasse": {
       "name": "Bonifico SEPA (pagamento anticipato)",
-      "note": "Fattura immediata con IBAN/BIC"
+      "note": "Dati bancari via e-mail dopo la verifica dell’ordine"
     },
     "crypto-btc": {
       "name": "Criptovaluta (Bitcoin BTC)",
@@ -6446,8 +6444,6 @@
     "u10": "IVA di legge (19%)",
     "u11": "IMPORTO TOTALE DA PAGARE",
     "u12": "2. Istruzioni di pagamento",
-    "u13": "Invia l’importo scontato a uno degli indirizzi qui sotto. Indica il numero d’ordine nel memo.",
-    "u14": "Bonifica l’importo totale sul nostro conto aziendale tedesco. I pagamenti SEPA Instant vengono elaborati in giornata.",
     "u15": "CAUSALE DI PAGAMENTO (OBBLIGATORIA):",
     "u16": "Concierge tecnico diretto",
     "u17": "Verifica l’ordine su WhatsApp",
@@ -6553,7 +6549,6 @@
     "tpOn": "su Trustpilot",
     "tpNav": "4,9 / 5,0 Trustpilot ({n}+ recensioni)",
     "tpAnnounce": "Trustpilot: 4,9 / 5,0 Eccellente (oltre {n} recensioni verificate di officine e clienti)",
-    "sepaBankTitle": "BONIFICO SEPA / BONIFICO ISTANTANEO",
     "searchPlaceholder": "Cerca prodotto, kit 2000 W, batteria 72 V, StVZO o modello …",
     "allSystems": "Tutti i sistemi",
     "allCategories": "Tutte le categorie",
@@ -6573,7 +6568,10 @@
     "waFast": "Contatto diretto WhatsApp",
     "defCompany": "La vostra azienda",
     "defName": "Richiedente",
-    "sendError": "Errore di connessione durante l’invio. Riprova."
+    "sendError": "Errore di connessione durante l’invio. Riprova.",
+    "payTitle": "Ti invieremo i dati di pagamento via e-mail",
+    "payText": "Stiamo verificando il tuo ordine e a breve ti invieremo i dati di pagamento via e-mail. Attendi questa e-mail prima di pagare. Controlla anche la cartella spam.",
+    "payMethod": "Metodo di pagamento"
   },
   "metaPages": {
     "about": {

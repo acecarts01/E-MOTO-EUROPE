@@ -451,8 +451,6 @@
     "productCol": "POSICIÓN",
     "totalCol": "IMPORTE",
     "cryptoNotice": "Descuento Cripto 5%",
-    "sepaBankName": "BANCO",
-    "sepaHolder": "TITULAR",
     "inquiryTitle": "¡Gracias por tu consulta!",
     "inquirySubtitle": "Ticket abierto correctamente.",
     "b2bTitle": "¡Bienvenido a la red de distribuidores!",
@@ -6413,7 +6411,7 @@
   "payMethods": {
     "sepa-vorkasse": {
       "name": "Transferencia bancaria SEPA (pago anticipado)",
-      "note": "Factura inmediata con IBAN/BIC"
+      "note": "Datos bancarios por correo tras revisar el pedido"
     },
     "crypto-btc": {
       "name": "Criptomoneda (Bitcoin BTC)",
@@ -6453,8 +6451,6 @@
     "u10": "IVA legal (19 %)",
     "u11": "IMPORTE TOTAL A PAGAR",
     "u12": "2. Instrucciones de pago",
-    "u13": "Envíe el importe con descuento a una de las direcciones siguientes. Indique su número de pedido en el memo.",
-    "u14": "Transfiera el importe total a nuestra cuenta empresarial alemana. Los pagos SEPA Instant se procesan el mismo día.",
     "u15": "CONCEPTO DE PAGO (OBLIGATORIO):",
     "u16": "Conserjería técnica directa",
     "u17": "Verificar el pedido por WhatsApp",
@@ -6560,7 +6556,6 @@
     "tpOn": "en Trustpilot",
     "tpNav": "4,9 / 5,0 Trustpilot ({n}+ reseñas)",
     "tpAnnounce": "Trustpilot: 4,9 / 5,0 Excelente (más de {n} reseñas verificadas de talleres y clientes)",
-    "sepaBankTitle": "TRANSFERENCIA SEPA / TRANSFERENCIA INSTANTÁNEA",
     "searchPlaceholder": "Buscar producto, kit 2000 W, batería 72 V, StVZO o modelo …",
     "allSystems": "Todos los sistemas",
     "allCategories": "Todas las categorías",
@@ -6580,7 +6575,10 @@
     "waFast": "Contacto directo por WhatsApp",
     "defCompany": "Su empresa",
     "defName": "Solicitante",
-    "sendError": "Error de conexión al enviar. Inténtelo de nuevo."
+    "sendError": "Error de conexión al enviar. Inténtelo de nuevo.",
+    "payTitle": "Le enviaremos los datos de pago por correo electrónico",
+    "payText": "Estamos revisando su pedido y le enviaremos los datos de pago por correo en breve. Espere a recibir ese correo antes de pagar. Revise también la carpeta de spam.",
+    "payMethod": "Método de pago"
   },
   "metaPages": {
     "about": {

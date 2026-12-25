@@ -451,8 +451,6 @@
     "productCol": "POSITIE",
     "totalCol": "BEDRAG",
     "cryptoNotice": "5% Crypto Korting",
-    "sepaBankName": "BANK",
-    "sepaHolder": "HOUDER",
     "inquiryTitle": "Bedankt voor uw aanvraag!",
     "inquirySubtitle": "Ticket succesvol geopend.",
     "b2bTitle": "Welkom bij het dealernetwerk!",
@@ -6357,7 +6355,7 @@
   "payMethods": {
     "sepa-vorkasse": {
       "name": "SEPA-overschrijving (vooruitbetaling)",
-      "note": "Direct factuur met IBAN/BIC"
+      "note": "Bankgegevens per e-mail na controle van de bestelling"
     },
     "crypto-btc": {
       "name": "Cryptovaluta (Bitcoin BTC)",
@@ -6397,8 +6395,6 @@
     "u10": "Wettelijke btw (19%)",
     "u11": "TOTAAL TE BETALEN BEDRAG",
     "u12": "2. Betalingsinstructies",
-    "u13": "Stuur het gekorte bedrag naar een van de onderstaande adressen. Vermeld uw ordernummer in het memoveld.",
-    "u14": "Maak het totaalbedrag over naar onze Duitse zakelijke rekening. SEPA Instant-betalingen worden dezelfde dag verwerkt.",
     "u15": "BETALINGSKENMERK (VERPLICHT):",
     "u16": "Directe technische concierge",
     "u17": "Bestelling verifiëren via WhatsApp",
@@ -6504,7 +6500,6 @@
     "tpOn": "op Trustpilot",
     "tpNav": "4,9 / 5,0 Trustpilot ({n}+ beoordelingen)",
     "tpAnnounce": "Trustpilot: 4,9 / 5,0 Uitstekend ({n}+ geverifieerde beoordelingen van werkplaatsen en klanten)",
-    "sepaBankTitle": "SEPA-OVERSCHRIJVING / INSTANT-OVERSCHRIJVING",
     "searchPlaceholder": "Zoek product, 2000W-set, 72V-accu, StVZO of model …",
     "allSystems": "Alle systemen",
     "allCategories": "Alle categorieën",
@@ -6524,7 +6519,10 @@
     "waFast": "Direct contact via WhatsApp",
     "defCompany": "Uw bedrijf",
     "defName": "Aanvrager",
-    "sendError": "Verbindingsfout bij het verzenden. Probeer het opnieuw."
+    "sendError": "Verbindingsfout bij het verzenden. Probeer het opnieuw.",
+    "payTitle": "Wij sturen u de betaalgegevens per e-mail",
+    "payText": "Wij controleren uw bestelling nu en sturen u binnenkort de betaalgegevens per e-mail. Wacht met betalen tot u die e-mail hebt ontvangen. Kijk ook in uw spammap.",
+    "payMethod": "Betaalmethode"
   },
   "metaPages": {
     "about": {

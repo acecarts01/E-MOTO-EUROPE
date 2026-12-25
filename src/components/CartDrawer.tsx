@@ -81,6 +81,7 @@ export function CartDrawer() {
         const text = ((t.cart as any).waGreeting || 'Hello {shop} workshop,\nI would like to enquire about:\n\n{items}\n\nTotal: €{total}\nName: {name}\nDelivery to: {place}').replace('{shop}', SITE.name).replace('{items}', itemSummary).replace('{total}', total.toFixed(2)).replace('{name}', formData.name).replace('{place}', `${formData.zip} ${formData.city}, ${formData.country}`);
         // Save the order to the dashboard first, so WhatsApp checkout is never a bare chat link.
         let savedRef = '';
+        let confirmation = `/order-confirmation/?method=whatsapp-concierge&total=${total.toFixed(2)}&name=${encodeURIComponent(formData.name)}`;
         try {
           const saved = await fetch('/api/forms/order', {
             method: 'POST',
@@ -95,12 +96,13 @@ export function CartDrawer() {
             }),
           }).then(r => r.json());
           if (saved?.orderNumber) savedRef = saved.orderNumber;
+          if (saved?.redirect) confirmation = saved.redirect;
         } catch { /* WhatsApp still opens */ }
         const waText = savedRef ? `${text}\n#${savedRef}` : text;
         window.open(`https://wa.me/${CONTACT.whatsappClean}?text=${encodeURIComponent(waText)}`, '_blank');
         clearCart();
         closeCart();
-        router.push('/order-confirmation/?order=WHATSAPP&method=whatsapp-concierge');
+        router.push(confirmation);
         return;
       }
 

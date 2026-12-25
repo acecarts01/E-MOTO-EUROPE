@@ -451,8 +451,6 @@
     "productCol": "POZYCJA",
     "totalCol": "KWOTA",
     "cryptoNotice": "Rabat Krypto 5%",
-    "sepaBankName": "BANK",
-    "sepaHolder": "WŁAŚCICIEL",
     "inquiryTitle": "Dziękujemy za zapytanie!",
     "inquirySubtitle": "Ticket został pomyślnie otwarty.",
     "b2bTitle": "Witamy w sieci dealerów!",
@@ -6378,7 +6376,7 @@
   "payMethods": {
     "sepa-vorkasse": {
       "name": "Przelew SEPA (przedpłata)",
-      "note": "Natychmiastowa faktura z IBAN/BIC"
+      "note": "Dane do przelewu e-mailem po sprawdzeniu zamówienia"
     },
     "crypto-btc": {
       "name": "Kryptowaluta (Bitcoin BTC)",
@@ -6418,8 +6416,6 @@
     "u10": "Ustawowy VAT (19%)",
     "u11": "ŁĄCZNA KWOTA DO ZAPŁATY",
     "u12": "2. Instrukcje płatności",
-    "u13": "Prześlij kwotę po rabacie na jeden z poniższych adresów. W polu memo podaj numer zamówienia.",
-    "u14": "Przelej łączną kwotę na nasze niemieckie konto firmowe. Płatności SEPA Instant są księgowane tego samego dnia.",
     "u15": "TYTUŁ PRZELEWU (WYMAGANY):",
     "u16": "Bezpośredni concierge techniczny",
     "u17": "Zweryfikuj zamówienie przez WhatsApp",
@@ -6525,7 +6521,6 @@
     "tpOn": "na Trustpilot",
     "tpNav": "4,9 / 5,0 Trustpilot ({n}+ opinii)",
     "tpAnnounce": "Trustpilot: 4,9 / 5,0 Znakomity (ponad {n} zweryfikowanych opinii warsztatów i klientów)",
-    "sepaBankTitle": "PRZELEW SEPA / PRZELEW EXPRESS",
     "searchPlaceholder": "Szukaj produktu, zestawu 2000 W, akumulatora 72 V, StVZO lub modelu …",
     "allSystems": "Wszystkie systemy",
     "allCategories": "Wszystkie kategorie",
@@ -6545,7 +6540,10 @@
     "waFast": "Bezpośredni kontakt przez WhatsApp",
     "defCompany": "Twoja firma",
     "defName": "Zainteresowany",
-    "sendError": "Błąd połączenia podczas wysyłania. Spróbuj ponownie."
+    "sendError": "Błąd połączenia podczas wysyłania. Spróbuj ponownie.",
+    "payTitle": "Dane do płatności wyślemy e-mailem",
+    "payText": "Weryfikujemy zamówienie i wkrótce wyślemy dane do płatności e-mailem. Zaczekaj z płatnością na tę wiadomość. Sprawdź też folder ze spamem.",
+    "payMethod": "Metoda płatności"
   },
   "metaPages": {
     "about": {

@@ -451,8 +451,6 @@
     "productCol": "POLOŽKA",
     "totalCol": "ČÁSTKA",
     "cryptoNotice": "Krypto Sleva 5 %",
-    "sepaBankName": "BANKA",
-    "sepaHolder": "MAJITEL",
     "inquiryTitle": "Děkujeme za váš dotaz!",
     "inquirySubtitle": "Tiket byl úspěšně otevřen.",
     "b2bTitle": "Vítejte v síti prodejců!",
@@ -6357,7 +6355,7 @@
   "payMethods": {
     "sepa-vorkasse": {
       "name": "Bankovní převod SEPA (platba předem)",
-      "note": "Okamžitá faktura s IBAN/BIC"
+      "note": "Bankovní údaje e-mailem po kontrole objednávky"
     },
     "crypto-btc": {
       "name": "Kryptoměna (Bitcoin BTC)",
@@ -6397,8 +6395,6 @@
     "u10": "Zákonné DPH (19 %)",
     "u11": "CELKOVÁ ČÁSTKA K ÚHRADĚ",
     "u12": "2. Platební pokyny",
-    "u13": "Zašlete slevněnou částku na jednu z níže uvedených adres. Do poznámky (memo) uveďte číslo objednávky.",
-    "u14": "Převeďte celkovou částku na náš německý firemní účet. Platby SEPA Instant se zpracují týž den.",
     "u15": "REFERENCE PLATBY (POVINNÉ):",
     "u16": "Přímý technický concierge",
     "u17": "Ověřit objednávku přes WhatsApp",
@@ -6504,7 +6500,6 @@
     "tpOn": "na Trustpilotu",
     "tpNav": "4,9 / 5,0 Trustpilot ({n}+ recenzí)",
     "tpAnnounce": "Trustpilot: 4,9 / 5,0 Vynikající (více než {n} ověřených recenzí dílen a zákazníků)",
-    "sepaBankTitle": "SEPA PŘEVOD / OKAMŽITÁ PLATBA",
     "searchPlaceholder": "Hledat produkt, sadu 2000 W, baterii 72 V, StVZO nebo model …",
     "allSystems": "Všechny systémy",
     "allCategories": "Všechny kategorie",
@@ -6524,7 +6519,10 @@
     "waFast": "Přímý kontakt přes WhatsApp",
     "defCompany": "Vaše firma",
     "defName": "Zájemce",
-    "sendError": "Chyba připojení při odesílání. Zkuste to prosím znovu."
+    "sendError": "Chyba připojení při odesílání. Zkuste to prosím znovu.",
+    "payTitle": "Platební údaje vám pošleme e-mailem",
+    "payText": "Vaši objednávku nyní kontrolujeme a platební údaje vám brzy pošleme e-mailem. S platbou počkejte, než tento e-mail obdržíte. Zkontrolujte i složku se spamem.",
+    "payMethod": "Způsob platby"
   },
   "metaPages": {
     "about": {

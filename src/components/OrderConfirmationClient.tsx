@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import {
   CheckCircle2,
-  Building2,
+  Mail,
   Zap,
   MessageCircle,
   Copy,
@@ -24,9 +24,8 @@ interface OrderConfirmationClientProps {
 
 export function OrderConfirmationClient({ params, searchParams }: OrderConfirmationClientProps) {
   const { t, locale } = useCart();
-  const orderNumber = (searchParams.order as string) || 'EMO-849201-EU';
-  const paymentMethod = (searchParams.method as string) || 'sepa-vorkasse';
-  const totalParam = (searchParams.total as string) || '995.00';
+  const orderNumber = String(searchParams.order || '');
+  const paymentMethod = String(searchParams.method || '');
   const customerName = (searchParams.name as string) || (((t as any).ui?.u4 ?? 'Customer'));
 
   const [copiedField, setCopiedField] = useState<string | null>(null);
@@ -37,14 +36,17 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
     setTimeout(() => setCopiedField(null), 2000);
   };
 
-  const totalNum = parseFloat(totalParam) || 995.00;
-  const isCrypto = paymentMethod.startsWith('crypto');
-  const finalPayable = isCrypto ? (totalNum * 0.95).toFixed(2) : totalNum.toFixed(2);
-  const cryptoDiscountAmount = isCrypto ? (totalNum * 0.05).toFixed(2) : '0.00';
-  const vatAmount = (parseFloat(finalPayable) * 0.19 / 1.19).toFixed(2);
-  const netAmount = (parseFloat(finalPayable) - parseFloat(vatAmount)).toFixed(2);
+  // "total" is the amount to pay; for crypto the discount is already taken off and passed separately.
+  const payable = parseFloat(String(searchParams.total || '')) || 0;
+  const cryptoDiscount = parseFloat(String(searchParams.discount || '')) || 0;
+  const isCrypto = paymentMethod.startsWith('crypto') && cryptoDiscount > 0;
+  const finalPayable = payable.toFixed(2);
+  const vatAmount = (payable * 0.19 / 1.19).toFixed(2);
+  const netAmount = (payable - parseFloat(vatAmount)).toFixed(2);
+  const methodName = (t as any).payMethods?.[paymentMethod]?.name as string | undefined;
+  const reference = [orderNumber, searchParams.name].filter(Boolean).join(' - ');
 
-  const whatsappMessage = `Hello ${SITE.name}, I just prepared order draft ${orderNumber} (Total: €${finalPayable}). Please verify availability. Thanks!`;
+  const whatsappMessage = `Hello ${SITE.name}, I just prepared order draft ${orderNumber}${payable ? ` (Total: €${finalPayable})` : ''}. Please verify availability. Thanks!`;
 
   return (
     <div className="py-12 sm:py-20 bg-[#070910] text-slate-100 min-h-screen font-mono uppercase tracking-tight text-xs sm:text-sm">
@@ -82,6 +84,7 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
         </div>
 
         {/* Itemized Calculation & Line Breakdown */}
+        {payable > 0 && (
         <div className="bg-[#11131A] border border-white/10 rounded-2xl p-6 sm:p-8 space-y-6 shadow-xl">
           <h2 className="text-sm font-bold text-white uppercase tracking-[0.2em] flex items-center gap-3">
             <span className="w-1.5 h-1.5 rounded-full bg-[#FFB020]" />
@@ -103,7 +106,7 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
                     <div className="font-bold text-white">{((t as any).ui?.u7 ?? 'E-MOTO Powertrain Components')}</div>
                     <div className="text-[10px] text-slate-400 mt-1 font-sans normal-case">{((t as any).ui?.u8 ?? 'Order-specific picking and packing')}</div>
                   </td>
-                  <td className="py-5 text-right font-bold text-white text-sm">€{totalNum.toFixed(2)}</td>
+                  <td className="py-5 text-right font-bold text-white text-sm">€{(isCrypto ? payable + cryptoDiscount : payable).toFixed(2)}</td>
                 </tr>
 
                 {isCrypto && (
@@ -114,7 +117,7 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
                         <span>{t.confirmation?.cryptoNotice || '5% Krypto-Sofortrabatt'}</span>
                       </div>
                     </td>
-                    <td className="py-4 px-3 text-right font-bold rounded-r-lg">-€{cryptoDiscountAmount}</td>
+                    <td className="py-4 px-3 text-right font-bold rounded-r-lg">-€{cryptoDiscount.toFixed(2)}</td>
                   </tr>
                 )}
 
@@ -136,6 +139,7 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
             </table>
           </div>
         </div>
+        )}
 
         {/* Step-by-Step Payment Instructions */}
         <div className="bg-[#11131A] border border-white/10 rounded-2xl p-6 sm:p-8 space-y-6 shadow-xl">
@@ -144,105 +148,35 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
             <span>{((t as any).ui?.u12 ?? '2. Payment Instructions')}</span>
           </h2>
 
-          {isCrypto ? (
-            /* Crypto Instructions */
-            <div className="space-y-6 text-[11px]">
-              <div className="p-5 bg-amber-500/10 border border-amber-500/20 rounded-xl space-y-3">
-                <div className="font-bold text-amber-400 flex items-center gap-2">
-                  <Zap className="w-5 h-5 fill-current" />
-                  <span>KRYPTO-RABATT AKTIVIERT: €{finalPayable}</span>
-                </div>
-                <p className="text-slate-300 font-sans normal-case leading-relaxed">
-                  {((t as any).ui?.u13 ?? 'Please send the discounted total to one of the addresses below. Mention your order reference in the memo.')}
-                </p>
+          {/* The shop sends the payment details by email from /admin after checking the order */}
+          <div className="space-y-6 text-[11px]">
+            <div className="p-5 bg-emerald-500/10 border border-emerald-500/20 rounded-xl space-y-3">
+              <div className="font-bold text-emerald-400 text-xs flex items-center gap-2">
+                <Mail className="w-5 h-5 shrink-0" />
+                <span>{(t as any).ui.payTitle}</span>
               </div>
-
-              {/* BTC */}
-              <div className="p-5 bg-white/[0.02] border border-white/10 rounded-xl space-y-3">
-                <div className="text-slate-400 font-bold tracking-widest uppercase">Bitcoin (BTC) Address:</div>
-                <div className="flex items-center justify-between gap-4 p-3 bg-black rounded-lg border border-white/10 break-all">
-                  <span className="text-white text-xs">bc1qemoto99eu72vtractionpower2026k9x</span>
-                  <button
-                    type="button"
-                    onClick={() => copyToClipboard('bc1qemoto99eu72vtractionpower2026k9x', 'btc')}
-                    className="p-2 bg-white/5 hover:bg-white/10 rounded-lg text-slate-300 transition-colors shrink-0"
-                  >
-                    {copiedField === 'btc' ? <Check className="w-4 h-4 text-emerald-400" /> : <Copy className="w-4 h-4" />}
-                  </button>
-                </div>
-              </div>
-
-              {/* USDT */}
-              <div className="p-5 bg-white/[0.02] border border-white/10 rounded-xl space-y-3">
-                <div className="text-slate-400 font-bold tracking-widest uppercase">Tether USDT (TRC-20):</div>
-                <div className="flex items-center justify-between gap-4 p-3 bg-black rounded-lg border border-white/10 break-all">
-                  <span className="text-white text-xs">TXemotoEuropeMobility2026Traction99</span>
-                  <button
-                    type="button"
-                    onClick={() => copyToClipboard('TXemotoEuropeMobility2026Traction99', 'usdt')}
-                    className="p-2 bg-white/5 hover:bg-white/10 rounded-lg text-slate-300 transition-colors shrink-0"
-                  >
-                    {copiedField === 'usdt' ? <Check className="w-4 h-4 text-emerald-400" /> : <Copy className="w-4 h-4" />}
-                  </button>
-                </div>
-              </div>
+              <p className="text-sm text-slate-300 font-sans normal-case tracking-normal leading-relaxed">{(t as any).ui.payText}</p>
             </div>
-          ) : (
-            /* SEPA Instructions */
-            <div className="space-y-6 text-[11px]">
-              <div className="p-5 bg-emerald-500/10 border border-emerald-500/20 rounded-xl space-y-3">
-                <div className="font-bold text-emerald-400 flex items-center gap-2">
-                  <Building2 className="w-5 h-5" />
-                  <span>{(t as any).ui?.sepaBankTitle}</span>
-                </div>
-                <p className="text-slate-300 font-sans normal-case leading-relaxed">
-                   {((t as any).ui?.u14 ?? 'Transfer the total amount to our German business account. SEPA Instant payments are processed same-day.')}
-                </p>
+
+            {methodName && (
+              <div className="p-5 bg-white/[0.02] border border-white/10 rounded-xl space-y-2">
+                <div className="text-slate-400 font-bold tracking-widest uppercase">{(t as any).ui.payMethod}</div>
+                <div className="font-bold text-white text-sm">{methodName}</div>
               </div>
+            )}
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="p-5 bg-white/[0.02] border border-white/10 rounded-xl space-y-2">
-                  <div className="text-slate-400 font-bold tracking-widest uppercase">{t.confirmation?.sepaBankName || 'BANK'}</div>
-                  <div className="font-bold text-white text-sm">Deutsche Bank AG München</div>
-                </div>
-
-                <div className="p-5 bg-white/[0.02] border border-white/10 rounded-xl space-y-2">
-                  <div className="text-slate-400 font-bold tracking-widest uppercase">{t.confirmation?.sepaHolder || 'HOLDER'}</div>
-                  <div className="font-bold text-white text-sm">E-MOTO Europe Mobility Systems GmbH</div>
-                </div>
-
-                <div className="p-5 bg-white/[0.02] border border-white/10 rounded-xl space-y-2">
-                  <div className="text-slate-400 font-bold tracking-widest uppercase">IBAN</div>
-                  <div className="flex items-center justify-between gap-4">
-                    <span className="font-bold text-white text-sm tracking-widest break-all">DE89700700100987654321</span>
-                    <button onClick={() => copyToClipboard('DE89700700100987654321', 'iban')} className="p-2 bg-white/5 rounded-lg text-slate-300 shrink-0">
-                      {copiedField === 'iban' ? <Check className="w-4 h-4 text-emerald-400" /> : <Copy className="w-4 h-4" />}
-                    </button>
-                  </div>
-                </div>
-
-                <div className="p-5 bg-white/[0.02] border border-white/10 rounded-xl space-y-2">
-                  <div className="text-slate-400 font-bold tracking-widest uppercase">BIC / SWIFT</div>
-                  <div className="flex items-center justify-between gap-4">
-                    <span className="font-bold text-white text-sm tracking-widest">DEUTDEDBMUC</span>
-                    <button onClick={() => copyToClipboard('DEUTDEDBMUC', 'bic')} className="p-2 bg-white/5 rounded-lg text-slate-300 shrink-0">
-                      {copiedField === 'bic' ? <Check className="w-4 h-4 text-emerald-400" /> : <Copy className="w-4 h-4" />}
-                    </button>
-                  </div>
-                </div>
-              </div>
-
+            {orderNumber && (
               <div className="p-5 bg-[#11131A] border border-[#FFB020]/30 rounded-xl space-y-2">
                 <div className="text-[#FFB020] font-bold tracking-widest uppercase">{((t as any).ui?.u15 ?? 'PAYMENT REFERENCE (REQUIRED):')}</div>
                 <div className="flex items-center justify-between gap-4">
-                  <span className="font-black text-white text-base tracking-widest uppercase break-all">{orderNumber} - {customerName}</span>
-                  <button onClick={() => copyToClipboard(`${orderNumber} - ${customerName}`, 'ref')} className="p-2 bg-white/10 rounded-lg text-[#FFB020] shrink-0">
+                  <span className="font-black text-white text-base tracking-widest uppercase break-all">{reference}</span>
+                  <button type="button" aria-label="Copy" onClick={() => copyToClipboard(reference, 'ref')} className="p-2 bg-white/10 rounded-lg text-[#FFB020] shrink-0">
                     {copiedField === 'ref' ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
                   </button>
                 </div>
               </div>
-            </div>
-          )}
+            )}
+          </div>
         </div>
 
         {/* VIP WhatsApp Concierge Jump Button */}

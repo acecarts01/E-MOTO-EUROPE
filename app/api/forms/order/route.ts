@@ -99,8 +99,8 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({
       success: true,
       orderNumber,
-      message: 'Bestellung erfolgreich vorbereitet. Die Auftragsbestätigung und Zahlungsanweisung wurden übermittelt.',
-      redirect: `/order-confirmation/?order=${orderNumber}&method=${paymentMethod}&total=${finalTotal.toFixed(2)}&name=${encodeURIComponent(name)}`
+      message: 'Bestellung erfolgreich vorbereitet. Die Zahlungsdaten senden wir nach Prüfung per E-Mail.',
+      redirect: `/order-confirmation/?order=${orderNumber}&method=${encodeURIComponent(paymentMethod)}&total=${finalTotal.toFixed(2)}${cryptoDiscount > 0 ? `&discount=${cryptoDiscount.toFixed(2)}` : ''}&name=${encodeURIComponent(name)}`
     });
 
   } catch (error: unknown) {

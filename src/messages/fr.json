@@ -451,8 +451,6 @@
     "productCol": "POSITION",
     "totalCol": "MONTANT",
     "cryptoNotice": "Remise Crypto 5%",
-    "sepaBankName": "BANQUE",
-    "sepaHolder": "TITULAIRE",
     "inquiryTitle": "Merci pour votre demande !",
     "inquirySubtitle": "Ticket ouvert avec succès.",
     "b2bTitle": "Bienvenue dans le réseau de revendeurs !",
@@ -6422,7 +6420,7 @@
   "payMethods": {
     "sepa-vorkasse": {
       "name": "Virement bancaire SEPA (paiement anticipé)",
-      "note": "Facture immédiate avec IBAN/BIC"
+      "note": "Coordonnées bancaires par e-mail après vérification de la commande"
     },
     "crypto-btc": {
       "name": "Cryptomonnaie (Bitcoin BTC)",
@@ -6462,8 +6460,6 @@
     "u10": "TVA légale (19 %)",
     "u11": "MONTANT TOTAL À PAYER",
     "u12": "2. Instructions de paiement",
-    "u13": "Veuillez envoyer le montant remisé à l’une des adresses ci-dessous. Indiquez votre numéro de commande dans le mémo.",
-    "u14": "Virez le montant total sur notre compte professionnel allemand. Les virements SEPA Instant sont traités le jour même.",
     "u15": "RÉFÉRENCE DE PAIEMENT (OBLIGATOIRE) :",
     "u16": "Concierge technique direct",
     "u17": "Vérifier la commande via WhatsApp",
@@ -6569,7 +6565,6 @@
     "tpOn": "sur Trustpilot",
     "tpNav": "4,9 / 5,0 Trustpilot ({n}+ avis)",
     "tpAnnounce": "Trustpilot : 4,9 / 5,0 Excellent (plus de {n} avis vérifiés d’ateliers et de clients)",
-    "sepaBankTitle": "VIREMENT SEPA / VIREMENT INSTANTANÉ",
     "searchPlaceholder": "Rechercher un produit, kit 2000 W, batterie 72 V, StVZO ou modèle …",
     "allSystems": "Tous les systèmes",
     "allCategories": "Toutes les catégories",
@@ -6589,7 +6584,10 @@
     "waFast": "Contact direct WhatsApp",
     "defCompany": "Votre entreprise",
     "defName": "Demandeur",
-    "sendError": "Erreur de connexion lors de l’envoi. Veuillez réessayer."
+    "sendError": "Erreur de connexion lors de l’envoi. Veuillez réessayer.",
+    "payTitle": "Nous vous enverrons les informations de paiement par e-mail",
+    "payText": "Nous vérifions votre commande et vous enverrons sous peu les informations de paiement par e-mail. Veuillez attendre cet e-mail avant de payer. Pensez aussi à vérifier vos courriers indésirables.",
+    "payMethod": "Mode de paiement"
   },
   "metaPages": {
     "about": {

@@ -162,7 +162,7 @@ export const SHOP = {
   priceSuffix: 'inkl. 19% MwSt., zzgl. Versand',
   taxNotice: 'inkl. 19% MwSt., zzgl. Versand',
   paymentMethods: [
-    { id: 'sepa-vorkasse', name: 'SEPA Banküberweisung / Vorkasse', fee: 0, note: 'Sofortige Rechnungsstellung mit IBAN/BIC' },
+    { id: 'sepa-vorkasse', name: 'SEPA Banküberweisung / Vorkasse', fee: 0, note: 'Bankdaten per E-Mail nach Prüfung der Bestellung' },
     { id: 'crypto-btc', name: 'Kryptowährung (Bitcoin BTC)', fee: 0, discount: 5, note: '5% Direktrabatt an der Kasse' },
     { id: 'crypto-usdt', name: 'Kryptowährung (USDT TRC20/ERC20)', fee: 0, discount: 5, note: '5% Direktrabatt an der Kasse' },
     { id: 'klarna-rechnung', name: 'Klarna Rechnungskauf / Sofort', fee: 0, note: 'Bequem per Klarna Pay Later' },
