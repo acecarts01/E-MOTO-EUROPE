@@ -1,0 +1,169 @@
+# Semrush Keyword Magic, db=uk, 25 Dec 2026: real searches around product-169 to product-224 with volume and KD 1-28 (keyword|intent|volume|kd). NOT refreshed yet: re-measure in Keyword Overview before placing on a page
+revvi|N|22200|19
+revvi bike|N|14800|16
+revvi 20|T|8100|20
+revvi 18|N|6600|15
+revvi 24|I|6600|15
+revvi 16|T|3600|17
+revvi 12|I|2900|9
+kids electric motorbike|I|2400|20
+electric gravel bike|C|1900|18
+revvi electric bike|TN|1600|13
+cube nuroad|C|1600|18
+48v ebike battery|I|1300|13
+revvi 16 plus|I|1300|16
+electric motorbike kids|IC|1300|21
+electric dirt bike for kids|I|1300|9
+kids electric dirt bike|I|1300|6
+battery ebike 48v|I|1000|6
+motocross goggles|I|1000|11
+revvi 18 inch|I|1000|14
+revvi 20 inch|IT|1000|16
+revvi bikes|TN|1000|17
+revvi 12 inch|IT|880|16
+revvi helmet|IT|880|13
+electric gravel bikes|C|880|15
+nuroad cube|C|880|17
+fiido c11 pro|I|880|23
+leatt helmet|IT|720|6
+kids motocross helmet|I|720|9
+electric kids motorbike|I|720|20
+cube nuroad gravel bike|IC|720|8
+cube nuroad pro|C|720|19
+bosch ebike charger|I|590|16
+fox goggles|I|590|12
+18 inch revvi|IT|590|13
+revvi 16 inch|IT|590|16
+revvi bike 16|IT|590|17
+electric motorbike for kids|I|590|13
+electric gravel bike uk|C|590|9
+fiido c11|C|590|19
+bosch ebike battery charger|IT|480|10
+ebike battery 48v|I|480|13
+oneal helmets|IT|480|10
+fox v1 helmet|I|480|17
+20 inch revvi|IT|480|13
+kids revvi bike|IT|480|6
+bosch ebike battery|I|390|21
+bosch ebike battery charging|I|390|17
+charger bosch ebike|I|390|5
+ebike bosch charger|I|390|9
+leatt helmets|I|390|11
+fox head goggles|IT|390|9
+goggles for motocross helmets|I|390|7
+motocross goggles and helmet|I|390|9
+motocross helmet and goggles|I|390|16
+16 inch revvi|IT|390|18
+24 inch revvi|IC|390|8
+revvi bike 18|IT|390|15
+revvy bike|TN|390|16
+electric gravel bikes uk|C|390|20
+cube nuroad c62|I|390|5
+'fiido c11 pro'|I|390|18
+batterie bosch ebike|IT|320|27
+bosch powerpack 500|I|320|10
+bosch charger ebike|I|320|10
+bell mx helmet|I|320|10
+helm fox v1|I|320|15
+helmet fox v1|I|320|7
+helmet leatt|I|320|5
+leatt mtb helmet|IT|320|9
+fox mtb goggles|TN|320|16
+motocross helmets with goggles|I|320|14
+motocross oakley goggles|I|320|14
+oakley motocross goggles|I|320|5
+goggles oakley motocross|IT|320|12
+revvi battery|IT|320|16
+revvi bikes 20 inch|IT|320|25
+revvi helmet kids|IT|320|15
+gravel electric bike|IC|320|13
+shimano di2 charger|I|260|9
+bell mx 9|I|260|16
+bell mx 9 adventure|I|260|14
+mx bell helmets|I|260|10
+mx helm bell|I|260|8
+mx helmet bell|I|260|12
+fox v1|TN|260|13
+fox mountain bike goggles|IT|260|10
+mountain bike goggles fox|IT|260|10
+100 motocross goggles|IT|260|6
+revvi 12 battery|IT|260|15
+revvi 16'' plus|IT|260|14
+revvi 18 electric bike|IT|260|9
+revvi 18 second hand|C|260|12
+revvi balance bike|IT|260|13
+revvi bike 12|IT|260|13
+revvi bike 18 inch|IT|260|3
+revvi bike 20|IT|260|14
+revvi bike 24 inch|T|260|11
+electric dirt bike kids|I|260|16
+electric kids dirt bike|I|260|7
+cube nuroad ex|I|260|16
+cube nuroad race|C|260|15
+battery bosch ebike|IT|210|19
+bosch powertube 800|I|210|13
+bosch powerpack 400|I|210|18
+mtb helmets oneal|IT|210|9
+oneal helmet|IT|210|9
+oneal mtb helmets|IT|210|10
+v1 fox|I|210|8
+leatt full face helmet|IT|210|15
+18 inch revvi bike|IT|210|13
+20 inch revvi bike|IT|210|14
+kids motorbike electric|I|210|16
+best electric gravel bike|C|210|12
+bafang bbs02|I|210|16
+bosch powertube 625|I|170|16
+charger for shimano di2|I|170|14
+charger shimano di2|I|170|15
+ebike 48v battery charger|I|170|6
+ebike battery charger 48v|I|170|6
+leatt mx helmet|I|170|14
+alpinestars sm5|I|170|8
+electric dirt bikes for kids|IT|170|10
+best electric gravel bike uk|C|170|22
+best electric gravel bikes|C|170|24
+cube nuroad one|I|170|16
+bosch powertube 500|I|140|12
+powerpack bosch 400|I|140|8
+bell mx helmets|I|140|6
+oneal mtb helmet|TN|140|15
+leatt motocross helmet|I|140|4
+leatt dirt bike helmet|IT|140|3
+leatt mountain bike helmet|IT|140|14
+fox goggles mx|I|140|9
+mtb goggles fox|IT|140|11
+motocross helmet kids|I|140|8
+kids electric motorbikes|I|140|11
+kids dirt bike electric|I|140|10
+best electric gravel bikes uk|C|140|17
+cube nuroad hybrid|I|140|20
+cube nuroad pro gravel bike|I|140|11
+fiido c11 pro review|C|140|15
+bosch powertube|I|110|10
+bosch powertube 750|IT|110|9
+48v 20ah battery ebike|I|110|5
+48v battery ebike|I|110|5
+48v battery for ebike|IT|110|5
+oneal full face helmet|IT|110|9
+oneal moto helmet|IT|110|9
+oneal motocross helmet|IT|110|9
+fox racing v1|I|110|16
+leatt adventure helmet|IT|110|14
+leatt adventure helmets|T|110|14
+leatt enduro helmet|IT|110|12
+leatt helmet mtb|IT|110|6
+fox motocross goggles|I|110|9
+fox mx goggles|I|110|17
+mx goggles fox|I|110|9
+fox goggles mtb|IT|110|9
+electric motorbikes for kids|I|110|16
+kids electric dirt bike uk|I|110|2
+kids electric dirt bikes|I|110|4
+gravel electric bikes uk|C|110|12
+cube nuroad c 62 one|I|110|15
+cube nuroad pro 2026|I|110|15
+cube nuroad ex 2026|IC|110|12
+cube nuroad slx|IC|110|14
+segway dirt ebike x260|I|110|18
+engwe n1 air|IT|90|16

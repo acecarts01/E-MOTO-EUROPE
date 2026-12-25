@@ -211,6 +211,33 @@ The open items of sections A, B and D were sourced and added. The catalogue now 
 
 ### Keywords on these pages
 
-The pages went live with 79 measured keywords from the existing Semrush data (KD 1–28, unused anywhere else on the site).
-Where no measured keyword existed, the primary keyword is a model name plus a buying word, marked [generated] in the registers.
-Empty secondary and tag slots stay empty until the full Semrush run for these pages.
+Full Semrush run on 25 Dec 2026: 2,396 phrases refreshed in 9 markets (raw files `raw/semrush-gaps-full-2026-12-25-*.txt`),
+plus a Keyword Magic search per product type (`raw/semrush-gaps-magic-2026-12-25-*.txt`).
+
+- Main keywords: 501 of 504 measured (56 products x 9 languages), 491 of them at KD 20 or lower, none above KD 27.
+  130 have a recorded search volume, together 74,770 searches a month. The other measured ones have a KD and a buying intent, but
+  Semrush shows no volume.
+- Secondary keywords: 1,243, all measured, Transactional or Commercial, KD 1–28. Tags: 618.
+- Three Polish pages (product-174, product-189, product-199) have a main phrase marked [generated]: every measured wording there is
+  informational or navigational, so those went to the tags.
+- Slots without a measured keyword stay empty.
+- Lists: `15-parts-keyword-gaps.csv` (keywords without a page), `16-parts-thin-products.csv` (languages below 1 + 5),
+  `17-parts-demand-evidence.csv`.
+
+## F. New product gaps found in the 25 Dec 2026 run (not in the shop)
+
+Searches per month / KD from Semrush. All pass the KD 28 rule in at least one market.
+
+| Item | Evidence | Fits next to |
+|---|---|---|
+| Revvi 24" | UK revvi 24 6,600/15; revvi bike 24 inch 260/11 (Transactional) | product-215 to product-217 |
+| Revvi 12" | UK revvi 12 2,900/9; revvi 12 inch 880/16 | product-215 to product-217 |
+| Revvi kids helmet | UK revvi helmet 880/13; revvi helmet kids 320/15 | product-208, product-209 |
+| Bosch PowerPack 400 | DE 2,400/10; NL 1,300/11; FR 260/11; DE bosch powerpack 400 ersatzakku 590/14 (Commercial) | product-182 |
+| Bosch PowerTube 800 | DE 1,600/15; UK 210/13; NL 140/9; FR 110/15 | product-179 |
+| Bosch PowerTube 500 | DE 1,300/14; NL 390/9; PL 140/5; UK 140/12 | product-178 |
+| Bosch PowerPack 300 | NL 210/9; DE powerpack 300 bosch 140/10 | product-182 |
+| Leatt enduro / MTB helmets | PL kask leatt enduro 260/14 (Transactional); ES casco leatt enduro 140/11; UK 110/12 | product-209 |
+| Shimano BT-E8010 battery | DE 140/8; PL 30/1; CZ 30/3 | product-186 |
+| Bell MX-9 helmet | ES bell mx-9 adventure mips 50/5; FR 50/7 | product-206 |
+| Cube Nuroad without motor | DE cube nuroad race 12,100/21; NL cube nuroad 2,400/10; FR 1,900/21 | outside the current range (the shop sells e-bikes) |
