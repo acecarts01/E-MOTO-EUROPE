@@ -2,11 +2,11 @@
 
 import React, { useState } from 'react';
 import { useCart } from '@/src/lib/cart-context';
-import { Product } from '@/src/config/site';
+import type { ClientProduct } from '@/src/config/site-client';
 import { ShoppingBag, Check, Zap, Plus, Minus } from 'lucide-react';
 
-export function ProductAddToCart({ product }: { product: Product }) {
-  const { addItem, openCart } = useCart();
+export function ProductAddToCart({ product }: { product: ClientProduct }) {
+  const { addItem, openCart, t } = useCart();
   const [qty, setQty] = useState(1);
   const [justAdded, setJustAdded] = useState(false);
 
@@ -42,13 +42,13 @@ export function ProductAddToCart({ product }: { product: Product }) {
     <div className="space-y-3 pt-2">
       {/* Quantity Selector */}
       <div className="flex items-center gap-3">
-        <span className="text-xs text-slate-400 font-mono">Menge:</span>
+        <span className="text-xs text-slate-400 font-mono">{t.product?.quantity || 'Menge'}:</span>
         <div className="flex items-center border border-[#2E3037] bg-[#171920] rounded">
           <button
             type="button"
             onClick={() => setQty(Math.max(1, qty - 1))}
             className="p-2 hover:text-[#7FA8FF] transition-colors"
-            aria-label="Menge verringern"
+            aria-label={String((t.cart as any)?.qtyDec || '{name} −').replace('{name}', product.name)}
           >
             <Minus className="w-3.5 h-3.5" />
           </button>
@@ -57,7 +57,7 @@ export function ProductAddToCart({ product }: { product: Product }) {
             type="button"
             onClick={() => setQty(qty + 1)}
             className="p-2 hover:text-[#7FA8FF] transition-colors"
-            aria-label="Menge erhöhen"
+            aria-label={String((t.cart as any)?.qtyInc || '{name} +').replace('{name}', product.name)}
           >
             <Plus className="w-3.5 h-3.5" />
           </button>
@@ -78,12 +78,12 @@ export function ProductAddToCart({ product }: { product: Product }) {
           {justAdded ? (
             <>
               <Check className="w-4 h-4" />
-              <span>Im Warenkorb</span>
+              <span>{t.shopPage?.addedToCart || 'Im Warenkorb'}</span>
             </>
           ) : (
             <>
               <ShoppingBag className="w-4 h-4" />
-              <span>In den Warenkorb</span>
+              <span>{t.product?.addToCart || 'In den Warenkorb'}</span>
             </>
           )}
         </button>
@@ -93,7 +93,7 @@ export function ProductAddToCart({ product }: { product: Product }) {
           onClick={handleBuyNow}
           className="py-3 px-4 bg-[#1E2027] hover:bg-[#282A31] text-slate-200 hover:text-white font-mono text-xs font-bold uppercase tracking-wider rounded border border-[#34363D] transition-colors"
         >
-          Direkt zur Kasse
+          {t.product?.buyNow || 'Direkt zur Kasse'}
         </button>
       </div>
     </div>

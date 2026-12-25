@@ -1,12 +1,21 @@
 (function () {
-  if (typeof navigator === 'undefined' || !navigator.modelContext) return;
-  navigator.modelContext.provideContext({
-    tools: [
-      { name: "search_products", description: "Search E-MOTO EUROPE products by keyword, category, or price", inputSchema: { type: "object", properties: { query: { type: "string" }, category: { type: "string" }, max_price: { type: "number" } } }, execute: async ({ query, category, max_price }) => { const params = new URLSearchParams(); if (query) params.set('q', query); if (category) params.set('category', category); if (max_price) params.set('max_price', max_price); const res = await fetch(`https://emoto-europe.com/api/search?${params}`); return res.json(); } },
-      { name: "browse_products", description: "Browse products by category", inputSchema: { type: "object", properties: { category: { type: "string" } } }, execute: async ({ category }) => { const url = category ? `https://emoto-europe.com/shop/${category}/` : `https://emoto-europe.com/shop/`; window.location.href = url; return { url }; } },
-      { name: "order_via_whatsapp", description: "Initiate a WhatsApp order advisory. Human completes.", inputSchema: { type: "object", properties: { message: { type: "string" } } }, execute: async ({ message }) => { const url = message ? `https://wa.me/4917689234510?text=${encodeURIComponent(message)}` : `https://wa.me/4917689234510`; window.open(url, '_blank'); return { url }; } },
-      { name: "get_wholesale_info", description: "Get wholesale pricing tiers", inputSchema: { type: "object", properties: {} }, execute: async () => { window.location.href = `https://emoto-europe.com/wholesale/`; return { url: `https://emoto-europe.com/wholesale/` }; } },
-      { name: "contact", description: "Contact E-MOTO EUROPE for technical questions or support", inputSchema: { type: "object", properties: {} }, execute: async () => { window.location.href = `https://emoto-europe.com/contact/`; return { url: `https://emoto-europe.com/contact/` }; } }
-    ]
-  });
+  if (typeof window === 'undefined') return;
+  var text = { type: 'string' };
+  var go = function (path) { window.location.href = path; return { url: new URL(path, window.location.href).href }; };
+  var tools = [
+    { name: 'search_products', description: 'Search E-MOTO EUROPE products and guides by keyword, category slug or maximum price (EUR)', inputSchema: { type: 'object', properties: { query: text, category: text, max_price: { type: 'number' } } }, annotations: { readOnlyHint: true }, execute: async function (a) { a = a || {}; var p = new URLSearchParams(); if (a.query) p.set('q', a.query); if (a.category) p.set('category', a.category); if (a.max_price) p.set('max_price', a.max_price); var r = await fetch('/api/search/?' + p); return r.json(); } },
+    { name: 'browse_products', description: 'Open the catalogue, or one category of it', inputSchema: { type: 'object', properties: { category: text } }, execute: async function (a) { return go(a && a.category ? '/shop/' + encodeURIComponent(a.category) + '/' : '/shop/'); } },
+    { name: 'order_via_whatsapp', description: 'Open a WhatsApp chat with an order question. A person writes and sends the message.', inputSchema: { type: 'object', properties: { message: text } }, execute: async function (a) { var url = 'https://wa.me/4917689234510' + (a && a.message ? '?text=' + encodeURIComponent(a.message) : ''); window.open(url, '_blank', 'noopener'); return { url: url }; } },
+    { name: 'get_wholesale_info', description: 'Open the page with trade terms for workshops and dealers', inputSchema: { type: 'object', properties: {} }, execute: async function () { return go('/wholesale/'); } },
+    { name: 'contact', description: 'Open the contact page of E-MOTO EUROPE', inputSchema: { type: 'object', properties: {} }, execute: async function () { return go('/contact/'); } }
+  ];
+  var each = function (fn) { tools.forEach(function (t) { try { var r = fn(t); if (r && r.catch) r.catch(function () {}); } catch (e) {} }); };
+  if (window.toolManager && window.toolManager.registerTool) {
+    each(function (t) { return window.toolManager.registerTool({ name: t.name, annotations: t.annotations, naturalLanguageProperties: { description: t.description, inputSchema: t.inputSchema, outputSchema: { type: 'object' } }, execute: t.execute }); });
+    return;
+  }
+  var ctx = document.modelContext || navigator.modelContext;
+  if (!ctx) return;
+  if (ctx.registerTool) each(function (t) { return ctx.registerTool(t); });
+  else if (ctx.provideContext) ctx.provideContext({ tools: tools });
 })();

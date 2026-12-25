@@ -3,7 +3,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { Link, usePathname, useRouter } from '@/src/i18n/routing';
 import { useCart } from '@/src/lib/cart-context';
-import { SITE, CATEGORIES, PRODUCTS, CONTACT } from '@/src/config/site';
+import { SITE, CATEGORIES, PRODUCTS, CONTACT } from '@/src/config/site-client';
 import type { Locale } from '@/src/lib/i18n';
 import { LocaleSwitcher } from '@/src/components/LocaleSwitcher';
 import {
@@ -309,7 +309,7 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
           </Link>
 
           <div className="pt-3 border-t border-[#21232A]">
-            <div className="text-[11px] font-mono text-slate-400 mb-2">Sprachauswahl:</div>
+            <div className="text-[11px] font-mono text-slate-400 mb-2">{t.nav?.lang || 'Sprache'}:</div>
             <LocaleSwitcher />
           </div>
         </div>

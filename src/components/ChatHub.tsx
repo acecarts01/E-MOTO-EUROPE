@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { CONTACT, SITE } from '@/src/config/site';
+import { CONTACT, SITE } from '@/src/config/site-client';
 import { useCart } from '@/src/lib/cart-context';
 import {
   MessageCircle,

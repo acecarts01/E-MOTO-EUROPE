@@ -1,0 +1,4 @@
+Contact: https://emoto-europe.com/contact/
+Expires: 2027-11-01T00:00:00Z
+Preferred-Languages: de, en
+Canonical: https://emoto-europe.com/.well-known/security.txt

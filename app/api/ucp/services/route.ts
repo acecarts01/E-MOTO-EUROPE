@@ -9,18 +9,18 @@ export async function GET() {
     name: SITE.name,
     services: [
       { id: "product-catalog", type: "catalog", url: `https://${SITE.domain}/shop/`, description: "Full product catalog" },
-      { id: "mcp-server", type: "mcp", url: `https://${SITE.domain}/api/mcp`, description: "MCP Streamable HTTP server" },
+      { id: "mcp-server", type: "mcp", url: `https://${SITE.domain}/api/mcp/`, description: "MCP Streamable HTTP server" },
       { id: "order", type: "commerce", url: `https://wa.me/${CONTACT.whatsappClean}`, description: "Place orders via SEPA Vorkasse or WhatsApp Concierge" },
-      { id: "wholesale", type: "b2b", url: `https://${SITE.domain}/wholesale/`, description: "Wholesale pricing and bulk ordering for shops" }
+      { id: "wholesale", type: "b2b", url: `https://${SITE.domain}/grosshandel/`, description: "Wholesale pricing and bulk ordering for shops" }
     ],
     capabilities: ["browse", "search", "inquiry", "wholesale", "content", "mcp"],
     currency: SITE.currency,
-    minimum_order_usd: SHOP.minOrder,
+    minimum_order: SHOP.minOrder,
     payment_methods: SHOP.paymentMethods.map(m => m.id),
     endpoints: {
-      mcp: `https://${SITE.domain}/api/mcp`,
+      mcp: `https://${SITE.domain}/api/mcp/`,
       catalog: `https://${SITE.domain}/shop/`,
-      contact: `https://${SITE.domain}/contact/`,
+      contact: `https://${SITE.domain}/kontakt/`,
       agent_skills: `https://${SITE.domain}/.well-known/agent-skills/index.json`,
       mcp_server_card: `https://${SITE.domain}/.well-known/mcp/server-card.json`,
       api_catalog: `https://${SITE.domain}/.well-known/api-catalog`,

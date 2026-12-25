@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { Link } from '@/src/i18n/routing';
-import { POSTS, SITE } from '@/src/config/site';
+import { POSTS, SITE } from '@/src/config/site-client';
 import { SmartImage } from '@/src/components/SmartImage';
 import { useI18n } from '@/src/lib/cart-context';
 import { BookOpen, Clock, Calendar, ArrowRight } from 'lucide-react';
@@ -19,9 +19,9 @@ export function MagazineIndexClient() {
     return {
       ...p,
       title: loc.title || p.title,
-      excerpt: loc.excerpt || p.excerpt,
-      category: loc.category || p.category,
-      readTime: loc.readTime || p.readTime,
+      excerpt: loc.excerpt || '',
+      category: loc.category || '',
+      readTime: loc.readTime || '',
     };
   });
 

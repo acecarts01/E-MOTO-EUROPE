@@ -3,23 +3,13 @@ import { Metadata } from 'next';
 import { SITE, PRODUCTS } from '@/src/config/site';
 import { ShieldCheck, AlertTriangle, ArrowRight } from 'lucide-react';
 import { setRequestLocale } from 'next-intl/server';
-import { getHrefLangAlternates, getTranslation, pageMeta, type Locale } from '@/src/lib/i18n';
+import { getTranslation, type Locale } from '@/src/lib/i18n';
+import { infoMetadata } from '@/src/lib/seo';
 import { Link } from '@/src/i18n/routing';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const alternates = getHrefLangAlternates('/compare', locale);
-
-  return {
-    ...pageMeta(locale, 'compare'),
-    alternates: {
-      canonical: alternates.canonical,
-      languages: alternates.languages,
-    },
-    other: {
-      'og:updated_time': new Date().toISOString(),
-    },
-  };
+  return infoMetadata(locale, 'compare');
 }
 
 // Locale-neutral technical data. Prices come from the catalog (PRODUCTS); all wording comes from the dictionary.

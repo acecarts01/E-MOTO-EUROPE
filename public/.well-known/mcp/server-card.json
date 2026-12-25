@@ -6,13 +6,14 @@
     "description": "Europas spezialisierter Fachbetrieb für High-Performance E-Motos, Hochvolt-Umbausätze (1000W–5000W), 72V Traktionsbatterien nach ADR Klasse 9 sowie EN-15194-konforme Pedelec-Systeme.",
     "homepage": "https://emoto-europe.com",
     "contact": {
-      "email": "support@emoto-europe.com",
-      "whatsapp": "+49 176 8923 4510"
+      "email": "support&#64;emoto-europe.com",
+      "whatsapp": "+49 176 8923 4510",
+      "url": "https://emoto-europe.com/contact/"
     }
   },
   "transport": {
     "type": "streamable-http",
-    "endpoint": "https://emoto-europe.com/api/mcp"
+    "endpoint": "https://emoto-europe.com/api/mcp/"
   },
   "capabilities": {
     "tools": [

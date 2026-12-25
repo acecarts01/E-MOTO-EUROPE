@@ -1,11 +1,13 @@
 import { MetadataRoute } from 'next';
 import { SITE, PRODUCTS, CATEGORIES, POSTS } from '@/src/config/site';
 import { routing } from '@/src/i18n/routing';
+import { lastmodOf } from '@/src/lib/seo';
 
 // Single sitemap served at /sitemap.xml (referenced by robots.txt).
 // Index-style pages use the translated paths from routing.pathnames; categories, products
 // and magazine posts use the shared /shop/... and /magazin/... paths in every language.
-// Confirmation, thank-you and tracking pages are intentionally left out (noindex/utility).
+// Dates come from src/config/lastmod.json (last real content change).
+// Confirmation, thank-you, search and tracking pages are intentionally left out (noindex/utility).
 
 const BASE = `https://${SITE.domain}`;
 const locales = routing.locales as readonly string[];
@@ -40,13 +42,12 @@ function entriesFor(
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
   const out: Entry[] = [];
 
   for (const key of INDEXED) {
     out.push(
       ...entriesFor((l) => localizedPath(key, l), {
-        lastModified: now,
+        lastModified: lastmodOf(key),
         changeFrequency: key === '/' || key === '/shop' ? 'daily' : 'monthly',
         priority: key === '/' ? 1 : key === '/shop' ? 0.9 : key === '/magazin' ? 0.8 : 0.6,
       }),
@@ -54,13 +55,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }
 
   for (const c of CATEGORIES) {
-    out.push(...entriesFor(() => `/shop/${c.slug}`, { lastModified: now, changeFrequency: 'weekly', priority: 0.8 }));
+    out.push(...entriesFor(() => `/shop/${c.slug}`, { lastModified: lastmodOf(`category:${c.slug}`), changeFrequency: 'weekly', priority: 0.8 }));
   }
 
   for (const p of PRODUCTS) {
     out.push(
       ...entriesFor(() => `/shop/${p.category}/${p.slug}`, {
-        lastModified: now,
+        lastModified: lastmodOf(`product:${p.slug}`),
         changeFrequency: 'weekly',
         priority: 0.9,
         images: (p.images || []).slice(0, 3).map((img) => `${BASE}${img}`),
@@ -71,7 +72,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const post of POSTS) {
     out.push(
       ...entriesFor(() => `/magazin/${post.slug}`, {
-        lastModified: new Date(post.date),
+        lastModified: post.updated || post.date,
         changeFrequency: 'monthly',
         priority: 0.7,
         images: post.image ? [`${BASE}${post.image}`] : undefined,

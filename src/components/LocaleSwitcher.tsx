@@ -5,7 +5,7 @@ import { useI18n } from '@/src/lib/cart-context';
 import React, { useState, useRef, useEffect } from 'react';
 import { useLocale } from 'next-intl';
 import { Link, usePathname } from '@/src/i18n/routing';
-import { SITE } from '@/src/config/site';
+import { SITE } from '@/src/config/site-client';
 import { ChevronDown } from 'lucide-react';
 import type { Locale } from '@/src/lib/i18n';
 
@@ -34,7 +34,7 @@ export function LocaleSwitcher() {
         type="button"
         onClick={() => setIsOpen(!isOpen)}
         className="flex items-center gap-1.5 px-2.5 py-1.5 text-xs text-slate-200 bg-[#15171E] border border-[#2C2E35] hover:border-slate-500 rounded-md transition-colors"
-        aria-label={t.a11y?.selectLanguage || 'Select language'}
+        aria-label={`${currentLangObj.code.toUpperCase()} – ${t.a11y?.selectLanguage || 'Select language'}`}
         aria-expanded={isOpen}
       >
         <span>{currentLangObj.flag}</span>

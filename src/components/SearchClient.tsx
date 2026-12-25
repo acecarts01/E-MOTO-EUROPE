@@ -2,20 +2,25 @@
 
 import React, { useState, useEffect, Suspense } from 'react';
 import { useSearchParams } from 'next/navigation';
-import { PRODUCTS, POSTS, CATEGORIES, SITE } from '@/src/config/site';
+import { PRODUCTS, POSTS } from '@/src/config/site-client';
 import { SmartImage } from '@/src/components/SmartImage';
 import { Search, ShieldCheck, AlertTriangle, ChevronRight, FileText, ShoppingBag } from 'lucide-react';
 import { useI18n } from '@/src/lib/cart-context';
 import { Link } from '@/src/i18n/routing';
 
-function SearchContent() {
-  const { t, locale } = useI18n();
-  const searchParams = useSearchParams();
-  const urlQ = searchParams.get('q') || '';
-  const [searchTerm, setSearchTerm] = useState(urlQ);
+/** Copies ?q= from the address into the search field (separate, so that the page itself is prerendered). */
+function QueryFromUrl({ onQuery }: { onQuery: (q: string) => void }) {
+  const q = useSearchParams().get('q') || '';
+  useEffect(() => onQuery(q), [q, onQuery]);
+  return null;
+}
+
+export function SearchClient() {
+  const { t } = useI18n();
+  const [searchTerm, setSearchTerm] = useState('');
   const [selectedStVZO, setSelectedStVZO] = useState<'all' | 'stvzo' | 'offroad'>('all');
 
-  const q = (searchTerm || urlQ).toLowerCase().trim();
+  const q = searchTerm.toLowerCase().trim();
 
   // Use localized products and posts from the dictionary
   const localizedProducts = t.products || [];
@@ -26,7 +31,8 @@ function SearchContent() {
     return {
       ...p,
       name: loc.name || p.name,
-      shortDescription: loc.shortDescription || p.shortDescription,
+      shortDescription: loc.shortDescription || '',
+      categoryName: (t.categories || []).find((c: any) => c.slug === p.category)?.name || p.categoryName,
     };
   });
 
@@ -52,7 +58,7 @@ function SearchContent() {
     return {
       ...p,
       title: loc.title || p.title,
-      excerpt: loc.excerpt || p.excerpt,
+      excerpt: loc.excerpt || '',
     };
   });
 
@@ -62,6 +68,7 @@ function SearchContent() {
 
   return (
     <div className="py-12 bg-[#070910]">
+      <Suspense fallback={null}><QueryFromUrl onQuery={setSearchTerm} /></Suspense>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Breadcrumb */}
@@ -177,11 +184,11 @@ function SearchContent() {
 
                     <div className="p-4 flex-1 flex flex-col justify-between space-y-4">
                       <div>
-                        <h3 className="text-xs font-bold text-white group-hover:text-[#7FA8FF] transition-colors line-clamp-2 leading-snug font-mono">
-                          <Link href={`/shop/${p.category}/${p.slug}` as any}>
+                        <h2 className="text-xs font-bold text-white group-hover:text-[#7FA8FF] transition-colors line-clamp-2 leading-snug font-mono">
+                          <Link prefetch={false} href={`/shop/${p.category}/${p.slug}` as any}>
                             {p.name}
                           </Link>
-                        </h3>
+                        </h2>
                         <p className="text-[10px] text-slate-400 mt-2 line-clamp-2 leading-relaxed">
                           {p.shortDescription}
                         </p>
@@ -192,6 +199,7 @@ function SearchContent() {
                           €{p.price.toFixed(2)}
                         </div>
                         <Link
+                          prefetch={false}
                           href={`/shop/${p.category}/${p.slug}` as any}
                           className="px-3 py-1.5 bg-white/[0.03] hover:bg-[#285FE8] text-slate-300 hover:text-white text-[10px] font-mono font-bold rounded-lg border border-white/5 transition-all"
                         >
@@ -236,13 +244,5 @@ function SearchContent() {
 
       </div>
     </div>
-  );
-}
-
-export function SearchClient() {
-  return (
-    <Suspense fallback={<div className="p-20 text-center text-slate-400 font-mono text-xs animate-pulse">SYSTEM SEARCH LOADING...</div>}>
-      <SearchContent />
-    </Suspense>
   );
 }

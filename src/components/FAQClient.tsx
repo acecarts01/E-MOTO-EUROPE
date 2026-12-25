@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { Link } from '@/src/i18n/routing';
-import { CONTACT } from '@/src/config/site';
+import { CONTACT } from '@/src/config/site-client';
 import { useI18n } from '@/src/lib/cart-context';
 import { HelpCircle, MessageCircle, Phone, Mail } from 'lucide-react';
 

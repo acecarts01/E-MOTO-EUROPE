@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import { Link } from '@/src/i18n/routing';
 import { useRouter } from 'next/navigation';
-import { CONTACT } from '@/src/config/site';
+import { CONTACT } from '@/src/config/site-client';
 import { useI18n } from '@/src/lib/cart-context';
 import {
   Building2,

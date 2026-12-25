@@ -1,11 +1,14 @@
 import React from 'react';
-import { getHrefLangAlternates, localizedUrl } from '@/src/lib/i18n';
+import type { Metadata } from 'next';
+import { localizedUrl } from '@/src/lib/i18n';
+import { pageMetadata } from '@/src/lib/seo';
+import { ORG_ID } from '@/src/lib/schema';
 import { notFound } from 'next/navigation';
-import { POSTS, SITE, SEO } from '@/src/config/site';
+import { POSTS, PRODUCTS, SITE, SEO } from '@/src/config/site';
 import { JsonLd } from '@/src/components/JsonLd';
 import { BlogPostClient } from '@/src/components/BlogPostClient';
 import { I18nPatch } from '@/src/lib/cart-context';
-import { fullPost } from '@/src/lib/client-messages';
+import { fullPost, postTexts, productTexts } from '@/src/lib/client-messages';
 
 import { setRequestLocale } from 'next-intl/server';
 import { routing } from '@/src/i18n/routing';
@@ -20,6 +23,9 @@ async function localizedPost(locale: string, slug: string): Promise<any> {
   }
 }
 
+// Unknown addresses get the prerendered 404 page
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   const paths = [];
   for (const locale of routing.locales) {
@@ -30,33 +36,24 @@ export async function generateStaticParams() {
   return paths;
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ slug: string, locale: string }> }) {
+export async function generateMetadata({ params }: { params: Promise<{ slug: string, locale: string }> }): Promise<Metadata> {
   const { slug, locale } = await params;
   const post = POSTS.find(p => p.slug === slug);
   if (!post) return {};
   const seo = (SEO.posts as Record<string, Record<string, { title: string; description: string }>>)[post.slug]?.[locale];
   const lp = await localizedPost(locale, slug);
-  const ogTitle = lp.title || post.title;
-  const ogDesc = lp.excerpt || post.excerpt;
   const deTags = (locale === 'de' || locale === 'de-CH') && post.tags?.length ? post.tags : null;
 
-  return {
-    title: seo?.title ?? `${post.title} | ${SITE.name}`,
-    description: seo?.description ?? post.excerpt,
-    ...(deTags ? { keywords: deTags } : {}),
-    alternates: getHrefLangAlternates(`/magazin/${post.slug}`, locale),
-    openGraph: {
-      type: 'article',
-      title: ogTitle,
-      description: ogDesc,
-      images: [{ url: `https://${SITE.domain}${post.image}` }],
-      publishedTime: post.date,
-      modifiedTime: post.updated || post.date,
-    },
-    other: {
-      'og:updated_time': new Date().toISOString(),
-    },
-  };
+  return pageMetadata({
+    locale,
+    path: `/magazin/${post.slug}`,
+    title: seo?.title ?? `${lp.title || post.title} | ${SITE.name}`,
+    description: seo?.description ?? (lp.excerpt || post.excerpt),
+    updated: post.updated || post.date,
+    image: { url: `https://${SITE.domain}${post.image}`, alt: lp.imageAlt || lp.title || post.title },
+    article: { published: post.date },
+    keywords: deTags ?? undefined,
+  });
 }
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string, locale: string }> }) {
@@ -94,6 +91,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     },
     publisher: {
       '@type': 'Organization',
+      '@id': ORG_ID,
       name: SITE.legalName,
       url: `https://${SITE.domain}/`
     },
@@ -124,7 +122,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       <JsonLd data={postSchema} />
       <JsonLd data={breadcrumbSchema} />
       {faqSchema && <JsonLd data={faqSchema} />}
-      <I18nPatch posts={[fullPost(locale, slug)]}>
+      <I18nPatch posts={[fullPost(locale, slug), ...postTexts(locale, POSTS.map(p => p.slug).filter(s => s !== slug))]} products={productTexts(locale, post.related || PRODUCTS.slice(0, 3).map(p => p.slug))}>
         <BlogPostClient slug={slug} />
       </I18nPatch>
     </>

@@ -3,20 +3,11 @@ import { Metadata } from 'next';
 import { LegalClient } from '@/src/components/LegalClient';
 import { SITE } from '@/src/config/site';
 import { setRequestLocale } from 'next-intl/server';
-import { getHrefLangAlternates, pageMeta } from '@/src/lib/i18n';
+import { infoMetadata } from '@/src/lib/seo';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const alternates = getHrefLangAlternates('/agb', locale);
-  
-  return {
-    ...pageMeta(locale, 'agb'),
-    alternates: {
-      canonical: alternates.canonical,
-      languages: alternates.languages,
-    },
-    robots: { index: true, follow: true },
-  };
+  return infoMetadata(locale, 'agb');
 }
 
 export default async function AgbPage({ params }: { params: Promise<{ locale: string }> }) {

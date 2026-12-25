@@ -77,7 +77,7 @@
       "categories": "KATEGORIE",
       "categoriesSub": "E-moto · E-bike · Zestawy",
       "shipping": "WYSYŁKA",
-      "shippingValue": "UE-27 + CH",
+      "shippingValue": "UE-27 + CH + UK",
       "shippingSub": "Express i spedycja",
       "crypto": "RABAT KRYPTO",
       "cryptoSub": "BTC i USDT"
@@ -248,7 +248,8 @@
       "cutoffSpeed": "Prędkość odcięcia",
       "sensor": "Czujnik",
       "cooling": "Chłodzenie"
-    }
+    },
+    "cryptoPrice": "Krypto"
   },
   "aboutPage": {
     "breadcrumb": "O nas",
@@ -267,7 +268,22 @@
     "adrTitle": "3. Certyfikowana logistyka towarów niebezpiecznych ADR klasy 9",
     "adrText": "Akumulatory trakcyjne powyżej 100 Wh to towary niebezpieczne klasy 9 (UN 3480/3481). Wysyłamy je wyłącznie w opakowaniach 4G z certyfikatem UN, z niepalną wypełniającą wermikulitą i przez wyspecjalizowanych przewoźników (Dachser, Schenker).",
     "diffTitle": "4. Nasze 4 najważniejsze atuty",
-    "milestonesTitle": "5. Najważniejsze etapy"
+    "milestonesTitle": "5. Najważniejsze etapy",
+    "advantage": "Zaleta",
+    "differentiation": [
+      "Dane pomiarowe sprawdzone przez TÜV i inżynierów zamiast pustych haseł reklamowych (rzeczywista moc ciągła i moc szczytowa)",
+      "Certyfikowana logistyka towarów niebezpiecznych ADR klasa 9, z telefoniczną awizacją i windą załadowczą",
+      "Jasny podział: pedeleki 250W zgodne z EN 15194 i czysto sportowy sprzęt off-road, wyjaśniony bez niedomówień",
+      "Własny specjalistyczny warsztat w Bawarii: diagnostyka akumulatorów, mapowanie sterowników i części zamienne"
+    ],
+    "milestones": [
+      "Powstaje siedziba rozwojowa i warsztat we Freising pod Monachium, skupione na wydajnych bezszczotkowych silnikach elektrycznych.",
+      "Rusza pierwsza stacjonarna hamownia (dyno) do sprawdzania rzeczywistej mocy ciągłej i obciążeń cieplnych.",
+      "Certyfikacja logistyki ADR dla towarów niebezpiecznych (klasa 9), aby wysyłać po Europie akumulatory trakcyjne powyżej 1000 Wh.",
+      "Oferta rośnie o gotowe do startu e-dirt bike (ETM, Strike, części Sur-Ron/Talaria) i sterowniki FOC z falą sinusoidalną.",
+      "Premiera zestawu do konwersji pedelec 250W zgodnego z normą europejską EN 15194:2017+A1:2024.",
+      "Otwarcie portalu hurtowego B2B oraz zautomatyzowanego europejskiego katalogu dla agentów (MCP i agent commerce)."
+    ]
   },
   "contactPage": {
     "breadcrumb": "Kontakt",
@@ -291,7 +307,8 @@
     "directPhone": "Bezpośrednia linia warsztatu",
     "directWhatsapp": "Concierge na WhatsAppie",
     "directEmail": "Zgłoszenia e-mailowe",
-    "directAddress": "Warsztat i ośrodek testowy, Monachium"
+    "directAddress": "Warsztat i ośrodek testowy, Monachium",
+    "openingHours": "Pon.–pt. 09:00–18:00 CET (doradztwo telefoniczne i warsztat)"
   },
   "faqPage": {
     "breadcrumb": "FAQ",
@@ -366,7 +383,13 @@
     "emailLabel": "Służbowy adres e-mail",
     "phoneLabel": "Numer telefonu",
     "volumeLabel": "Szacowany roczny wolumen napędów / pakietów akumulatorów",
-    "submitBtn": "Poproś o warunki dla dealerów"
+    "submitBtn": "Poproś o warunki dla dealerów",
+    "tier1Label": "Poziom 1 · Warsztat",
+    "tier1Text": "Dla lokalnych warsztatów, które od czasu do czasu potrzebują części.",
+    "tier2Label": "Poziom 2 · Partner Pro",
+    "tier2Text": "Dla wyspecjalizowanych sprzedawców i firm z flotą e-MTB.",
+    "tier3Label": "Poziom 3 · Dystrybutor",
+    "tier3Text": "Dla hurtowni i partnerów OEM kupujących całe palety."
   },
   "cart": {
     "title": "Twój Koszyk",
@@ -398,7 +421,12 @@
     "ageFull": "Potwierdzam, że mam ukończone 16 lat i przyjmuję do wiadomości, że pojazdy i zestawy konwersyjne powyżej 250 W wolno używać wyłącznie na terenach prywatnych lub torach (off-road only).",
     "free": "Bezpłatnie",
     "cryptoLine": "Rabat krypto (przy płatności kryptowalutą):",
-    "regularTotal": "Suma standardowa:"
+    "regularTotal": "Suma standardowa:",
+    "freeReached": "Darmowa wysyłka paczki! (od 199 €)",
+    "freeGap": "Brakuje {amount} € do darmowej wysyłki",
+    "cryptoSaved": "Cena w krypto (5% taniej):",
+    "submitOrder": "Wyślij zamówienie",
+    "removeItem": "Usuń {name} z koszyka"
   },
   "checkout": {
     "step1": "Dane kontaktowe",
@@ -495,37 +523,67 @@
       "slug": "komplette-e-motos",
       "name": "Kompletne e-moto i dirt bike",
       "description": "Elektryczne motocykle off-road Sur-Ron, Talaria, Stark Varg, KTM i inne, wyłącznie na teren prywatny i tor.",
-      "legalStatus": "Wyłącznie sprzęt sportowy do jazdy terenowej (niedopuszczony w zakresie obowiązywania StVZO)"
+      "legalStatus": "Wyłącznie sprzęt sportowy do jazdy terenowej (niedopuszczony w zakresie obowiązywania StVZO)",
+      "subcategories": [
+        "Mocne e-dirt bike (72V do 12 kW)",
+        "Pit bike i crossy dla juniorów",
+        "E-moto enduro i trail"
+      ]
     },
     {
       "slug": "e-bike-umbausaetze",
       "name": "Zestawy konwersyjne i silniki",
       "description": "Zestawy z silnikiem centralnym i w piaście, wyświetlacze i pakiety: od zestawu pedelec 250 W po napęd off-road.",
-      "legalStatus": "Zróżnicowane: 250 W zgodne ze StVZO / 1000 W–5000 W sprzęt sportowy do jazdy terenowej"
+      "legalStatus": "Zróżnicowane: 250 W zgodne ze StVZO / 1000 W–5000 W sprzęt sportowy do jazdy terenowej",
+      "subcategories": [
+        "Zestawy pedelec 250W StVZO (EN 15194)",
+        "Tylne silniki 1000W–2000W o wysokim momencie",
+        "Potężne zestawy off-road 3000W–5000W"
+      ]
     },
     {
       "slug": "akkus-ladetechnik",
       "name": "Akumulatory i ładowarki (ADR 9)",
       "description": "Litowe akumulatory trakcyjne z inteligentnym BMS, wysyłane jako towar niebezpieczny ADR klasa 9 (UN 3480 / UN 3481).",
-      "legalStatus": "Towary niebezpieczne ADR klasy 9 (UN 3480 / UN 3481), wysyłka spedycyjna"
+      "legalStatus": "Towary niebezpieczne ADR klasy 9 (UN 3480 / UN 3481), wysyłka spedycyjna",
+      "subcategories": [
+        "Akumulatory 52V i 60V na ramę i do torby ramowej",
+        "Wysokoprądowe akumulatory trakcyjne 72V (Molicel / Samsung)",
+        "Szybkie ładowarki z aluminium CNC (do 15A)"
+      ]
     },
     {
       "slug": "komponenten-drivetrain",
       "name": "Komponenty, napęd i kokpit",
       "description": "Sterowniki, manetki i części napędu do Sur-Ron, Talaria i własnych konstrukcji.",
-      "legalStatus": "Części zamienne do jazdy terenowej i tuningu"
+      "legalStatus": "Części zamienne do jazdy terenowej i tuningu",
+      "subcategories": [
+        "Manetki gazu CNC i wiązki HiGo",
+        "Sterowniki FOC z falą sinusoidalną (programowalne)",
+        "Ramiona reakcyjne cięte laserem i zębatki"
+      ]
     },
     {
       "slug": "sicherheitsausruestung",
       "name": "Odzież ochronna i akcesoria",
       "description": "Kaski, buty, ochraniacze i stabilizatory karku Fox, Alpinestars, Leatt i innych marek.",
-      "legalStatus": "Wyposażenie ochronne z homologacją ECE i badane przez TÜV"
+      "legalStatus": "Wyposażenie ochronne z homologacją ECE i badane przez TÜV",
+      "subcategories": [
+        "Kaski integralne ECE 22.06 i ochraniacze",
+        "Reflektory LED i kierunkowskazy z homologacją E",
+        "Wzmocnione bagażniki motocyklowe na hak (do 100 kg)"
+      ]
     },
     {
       "slug": "e-bikes-pedelecs",
       "name": "Rowery elektryczne i pedelec",
       "description": "E-MTB, rowery trekkingowe, cargo i miejskie. Pedelec zgodne z EN 15194:2017+A1:2024 (250 W, 25 km/h).",
-      "legalStatus": "Klasyfikacja pedelec wg EN 15194:2017+A1:2024 (250 W, 25 km/h) tylko dla odpowiedniej wersji UE"
+      "legalStatus": "Klasyfikacja pedelec wg EN 15194:2017+A1:2024 (250 W, 25 km/h) tylko dla odpowiedniej wersji UE",
+      "subcategories": [
+        "E-rowery górskie i full suspension",
+        "Rowery trekkingowe, miejskie i cargo",
+        "Fatbike i rowery składane"
+      ]
     }
   ],
   "products": [
@@ -554,6 +612,15 @@
           "zestaw do e-roweru 2000w kompatybilność",
           "zestaw do e-roweru 2000w zawartość zestawu"
         ]
+      },
+      "specs": {
+        "power": "2000 W szczytowo / 1500 W znamionowo",
+        "torque": "125 Nm",
+        "battery": "52V 20Ah (1040Wh) ze Smart BMS 50A",
+        "topSpeed": "ok. 55–60 km/h (off-road, bez ograniczenia)",
+        "range": "do 75 km zależnie od trybu jazdy",
+        "weight": "Silnik 6,8 kg, akumulator 5,2 kg",
+        "compatibility": "Rozstaw tylnych haków 135 mm (standard MTB, szybkozamykacz / oś skręcana)"
       }
     },
     {
@@ -581,6 +648,15 @@
           "etm rtr sport prędkość maksymalna",
           "etm rtr sport elektryczny dirt bike"
         ]
+      },
+      "specs": {
+        "power": "8000 W szczytowo",
+        "torque": "280 Nm na tylnym kole",
+        "battery": "72V 35Ah, wysokoprądowy litowy (2520Wh)",
+        "topSpeed": "ok. 85 km/h",
+        "suspension": "W pełni regulowany widelec odwrócony 200 mm + amortyzator Fastace z dźwignią",
+        "brakes": "Hydrauliczne hamulce 4-tłoczkowe z tarczami 220 mm",
+        "weight": "59 kg w stanie gotowym do jazdy"
       }
     },
     {
@@ -608,6 +684,14 @@
           "strike shadow opinie",
           "strike shadow moc"
         ]
+      },
+      "specs": {
+        "power": "7000 W szczytowo",
+        "torque": "250 Nm",
+        "battery": "72V 32Ah, ogniwa Samsung 50E (2304Wh)",
+        "topSpeed": "ok. 80 km/h",
+        "frame": "Kuta rama z aluminium lotniczego T6",
+        "weight": "56 kg łącznie"
       }
     },
     {
@@ -615,7 +699,7 @@
       "name": "Zestaw ULTRA-DRIVE: silnik 3000 W i akumulator 72 V",
       "shortDescription": "Silnik w piaście tylnej 3000 W w połączeniu z termicznie stabilnym akumulatorem 72 V o dużym prądzie, programowalnym kontrolerem i akcesoriami.",
       "description": "Najlepszy pakiet osiągów do własnych przeróbek. W zestawie solidny silnik 3000 W z monitorowaniem temperatury, masywny akumulator trakcyjny 72 V z ogniwami wysokoprądowymi, programowalny sinusoidalny kontroler 80 A z rekuperacją, kolorowy wyświetlacz i wsporniki momentu wycinane laserowo. Konfiguracja wyłącznie off-road. Transport towarów niebezpiecznych zgodnie z ADR klasa 9.",
-      "legalNotice": "Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road). Niedopuszczony do ruchu w zakresie obowiązywania niemieckiego StVZO.",
+      "legalNotice": "Towar niebezpieczny ADR klasa 9 (UN 3480 / UN 3481): wysyłka spedycyjna z oznakowaniem niebezpieczeństwa. Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road). Niedopuszczony do ruchu w zakresie obowiązywania niemieckiego StVZO.",
       "metaTitle": "Zestaw do e-roweru 3000W cena, bateria 72V",
       "keywords": {
         "primary": "zestaw do e-roweru 3000w cena",
@@ -635,6 +719,13 @@
           "zestaw do e-roweru 3000w kompatybilność",
           "zestaw do e-roweru 3000w zawartość zestawu"
         ]
+      },
+      "specs": {
+        "power": "3000 W znamionowo / 5000 W szczytowo",
+        "torque": "165 Nm",
+        "battery": "72V 28Ah (2016Wh), ciągłe rozładowanie 80A",
+        "controller": "72V 80A, fala sinusoidalna, programowanie przez Bluetooth",
+        "rim": "Wzmocniona obręcz dwukomorowa, moto 19 cali lub MTB 26/27,5 cala"
       }
     },
     {
@@ -662,6 +753,12 @@
           "manetka gazu cnc montaż",
           "manetka gazu cnc kompatybilność"
         ]
+      },
+      "specs": {
+        "material": "Aluminium 6061-T6 frezowane CNC, anodowane",
+        "bearing": "Podwójnie uszczelnione łożyska kulkowe ze stali nierdzewnej",
+        "connector": "HiGo 3-pin, zalewane i wodoszczelne",
+        "compatibility": "Standardowa kierownica 22 mm (Sur-Ron Light Bee, Talaria Sting, E-Ride, DIY)"
       }
     },
     {
@@ -689,6 +786,14 @@
           "zestaw pedelec 250w zawartość zestawu",
           "zestaw pedelec 250w oryginalny"
         ]
+      },
+      "specs": {
+        "power": "250 W ciągłej mocy znamionowej (certyfikat EN 15194)",
+        "torque": "55 Nm",
+        "cutoffSpeed": "25 km/h (ustawowe odcięcie)",
+        "battery": "36V 14Ah (504Wh), markowe ogniwa litowe z zamkiem na klucz",
+        "sensor": "Precyzyjny czujnik momentu w suporcie (bez niedozwolonej manetki kciukowej)",
+        "display": "Kompaktowy wyświetlacz OLED ze wspomaganiem prowadzenia do 6 km/h"
       }
     },
     {
@@ -716,6 +821,13 @@
           "akumulator 72v 42ah montaż",
           "akumulator 72v 42ah kompatybilność"
         ]
+      },
+      "specs": {
+        "voltage": "72V znamionowo (84V po naładowaniu)",
+        "capacity": "42Ah (3024 Wh)",
+        "cells": "Molicel INR-21700 P42A Grade A",
+        "bms": "150A ciągle / 300A szczytowo, Smart BMS Bluetooth",
+        "weight": "14,8 kg"
       }
     },
     {
@@ -743,6 +855,13 @@
           "torp tc500 montaż",
           "torp tc500 kompatybilność"
         ]
+      },
+      "specs": {
+        "power": "do 25 kW szczytowo (z akumulatorem 72V)",
+        "voltage": "48V–84V znamionowo",
+        "current": "do 500A prądu fazowego",
+        "connectivity": "Bluetooth 5.0 z aplikacją telemetryczną w czasie rzeczywistym",
+        "weight": "1,1 kg"
       }
     },
     {
@@ -3093,7 +3212,7 @@
     {
       "slug": "sur-ron-battery-oem",
       "name": "Sur-Ron Battery (OEM)",
-      "shortDescription": "Sur-Ron Battery (OEM) cena – litowy akumulator trakcyjny (ADR 9) (). Kup w E-MOTO Europe – wysyłka UE, Szwajcaria i Wielka Brytania.",
+      "shortDescription": "Sur-Ron Battery (OEM) cena – litowy akumulator trakcyjny (ADR 9). Kup w E-MOTO Europe – wysyłka UE, Szwajcaria i Wielka Brytania.",
       "description": "Sur-Ron Battery (OEM) to litowy akumulator trakcyjny jako zamiennik i ulepszenie do modeli Sur-Ron. Najważniejsze dane techniczne: Napięcie 60 V / 72 V; Kompatybilność Sur-Ron Light Bee. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Transport towarów niebezpiecznych zgodnie z ADR klasa 9 (UN 3480 / UN 3481). Zamów Sur-Ron Battery (OEM) w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT). Dostawa realizowana jest spedycją z windą załadowczą.",
       "legalNotice": "Towar niebezpieczny ADR klasa 9 (UN 3480 / UN 3481): wysyłka spedycyjna z oznakowaniem niebezpieczeństwa.",
       "specs": {
@@ -3124,7 +3243,7 @@
     {
       "slug": "sur-ron-controller",
       "name": "Sur-Ron Controller",
-      "shortDescription": "Sur-Ron Controller cena – część zamienna i tuningowa (). Kup w E-MOTO Europe – wysyłka UE, Szwajcaria i Wielka Brytania.",
+      "shortDescription": "Sur-Ron Controller cena – część zamienna i tuningowa. Kup w E-MOTO Europe – wysyłka UE, Szwajcaria i Wielka Brytania.",
       "description": "Sur-Ron Controller to część zamienna i tuningowa do elektrycznych pojazdów terenowych Sur-Ron i kompatybilnych platform. Najważniejsze dane techniczne: Kompatybilność Sur-Ron Light Bee. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Chętnie sprawdzimy kompatybilność z Państwa modelem przed wysyłką. Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road). Zamów Sur-Ron Controller w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
       "legalNotice": "Część zamienna i tuningowa do jazdy terenowej. Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road).",
       "specs": {
@@ -3154,7 +3273,7 @@
     {
       "slug": "sur-ron-throttle",
       "name": "Sur-Ron Throttle",
-      "shortDescription": "Sur-Ron Throttle cena – część zamienna i tuningowa (). Kup w E-MOTO Europe – wysyłka UE, Szwajcaria i Wielka Brytania.",
+      "shortDescription": "Sur-Ron Throttle cena – część zamienna i tuningowa. Kup w E-MOTO Europe – wysyłka UE, Szwajcaria i Wielka Brytania.",
       "description": "Sur-Ron Throttle to część zamienna i tuningowa do elektrycznych pojazdów terenowych Sur-Ron i kompatybilnych platform. Najważniejsze dane techniczne: Kompatybilność Sur-Ron Light Bee. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Chętnie sprawdzimy kompatybilność z Państwa modelem przed wysyłką. Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road). Zamów Sur-Ron Throttle w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
       "legalNotice": "Część zamienna i tuningowa do jazdy terenowej. Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road).",
       "specs": {
@@ -6181,7 +6300,7 @@
       "excerpt": "Kup silnik do roweru elektrycznego: centralny, w piaście czy zestaw? Zestawy Bafang od 482 €, zasady pedelec i gotowe rowery z Bosch CX.",
       "category": "Poradnik zakupowy",
       "readTime": "10 min czytania",
-      "content": "Kto chce **kupić silnik do roweru elektrycznego**, wybiera najpierw między silnikiem centralnym, silnikiem w piaście i zestawem do przebudowy. Katalog zawiera zestawy Bafang od 482 €: silnik w piaście za 482 €, silnik centralny BBS01 o mocy 250 W i 80 Nm za 549 € oraz BBS02 o mocy 750 W i 120 Nm za 659 €. Ten poradnik pokazuje, co potrafi każdy typ, które zestawy mają moc pedelecu i kiedy gotowy rower elektryczny z silnikiem centralnym jest lepszym wyborem.\n\n> **Uwaga:** modele w tym artykule to pedelec. Klasyfikacja jako pedelec według EN 15194:2017+A1:2024 (250W, 25 km/h) dotyczy wyłącznie danej wersji na rynek UE. Mocniejsze wersje są przeznaczone wyłącznie do użytku na terenie prywatnym i torach (tylko off-road) i nie są dopuszczone w zakresie obowiązywania niemieckiej StVZO (o ile brak L1e-B CoC). Ceny to ceny sklepowe z 19 % niemieckiego VAT; dane techniczne pochodzą od producenta i mogą się różnić w zależności od wersji i rocznika.\n\n## Kup silnik do roweru elektrycznego: centralny, w piaście czy zestaw do przebudowy? {#bauarten}\n\nSilnik centralny siedzi przy suporcie i napędza łańcuch, silnik w piaście siedzi w piaście koła, zestaw do przebudowy doposaża istniejący rower. Silniki centralne wykorzystują przerzutki roweru; silniki w piaście są prostsze i w katalogu tańsze. Który typ wybierzesz, zależy od terenu, budżetu i roweru wyjściowego.\n\n| Model | Cena | Moc | Moment obrotowy | Typ |\n|---|---|---|---|---|\n| [Bafang BBS01](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) | 549 € | 250 W | 80 Nm | Silnik centralny |\n| [Bafang BBS02](/shop/e-bike-umbausaetze/bafang-bbs02-mid-drive-kit/) | 659 € | 750 W | 120 Nm | Silnik centralny |\n| [Bafang BBSHD](/shop/e-bike-umbausaetze/bafang-bbshd-mid-drive-kit/) | 601 € | 1000 W | 160 Nm | Silnik centralny |\n| [Bafang M620 Ultra](/shop/e-bike-umbausaetze/bafang-m620-ultra-mid-drive-motor/) | 989 € | 1000 W | 160 Nm | Silnik centralny |\n| [Bafang Nabenmotor-Kit](/shop/e-bike-umbausaetze/bafang-hub-motor-kit/) | 482 € | 250 W | b.d. | Silnik w piaście |\n| [250W Pedelec Umbausatz](/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194/) | 689 € | 250 W | 55 Nm | Silnik w piaście |\n\nWedług katalogu tylko zestaw pedelec 250 W podaje EN 15194 i odcięcie przy 25 km/h. Przy Bafang BBS01 (250 W) i zestawie z silnikiem w piaście (250 W) katalog nie podaje takiej informacji; zapytaj o zgodność przed zakupem. Zestawy od 750 do 1 000 W daleko przekraczają limit pedelecu 250 W. Są przeznaczone wyłącznie do użytku na terenie prywatnym i torach (Off-Road only) i nie są dopuszczone w zakresie obowiązywania niemieckiego StVZO (o ile nie ma CoC L1e-B).\n\n> **Uwaga:** pojazdy w tym artykule to motocykle elektryczne, nie pedelec. Przeznaczone wyłącznie do użytku na terenie prywatnym i torach (tylko off-road). Niedopuszczone w zakresie obowiązywania niemieckiej StVZO (o ile brak L1e-B CoC). Ceny to ceny sklepowe z 19 % niemieckiego VAT; dane techniczne pochodzą od producenta i mogą się różnić w zależności od wersji.\n\n## Kup rower elektryczny z silnikiem centralnym: zalety wobec silnika w piaście {#vorteile}\n\nRower elektryczny z silnikiem centralnym wykorzystuje przerzutki jako przełożenie i trzyma ciężar w środku roweru. To pomaga na podjazdach i szlakach. Silnik w piaście jest prostszy i nie korzysta z przerzutek. Na płaskich trasach często wystarcza.\n\nWśród kompletnych rowerów w katalogu silnik centralny jest standardem w droższych modelach: [kup Cube Reaction Hybrid](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) daje Bosch Performance Line CX z 85 Nm za 3 300 €, a [kup Cube Stereo Hybrid](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) kosztuje 3 099 €. Producent wyjaśnia technikę Bosch: [Bosch Performance Line CX](https://www.bosch-ebike.com/en/products/performance-line-cx) (strona producenta, po angielsku), a w wideo [Performance Line CX | Power meets Control](https://www.youtube.com/watch?v=oZDiPHsHXMY) z kanału Bosch eBike Systems.\n\n| Model | Cena | Silnik | Moment obrotowy | Bateria | Waga |\n|---|---|---|---|---|---|\n| [Cube Stereo Hybrid](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) | 3 099 € | Bosch Performance Line CX | 85 Nm | 625–750 Wh | b.d. |\n| [Cube Reaction Hybrid](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) | 3 300 € | Bosch Performance Line CX | 85 Nm | 600–800 Wh | 26,9 kg |\n| [Cube Kathmandu Hybrid](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/) | 3 599 € | Bosch Performance Line CX | 85 Nm | 800 Wh | 27,5 kg |\n| [KTM Macina](/shop/e-bikes-pedelecs/ktm-macina/) | 4 599 € | Bosch Performance Line CX | b.d. | 500–800 Wh | 23,4 kg |\n\n## 120 Nm momentu: kiedy to ma sens? {#drehmoment}\n\n120 Nm momentu ma sens na stromych, luźnych podjazdach w terenie, a na co dzień zwykle jest więcej, niż trzeba. W katalogu Bafang BBS02 daje 120 Nm przy 750 W, rowery Bosch w katalogu 85 Nm przy 250 W. Więcej momentu to większe obciążenie łańcucha i zużycie.\n\nKto chce kupić 120 Nm momentu, wyjaśnia dwie rzeczy: czy 750 W wolno używać na planowanej trasie i czy łańcuch to wytrzyma? Na drogach publicznych obowiązuje limit pedelecu. Wśród modeli 250 W w katalogu ENGWE LE20 podaje 100 Nm (1 306 €); to odpowiedź pedelecu na chęć dużego momentu.\n\n![Wykres słupkowy: moment Bafang BBS01, zestawu 250 W, Bosch CX, ENGWE LE20, BBS02 i BBSHD w niutonometrach](/images/blog/blog-e-bike-motor-kaufen-drehmomentvergleich.webp \"Moment w Nm według katalogu\")\n\n## Rower elektryczny z hamulcem torpedo i silnikiem centralnym {#ruecktritt}\n\nRower elektryczny z hamulcem torpedo i silnikiem centralnym nie jest w katalogu cechą. Żaden model nie ma hamulca torpedo w danych. Kto szuka tej kombinacji, pyta wcześniej, czy któryś model ją oferuje, zamiast ją zakładać.\n\nJeśli hamulec torpedo jest dla ciebie ważny, podaj to w zapytaniu jako warunek obowiązkowy i poproś o pisemne potwierdzenie wyposażenia.\n\n## Przekładnia Pinion i silnik centralny: kombinacja i koszty {#pinion}\n\nKatalog nie ma żadnego roweru elektrycznego z przekładnią Pinion. Nie podajemy więc ceny ani dopłaty. Pinion to przekładnia w okolicy suportu; kto szuka roweru z Pinion i silnikiem centralnym, pyta producenta o model. W naszym asortymencie kombinacja nie jest udokumentowana.\n\n## Ile kosztuje rower elektryczny z silnikiem centralnym? Od taniego do premium {#kosten}\n\nTanim wejściem jest zestaw Bafang od 549 € (BBS01), zestaw do przebudowy pedelec 250 W z baterią kosztuje 689 €, kompletny rower elektryczny z Bosch CX to w katalogu 3 099 € do 4 599 €. Różnica leży w baterii, ramie, gwarancji i pracy montażowej.\n\nJeśli zapłacisz Bitcoinem lub USDT, dostaniesz 5% rabatu od razu w koszyku. Tabela pokazuje oszczędność od ceny produktu, bez wysyłki. Nasz poradnik [kupić rower elektryczny na raty](/magazin/e-bike-auf-raten-kaufen/) wyjaśnia wszystkie formy płatności; nie oferujemy własnej sprzedaży ratalnej.\n\n| Model | Cena | Oszczędność przy 5% | Cena z rabatem krypto |\n|---|---|---|---|\n| Bafang BBS01 | 549 € | 27,45 € | 521,55 € |\n| Bafang BBS02 | 659 € | 32,95 € | 626,05 € |\n| 250W Pedelec Umbausatz | 689 € | 34,45 € | 654,55 € |\n| Cube Stereo Hybrid | 3 099 € | 154,95 € | 2 944,05 € |\n| Cube Reaction Hybrid | 3 300 € | 165 € | 3 135 € |\n\n## Zestaw do przebudowy czy nowy rower elektryczny? Pomoc w decyzji {#umbau}\n\nZestaw do przebudowy opłaca się, jeśli rama jest dobra i potrafisz sam majsterkować. Wejściem jest [kup Bafang BBS01](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) za 549 €; dla klasy pedelec z baterią weź [kup zestaw do przebudowy pedelec 250 W](/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194/) za 689 €. Nowy rower elektryczny opłaca się, jeśli chcesz gwarancji, serwisu i gotowej klasyfikacji pedelecu. Przebudowa jest tańsza, ale wymaga pracy, rodzi pytania o kompatybilność i obowiązek samodzielnego trzymania 250 W i 25 km/h. Więcej w poradniku [zestawy do przebudowy roweru elektrycznego](/magazin/e-bike-umbausaetze/).\n\n- **Rama:** czy suport pasuje do zestawu? Zapytaj o wymiary.\n- **Bateria:** jeśli katalog nie podaje baterii przy zestawach Bafang, nie jest ona automatycznie w komplecie. Wyjaśnij to na piśmie.\n- **Moc:** tylko 250 W i 25 km/h pozostają w zakresie pedelecu.\n- **Hamulce:** zaplanuj mocniejsze hamulce, jeśli używasz więcej momentu.\n- **Gwarancja:** przebudowa może wpłynąć na gwarancję producenta roweru; zapytaj producenta ramy.\n\nPoradnik o właściwej baterii jest pod [kupić baterie do roweru elektrycznego](/magazin/e-bike-akkus-kaufen/). Kto chce przebudować lub kupić rower damski, przeczyta [kupić damski rower elektryczny](/magazin/damen-e-bike-kaufen/). Wszystkie zestawy znajdziesz w kategorii zestawy do przebudowy roweru elektrycznego.\n\n## Wysyłka, rękojmia i zwrot {#service}\n\nDostarczamy do Niemiec, wszystkich państw UE-27 i Szwajcarii; w Niemczech ekspresem lub spedycją z windą załadowczą. Baterie litowe powyżej 100 Wh to towary niebezpieczne: są przewożone zgodnie z ADR klasa 9 (UN 3480 / UN 3481) przez spedycję. Darmowa wysyłka od 199 € dotyczy tylko drobnych części i akcesoriów, nie kompletnych rowerów elektrycznych ani motocykli elektrycznych.\n\nNa co zwrócić uwagę przy spedycji, wyjaśnia nasz artykuł o [wysyłce baterii litowych jako towaru niebezpiecznego ADR klasa 9](/magazin/lithium-akku-kaufen/). Obowiązuje ustawowa gwarancja dwóch lat według niemieckiego BGB. Zwroty reguluje nasza strona [odstąpienia od umowy](/widerruf/): termin wynosi tam czternaście dni od dnia objęcia towaru w posiadanie. Chętnie odpowiemy przez WhatsApp.\n\n## Podsumowanie: który silnik do ciebie pasuje?\n\nNa co dzień i dla klasy pedelec pasuje zestaw pedelec 250 W lub gotowy rower z Bosch CX. Dla terenu na prywatnym gruncie pasują mocne zestawy Bafang. Zawsze sprawdzaj moc, baterię i zgodność przed zamówieniem.\n\n## Najczęstsze pytania o kupno silnika do roweru elektrycznego {#faq}\n\n### Który silnik jest lepszy: centralny czy w piaście?\n\nSilnik centralny wykorzystuje przerzutki i pomaga na podjazdach, silnik w piaście jest prostszy i tańszy. Na szlaki i podjazdy zwykle lepszy jest centralny; na płaskie trasy wystarczy silnik w piaście.\n\n### Czy są tanie rowery elektryczne z silnikiem centralnym?\n\nW katalogu silnik centralny zaczyna się od 549 € jako zestaw Bafang; gotowe rowery z Bosch CX zaczynają się od 3 099 €. Przebudowa jest tańsza, gotowy rower droższy.\n\n### Czy mogę doposażyć rower w silnik centralny?\n\nTak, zestawem do przebudowy, jeśli suport pasuje. Na drogę musisz zostać przy 250 W i 25 km/h; mocne zestawy są tylko na teren prywatny.\n\n### Czy jest zgodny jako pedelec według EN 15194?\n\nTylko modele 250 W z odcięciem przy 25 km/h. W katalogu zestaw pedelec 250 W podaje EN 15194; przy innych zestawach zapytaj o zgodność.\n\n### Czy model jest zgodny z pedelec według EN 15194?\n\nModele w tym artykule podają 250 W i 25 km/h. Klasyfikacja jako pedelec według EN 15194:2017+A1:2024 (250W, 25 km/h) dotyczy wyłącznie danej wersji na rynek UE. Mocniejsze wersje są przeznaczone wyłącznie do użytku na terenie prywatnym i torach (tylko off-road) i nie są dopuszczone w zakresie obowiązywania niemieckiej StVZO (o ile brak L1e-B CoC).",
+      "content": "Kto chce **kupić silnik do roweru elektrycznego**, wybiera najpierw między silnikiem centralnym, silnikiem w piaście i zestawem do przebudowy. Katalog zawiera zestawy Bafang od 482 €: silnik w piaście za 482 €, silnik centralny BBS01 o mocy 250 W i 80 Nm za 549 € oraz BBS02 o mocy 750 W i 120 Nm za 659 €. Ten poradnik pokazuje, co potrafi każdy typ, które zestawy mają moc pedelecu i kiedy gotowy rower elektryczny z silnikiem centralnym jest lepszym wyborem.\n\n> **Uwaga:** modele w tym artykule to pedelec. Klasyfikacja jako pedelec według EN 15194:2017+A1:2024 (250W, 25 km/h) dotyczy wyłącznie danej wersji na rynek UE. Mocniejsze wersje są przeznaczone wyłącznie do użytku na terenie prywatnym i torach (tylko off-road) i nie są dopuszczone w zakresie obowiązywania niemieckiej StVZO (o ile brak L1e-B CoC). Ceny to ceny sklepowe z 19 % niemieckiego VAT; dane techniczne pochodzą od producenta i mogą się różnić w zależności od wersji i rocznika.\n\n## Kup silnik do roweru elektrycznego: centralny, w piaście czy zestaw do przebudowy? {#bauarten}\n\nSilnik centralny siedzi przy suporcie i napędza łańcuch, silnik w piaście siedzi w piaście koła, zestaw do przebudowy doposaża istniejący rower. Silniki centralne wykorzystują przerzutki roweru; silniki w piaście są prostsze i w katalogu tańsze. Który typ wybierzesz, zależy od terenu, budżetu i roweru wyjściowego.\n\n| Model | Cena | Moc | Moment obrotowy | Typ |\n|---|---|---|---|---|\n| [Bafang BBS01](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) | 549 € | 250 W | 80 Nm | Silnik centralny |\n| [Bafang BBS02](/shop/e-bike-umbausaetze/bafang-bbs02-mid-drive-kit/) | 659 € | 750 W | 120 Nm | Silnik centralny |\n| [Bafang BBSHD](/shop/e-bike-umbausaetze/bafang-bbshd-mid-drive-kit/) | 601 € | 1000 W | 160 Nm | Silnik centralny |\n| [Bafang M620 Ultra](/shop/e-bike-umbausaetze/bafang-m620-ultra-mid-drive-motor/) | 989 € | 1000 W | 160 Nm | Silnik centralny |\n| [Bafang Nabenmotor-Kit](/shop/e-bike-umbausaetze/bafang-hub-motor-kit/) | 482 € | 250 W | b.d. | Silnik w piaście |\n| [250W Pedelec Umbausatz](/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194/) | 689 € | 250 W | 55 Nm | Silnik w piaście |\n\nWedług katalogu tylko zestaw pedelec 250 W podaje EN 15194 i odcięcie przy 25 km/h. Przy Bafang BBS01 (250 W) i zestawie z silnikiem w piaście (250 W) katalog nie podaje takiej informacji; zapytaj o zgodność przed zakupem. Zestawy od 750 do 1 000 W daleko przekraczają limit pedelecu 250 W. Są przeznaczone wyłącznie do użytku na terenie prywatnym i torach (Off-Road only) i nie są dopuszczone w zakresie obowiązywania niemieckiego StVZO (o ile nie ma CoC L1e-B).\n\n> **Uwaga:** pojazdy w tym artykule to motocykle elektryczne, nie pedelec. Przeznaczone wyłącznie do użytku na terenie prywatnym i torach (tylko off-road). Niedopuszczone w zakresie obowiązywania niemieckiej StVZO (o ile brak L1e-B CoC). Ceny to ceny sklepowe z 19 % niemieckiego VAT; dane techniczne pochodzą od producenta i mogą się różnić w zależności od wersji.\n\n## Kup rower elektryczny z silnikiem centralnym: zalety wobec silnika w piaście {#vorteile}\n\nRower elektryczny z silnikiem centralnym wykorzystuje przerzutki jako przełożenie i trzyma ciężar w środku roweru. To pomaga na podjazdach i szlakach. Silnik w piaście jest prostszy i nie korzysta z przerzutek. Na płaskich trasach często wystarcza.\n\nWśród kompletnych rowerów w katalogu silnik centralny jest standardem w droższych modelach: [kup Cube Reaction Hybrid](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) daje Bosch Performance Line CX z 85 Nm za 3 300 €, a [kup Cube Stereo Hybrid](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) kosztuje 3 099 €. Producent wyjaśnia technikę Bosch: [Bosch Performance Line CX](https://www.bosch-ebike.com/en/products/performance-line-cx) (strona producenta, po angielsku), a w wideo [Performance Line CX | Power meets Control](https://www.youtube.com/watch?v=oZDiPHsHXMY) z kanału Bosch eBike Systems.\n\n| Model | Cena | Silnik | Moment obrotowy | Bateria | Waga |\n|---|---|---|---|---|---|\n| [Cube Stereo Hybrid](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) | 3 099 € | Bosch Performance Line CX | 85 Nm | 625–750 Wh | b.d. |\n| [Cube Reaction Hybrid](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) | 3 300 € | Bosch Performance Line CX | 85 Nm | 600–800 Wh | 26,9 kg |\n| [Cube Kathmandu Hybrid](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/) | 3 599 € | Bosch Performance Line CX | 85 Nm | 800 Wh | 27,5 kg |\n| [KTM Macina](/shop/e-bikes-pedelecs/ktm-macina/) | 4 599 € | Bosch Performance Line CX | b.d. | 500–800 Wh | 23,4 kg |\n\n## 120 Nm momentu: kiedy to ma sens? {#drehmoment}\n\n120 Nm momentu ma sens na stromych, luźnych podjazdach w terenie, a na co dzień zwykle jest więcej, niż trzeba. W katalogu Bafang BBS02 daje 120 Nm przy 750 W, rowery Bosch w katalogu 85 Nm przy 250 W. Więcej momentu to większe obciążenie łańcucha i zużycie.\n\nKto chce kupić 120 Nm momentu, wyjaśnia dwie rzeczy: czy 750 W wolno używać na planowanej trasie i czy łańcuch to wytrzyma? Na drogach publicznych obowiązuje limit pedelecu. Wśród modeli 250 W w katalogu ENGWE LE20 podaje 100 Nm (1 306 €); to odpowiedź pedelecu na chęć dużego momentu.\n\n![Wykres słupkowy: moment Bafang BBS01, zestawu 250 W, Bosch CX, ENGWE LE20, BBS02 i BBSHD w niutonometrach](/images/blog/blog-e-bike-motor-kaufen-drehmomentvergleich.webp \"Moment w Nm według katalogu\")\n\n## Rower elektryczny z hamulcem torpedo i silnikiem centralnym {#ruecktritt}\n\nRower elektryczny z hamulcem torpedo i silnikiem centralnym nie jest w katalogu cechą. Żaden model nie ma hamulca torpedo w danych. Kto szuka tej kombinacji, pyta wcześniej, czy któryś model ją oferuje, zamiast ją zakładać.\n\nJeśli hamulec torpedo jest dla ciebie ważny, podaj to w zapytaniu jako warunek obowiązkowy i poproś o pisemne potwierdzenie wyposażenia.\n\n## Przekładnia Pinion i silnik centralny: kombinacja i koszty {#pinion}\n\nKatalog nie ma żadnego roweru elektrycznego z przekładnią Pinion. Nie podajemy więc ceny ani dopłaty. Pinion to przekładnia w okolicy suportu; kto szuka roweru z Pinion i silnikiem centralnym, pyta producenta o model. W naszym asortymencie kombinacja nie jest udokumentowana.\n\n## Ile kosztuje rower elektryczny z silnikiem centralnym? Od taniego do premium {#kosten}\n\nTanim wejściem jest zestaw Bafang od 549 € (BBS01), zestaw do przebudowy pedelec 250 W z baterią kosztuje 689 €, kompletny rower elektryczny z Bosch CX to w katalogu 3 099 € do 4 599 €. Różnica leży w baterii, ramie, gwarancji i pracy montażowej.\n\nJeśli zapłacisz Bitcoinem lub USDT, dostaniesz 5% rabatu od razu w koszyku. Tabela pokazuje oszczędność od ceny produktu, bez wysyłki. Nasz poradnik [kupić rower elektryczny na raty](/magazin/e-bike-auf-raten-kaufen/) wyjaśnia wszystkie formy płatności; nie oferujemy własnej sprzedaży ratalnej.\n\n| Model | Cena | Oszczędność przy 5% | Cena z rabatem krypto |\n|---|---|---|---|\n| Bafang BBS01 | 549 € | 27,45 € | 521,55 € |\n| Bafang BBS02 | 659 € | 32,95 € | 626,05 € |\n| 250W Pedelec Umbausatz | 689 € | 34,45 € | 654,55 € |\n| Cube Stereo Hybrid | 3 099 € | 154,95 € | 2 944,05 € |\n| Cube Reaction Hybrid | 3 300 € | 165 € | 3 135 € |\n\n## Zestaw do przebudowy czy nowy rower elektryczny? Pomoc w decyzji {#umbau}\n\nZestaw do przebudowy opłaca się, jeśli rama jest dobra i potrafisz sam majsterkować. Wejściem jest [kup Bafang BBS01](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) za 549 €; dla klasy pedelec z baterią weź [kup zestaw do przebudowy pedelec 250 W](/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194/) za 689 €. Nowy rower elektryczny opłaca się, jeśli chcesz gwarancji, serwisu i gotowej klasyfikacji pedelecu. Przebudowa jest tańsza, ale wymaga pracy, rodzi pytania o kompatybilność i obowiązek samodzielnego trzymania 250 W i 25 km/h. Więcej w poradniku [zestawy do przebudowy roweru elektrycznego](/magazin/best-ebike-conversion-kit/).\n\n- **Rama:** czy suport pasuje do zestawu? Zapytaj o wymiary.\n- **Bateria:** jeśli katalog nie podaje baterii przy zestawach Bafang, nie jest ona automatycznie w komplecie. Wyjaśnij to na piśmie.\n- **Moc:** tylko 250 W i 25 km/h pozostają w zakresie pedelecu.\n- **Hamulce:** zaplanuj mocniejsze hamulce, jeśli używasz więcej momentu.\n- **Gwarancja:** przebudowa może wpłynąć na gwarancję producenta roweru; zapytaj producenta ramy.\n\nPoradnik o właściwej baterii jest pod [kupić baterie do roweru elektrycznego](/magazin/e-bike-akkus-kaufen/). Kto chce przebudować lub kupić rower damski, przeczyta [kupić damski rower elektryczny](/magazin/damen-e-bike-kaufen/). Wszystkie zestawy znajdziesz w kategorii zestawy do przebudowy roweru elektrycznego.\n\n## Wysyłka, rękojmia i zwrot {#service}\n\nDostarczamy do Niemiec, wszystkich państw UE-27 i Szwajcarii; w Niemczech ekspresem lub spedycją z windą załadowczą. Baterie litowe powyżej 100 Wh to towary niebezpieczne: są przewożone zgodnie z ADR klasa 9 (UN 3480 / UN 3481) przez spedycję. Darmowa wysyłka od 199 € dotyczy tylko drobnych części i akcesoriów, nie kompletnych rowerów elektrycznych ani motocykli elektrycznych.\n\nNa co zwrócić uwagę przy spedycji, wyjaśnia nasz artykuł o [wysyłce baterii litowych jako towaru niebezpiecznego ADR klasa 9](/magazin/lithium-akku-kaufen/). Obowiązuje ustawowa gwarancja dwóch lat według niemieckiego BGB. Zwroty reguluje nasza strona [odstąpienia od umowy](/widerruf/): termin wynosi tam czternaście dni od dnia objęcia towaru w posiadanie. Chętnie odpowiemy przez WhatsApp.\n\n## Podsumowanie: który silnik do ciebie pasuje?\n\nNa co dzień i dla klasy pedelec pasuje zestaw pedelec 250 W lub gotowy rower z Bosch CX. Dla terenu na prywatnym gruncie pasują mocne zestawy Bafang. Zawsze sprawdzaj moc, baterię i zgodność przed zamówieniem.\n\n## Najczęstsze pytania o kupno silnika do roweru elektrycznego {#faq}\n\n### Który silnik jest lepszy: centralny czy w piaście?\n\nSilnik centralny wykorzystuje przerzutki i pomaga na podjazdach, silnik w piaście jest prostszy i tańszy. Na szlaki i podjazdy zwykle lepszy jest centralny; na płaskie trasy wystarczy silnik w piaście.\n\n### Czy są tanie rowery elektryczne z silnikiem centralnym?\n\nW katalogu silnik centralny zaczyna się od 549 € jako zestaw Bafang; gotowe rowery z Bosch CX zaczynają się od 3 099 €. Przebudowa jest tańsza, gotowy rower droższy.\n\n### Czy mogę doposażyć rower w silnik centralny?\n\nTak, zestawem do przebudowy, jeśli suport pasuje. Na drogę musisz zostać przy 250 W i 25 km/h; mocne zestawy są tylko na teren prywatny.\n\n### Czy jest zgodny jako pedelec według EN 15194?\n\nTylko modele 250 W z odcięciem przy 25 km/h. W katalogu zestaw pedelec 250 W podaje EN 15194; przy innych zestawach zapytaj o zgodność.\n\n### Czy model jest zgodny z pedelec według EN 15194?\n\nModele w tym artykule podają 250 W i 25 km/h. Klasyfikacja jako pedelec według EN 15194:2017+A1:2024 (250W, 25 km/h) dotyczy wyłącznie danej wersji na rynek UE. Mocniejsze wersje są przeznaczone wyłącznie do użytku na terenie prywatnym i torach (tylko off-road) i nie są dopuszczone w zakresie obowiązywania niemieckiej StVZO (o ile brak L1e-B CoC).",
       "imageAlt": "Grafika do zakupu silnika do roweru elektrycznego: silnik w piaście 482 €, Bafang BBS01 549 € i BBS02 659 € według katalogu"
     },
     {
@@ -6208,7 +6327,7 @@
       "excerpt": "Najlepszy zestaw do przebudowy roweru: piasta czy centralny, 250 W czy off-road, zestawy od 482 €, zasady UE i UK oraz zawartość zestawu.",
       "category": "Poradnik zakupowy",
       "readTime": "10 min czytania",
-      "content": "**Najlepszy zestaw do przebudowy roweru** to taki, który pasuje do twojej ramy, zastosowania i prawa w miejscu jazdy. W katalogu zestawy kosztują od 482 € (silnik w piaście Bafang) do 1 590 € (pakiet 3 000 W). Na drogę nadaje się tylko konfiguracja 250 W z odcięciem przy 25 km/h (15,5 mph w Wielkiej Brytanii). Ten poradnik porównuje zestawy, zawartość i to, co sprawdzić przed zamówieniem.\n\n> **Uwaga:** modele w tym artykule to pedelec. Klasyfikacja jako pedelec według EN 15194:2017+A1:2024 (250W, 25 km/h) dotyczy wyłącznie danej wersji na rynek UE. Mocniejsze wersje są przeznaczone wyłącznie do użytku na terenie prywatnym i torach (tylko off-road) i nie są dopuszczone w zakresie obowiązywania niemieckiej StVZO (o ile brak L1e-B CoC). Ceny to ceny sklepowe z 19 % niemieckiego VAT; dane techniczne pochodzą od producenta i mogą się różnić w zależności od wersji i rocznika.\n\n## Najlepszy zestaw do przebudowy: jak wybrać? {#choose}\n\nWybieraj w czterech krokach: ustal, gdzie jeździsz, sprawdź dopasowanie do ramy i koła, wybierz piastę lub silnik centralny i potwierdź zawartość pudełka. Zestaw, który nie pasuje lub przekracza limit, nigdy nie jest najlepszy, choćby był mocny.\n\n- **Miejsce:** droga publiczna czy teren prywatny decydują o zestawie.\n- **Rama:** typ suportu dla centralnego, szerokość zabudowy dla piasty.\n- **Bateria:** napięcie i pojemność muszą pasować do sterownika.\n- **Hamulce:** więcej prędkości i wagi wymaga mocniejszego hamowania.\n- **Zawartość:** silnik, sterownik, wyświetlacz, czujniki i bateria nie zawsze są w komplecie.\n\n| Model | Cena | Moc | Moment obrotowy | Typ |\n|---|---|---|---|---|\n| [Bafang Hub Motor Kit](/shop/e-bike-umbausaetze/bafang-hub-motor-kit/) | 482 € | 250 W | b.d. | Silnik w piaście |\n| [Bafang BBS01](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) | 549 € | 250 W | 80 Nm | Silnik centralny |\n| [250W Pedelec Kit (EN 15194)](/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194/) | 689 € | 250 W | 55 Nm | Pakiet |\n\n„b.d.” oznacza, że katalog nie podaje wartości. Tylko zestaw pedelec 250 W figuruje z EN 15194, odcięciem przy 25 km/h i czujnikiem momentu. Katalog nie mówi, czy Bafang BBS01 lub zestaw w piaście mają baterię: zapytaj przed zamówieniem. Ceny to ceny sklepowe z niemieckim VAT.\n\n## Zestaw w piaście czy centralny? {#hub-mid}\n\nZestaw w piaście zastępuje koło i montuje się łatwiej; centralny siedzi przy suporcie i używa twoich przerzutek. Piasta pasuje do płaskich dojazdów z małą pracą. Centralny lepiej podjeżdża i trzyma wagę w środku, ale bardziej obciąża łańcuch.\n\nJeśli chcesz [kup silnik w piaście Bafang](/shop/e-bike-umbausaetze/bafang-hub-motor-kit/), kosztuje 482 € za 250 W przy 36 lub 48 V. [Zestaw Bafang BBS01](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) to centralny 250 W za 549 € z 80 Nm. Porównanie z gotowymi rowerami jest w poradniku [kupić silnik do roweru elektrycznego](/magazin/e-bike-motor-kaufen-mittelmotor/).\n\nJak zbudowany jest i jak montuje się zestaw z silnikiem centralnym, pokazuje film [Bafang 1,000W & 250W eBike conversion kit review II BBS01, BBSHD](https://www.youtube.com/watch?v=pYwigfka7_M) z kanału Schematix (po angielsku). BBS01 z filmu to wersja 250 W, którą znajdziesz też w naszym katalogu.\n\n## Zestaw pedelec 250 W czy off-road: różnica prawna {#legal}\n\nW UE klasa pedelec to 250 W znamionowej mocy ciągłej i 25 km/h według EN 15194. Powyżej rower nie jest pedelekiem. Dotyczy to gotowego roweru, niezależnie od zestawu.\n\nW Wielkiej Brytanii rower elektryczny nie może przekraczać 250 watów ciągłych, a wspomaganie musi kończyć się przy 15,5 mph; inaczej jest motocyklem lub motorowerem z homologacją, ubezpieczeniem i prawem jazdy. Wyjaśnia to GOV.UK: [Electric bikes: licensing, tax and insurance](https://www.gov.uk/electric-bike-rules) (po angielsku). Mocniejsze zestawy są wyłącznie na teren prywatny i tory (Off-Road only) i niedopuszczone w zakresie niemieckiego StVZO (o ile nie ma CoC L1e-B). Niemiecki zapis limitu 250 W jest w [§ 1 StVG](https://www.gesetze-im-internet.de/stvg/__1.html) (po niemiecku).\n\n| Model | Cena | Moc | Moment obrotowy | Typ |\n|---|---|---|---|---|\n| [Bafang BBSHD](/shop/e-bike-umbausaetze/bafang-bbshd-mid-drive-kit/) | 601 € | 1000 W | 160 Nm | Silnik centralny |\n| [Bafang BBS02](/shop/e-bike-umbausaetze/bafang-bbs02-mid-drive-kit/) | 659 € | 750 W | 120 Nm | Silnik centralny |\n| [Bafang M620 Ultra](/shop/e-bike-umbausaetze/bafang-m620-ultra-mid-drive-motor/) | 989 € | 1000 W | 160 Nm | Silnik centralny |\n| [Hyper Drive 2000W](/shop/e-bike-umbausaetze/hyper-drive-2000w-motor-52v-akku-bundle/) | 995 € | 2000 W | 125 Nm | Pakiet |\n| [Ultra Drive 3000W](/shop/e-bike-umbausaetze/ultra-drive-3000w-motor-72v-batterie-bundle/) | 1 590 € | 3000 W | 165 Nm | Pakiet |\n\nJeśli chcesz [kup Bafang BBS02](/shop/e-bike-umbausaetze/bafang-bbs02-mid-drive-kit/), kosztuje 659 € za 750 W i 120 Nm: znacznie powyżej 250 W, traktuj go jako zestaw off-road.\n\nW UE reguluje to [rozporządzenie (UE) nr 168/2013](https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32013R0168): rowery ze wspomaganiem do 250 W maksymalnej trwałej mocy znamionowej, których wspomaganie wyłącza się najpóźniej przy 25 km/h, nie podlegają temu rozporządzeniu. Mocniejszy zestaw, jak BBS02 o mocy 750 W, zmienia rower w pojazd kategorii L, który bez homologacji typu nie może jeździć po drogach publicznych.\n\n## Co jest w zestawie i ile kosztuje? {#cost}\n\nZestawy zaczynają się od 482 € i rosną z mocą i baterią. Zestaw pedelec 250 W za 689 € podaje baterię 504 Wh, czujnik momentu i wyświetlacz OLED. Same zestawy silnikowe Bafang nie wymieniają baterii: zaplanuj pasujący pakiet i ładowarkę.\n\nOsobny [wyświetlacz Bafang](/shop/e-bike-umbausaetze/bafang-e-bike-display/) kosztuje 111 € i pokazuje prędkość, baterię i poziom wspomagania na silnikach Bafang centralnych i w piaście. Sprawdź, czy twój zestaw już go nie ma. Baterie trakcyjne powyżej 100 Wh to towar niebezpieczny (ADR klasy 9, UN 3480 / UN 3481) wysyłany spedycją.\n\nJeśli zapłacisz Bitcoinem lub USDT, dostaniesz 5% rabatu od razu w koszyku. Tabela pokazuje oszczędność od ceny produktu, bez wysyłki. Nasz poradnik [kupić rower elektryczny na raty](/magazin/e-bike-auf-raten-kaufen/) wyjaśnia wszystkie formy płatności; nie oferujemy własnej sprzedaży ratalnej.\n\n| Model | Cena | Oszczędność przy 5% | Cena z rabatem krypto |\n|---|---|---|---|\n| Bafang Hub Motor Kit | 482 € | 24,10 € | 457,90 € |\n| Bafang BBS01 | 549 € | 27,45 € | 521,55 € |\n| Bafang BBS02 | 659 € | 32,95 € | 626,05 € |\n| 250W Pedelec Kit | 689 € | 34,45 € | 654,55 € |\n| Bafang Display | 111 € | 5,55 € | 105,45 € |\n\n![Wykres słupkowy: ceny zestawu w piaście Bafang, BBS01, BBS02 i zestawu pedelec 250 W w euro](/images/blog/blog-best-ebike-conversion-kit-preisvergleich.webp \"Ceny zestawów w € według katalogu\")\n\n## Montaż i częste błędy {#install}\n\nMontuj zestaw na czystej, sprawnej ramie w tej kolejności: zdejmij stare części, zamontuj silnik, poprowadź przewody, przymocuj baterię, potem sprawdź hamulce i wspomaganie. Bez doświadczenia idź do warsztatu. Luźny silnik i przytrzaśnięty przewód to częste wczesne usterki.\n\n- **Złe dopasowanie:** zamówienie bez pomiaru suportu lub haków.\n- **Słabe hamulce:** stare klocki przy cięższym i szybszym rowerze.\n- **Przewody:** przytrzaśnięte lub trące przy kierownicy.\n- **Woda:** otwarte złącza w deszczu.\n- **Limity:** ustawienie sterownika tak, by rower przekraczał 250 W lub 25 km/h na drodze.\n\nWięcej o typach w poradniku [zestawy do przebudowy](/magazin/e-bike-umbausaetze/), a o baterii w [kupić baterie do roweru elektrycznego](/magazin/e-bike-akkus-kaufen/). Wszystkie zestawy są w [kategorii zestawów do przebudowy](/shop/e-bike-umbausaetze/).\n\n## Zestaw czy nowy rower elektryczny? {#kit-or-new}\n\nZestaw opłaca się, jeśli rower jest dobry i lubisz majsterkować. Nowy rower opłaca się dla jednej gwarancji, jednego serwisu i gotowej klasyfikacji pedelec. Porównaj koszt całkowity (zestaw, bateria, ładowarka, hamulce, montaż) z ceną gotowego roweru.\n\n## Wysyłka, rękojmia i zwrot {#service}\n\nDostarczamy do Niemiec, wszystkich państw UE-27 i Szwajcarii; w Niemczech ekspresem lub spedycją z windą załadowczą. Baterie litowe powyżej 100 Wh to towary niebezpieczne: są przewożone zgodnie z ADR klasa 9 (UN 3480 / UN 3481) przez spedycję. Darmowa wysyłka od 199 € dotyczy tylko drobnych części i akcesoriów, nie kompletnych rowerów elektrycznych ani motocykli elektrycznych.\n\nNa co zwrócić uwagę przy spedycji, wyjaśnia nasz artykuł o [wysyłce baterii litowych jako towaru niebezpiecznego ADR klasa 9](/magazin/lithium-akku-kaufen/). Obowiązuje ustawowa gwarancja dwóch lat według niemieckiego BGB. Zwroty reguluje nasza strona [odstąpienia od umowy](/widerruf/): termin wynosi tam czternaście dni od dnia objęcia towaru w posiadanie. Chętnie odpowiemy przez WhatsApp.\n\n## Podsumowanie: jak znaleźć najlepszy zestaw do przebudowy\n\nAby znaleźć najlepszy zestaw do przebudowy roweru, zacznij od miejsca jazdy. Na drogę wybierz 250 W i sprawdź zasady; na terenie prywatnym możliwe są mocniejsze zestawy. Potem potwierdź dopasowanie, baterię i zawartość.\n\n## Najczęstsze pytania: najlepszy zestaw do przebudowy roweru {#faq}\n\n### Jaki jest najlepszy zestaw do przebudowy roweru?\n\nNie ma jednego dla wszystkich. Dla klasy pedelec wymieniony jest zestaw 250 W z EN 15194 za 689 €; piasta i BBS01 też mają 250 W, zapytaj o zgodność.\n\n### Czy zestaw pasuje do każdego roweru?\n\nNie. Centralne wymagają zgodnego suportu, piasty właściwej szerokości i rozmiaru koła. Zmierz najpierw lub zapytaj w warsztacie.\n\n### Czy zestaw 250 W jest dozwolony na drodze?\n\nTylko jeśli gotowy rower spełnia zasady: 250 W znamionowej mocy ciągłej i odcięcie przy 25 km/h. Sam opis silnika nie wystarcza.\n\n### Czy bateria jest w zestawie?\n\nZestaw pedelec 250 W ją podaje. Przy samych zestawach Bafang katalog jej nie wymienia: zapytaj.\n\n### Czy model jest zgodny z pedelec według EN 15194?\n\nModele w tym artykule podają 250 W i 25 km/h. Klasyfikacja jako pedelec według EN 15194:2017+A1:2024 (250W, 25 km/h) dotyczy wyłącznie danej wersji na rynek UE. Mocniejsze wersje są przeznaczone wyłącznie do użytku na terenie prywatnym i torach (tylko off-road) i nie są dopuszczone w zakresie obowiązywania niemieckiej StVZO (o ile brak L1e-B CoC).",
+      "content": "**Najlepszy zestaw do przebudowy roweru** to taki, który pasuje do twojej ramy, zastosowania i prawa w miejscu jazdy. W katalogu zestawy kosztują od 482 € (silnik w piaście Bafang) do 1 590 € (pakiet 3 000 W). Na drogę nadaje się tylko konfiguracja 250 W z odcięciem przy 25 km/h (15,5 mph w Wielkiej Brytanii). Ten poradnik porównuje zestawy, zawartość i to, co sprawdzić przed zamówieniem.\n\n> **Uwaga:** modele w tym artykule to pedelec. Klasyfikacja jako pedelec według EN 15194:2017+A1:2024 (250W, 25 km/h) dotyczy wyłącznie danej wersji na rynek UE. Mocniejsze wersje są przeznaczone wyłącznie do użytku na terenie prywatnym i torach (tylko off-road) i nie są dopuszczone w zakresie obowiązywania niemieckiej StVZO (o ile brak L1e-B CoC). Ceny to ceny sklepowe z 19 % niemieckiego VAT; dane techniczne pochodzą od producenta i mogą się różnić w zależności od wersji i rocznika.\n\n## Najlepszy zestaw do przebudowy: jak wybrać? {#choose}\n\nWybieraj w czterech krokach: ustal, gdzie jeździsz, sprawdź dopasowanie do ramy i koła, wybierz piastę lub silnik centralny i potwierdź zawartość pudełka. Zestaw, który nie pasuje lub przekracza limit, nigdy nie jest najlepszy, choćby był mocny.\n\n- **Miejsce:** droga publiczna czy teren prywatny decydują o zestawie.\n- **Rama:** typ suportu dla centralnego, szerokość zabudowy dla piasty.\n- **Bateria:** napięcie i pojemność muszą pasować do sterownika.\n- **Hamulce:** więcej prędkości i wagi wymaga mocniejszego hamowania.\n- **Zawartość:** silnik, sterownik, wyświetlacz, czujniki i bateria nie zawsze są w komplecie.\n\n| Model | Cena | Moc | Moment obrotowy | Typ |\n|---|---|---|---|---|\n| [Bafang Hub Motor Kit](/shop/e-bike-umbausaetze/bafang-hub-motor-kit/) | 482 € | 250 W | b.d. | Silnik w piaście |\n| [Bafang BBS01](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) | 549 € | 250 W | 80 Nm | Silnik centralny |\n| [250W Pedelec Kit (EN 15194)](/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194/) | 689 € | 250 W | 55 Nm | Pakiet |\n\n„b.d.” oznacza, że katalog nie podaje wartości. Tylko zestaw pedelec 250 W figuruje z EN 15194, odcięciem przy 25 km/h i czujnikiem momentu. Katalog nie mówi, czy Bafang BBS01 lub zestaw w piaście mają baterię: zapytaj przed zamówieniem. Ceny to ceny sklepowe z niemieckim VAT.\n\n## Zestaw w piaście czy centralny? {#hub-mid}\n\nZestaw w piaście zastępuje koło i montuje się łatwiej; centralny siedzi przy suporcie i używa twoich przerzutek. Piasta pasuje do płaskich dojazdów z małą pracą. Centralny lepiej podjeżdża i trzyma wagę w środku, ale bardziej obciąża łańcuch.\n\nJeśli chcesz [kup silnik w piaście Bafang](/shop/e-bike-umbausaetze/bafang-hub-motor-kit/), kosztuje 482 € za 250 W przy 36 lub 48 V. [Zestaw Bafang BBS01](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) to centralny 250 W za 549 € z 80 Nm. Porównanie z gotowymi rowerami jest w poradniku [kupić silnik do roweru elektrycznego](/magazin/e-bike-motor-kaufen-mittelmotor/).\n\nJak zbudowany jest i jak montuje się zestaw z silnikiem centralnym, pokazuje film [Bafang 1,000W & 250W eBike conversion kit review II BBS01, BBSHD](https://www.youtube.com/watch?v=pYwigfka7_M) z kanału Schematix (po angielsku). BBS01 z filmu to wersja 250 W, którą znajdziesz też w naszym katalogu.\n\n## Zestaw pedelec 250 W czy off-road: różnica prawna {#legal}\n\nW UE klasa pedelec to 250 W znamionowej mocy ciągłej i 25 km/h według EN 15194. Powyżej rower nie jest pedelekiem. Dotyczy to gotowego roweru, niezależnie od zestawu.\n\nW Wielkiej Brytanii rower elektryczny nie może przekraczać 250 watów ciągłych, a wspomaganie musi kończyć się przy 15,5 mph; inaczej jest motocyklem lub motorowerem z homologacją, ubezpieczeniem i prawem jazdy. Wyjaśnia to GOV.UK: [Electric bikes: licensing, tax and insurance](https://www.gov.uk/electric-bike-rules) (po angielsku). Mocniejsze zestawy są wyłącznie na teren prywatny i tory (Off-Road only) i niedopuszczone w zakresie niemieckiego StVZO (o ile nie ma CoC L1e-B). Niemiecki zapis limitu 250 W jest w [§ 1 StVG](https://www.gesetze-im-internet.de/stvg/__1.html) (po niemiecku).\n\n| Model | Cena | Moc | Moment obrotowy | Typ |\n|---|---|---|---|---|\n| [Bafang BBSHD](/shop/e-bike-umbausaetze/bafang-bbshd-mid-drive-kit/) | 601 € | 1000 W | 160 Nm | Silnik centralny |\n| [Bafang BBS02](/shop/e-bike-umbausaetze/bafang-bbs02-mid-drive-kit/) | 659 € | 750 W | 120 Nm | Silnik centralny |\n| [Bafang M620 Ultra](/shop/e-bike-umbausaetze/bafang-m620-ultra-mid-drive-motor/) | 989 € | 1000 W | 160 Nm | Silnik centralny |\n| [Hyper Drive 2000W](/shop/e-bike-umbausaetze/hyper-drive-2000w-motor-52v-akku-bundle/) | 995 € | 2000 W | 125 Nm | Pakiet |\n| [Ultra Drive 3000W](/shop/e-bike-umbausaetze/ultra-drive-3000w-motor-72v-batterie-bundle/) | 1 590 € | 3000 W | 165 Nm | Pakiet |\n\nJeśli chcesz [kup Bafang BBS02](/shop/e-bike-umbausaetze/bafang-bbs02-mid-drive-kit/), kosztuje 659 € za 750 W i 120 Nm: znacznie powyżej 250 W, traktuj go jako zestaw off-road.\n\nW UE reguluje to [rozporządzenie (UE) nr 168/2013](https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32013R0168): rowery ze wspomaganiem do 250 W maksymalnej trwałej mocy znamionowej, których wspomaganie wyłącza się najpóźniej przy 25 km/h, nie podlegają temu rozporządzeniu. Mocniejszy zestaw, jak BBS02 o mocy 750 W, zmienia rower w pojazd kategorii L, który bez homologacji typu nie może jeździć po drogach publicznych.\n\n## Co jest w zestawie i ile kosztuje? {#cost}\n\nZestawy zaczynają się od 482 € i rosną z mocą i baterią. Zestaw pedelec 250 W za 689 € podaje baterię 504 Wh, czujnik momentu i wyświetlacz OLED. Same zestawy silnikowe Bafang nie wymieniają baterii: zaplanuj pasujący pakiet i ładowarkę.\n\nOsobny [wyświetlacz Bafang](/shop/e-bike-umbausaetze/bafang-e-bike-display/) kosztuje 111 € i pokazuje prędkość, baterię i poziom wspomagania na silnikach Bafang centralnych i w piaście. Sprawdź, czy twój zestaw już go nie ma. Baterie trakcyjne powyżej 100 Wh to towar niebezpieczny (ADR klasy 9, UN 3480 / UN 3481) wysyłany spedycją.\n\nJeśli zapłacisz Bitcoinem lub USDT, dostaniesz 5% rabatu od razu w koszyku. Tabela pokazuje oszczędność od ceny produktu, bez wysyłki. Nasz poradnik [kupić rower elektryczny na raty](/magazin/e-bike-auf-raten-kaufen/) wyjaśnia wszystkie formy płatności; nie oferujemy własnej sprzedaży ratalnej.\n\n| Model | Cena | Oszczędność przy 5% | Cena z rabatem krypto |\n|---|---|---|---|\n| Bafang Hub Motor Kit | 482 € | 24,10 € | 457,90 € |\n| Bafang BBS01 | 549 € | 27,45 € | 521,55 € |\n| Bafang BBS02 | 659 € | 32,95 € | 626,05 € |\n| 250W Pedelec Kit | 689 € | 34,45 € | 654,55 € |\n| Bafang Display | 111 € | 5,55 € | 105,45 € |\n\n![Wykres słupkowy: ceny zestawu w piaście Bafang, BBS01, BBS02 i zestawu pedelec 250 W w euro](/images/blog/blog-best-ebike-conversion-kit-preisvergleich.webp \"Ceny zestawów w € według katalogu\")\n\n## Montaż i częste błędy {#install}\n\nMontuj zestaw na czystej, sprawnej ramie w tej kolejności: zdejmij stare części, zamontuj silnik, poprowadź przewody, przymocuj baterię, potem sprawdź hamulce i wspomaganie. Bez doświadczenia idź do warsztatu. Luźny silnik i przytrzaśnięty przewód to częste wczesne usterki.\n\n- **Złe dopasowanie:** zamówienie bez pomiaru suportu lub haków.\n- **Słabe hamulce:** stare klocki przy cięższym i szybszym rowerze.\n- **Przewody:** przytrzaśnięte lub trące przy kierownicy.\n- **Woda:** otwarte złącza w deszczu.\n- **Limity:** ustawienie sterownika tak, by rower przekraczał 250 W lub 25 km/h na drodze.\n\nWięcej o typach w poradniku [zestawy do przebudowy](/magazin/e-bike-motor-kaufen-mittelmotor/), a o baterii w [kupić baterie do roweru elektrycznego](/magazin/e-bike-akkus-kaufen/). Wszystkie zestawy są w [kategorii zestawów do przebudowy](/shop/e-bike-umbausaetze/).\n\n## Zestaw czy nowy rower elektryczny? {#kit-or-new}\n\nZestaw opłaca się, jeśli rower jest dobry i lubisz majsterkować. Nowy rower opłaca się dla jednej gwarancji, jednego serwisu i gotowej klasyfikacji pedelec. Porównaj koszt całkowity (zestaw, bateria, ładowarka, hamulce, montaż) z ceną gotowego roweru.\n\n## Wysyłka, rękojmia i zwrot {#service}\n\nDostarczamy do Niemiec, wszystkich państw UE-27 i Szwajcarii; w Niemczech ekspresem lub spedycją z windą załadowczą. Baterie litowe powyżej 100 Wh to towary niebezpieczne: są przewożone zgodnie z ADR klasa 9 (UN 3480 / UN 3481) przez spedycję. Darmowa wysyłka od 199 € dotyczy tylko drobnych części i akcesoriów, nie kompletnych rowerów elektrycznych ani motocykli elektrycznych.\n\nNa co zwrócić uwagę przy spedycji, wyjaśnia nasz artykuł o [wysyłce baterii litowych jako towaru niebezpiecznego ADR klasa 9](/magazin/lithium-akku-kaufen/). Obowiązuje ustawowa gwarancja dwóch lat według niemieckiego BGB. Zwroty reguluje nasza strona [odstąpienia od umowy](/widerruf/): termin wynosi tam czternaście dni od dnia objęcia towaru w posiadanie. Chętnie odpowiemy przez WhatsApp.\n\n## Podsumowanie: jak znaleźć najlepszy zestaw do przebudowy\n\nAby znaleźć najlepszy zestaw do przebudowy roweru, zacznij od miejsca jazdy. Na drogę wybierz 250 W i sprawdź zasady; na terenie prywatnym możliwe są mocniejsze zestawy. Potem potwierdź dopasowanie, baterię i zawartość.\n\n## Najczęstsze pytania: najlepszy zestaw do przebudowy roweru {#faq}\n\n### Jaki jest najlepszy zestaw do przebudowy roweru?\n\nNie ma jednego dla wszystkich. Dla klasy pedelec wymieniony jest zestaw 250 W z EN 15194 za 689 €; piasta i BBS01 też mają 250 W, zapytaj o zgodność.\n\n### Czy zestaw pasuje do każdego roweru?\n\nNie. Centralne wymagają zgodnego suportu, piasty właściwej szerokości i rozmiaru koła. Zmierz najpierw lub zapytaj w warsztacie.\n\n### Czy zestaw 250 W jest dozwolony na drodze?\n\nTylko jeśli gotowy rower spełnia zasady: 250 W znamionowej mocy ciągłej i odcięcie przy 25 km/h. Sam opis silnika nie wystarcza.\n\n### Czy bateria jest w zestawie?\n\nZestaw pedelec 250 W ją podaje. Przy samych zestawach Bafang katalog jej nie wymienia: zapytaj.\n\n### Czy model jest zgodny z pedelec według EN 15194?\n\nModele w tym artykule podają 250 W i 25 km/h. Klasyfikacja jako pedelec według EN 15194:2017+A1:2024 (250W, 25 km/h) dotyczy wyłącznie danej wersji na rynek UE. Mocniejsze wersje są przeznaczone wyłącznie do użytku na terenie prywatnym i torach (tylko off-road) i nie są dopuszczone w zakresie obowiązywania niemieckiej StVZO (o ile brak L1e-B CoC).",
       "imageAlt": "Grafika o najlepszym zestawie do przebudowy: piasta 482 €, BBS01 549 €, zestaw 250 W 689 € według katalogu"
     }
   ],
@@ -6425,7 +6544,8 @@
     "ticketId": "ID zgłoszenia:",
     "waFast": "Bezpośredni kontakt przez WhatsApp",
     "defCompany": "Twoja firma",
-    "defName": "Zainteresowany"
+    "defName": "Zainteresowany",
+    "sendError": "Błąd połączenia podczas wysyłania. Spróbuj ponownie."
   },
   "metaPages": {
     "about": {

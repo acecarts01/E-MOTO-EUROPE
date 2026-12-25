@@ -2,9 +2,9 @@
 
 import React from 'react';
 import { Link } from '@/src/i18n/routing';
-import { SITE, SHOP, CONTACT, PRODUCTS, POSTS } from '@/src/config/site';
+import { SHOP, PRODUCTS, POSTS } from '@/src/config/site-client';
 import { SmartImage } from '@/src/components/SmartImage';
-import { useI18n, useCart } from '@/src/lib/cart-context';
+import { useI18n } from '@/src/lib/cart-context';
 import { ProductAddToCart } from '@/app/[locale]/shop/[category]/[slug]/ProductAddToCart';
 import {
   ShieldCheck,
@@ -19,9 +19,8 @@ import {
   BatteryCharging
 } from 'lucide-react';
 
-export function ProductClient({ slug }: { slug: string }) {
-  const { t, locale } = useI18n();
-  const { addItem } = useCart();
+export function ProductClient({ slug, related }: { slug: string; related: string[] }) {
+  const { t } = useI18n();
 
   // Find the base product data
   const baseProduct = PRODUCTS.find(p => p.slug === slug);
@@ -35,9 +34,11 @@ export function ProductClient({ slug }: { slug: string }) {
   const product = {
     ...baseProduct,
     name: loc.name || baseProduct.name,
-    shortDescription: loc.shortDescription || baseProduct.shortDescription,
-    description: loc.description || baseProduct.description,
-    legalNotice: loc.legalNotice || baseProduct.legalNotice,
+    // sent in full by the page, already with its German fallback
+    shortDescription: loc.shortDescription || '',
+    description: loc.description || '',
+    legalNotice: loc.legalNotice || '',
+    images: (loc.images || baseProduct.images) as string[],
   };
 
   // Find localized categories for the breadcrumb
@@ -45,9 +46,10 @@ export function ProductClient({ slug }: { slug: string }) {
   const locCat = localizedCategories.find((lc: any) => lc.slug === product.category) || ({} as any);
   const categoryName = locCat.name || product.categoryName;
 
-  const relatedProducts = PRODUCTS.filter(p => p.slug !== product.slug && p.category === product.category).slice(0, 3).map(rp => {
+  // Parts that fit this product (or the bikes a part fits) first, then the next models of the category
+  const relatedProducts = related.map(s => PRODUCTS.find(p => p.slug === s)).filter(p => !!p).map(rp => {
     const rLoc = localizedProducts.find((lp: any) => lp.slug === rp.slug) || ({} as any);
-    return { ...rp, name: rLoc.name || rp.name };
+    return { ...rp, name: rLoc.name || rp.name, categoryName: localizedCategories.find((lc: any) => lc.slug === rp.category)?.name || rp.categoryName };
   });
 
   const guidePosts = POSTS.filter((gp: any) => (gp.related || []).includes(product.slug)).slice(0, 4).map((gp: any) => {
@@ -84,6 +86,7 @@ export function ProductClient({ slug }: { slug: string }) {
                 src={product.images[0]}
                 alt={product.name}
                 priority={true}
+                sizes="(max-width: 1024px) 100vw, 720px"
                 aspectRatio="4/3"
               />
               <div className="absolute top-4 left-4 bg-[#285FE8] text-white text-xs font-mono font-bold px-3 py-1 rounded shadow-lg">
@@ -99,6 +102,7 @@ export function ProductClient({ slug }: { slug: string }) {
                     <SmartImage
                       src={img}
                       alt={`${product.name} View ${i + 1}`}
+                      sizes="(max-width: 1024px) 33vw, 240px"
                       aspectRatio="4/3"
                     />
                   </div>
@@ -160,7 +164,7 @@ export function ProductClient({ slug }: { slug: string }) {
                 <div className="flex justify-between items-center text-[11px] text-slate-400 font-mono uppercase tracking-tight">
                   <span>{t.product?.vatNotice || SHOP.priceSuffix}</span>
                   <span className="text-amber-400 font-bold">
-                    Krypto: €{(product.price * 0.95).toFixed(2)}
+                    {(t.product as any)?.cryptoPrice || 'Krypto'}: €{(product.price * 0.95).toFixed(2)}
                   </span>
                 </div>
               </div>
@@ -203,7 +207,7 @@ export function ProductClient({ slug }: { slug: string }) {
               </h2>
 
               <div className="divide-y divide-white/5 text-[11px] font-mono">
-                {Object.entries((loc.specs || product.specs) as Record<string, string>).map(([key, val]) => (
+                {Object.entries((loc.specs || {}) as Record<string, string>).map(([key, val]) => (
                   <div key={key} className="py-2.5 flex justify-between gap-6">
                     <span className="text-slate-400 uppercase tracking-tighter shrink-0">{t.product?.specLabels?.[key] || key}:</span>
                     <span className="text-white text-right font-semibold break-words min-w-0">{val}</span>
@@ -270,6 +274,7 @@ export function ProductClient({ slug }: { slug: string }) {
                     <SmartImage
                       src={rel.images[0]}
                       alt={rel.name}
+                      sizes="96px"
                       aspectRatio="1/1"
                     />
                   </div>

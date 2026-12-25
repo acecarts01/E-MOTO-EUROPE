@@ -13,7 +13,7 @@ import {
   ShieldAlert,
   Truck
 } from 'lucide-react';
-import { SITE, CONTACT } from '@/src/config/site';
+import { SITE, CONTACT } from '@/src/config/site-client';
 import { useCart } from '@/src/lib/cart-context';
 import { Link } from '@/src/i18n/routing';
 

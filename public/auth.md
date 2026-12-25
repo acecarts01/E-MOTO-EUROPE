@@ -12,10 +12,11 @@ No authentication required. All resources are publicly accessible.
 | Blog & Legal Guides | https://emoto-europe.com/magazin/ |
 | FAQ | https://emoto-europe.com/faq/ |
 | Wholesale Portal | https://emoto-europe.com/wholesale/ |
-| Products API | https://emoto-europe.com/api/products |
-| Categories API | https://emoto-europe.com/api/categories |
-| Search API | https://emoto-europe.com/api/search |
-| MCP Streamable Server | https://emoto-europe.com/api/mcp |
+| Products API | https://emoto-europe.com/api/products/ |
+| Categories API | https://emoto-europe.com/api/categories/ |
+| Search API | https://emoto-europe.com/api/search/ |
+| Search for agents (Markdown) | https://emoto-europe.com/.well-known/search?q={query} |
+| MCP Streamable Server | https://emoto-europe.com/api/mcp/ |
 
 ## Authentication
 

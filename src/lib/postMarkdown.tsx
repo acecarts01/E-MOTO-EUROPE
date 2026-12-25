@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link } from '@/src/i18n/routing';
+import { Link, routing } from '@/src/i18n/routing';
 import { SmartImage } from '@/src/components/SmartImage';
 
 /**
@@ -99,8 +99,10 @@ function renderInline(text: string, keyPrefix: string): React.ReactNode[] {
       const href = m[3];
       const label = m[2];
       if (href.startsWith('/')) {
+        // Pages with a translated address are looked up without the trailing slash
+        const bare = href.length > 1 ? href.replace(/\/$/, '') : href;
         nodes.push(
-          <Link key={key} href={href as any} className="text-[#7FA8FF] underline underline-offset-2 hover:text-white">
+          <Link key={key} href={(bare in routing.pathnames ? bare : href) as any} className="text-[#7FA8FF] underline underline-offset-2 hover:text-white">
             {label}
           </Link>
         );
@@ -162,7 +164,7 @@ export function PostContent({ content }: { content: string }) {
     if (img) {
       blocks.push(
         <figure key={k++} className="my-2 rounded-xl overflow-hidden border border-white/10 bg-[#0B0D14]">
-          <SmartImage src={img[2]} alt={img[1]} aspectRatio="16/9" />
+          <SmartImage src={img[2]} alt={img[1]} sizes="(max-width: 896px) 100vw, 736px" aspectRatio="16/9" />
           {img[3] ? <figcaption className="px-4 py-2 text-[11px] font-mono text-slate-400">{img[3]}</figcaption> : null}
         </figure>
       );

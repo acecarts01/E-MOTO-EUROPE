@@ -1,50 +1,47 @@
 {
-  "$schema": "https://agentskills.io/schema/v0.2.0/index.json",
-  "name": "E-MOTO EUROPE",
-  "url": "https://emoto-europe.com",
-  "description": "Europas Spezialist für High-Performance E-Motos, Umbausätze & Custom Upgrades",
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
   "skills": [
     {
       "name": "search-products",
-      "type": "commerce",
-      "description": "Search products by keyword, category, or price",
-      "url": "https://emoto-europe.com/api/mcp",
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "type": "skill-md",
+      "description": "Search the E-MOTO EUROPE catalogue (e-motos, e-bikes, conversion kits, batteries, parts, protective gear) by keyword, category or maximum price.",
+      "url": "/.well-known/agent-skills/search-products/SKILL.md",
+      "digest": "sha256:8eff72ffba83ecc57097652b0f59f50e09481dd0bbc2473955adbd850849c6ae"
     },
     {
       "name": "browse-catalog",
-      "type": "navigation",
-      "description": "Browse the full product catalog by category",
-      "url": "https://emoto-europe.com/shop/",
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "type": "skill-md",
+      "description": "Browse the full E-MOTO EUROPE catalogue by category, in ten languages.",
+      "url": "/.well-known/agent-skills/browse-catalog/SKILL.md",
+      "digest": "sha256:8cba52ac87b6901998375e5612a19d242f1339c6d57a751c2db4f997eaf9be8d"
     },
     {
       "name": "order-draft",
-      "type": "commerce",
-      "description": "Create a prefilled order draft. Human completes the order.",
-      "url": "https://emoto-europe.com/api/mcp",
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "type": "skill-md",
+      "description": "Prepare an order draft with totals and a WhatsApp link. A person checks and completes the order; nothing is charged.",
+      "url": "/.well-known/agent-skills/order-draft/SKILL.md",
+      "digest": "sha256:655b7495ba696f6f44891010a37b8235ab12bdb65cb506c75fcb33f9e177abe5"
     },
     {
       "name": "wholesale-inquiry",
-      "type": "commerce",
-      "description": "Wholesale pricing tiers and bulk ordering",
-      "url": "https://emoto-europe.com/wholesale/",
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "type": "skill-md",
+      "description": "Find E-MOTO EUROPE trade terms for workshops, dealers and race teams.",
+      "url": "/.well-known/agent-skills/wholesale-inquiry/SKILL.md",
+      "digest": "sha256:47f846f3851c50366f7fe32b1c9ab0cb9bd3792e17e5ae0ef59e491381abfce6"
     },
     {
       "name": "product-education",
-      "type": "content",
-      "description": "Educational blog and StVZO legal guidance",
-      "url": "https://emoto-europe.com/magazin/",
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "type": "skill-md",
+      "description": "Read guides on pedelec and off-road rules, batteries, conversion kits and choosing an e-moto or e-bike.",
+      "url": "/.well-known/agent-skills/product-education/SKILL.md",
+      "digest": "sha256:c481510a201808c5c01ed05e39a72252e1a4b425a8961062cc4729e639590a8a"
     },
     {
       "name": "contact",
-      "type": "support",
-      "description": "Contact German engineering support for questions",
-      "url": "https://emoto-europe.com/contact/",
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "type": "skill-md",
+      "description": "Reach the E-MOTO EUROPE team with a technical, order or shipping question.",
+      "url": "/.well-known/agent-skills/contact/SKILL.md",
+      "digest": "sha256:90a6c98b86803b37c62756d061bf9a76afca54955c59a10831215106072bd2ec"
     }
   ]
 }

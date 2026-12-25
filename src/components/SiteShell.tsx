@@ -1,19 +1,31 @@
 'use client';
 
-import React, { useState } from 'react';
-import { CartProvider } from '@/src/lib/cart-context';
+import React, { useEffect, useState } from 'react';
+import dynamic from 'next/dynamic';
+import { CartProvider, useCart } from '@/src/lib/cart-context';
 import { AnnouncementBar } from '@/src/components/AnnouncementBar';
 import { Nav } from '@/src/components/Nav';
 import { Footer } from '@/src/components/Footer';
-import { CartDrawer } from '@/src/components/CartDrawer';
 import { ChatHub } from '@/src/components/ChatHub';
 import { CookieBanner } from '@/src/components/CookieBanner';
-import { SearchModal } from '@/src/components/SearchModal';
-import { ReviewPopupToast } from '@/src/components/ReviewPopupToast';
 import { useTranslations } from 'next-intl';
+
+// Closed until the visitor opens them (or, for the review note, until it is due), so their code is not
+// part of the first page load.
+const CartDrawer = dynamic(() => import('@/src/components/CartDrawer').then((m) => m.CartDrawer), { ssr: false });
+const SearchModal = dynamic(() => import('@/src/components/SearchModal').then((m) => m.SearchModal), { ssr: false });
+const ReviewPopupToast = dynamic(() => import('@/src/components/ReviewPopupToast').then((m) => m.ReviewPopupToast), { ssr: false });
+
+function LazyCart() {
+  const { isCartOpen } = useCart();
+  const [used, setUsed] = useState(false);
+  useEffect(() => { if (isCartOpen) setUsed(true); }, [isCartOpen]);
+  return used || isCartOpen ? <CartDrawer /> : null;
+}
 
 export function SiteShell({ children, locale, messages }: { children: React.ReactNode, locale: string, messages: any }) {
   const [searchOpen, setSearchOpen] = useState(false);
+  const [searchUsed, setSearchUsed] = useState(false);
   const t = useTranslations('nav');
 
   return (
@@ -32,7 +44,7 @@ export function SiteShell({ children, locale, messages }: { children: React.Reac
         <AnnouncementBar />
 
         {/* Global Navigation */}
-        <Nav onOpenSearch={() => setSearchOpen(true)} />
+        <Nav onOpenSearch={() => { setSearchUsed(true); setSearchOpen(true); }} />
 
         {/* Main Viewport Content */}
         <main id="main" className="flex-1">
@@ -43,7 +55,7 @@ export function SiteShell({ children, locale, messages }: { children: React.Reac
         <Footer />
 
         {/* Slide-over Cart Drawer */}
-        <CartDrawer />
+        <LazyCart />
 
         {/* Live Chat Hub (Native GDPR Compliant) */}
         <ChatHub />
@@ -55,7 +67,7 @@ export function SiteShell({ children, locale, messages }: { children: React.Reac
         <ReviewPopupToast />
 
         {/* Client-side Instant Search Modal */}
-        <SearchModal isOpen={searchOpen} onClose={() => setSearchOpen(false)} />
+        {searchUsed && <SearchModal isOpen={searchOpen} onClose={() => setSearchOpen(false)} />}
 
       </div>
     </CartProvider>

@@ -1,0 +1,16 @@
+{
+  "protocol_version": "1.0",
+  "organization": {
+    "name": "E-MOTO EUROPE",
+    "domain": "emoto-europe.com",
+    "logo_uri": "https://emoto-europe.com/favicon.png"
+  },
+  "web": {},
+  "apis": [
+    {
+      "type": "mcp",
+      "url": "https://emoto-europe.com/api/mcp/",
+      "description": "Search the catalogue, read product data and shop policies, and prepare an order draft that a person completes. No sign-in, no payment."
+    }
+  ]
+}

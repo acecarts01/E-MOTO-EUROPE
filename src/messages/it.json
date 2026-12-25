@@ -77,7 +77,7 @@
       "categories": "CATEGORIE",
       "categoriesSub": "E-moto · E-bike · Kit",
       "shipping": "SPEDIZIONE",
-      "shippingValue": "UE-27 + CH",
+      "shippingValue": "UE-27 + CH + UK",
       "shippingSub": "Express e corriere",
       "crypto": "SCONTO CRYPTO",
       "cryptoSub": "BTC e USDT"
@@ -248,7 +248,8 @@
       "cutoffSpeed": "Velocità di cut-off",
       "sensor": "Sensore",
       "cooling": "Raffreddamento"
-    }
+    },
+    "cryptoPrice": "Cripto"
   },
   "aboutPage": {
     "breadcrumb": "Chi siamo",
@@ -267,7 +268,22 @@
     "adrTitle": "3. Logistica certificata per merci pericolose ADR classe 9",
     "adrText": "Le batterie di trazione sopra i 100 Wh sono merci pericolose di classe 9 (UN 3480/3481). Spediamo esclusivamente in imballaggi 4G certificati UN, con imbottitura in vermiculite ignifuga e corrieri specializzati (Dachser, Schenker).",
     "diffTitle": "4. I nostri 4 punti di forza",
-    "milestonesTitle": "5. Tappe fondamentali"
+    "milestonesTitle": "5. Tappe fondamentali",
+    "advantage": "Vantaggio",
+    "differentiation": [
+      "Dati misurati e verificati da TÜV e ingegneri al posto di promesse di marketing (potenza continua reale e potenza di picco)",
+      "Logistica certificata per merci pericolose ADR classe 9, con preavviso telefonico del corriere e sponda idraulica",
+      "Separazione chiara: pedelec da 250W conformi a EN 15194 da una parte, mezzi sportivi off-road dall’altra, spiegata con trasparenza",
+      "Officina specializzata propria in Baviera per diagnostica delle batterie, mappatura dei controller e ricambi"
+    ],
+    "milestones": [
+      "Nasce la sede di sviluppo e officina a Freising, vicino a Monaco di Baviera, dedicata ai motori elettrici brushless ad alte prestazioni.",
+      "Entra in funzione il primo banco prova fisso (dyno) per verificare la potenza continua reale e le curve termiche sotto carico.",
+      "Certificazione della logistica ADR per merci pericolose (classe 9) per spedire in tutta Europa batterie di trazione oltre 1000 Wh.",
+      "La gamma si amplia con e-dirt bike pronte per la gara (ETM, Strike, componenti Sur-Ron/Talaria) e controller FOC a onda sinusoidale.",
+      "Lancio del kit di conversione pedelec da 250W conforme alla norma europea EN 15194:2017+A1:2024.",
+      "Apertura del portale all’ingrosso B2B e del catalogo europeo automatizzato per agenti (MCP e agent commerce)."
+    ]
   },
   "contactPage": {
     "breadcrumb": "Contatti",
@@ -291,7 +307,8 @@
     "directPhone": "Linea diretta dell'officina",
     "directWhatsapp": "Concierge WhatsApp",
     "directEmail": "Assistenza ticket via e-mail",
-    "directAddress": "Officina e centro prove, Monaco"
+    "directAddress": "Officina e centro prove, Monaco",
+    "openingHours": "Lun–ven 09:00–18:00 CET (consulenza telefonica e officina)"
   },
   "faqPage": {
     "breadcrumb": "FAQ",
@@ -366,7 +383,13 @@
     "emailLabel": "E-mail aziendale",
     "phoneLabel": "Numero di telefono",
     "volumeLabel": "Volume annuo stimato di motorizzazioni / pacchi batteria",
-    "submitBtn": "Richiedi le condizioni per rivenditori"
+    "submitBtn": "Richiedi le condizioni per rivenditori",
+    "tier1Label": "Livello 1 · Officina",
+    "tier1Text": "Per officine locali che hanno bisogno di componenti solo ogni tanto.",
+    "tier2Label": "Livello 2 · Partner Pro",
+    "tier2Text": "Per rivenditori specializzati e gestori commerciali di flotte e-MTB.",
+    "tier3Label": "Livello 3 · Distributore",
+    "tier3Text": "Per grossisti e partner OEM che acquistano a pallet."
   },
   "cart": {
     "title": "Il Tuo Carrello",
@@ -398,7 +421,12 @@
     "ageFull": "Confermo di avere almeno 16 anni e riconosco che i veicoli e i kit di conversione oltre 250 W possono essere utilizzati solo su terreni privati o piste (off-road only).",
     "free": "Gratuita",
     "cryptoLine": "Sconto cripto (pagando in cripto):",
-    "regularTotal": "Totale ordinario:"
+    "regularTotal": "Totale ordinario:",
+    "freeReached": "Spedizione pacchi gratuita raggiunta! (da 199 €)",
+    "freeGap": "Ancora {amount} € per la spedizione gratuita",
+    "cryptoSaved": "Prezzo cripto (5% di risparmio):",
+    "submitOrder": "Invia l’ordine",
+    "removeItem": "Rimuovi {name} dal carrello"
   },
   "checkout": {
     "step1": "Dati di contatto",
@@ -495,37 +523,67 @@
       "slug": "komplette-e-motos",
       "name": "E-moto e dirt bike complete",
       "description": "Moto elettriche off-road Sur-Ron, Talaria, Stark Varg, KTM e altre, esclusivamente per terreni privati e piste.",
-      "legalStatus": "Esclusivamente attrezzatura sportiva fuoristrada (non ammessa nell'ambito di applicazione della StVZO)"
+      "legalStatus": "Esclusivamente attrezzatura sportiva fuoristrada (non ammessa nell'ambito di applicazione della StVZO)",
+      "subcategories": [
+        "E-dirt bike ad alta potenza (72V fino a 12 kW)",
+        "Pit bike e cross per ragazzi",
+        "E-moto enduro e trail"
+      ]
     },
     {
       "slug": "e-bike-umbausaetze",
       "name": "Kit di conversione e motori",
       "description": "Kit con motore centrale o nel mozzo, display e bundle, dal kit pedelec 250 W alla trasmissione off-road.",
-      "legalStatus": "Differenziato: 250 W conforme StVZO / 1000 W–5000 W attrezzatura sportiva fuoristrada"
+      "legalStatus": "Differenziato: 250 W conforme StVZO / 1000 W–5000 W attrezzatura sportiva fuoristrada",
+      "subcategories": [
+        "Kit pedelec 250W StVZO (EN 15194)",
+        "Motori posteriori 1000W–2000W a coppia elevata",
+        "Kit off-road estremi 3000W–5000W"
+      ]
     },
     {
       "slug": "akkus-ladetechnik",
       "name": "Batterie e caricabatterie (ADR 9)",
       "description": "Batterie di trazione al litio con BMS smart, spedite come merci pericolose ADR classe 9 (UN 3480 / UN 3481).",
-      "legalStatus": "Merci pericolose ADR classe 9 (UN 3480 / UN 3481), spedizione con corriere"
+      "legalStatus": "Merci pericolose ADR classe 9 (UN 3480 / UN 3481), spedizione con corriere",
+      "subcategories": [
+        "Batterie 52V e 60V per tubo obliquo e borsa telaio",
+        "Batterie di trazione 72V ad alta corrente (Molicel / Samsung)",
+        "Caricabatterie rapidi in alluminio CNC (fino a 15A)"
+      ]
     },
     {
       "slug": "komponenten-drivetrain",
       "name": "Componenti, trasmissione e cockpit",
       "description": "Controller, acceleratori e componenti di trasmissione per Sur-Ron, Talaria e progetti personalizzati.",
-      "legalStatus": "Ricambi fuoristrada e per il tuning"
+      "legalStatus": "Ricambi fuoristrada e per il tuning",
+      "subcategories": [
+        "Acceleratori CNC e cablaggi HiGo",
+        "Controller FOC a onda sinusoidale (programmabili)",
+        "Bracci di coppia tagliati al laser e corone"
+      ]
     },
     {
       "slug": "sicherheitsausruestung",
       "name": "Protezioni e accessori",
       "description": "Caschi, stivali, protezioni e collari di Fox, Alpinestars, Leatt e altri marchi.",
-      "legalStatus": "Equipaggiamento protettivo omologato ECE e testato TÜV"
+      "legalStatus": "Equipaggiamento protettivo omologato ECE e testato TÜV",
+      "subcategories": [
+        "Caschi integrali ECE 22.06 e protezioni",
+        "Fari LED e frecce con omologazione E",
+        "Portamoto rinforzati per gancio traino (fino a 100 kg)"
+      ]
     },
     {
       "slug": "e-bikes-pedelecs",
       "name": "E-bike e pedelec",
       "description": "E-MTB, bici trekking, cargo e urbane. Pedelec conformi a EN 15194:2017+A1:2024 (250 W, 25 km/h).",
-      "legalStatus": "Classificazione pedelec secondo EN 15194:2017+A1:2024 (250 W, 25 km/h) solo per la rispettiva versione UE"
+      "legalStatus": "Classificazione pedelec secondo EN 15194:2017+A1:2024 (250 W, 25 km/h) solo per la rispettiva versione UE",
+      "subcategories": [
+        "E-mountain bike e full suspended",
+        "Bici da trekking, città e cargo",
+        "Fat bike e bici pieghevoli"
+      ]
     }
   ],
   "products": [
@@ -554,6 +612,15 @@
           "kit bici elettrica 2000w compatibilità",
           "kit bici elettrica 2000w contenuto"
         ]
+      },
+      "specs": {
+        "power": "2000 W di picco / 1500 W nominali",
+        "torque": "125 Nm",
+        "battery": "52V 20Ah (1040Wh) con Smart BMS da 50A",
+        "topSpeed": "circa 55–60 km/h (off-road, senza limitazione)",
+        "range": "fino a 75 km secondo la modalità",
+        "weight": "Motore 6,8 kg, batteria 5,2 kg",
+        "compatibility": "Battuta posteriore 135 mm (MTB standard, sgancio rapido / perno avvitato)"
       }
     },
     {
@@ -581,6 +648,15 @@
           "etm rtr sport potenza",
           "etm rtr sport velocità massima"
         ]
+      },
+      "specs": {
+        "power": "8000 W di picco",
+        "torque": "280 Nm alla ruota posteriore",
+        "battery": "72V 35Ah al litio ad alta corrente (2520Wh)",
+        "topSpeed": "circa 85 km/h",
+        "suspension": "Forcella rovesciata 200 mm completamente regolabile + ammortizzatore Fastace con leveraggio",
+        "brakes": "Freni idraulici a 4 pistoncini con dischi da 220 mm",
+        "weight": "59 kg in ordine di marcia"
       }
     },
     {
@@ -608,6 +684,14 @@
           "strike shadow potenza",
           "strike shadow velocità massima"
         ]
+      },
+      "specs": {
+        "power": "7000 W di picco",
+        "torque": "250 Nm",
+        "battery": "72V 32Ah, celle Samsung 50E (2304Wh)",
+        "topSpeed": "circa 80 km/h",
+        "frame": "Telaio perimetrale forgiato in alluminio aeronautico T6",
+        "weight": "56 kg in totale"
       }
     },
     {
@@ -615,7 +699,7 @@
       "name": "Kit ULTRA-DRIVE motore 3000 W e batteria 72 V",
       "shortDescription": "Motore nel mozzo posteriore da 3000 W abbinato a una batteria da 72 V ad alta corrente termicamente stabile, controller programmabile e accessori.",
       "description": "Il pacchetto prestazionale definitivo per le tue trasformazioni. Comprende un robusto motore ad alta potenza da 3000 W con monitoraggio della temperatura, un’imponente batteria di trazione da 72 V con celle ad alta corrente, un controller sinusoidale programmabile da 80 A con recupero, un display a colori e bracci di reazione tagliati al laser. Configurazione puramente fuoristrada. Trasporto di merci pericolose secondo ADR classe 9.",
-      "legalNotice": "Esclusivamente per uso su proprietà privata e piste (solo fuoristrada). Non ammesso nell’ambito di applicazione della StVZO tedesca.",
+      "legalNotice": "Merce pericolosa ADR classe 9 (UN 3480 / UN 3481): spedizione con corriere e etichettatura di pericolo. Esclusivamente per uso su proprietà privata e piste (solo fuoristrada). Non ammesso nell’ambito di applicazione della StVZO tedesca.",
       "metaTitle": "Kit bici elettrica 3000W prezzo – 72V",
       "keywords": {
         "primary": "kit bici elettrica 3000w prezzo",
@@ -635,6 +719,13 @@
           "kit bici elettrica 3000w compatibilità",
           "kit bici elettrica 3000w contenuto"
         ]
+      },
+      "specs": {
+        "power": "3000 W nominali / 5000 W di picco",
+        "torque": "165 Nm",
+        "battery": "72V 28Ah (2016Wh), scarica continua 80A",
+        "controller": "72V 80A a onda sinusoidale, programmabile via Bluetooth",
+        "rim": "Cerchio rinforzato a doppia parete, moto da 19 pollici o MTB da 26/27,5 pollici"
       }
     },
     {
@@ -662,6 +753,12 @@
           "acceleratore cnc compatibilità",
           "acceleratore cnc contenuto"
         ]
+      },
+      "specs": {
+        "material": "Alluminio 6061-T6 lavorato CNC, anodizzato",
+        "bearing": "Cuscinetti a sfere in acciaio inox a doppia tenuta",
+        "connector": "HiGo a 3 poli, sigillato e impermeabile",
+        "compatibility": "Manubrio standard 22 mm (Sur-Ron Light Bee, Talaria Sting, E-Ride, DIY)"
       }
     },
     {
@@ -689,6 +786,14 @@
           "kit bici elettrica 250w montaggio",
           "kit bici elettrica 250w compatibilità"
         ]
+      },
+      "specs": {
+        "power": "250 W nominali continui (certificato EN 15194)",
+        "torque": "55 Nm",
+        "cutoffSpeed": "25 km/h (limite di legge)",
+        "battery": "36V 14Ah (504Wh), celle al litio di marca con serratura a chiave",
+        "sensor": "Sensore di coppia preciso nel movimento centrale (senza acceleratore a pollice non conforme)",
+        "display": "Display OLED compatto con assistenza alla spinta fino a 6 km/h"
       }
     },
     {
@@ -716,6 +821,13 @@
           "batteria 72v 42ah recensione",
           "batteria 72v 42ah montaggio"
         ]
+      },
+      "specs": {
+        "voltage": "72V nominali (84V a piena carica)",
+        "capacity": "42Ah (3024 Wh)",
+        "cells": "Molicel INR-21700 P42A Grade A",
+        "bms": "150A continui / 300A di picco, Smart BMS Bluetooth",
+        "weight": "14,8 kg"
       }
     },
     {
@@ -743,6 +855,13 @@
           "torp tc500 recensione",
           "torp tc500 montaggio"
         ]
+      },
+      "specs": {
+        "power": "fino a 25 kW di picco (con batteria da 72V)",
+        "voltage": "48V–84V nominali",
+        "current": "fino a 500A di corrente di fase",
+        "connectivity": "Bluetooth 5.0 con app di telemetria in tempo reale",
+        "weight": "1,1 kg"
       }
     },
     {
@@ -3090,7 +3209,7 @@
     {
       "slug": "sur-ron-battery-oem",
       "name": "Sur-Ron Battery (OEM)",
-      "shortDescription": "Sur-Ron Battery (OEM) – batteria di trazione al litio (ADR 9) (). Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
+      "shortDescription": "Sur-Ron Battery (OEM) – batteria di trazione al litio (ADR 9). Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
       "description": "Sur-Ron Battery (OEM) è una batteria di trazione al litio per sostituire o potenziare i modelli Sur-Ron. Dati tecnici principali: Tensione 60 V / 72 V; Compatibilità Sur-Ron Light Bee. Dati del costruttore; i valori possono variare in base a versione e anno modello. Trasporto di merci pericolose secondo ADR classe 9 (UN 3480 / UN 3481). Ordina Sur-Ron Battery (OEM) da E-MOTO Europe con spedizione in Germania, in tutti i 27 paesi UE, in Svizzera e nel Regno Unito. Pagamento con bonifico SEPA, Klarna, iDEAL, BLIK o criptovalute (5 % di sconto con BTC e USDT). La spedizione avviene tramite corriere con sponda idraulica.",
       "legalNotice": "Merce pericolosa ADR classe 9 (UN 3480 / UN 3481): spedizione con corriere e etichettatura di pericolo.",
       "specs": {
@@ -3121,7 +3240,7 @@
     {
       "slug": "sur-ron-controller",
       "name": "Sur-Ron Controller",
-      "shortDescription": "Sur-Ron Controller – ricambio e componente di tuning (). Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
+      "shortDescription": "Sur-Ron Controller – ricambio e componente di tuning. Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
       "description": "Sur-Ron Controller è un ricambio e componente di tuning per veicoli elettrici off-road Sur-Ron e piattaforme compatibili. Dati tecnici principali: Compatibilità Sur-Ron Light Bee. Dati del costruttore; i valori possono variare in base a versione e anno modello. Verifichiamo volentieri la compatibilità con il vostro modello prima della spedizione. Solo per uso su terreno privato e piste (solo off-road). Ordina Sur-Ron Controller da E-MOTO Europe con spedizione in Germania, in tutti i 27 paesi UE, in Svizzera e nel Regno Unito. Pagamento con bonifico SEPA, Klarna, iDEAL, BLIK o criptovalute (5 % di sconto con BTC e USDT).",
       "legalNotice": "Ricambio e componente di tuning off-road. Solo per uso su terreno privato e piste (solo off-road).",
       "specs": {
@@ -3151,7 +3270,7 @@
     {
       "slug": "sur-ron-throttle",
       "name": "Sur-Ron Throttle",
-      "shortDescription": "Sur-Ron Throttle – ricambio e componente di tuning (). Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
+      "shortDescription": "Sur-Ron Throttle – ricambio e componente di tuning. Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
       "description": "Sur-Ron Throttle è un ricambio e componente di tuning per veicoli elettrici off-road Sur-Ron e piattaforme compatibili. Dati tecnici principali: Compatibilità Sur-Ron Light Bee. Dati del costruttore; i valori possono variare in base a versione e anno modello. Verifichiamo volentieri la compatibilità con il vostro modello prima della spedizione. Solo per uso su terreno privato e piste (solo off-road). Ordina Sur-Ron Throttle da E-MOTO Europe con spedizione in Germania, in tutti i 27 paesi UE, in Svizzera e nel Regno Unito. Pagamento con bonifico SEPA, Klarna, iDEAL, BLIK o criptovalute (5 % di sconto con BTC e USDT).",
       "legalNotice": "Ricambio e componente di tuning off-road. Solo per uso su terreno privato e piste (solo off-road).",
       "specs": {
@@ -6209,7 +6328,7 @@
       "excerpt": "Comprare un motore per e-bike: centrale, al mozzo o kit? Kit Bafang da 482 €, regole pedelec e bici complete con Bosch CX a confronto.",
       "category": "Guida all’acquisto",
       "readTime": "10 min di lettura",
-      "content": "Chi vuole **comprare un motore per e-bike** sceglie prima tra motore centrale, motore al mozzo e kit di conversione. Il catalogo elenca kit Bafang da 482 €: il motore al mozzo a 482 €, il motore centrale BBS01 da 250 W e 80 Nm a 549 € e il BBS02 da 750 W e 120 Nm a 659 €. Questa guida mostra cosa sa fare ogni tipo, quali kit hanno potenza da pedelec e quando una e-bike completa con motore centrale è la scelta migliore.\n\n> **Avviso:** i modelli di questo articolo sono pedelec. La classificazione come pedelec secondo EN 15194:2017+A1:2024 (250W, 25 km/h) vale solo per la rispettiva versione UE. Le versioni più potenti sono destinate esclusivamente all'uso su terreno privato e circuiti (solo off-road) e non sono ammesse nell'ambito di applicazione della StVZO tedesca (salvo presenza di un CoC L1e-B). I prezzi sono prezzi del negozio con IVA tedesca del 19 % inclusa; i dati tecnici provengono dal produttore e possono variare in base a versione e anno modello.\n\n## Comprare un motore per e-bike: centrale, al mozzo o kit di conversione? {#bauarten}\n\nUn motore centrale sta al movimento centrale e aziona la catena, un motore al mozzo sta nel mozzo della ruota, un kit di conversione attrezza una bicicletta esistente. I motori centrali sfruttano le marce della bici; i motori al mozzo sono più semplici e nel catalogo più economici. Quale tipo scegli dipende da terreno, budget e bici di partenza.\n\n| Modello | Prezzo | Potenza | Coppia | Tipo |\n|---|---|---|---|---|\n| [Bafang BBS01](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) | 549 € | 250 W | 80 Nm | Motore centrale |\n| [Bafang BBS02](/shop/e-bike-umbausaetze/bafang-bbs02-mid-drive-kit/) | 659 € | 750 W | 120 Nm | Motore centrale |\n| [Bafang BBSHD](/shop/e-bike-umbausaetze/bafang-bbshd-mid-drive-kit/) | 601 € | 1000 W | 160 Nm | Motore centrale |\n| [Bafang M620 Ultra](/shop/e-bike-umbausaetze/bafang-m620-ultra-mid-drive-motor/) | 989 € | 1000 W | 160 Nm | Motore centrale |\n| [Bafang Nabenmotor-Kit](/shop/e-bike-umbausaetze/bafang-hub-motor-kit/) | 482 € | 250 W | n.d. | Motore al mozzo |\n| [250W Pedelec Umbausatz](/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194/) | 689 € | 250 W | 55 Nm | Motore al mozzo |\n\nSecondo il catalogo, solo il kit pedelec da 250 W cita EN 15194 e il taglio a 25 km/h. Per il Bafang BBS01 (250 W) e il kit con motore al mozzo (250 W) il catalogo non riporta questa indicazione; chiedi la conformità prima dell'acquisto. I kit da 750 a 1.000 W superano di molto il limite pedelec di 250 W. Sono destinati esclusivamente all'uso su terreno privato e piste (Off-Road only) e non sono ammessi nell'ambito di applicazione della StVZO tedesca (salvo CoC L1e-B).\n\n> **Avviso:** i veicoli di questo articolo sono moto elettriche, non pedelec. Destinati esclusivamente all'uso su terreno privato e circuiti (solo off-road). Non ammessi nell'ambito di applicazione della StVZO tedesca (salvo presenza di un CoC L1e-B). I prezzi sono prezzi del negozio con IVA tedesca del 19 % inclusa; i dati tecnici provengono dal produttore e possono variare in base alla versione.\n\n## Comprare una e-bike con motore centrale: vantaggi rispetto al motore al mozzo {#vorteile}\n\nUna e-bike con motore centrale usa il cambio come trasmissione e tiene il peso al centro della bici. Ciò aiuta in salita e sui sentieri. Un motore al mozzo è più semplice e non usa le marce. Per percorsi piani spesso basta.\n\nTra le bici complete del catalogo il motore centrale è lo standard dei modelli più costosi: [comprare Cube Reaction Hybrid](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) offre Bosch Performance Line CX con 85 Nm a 3.300 €, e [comprare Cube Stereo Hybrid](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) costa 3.099 €. Il produttore spiega la tecnologia Bosch: [Bosch Performance Line CX](https://www.bosch-ebike.com/en/products/performance-line-cx) (pagina del produttore, in inglese), e in video [Performance Line CX | Power meets Control](https://www.youtube.com/watch?v=oZDiPHsHXMY) dal canale Bosch eBike Systems.\n\n| Modello | Prezzo | Motore | Coppia | Batteria | Peso |\n|---|---|---|---|---|---|\n| [Cube Stereo Hybrid](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) | 3.099 € | Bosch Performance Line CX | 85 Nm | 625–750 Wh | n.d. |\n| [Cube Reaction Hybrid](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) | 3.300 € | Bosch Performance Line CX | 85 Nm | 600–800 Wh | 26,9 kg |\n| [Cube Kathmandu Hybrid](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/) | 3.599 € | Bosch Performance Line CX | 85 Nm | 800 Wh | 27,5 kg |\n| [KTM Macina](/shop/e-bikes-pedelecs/ktm-macina/) | 4.599 € | Bosch Performance Line CX | n.d. | 500–800 Wh | 23,4 kg |\n\n## 120 Nm di coppia: quando ha senso? {#drehmoment}\n\n120 Nm di coppia hanno senso per salite ripide e sciolte in fuoristrada e nell'uso quotidiano sono di solito più del necessario. Nel catalogo il Bafang BBS02 eroga 120 Nm a 750 W, le bici Bosch del catalogo 85 Nm a 250 W. Più coppia significa più carico sulla catena e più usura.\n\nChi vuole comprare 120 Nm di coppia chiarisce due cose: i 750 W si possono usare sul percorso previsto e la catena regge? Sulle strade pubbliche vale il limite pedelec. Tra i modelli da 250 W del catalogo l'ENGWE LE20 indica 100 Nm (1.306 €); è la risposta pedelec al desiderio di molta coppia.\n\n![Grafico a barre: coppia di Bafang BBS01, kit 250 W, Bosch CX, ENGWE LE20, BBS02 e BBSHD in newton metri](/images/blog/blog-e-bike-motor-kaufen-drehmomentvergleich.webp \"Coppia in Nm secondo il catalogo\")\n\n## E-bike con freno a contropedale e motore centrale {#ruecktritt}\n\nIl catalogo non riporta come caratteristica una e-bike con contropedale e motore centrale. Nessun modello ha il contropedale nei dati. Chi cerca questa combinazione chiede prima se un modello la offre invece di darla per scontata.\n\nSe il contropedale è importante per te, indicalo come requisito indispensabile nella richiesta e fatti confermare la dotazione per iscritto.\n\n## Cambio Pinion e motore centrale: combinazione e costi {#pinion}\n\nIl catalogo non ha alcuna e-bike con cambio Pinion. Non indichiamo quindi né prezzo né sovrapprezzo. Pinion è un cambio nella zona del movimento centrale; chi cerca una bici con Pinion e motore centrale chiede il modello al produttore. Nel nostro assortimento la combinazione non è documentata.\n\n## Quanto costa una e-bike con motore centrale? Dall'economica alla premium {#kosten}\n\nUn ingresso economico è un kit Bafang da 549 € (BBS01), un kit di conversione pedelec da 250 W con batteria costa 689 €, una e-bike completa con Bosch CX va nel catalogo da 3.099 € a 4.599 €. La differenza sta in batteria, telaio, garanzia e lavoro di montaggio.\n\nSe paghi con Bitcoin o USDT ottieni il 5 % di sconto direttamente nel carrello. La tabella mostra il risparmio sul prezzo del prodotto, spedizione esclusa. La nostra guida [comprare una e-bike a rate](/magazin/e-bike-auf-raten-kaufen/) spiega tutti i metodi di pagamento; non offriamo un pagamento rateale proprio.\n\n| Modello | Prezzo | Risparmio al 5 % | Prezzo con sconto cripto |\n|---|---|---|---|\n| Bafang BBS01 | 549 € | 27,45 € | 521,55 € |\n| Bafang BBS02 | 659 € | 32,95 € | 626,05 € |\n| 250W Pedelec Umbausatz | 689 € | 34,45 € | 654,55 € |\n| Cube Stereo Hybrid | 3.099 € | 154,95 € | 2.944,05 € |\n| Cube Reaction Hybrid | 3.300 € | 165 € | 3.135 € |\n\n## Kit di conversione o nuova e-bike? Aiuto alla decisione {#umbau}\n\nUn kit di conversione conviene se il telaio è buono e sai lavorarci da solo. L'ingresso è [comprare Bafang BBS01](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) a 549 €; per la classe pedelec con batteria prendi [comprare kit di conversione pedelec 250 W](/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194/) a 689 €. Una nuova e-bike conviene se vuoi garanzia, assistenza e una classificazione pedelec già pronta. La conversione costa meno ma porta lavoro, questioni di compatibilità e il dovere di rispettare tu stesso 250 W e 25 km/h. Di più sul tema nella guida [kit di conversione per e-bike](/magazin/e-bike-umbausaetze/).\n\n- **Telaio:** il movimento centrale è adatto al kit? Chiedi le misure.\n- **Batteria:** se il catalogo non indica una batteria per i kit Bafang, non è inclusa automaticamente. Chiariscilo per iscritto.\n- **Potenza:** solo 250 W e 25 km/h restano nell'ambito pedelec.\n- **Freni:** prevedi freni più forti se usi più coppia.\n- **Garanzia:** una conversione può toccare la garanzia del produttore della bici; chiedi al produttore del telaio.\n\nLa guida alla batteria giusta è sotto [comprare batterie per e-bike](/magazin/e-bike-akkus-kaufen/). Chi vuole convertire o comprare una bici da donna legge [comprare una e-bike da donna](/magazin/damen-e-bike-kaufen/). Trovi tutti i kit nella categoria kit di conversione per e-bike.\n\n## Spedizione, garanzia legale e reso {#service}\n\nConsegniamo in Germania, in tutti gli Stati UE-27 e in Svizzera; in Germania con corriere espresso o con spedizione su bancale con sponda idraulica. Le batterie al litio sopra 100 Wh sono merci pericolose: sono trasportate secondo ADR classe 9 (UN 3480 / UN 3481) con spedizioniere. La spedizione gratuita da 199 € vale solo per piccoli ricambi e accessori, non per e-bike o moto elettriche complete.\n\nA cosa fare attenzione con lo spedizioniere lo spiega il nostro articolo sulla [spedizione di batterie al litio come merce pericolosa ADR classe 9](/magazin/lithium-akku-kaufen/). Vale la garanzia legale di due anni secondo il BGB tedesco. Il reso è regolato dalla nostra pagina sul [recesso](/widerruf/): il termine è di quattordici giorni dal giorno in cui hai preso possesso della merce. Rispondiamo volentieri su WhatsApp.\n\n## Conclusione: quale motore fa per te?\n\nPer l'uso quotidiano e la classe pedelec vanno bene il kit pedelec da 250 W o una bici completa con Bosch CX. Per il terreno su proprietà privata vanno bene i potenti kit Bafang. Controlla sempre potenza, batteria e conformità prima di ordinare.\n\n## Domande frequenti sul comprare un motore per e-bike {#faq}\n\n### Quale motore è meglio: centrale o al mozzo?\n\nIl motore centrale usa le marce e aiuta in salita, quello al mozzo è più semplice ed economico. Per sentieri e salite il centrale è di solito migliore; per percorsi piani basta un motore al mozzo.\n\n### Esistono e-bike economiche con motore centrale?\n\nNel catalogo il motore centrale parte da 549 € come kit Bafang; le bici complete con Bosch CX partono da 3.099 €. La conversione costa meno, la bici finita di più.\n\n### Posso dotare una bicicletta di motore centrale?\n\nSì, con un kit di conversione, se il movimento centrale è adatto. Per la strada devi restare a 250 W e 25 km/h; i kit potenti sono solo per terreno privato.\n\n### È conforme come pedelec secondo EN 15194?\n\nSolo i modelli da 250 W con taglio a 25 km/h. Nel catalogo il kit pedelec da 250 W cita EN 15194; per gli altri kit chiedi la conformità.\n\n### Il modello è conforme come pedelec secondo EN 15194?\n\nI modelli di questo articolo indicano 250 W e 25 km/h. La classificazione come pedelec secondo EN 15194:2017+A1:2024 (250W, 25 km/h) vale solo per la rispettiva versione UE. Le versioni più potenti sono destinate esclusivamente all'uso su terreno privato e circuiti (solo off-road) e non sono ammesse nell'ambito di applicazione della StVZO tedesca (salvo presenza di un CoC L1e-B).",
+      "content": "Chi vuole **comprare un motore per e-bike** sceglie prima tra motore centrale, motore al mozzo e kit di conversione. Il catalogo elenca kit Bafang da 482 €: il motore al mozzo a 482 €, il motore centrale BBS01 da 250 W e 80 Nm a 549 € e il BBS02 da 750 W e 120 Nm a 659 €. Questa guida mostra cosa sa fare ogni tipo, quali kit hanno potenza da pedelec e quando una e-bike completa con motore centrale è la scelta migliore.\n\n> **Avviso:** i modelli di questo articolo sono pedelec. La classificazione come pedelec secondo EN 15194:2017+A1:2024 (250W, 25 km/h) vale solo per la rispettiva versione UE. Le versioni più potenti sono destinate esclusivamente all'uso su terreno privato e circuiti (solo off-road) e non sono ammesse nell'ambito di applicazione della StVZO tedesca (salvo presenza di un CoC L1e-B). I prezzi sono prezzi del negozio con IVA tedesca del 19 % inclusa; i dati tecnici provengono dal produttore e possono variare in base a versione e anno modello.\n\n## Comprare un motore per e-bike: centrale, al mozzo o kit di conversione? {#bauarten}\n\nUn motore centrale sta al movimento centrale e aziona la catena, un motore al mozzo sta nel mozzo della ruota, un kit di conversione attrezza una bicicletta esistente. I motori centrali sfruttano le marce della bici; i motori al mozzo sono più semplici e nel catalogo più economici. Quale tipo scegli dipende da terreno, budget e bici di partenza.\n\n| Modello | Prezzo | Potenza | Coppia | Tipo |\n|---|---|---|---|---|\n| [Bafang BBS01](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) | 549 € | 250 W | 80 Nm | Motore centrale |\n| [Bafang BBS02](/shop/e-bike-umbausaetze/bafang-bbs02-mid-drive-kit/) | 659 € | 750 W | 120 Nm | Motore centrale |\n| [Bafang BBSHD](/shop/e-bike-umbausaetze/bafang-bbshd-mid-drive-kit/) | 601 € | 1000 W | 160 Nm | Motore centrale |\n| [Bafang M620 Ultra](/shop/e-bike-umbausaetze/bafang-m620-ultra-mid-drive-motor/) | 989 € | 1000 W | 160 Nm | Motore centrale |\n| [Bafang Nabenmotor-Kit](/shop/e-bike-umbausaetze/bafang-hub-motor-kit/) | 482 € | 250 W | n.d. | Motore al mozzo |\n| [250W Pedelec Umbausatz](/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194/) | 689 € | 250 W | 55 Nm | Motore al mozzo |\n\nSecondo il catalogo, solo il kit pedelec da 250 W cita EN 15194 e il taglio a 25 km/h. Per il Bafang BBS01 (250 W) e il kit con motore al mozzo (250 W) il catalogo non riporta questa indicazione; chiedi la conformità prima dell'acquisto. I kit da 750 a 1.000 W superano di molto il limite pedelec di 250 W. Sono destinati esclusivamente all'uso su terreno privato e piste (Off-Road only) e non sono ammessi nell'ambito di applicazione della StVZO tedesca (salvo CoC L1e-B).\n\n> **Avviso:** i veicoli di questo articolo sono moto elettriche, non pedelec. Destinati esclusivamente all'uso su terreno privato e circuiti (solo off-road). Non ammessi nell'ambito di applicazione della StVZO tedesca (salvo presenza di un CoC L1e-B). I prezzi sono prezzi del negozio con IVA tedesca del 19 % inclusa; i dati tecnici provengono dal produttore e possono variare in base alla versione.\n\n## Comprare una e-bike con motore centrale: vantaggi rispetto al motore al mozzo {#vorteile}\n\nUna e-bike con motore centrale usa il cambio come trasmissione e tiene il peso al centro della bici. Ciò aiuta in salita e sui sentieri. Un motore al mozzo è più semplice e non usa le marce. Per percorsi piani spesso basta.\n\nTra le bici complete del catalogo il motore centrale è lo standard dei modelli più costosi: [comprare Cube Reaction Hybrid](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) offre Bosch Performance Line CX con 85 Nm a 3.300 €, e [comprare Cube Stereo Hybrid](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) costa 3.099 €. Il produttore spiega la tecnologia Bosch: [Bosch Performance Line CX](https://www.bosch-ebike.com/en/products/performance-line-cx) (pagina del produttore, in inglese), e in video [Performance Line CX | Power meets Control](https://www.youtube.com/watch?v=oZDiPHsHXMY) dal canale Bosch eBike Systems.\n\n| Modello | Prezzo | Motore | Coppia | Batteria | Peso |\n|---|---|---|---|---|---|\n| [Cube Stereo Hybrid](/shop/e-bikes-pedelecs/cube-stereo-hybrid/) | 3.099 € | Bosch Performance Line CX | 85 Nm | 625–750 Wh | n.d. |\n| [Cube Reaction Hybrid](/shop/e-bikes-pedelecs/cube-reaction-hybrid/) | 3.300 € | Bosch Performance Line CX | 85 Nm | 600–800 Wh | 26,9 kg |\n| [Cube Kathmandu Hybrid](/shop/e-bikes-pedelecs/cube-kathmandu-hybrid/) | 3.599 € | Bosch Performance Line CX | 85 Nm | 800 Wh | 27,5 kg |\n| [KTM Macina](/shop/e-bikes-pedelecs/ktm-macina/) | 4.599 € | Bosch Performance Line CX | n.d. | 500–800 Wh | 23,4 kg |\n\n## 120 Nm di coppia: quando ha senso? {#drehmoment}\n\n120 Nm di coppia hanno senso per salite ripide e sciolte in fuoristrada e nell'uso quotidiano sono di solito più del necessario. Nel catalogo il Bafang BBS02 eroga 120 Nm a 750 W, le bici Bosch del catalogo 85 Nm a 250 W. Più coppia significa più carico sulla catena e più usura.\n\nChi vuole comprare 120 Nm di coppia chiarisce due cose: i 750 W si possono usare sul percorso previsto e la catena regge? Sulle strade pubbliche vale il limite pedelec. Tra i modelli da 250 W del catalogo l'ENGWE LE20 indica 100 Nm (1.306 €); è la risposta pedelec al desiderio di molta coppia.\n\n![Grafico a barre: coppia di Bafang BBS01, kit 250 W, Bosch CX, ENGWE LE20, BBS02 e BBSHD in newton metri](/images/blog/blog-e-bike-motor-kaufen-drehmomentvergleich.webp \"Coppia in Nm secondo il catalogo\")\n\n## E-bike con freno a contropedale e motore centrale {#ruecktritt}\n\nIl catalogo non riporta come caratteristica una e-bike con contropedale e motore centrale. Nessun modello ha il contropedale nei dati. Chi cerca questa combinazione chiede prima se un modello la offre invece di darla per scontata.\n\nSe il contropedale è importante per te, indicalo come requisito indispensabile nella richiesta e fatti confermare la dotazione per iscritto.\n\n## Cambio Pinion e motore centrale: combinazione e costi {#pinion}\n\nIl catalogo non ha alcuna e-bike con cambio Pinion. Non indichiamo quindi né prezzo né sovrapprezzo. Pinion è un cambio nella zona del movimento centrale; chi cerca una bici con Pinion e motore centrale chiede il modello al produttore. Nel nostro assortimento la combinazione non è documentata.\n\n## Quanto costa una e-bike con motore centrale? Dall'economica alla premium {#kosten}\n\nUn ingresso economico è un kit Bafang da 549 € (BBS01), un kit di conversione pedelec da 250 W con batteria costa 689 €, una e-bike completa con Bosch CX va nel catalogo da 3.099 € a 4.599 €. La differenza sta in batteria, telaio, garanzia e lavoro di montaggio.\n\nSe paghi con Bitcoin o USDT ottieni il 5 % di sconto direttamente nel carrello. La tabella mostra il risparmio sul prezzo del prodotto, spedizione esclusa. La nostra guida [comprare una e-bike a rate](/magazin/e-bike-auf-raten-kaufen/) spiega tutti i metodi di pagamento; non offriamo un pagamento rateale proprio.\n\n| Modello | Prezzo | Risparmio al 5 % | Prezzo con sconto cripto |\n|---|---|---|---|\n| Bafang BBS01 | 549 € | 27,45 € | 521,55 € |\n| Bafang BBS02 | 659 € | 32,95 € | 626,05 € |\n| 250W Pedelec Umbausatz | 689 € | 34,45 € | 654,55 € |\n| Cube Stereo Hybrid | 3.099 € | 154,95 € | 2.944,05 € |\n| Cube Reaction Hybrid | 3.300 € | 165 € | 3.135 € |\n\n## Kit di conversione o nuova e-bike? Aiuto alla decisione {#umbau}\n\nUn kit di conversione conviene se il telaio è buono e sai lavorarci da solo. L'ingresso è [comprare Bafang BBS01](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) a 549 €; per la classe pedelec con batteria prendi [comprare kit di conversione pedelec 250 W](/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194/) a 689 €. Una nuova e-bike conviene se vuoi garanzia, assistenza e una classificazione pedelec già pronta. La conversione costa meno ma porta lavoro, questioni di compatibilità e il dovere di rispettare tu stesso 250 W e 25 km/h. Di più sul tema nella guida [kit di conversione per e-bike](/magazin/best-ebike-conversion-kit/).\n\n- **Telaio:** il movimento centrale è adatto al kit? Chiedi le misure.\n- **Batteria:** se il catalogo non indica una batteria per i kit Bafang, non è inclusa automaticamente. Chiariscilo per iscritto.\n- **Potenza:** solo 250 W e 25 km/h restano nell'ambito pedelec.\n- **Freni:** prevedi freni più forti se usi più coppia.\n- **Garanzia:** una conversione può toccare la garanzia del produttore della bici; chiedi al produttore del telaio.\n\nLa guida alla batteria giusta è sotto [comprare batterie per e-bike](/magazin/e-bike-akkus-kaufen/). Chi vuole convertire o comprare una bici da donna legge [comprare una e-bike da donna](/magazin/damen-e-bike-kaufen/). Trovi tutti i kit nella categoria kit di conversione per e-bike.\n\n## Spedizione, garanzia legale e reso {#service}\n\nConsegniamo in Germania, in tutti gli Stati UE-27 e in Svizzera; in Germania con corriere espresso o con spedizione su bancale con sponda idraulica. Le batterie al litio sopra 100 Wh sono merci pericolose: sono trasportate secondo ADR classe 9 (UN 3480 / UN 3481) con spedizioniere. La spedizione gratuita da 199 € vale solo per piccoli ricambi e accessori, non per e-bike o moto elettriche complete.\n\nA cosa fare attenzione con lo spedizioniere lo spiega il nostro articolo sulla [spedizione di batterie al litio come merce pericolosa ADR classe 9](/magazin/lithium-akku-kaufen/). Vale la garanzia legale di due anni secondo il BGB tedesco. Il reso è regolato dalla nostra pagina sul [recesso](/widerruf/): il termine è di quattordici giorni dal giorno in cui hai preso possesso della merce. Rispondiamo volentieri su WhatsApp.\n\n## Conclusione: quale motore fa per te?\n\nPer l'uso quotidiano e la classe pedelec vanno bene il kit pedelec da 250 W o una bici completa con Bosch CX. Per il terreno su proprietà privata vanno bene i potenti kit Bafang. Controlla sempre potenza, batteria e conformità prima di ordinare.\n\n## Domande frequenti sul comprare un motore per e-bike {#faq}\n\n### Quale motore è meglio: centrale o al mozzo?\n\nIl motore centrale usa le marce e aiuta in salita, quello al mozzo è più semplice ed economico. Per sentieri e salite il centrale è di solito migliore; per percorsi piani basta un motore al mozzo.\n\n### Esistono e-bike economiche con motore centrale?\n\nNel catalogo il motore centrale parte da 549 € come kit Bafang; le bici complete con Bosch CX partono da 3.099 €. La conversione costa meno, la bici finita di più.\n\n### Posso dotare una bicicletta di motore centrale?\n\nSì, con un kit di conversione, se il movimento centrale è adatto. Per la strada devi restare a 250 W e 25 km/h; i kit potenti sono solo per terreno privato.\n\n### È conforme come pedelec secondo EN 15194?\n\nSolo i modelli da 250 W con taglio a 25 km/h. Nel catalogo il kit pedelec da 250 W cita EN 15194; per gli altri kit chiedi la conformità.\n\n### Il modello è conforme come pedelec secondo EN 15194?\n\nI modelli di questo articolo indicano 250 W e 25 km/h. La classificazione come pedelec secondo EN 15194:2017+A1:2024 (250W, 25 km/h) vale solo per la rispettiva versione UE. Le versioni più potenti sono destinate esclusivamente all'uso su terreno privato e circuiti (solo off-road) e non sono ammesse nell'ambito di applicazione della StVZO tedesca (salvo presenza di un CoC L1e-B).",
       "imageAlt": "Grafica per comprare un motore per e-bike: motore al mozzo 482 €, Bafang BBS01 549 € e BBS02 659 € secondo il catalogo"
     },
     {
@@ -6236,7 +6355,7 @@
       "excerpt": "Miglior kit di conversione per e-bike: mozzo o centrale, 250 W o off-road, kit da 482 €, regole UE e Regno Unito e contenuto a confronto.",
       "category": "Guida all’acquisto",
       "readTime": "10 min di lettura",
-      "content": "Il **miglior kit di conversione per e-bike** è quello adatto al tuo telaio, al tuo uso e alla legge del luogo in cui pedali. Nel catalogo i kit vanno da 482 € (motore al mozzo Bafang) a 1.590 € (bundle da 3.000 W). Per la strada va bene solo una configurazione da 250 W con taglio a 25 km/h (15,5 mph nel Regno Unito). Questa guida confronta i kit, il contenuto e i controlli prima dell'ordine.\n\n> **Avviso:** i modelli di questo articolo sono pedelec. La classificazione come pedelec secondo EN 15194:2017+A1:2024 (250W, 25 km/h) vale solo per la rispettiva versione UE. Le versioni più potenti sono destinate esclusivamente all'uso su terreno privato e circuiti (solo off-road) e non sono ammesse nell'ambito di applicazione della StVZO tedesca (salvo presenza di un CoC L1e-B). I prezzi sono prezzi del negozio con IVA tedesca del 19 % inclusa; i dati tecnici provengono dal produttore e possono variare in base a versione e anno modello.\n\n## Miglior kit di conversione: come scegliere? {#choose}\n\nScegli in quattro passi: stabilisci dove pedali, verifica che il kit si adatti a telaio e ruota, decidi tra mozzo e motore centrale, conferma il contenuto della scatola. Un kit che non si adatta o supera il limite di legge non è mai il migliore, per quanto potente.\n\nUn kit bici elettrica con batteria è la soluzione più completa; per la strada serve comunque restare a 250 W e 25 km/h, oltre il kit è riservato al terreno privato.\n\n- **Dove:** strada pubblica o terreno privato cambiano i kit adatti.\n- **Telaio:** tipo di movimento centrale per il centrale, battuta per il mozzo.\n- **Batteria:** tensione e capacità devono adattarsi al controller.\n- **Freni:** più velocità e peso richiedono più frenata.\n- **Contenuto:** motore, controller, display, sensori e batteria non sono sempre tutti inclusi.\n\n| Modello | Prezzo | Potenza | Coppia | Tipo |\n|---|---|---|---|---|\n| [Bafang Hub Motor Kit](/shop/e-bike-umbausaetze/bafang-hub-motor-kit/) | 482 € | 250 W | n.d. | Motore al mozzo |\n| [Bafang BBS01](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) | 549 € | 250 W | 80 Nm | Motore centrale |\n| [250W Pedelec Kit (EN 15194)](/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194/) | 689 € | 250 W | 55 Nm | Bundle |\n\n«n.d.» significa che il catalogo non indica il valore. Solo il kit pedelec da 250 W è elencato con EN 15194, taglio a 25 km/h e sensore di coppia. Il catalogo non dice se il Bafang BBS01 o il kit al mozzo includano una batteria: chiedi prima di ordinare. I prezzi sono del negozio con IVA tedesca.\n\n## Kit al mozzo o centrale? {#hub-mid}\n\nUn kit al mozzo sostituisce una ruota e si monta più facilmente; un kit centrale sta al movimento centrale e usa le marce. Il mozzo va bene per tragitti piani con poco lavoro. Il centrale sale meglio e tiene il peso al centro, ma stressa di più la catena.\n\nSe vuoi [comprare un motore al mozzo Bafang](/shop/e-bike-umbausaetze/bafang-hub-motor-kit/), costa 482 € per 250 W a 36 o 48 V. Il [kit Bafang BBS01](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) è il centrale da 250 W a 549 € con 80 Nm. Per il confronto con le bici complete leggi la guida [comprare un motore per e-bike](/magazin/e-bike-motor-kaufen-mittelmotor/).\n\nCome è fatto e come si monta un kit con motore centrale lo mostra il video [Bafang 1,000W & 250W eBike conversion kit review II BBS01, BBSHD](https://www.youtube.com/watch?v=pYwigfka7_M) del canale Schematix (in inglese). Il BBS01 del video è la versione da 250 W presente anche nel nostro catalogo.\n\n## Kit pedelec 250 W o kit off-road: la differenza di legge {#legal}\n\nNell'UE la classe pedelec è di 250 W di potenza nominale continua e 25 km/h secondo EN 15194. Oltre, la bici non è più un pedelec. Vale per la bici finita, qualunque sia il kit.\n\nNel Regno Unito una bici elettrica non deve superare 250 watt continui e l'assistenza deve fermarsi a 15,5 mph; altrimenti è classificata come moto o ciclomotore, con omologazione, assicurazione e patente. Lo spiega GOV.UK: [Electric bikes: licensing, tax and insurance](https://www.gov.uk/electric-bike-rules) (in inglese). I kit più potenti sono destinati esclusivamente a terreni privati e piste (Off-Road only) e non sono ammessi nell'ambito della StVZO tedesca (salvo CoC L1e-B). Il testo tedesco sul limite di 250 W è nel [§ 1 StVG](https://www.gesetze-im-internet.de/stvg/__1.html) (in tedesco).\n\n| Modello | Prezzo | Potenza | Coppia | Tipo |\n|---|---|---|---|---|\n| [Bafang BBSHD](/shop/e-bike-umbausaetze/bafang-bbshd-mid-drive-kit/) | 601 € | 1000 W | 160 Nm | Motore centrale |\n| [Bafang BBS02](/shop/e-bike-umbausaetze/bafang-bbs02-mid-drive-kit/) | 659 € | 750 W | 120 Nm | Motore centrale |\n| [Bafang M620 Ultra](/shop/e-bike-umbausaetze/bafang-m620-ultra-mid-drive-motor/) | 989 € | 1000 W | 160 Nm | Motore centrale |\n| [Hyper Drive 2000W](/shop/e-bike-umbausaetze/hyper-drive-2000w-motor-52v-akku-bundle/) | 995 € | 2000 W | 125 Nm | Bundle |\n| [Ultra Drive 3000W](/shop/e-bike-umbausaetze/ultra-drive-3000w-motor-72v-batterie-bundle/) | 1.590 € | 3000 W | 165 Nm | Bundle |\n\nSe vuoi [comprare Bafang BBS02](/shop/e-bike-umbausaetze/bafang-bbs02-mid-drive-kit/), costa 659 € per 750 W e 120 Nm: ben oltre i 250 W, trattalo come kit off-road.\n\nNell'UE lo stabilisce il [regolamento (UE) n. 168/2013](https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32013R0168): le biciclette a pedalata assistita fino a 250 W di potenza nominale continua, con assistenza che si interrompe al più tardi a 25 km/h, sono escluse dal suo ambito. Un kit più potente come il BBS02 da 750 W trasforma invece la bici in un veicolo di categoria L, che senza omologazione non può circolare su strade pubbliche.\n\n## Cosa è incluso e quanto costa? {#cost}\n\nI kit partono da 482 € e salgono con potenza e batteria. Il kit pedelec da 250 W a 689 € riporta una batteria da 504 Wh, sensore di coppia e display OLED. I soli kit motore Bafang non citano la batteria: prevedi un pacco adatto e un caricabatterie.\n\nUn [display Bafang](/shop/e-bike-umbausaetze/bafang-e-bike-display/) separato costa 111 € e mostra velocità, batteria e livello di assistenza sui motori Bafang centrali e al mozzo. Verifica che il tuo kit non ne includa già uno. Le batterie di trazione oltre 100 Wh sono merci pericolose (ADR classe 9, UN 3480 / UN 3481) spedite tramite spedizioniere.\n\nSe paghi con Bitcoin o USDT ottieni il 5 % di sconto direttamente nel carrello. La tabella mostra il risparmio sul prezzo del prodotto, spedizione esclusa. La nostra guida [comprare una e-bike a rate](/magazin/e-bike-auf-raten-kaufen/) spiega tutti i metodi di pagamento; non offriamo un pagamento rateale proprio.\n\n| Modello | Prezzo | Risparmio al 5 % | Prezzo con sconto cripto |\n|---|---|---|---|\n| Bafang Hub Motor Kit | 482 € | 24,10 € | 457,90 € |\n| Bafang BBS01 | 549 € | 27,45 € | 521,55 € |\n| Bafang BBS02 | 659 € | 32,95 € | 626,05 € |\n| 250W Pedelec Kit | 689 € | 34,45 € | 654,55 € |\n| Bafang Display | 111 € | 5,55 € | 105,45 € |\n\n![Grafico a barre: prezzi del kit al mozzo Bafang, BBS01, BBS02 e kit pedelec 250 W in euro](/images/blog/blog-best-ebike-conversion-kit-preisvergleich.webp \"Prezzi dei kit in € secondo il catalogo\")\n\n## Montaggio ed errori frequenti {#install}\n\nMonta il kit su un telaio pulito e sano in quest'ordine: togli le vecchie parti, monta il motore, passa i cavi, fissa la batteria, poi prova freni e assistenza. Senza esperienza rivolgiti a un'officina. Motore allentato e cavo schiacciato causano molti problemi precoci.\n\n- **Misure sbagliate:** ordinare senza misurare movimento centrale o forcellini.\n- **Freni deboli:** vecchi pattini su una bici più pesante e veloce.\n- **Cavi:** schiacciati o che sfregano vicino allo sterzo.\n- **Acqua:** connettori aperti sotto la pioggia.\n- **Limiti:** impostare il controller per superare 250 W o 25 km/h su strada.\n\nDi più sui tipi nella guida [kit di conversione](/magazin/e-bike-umbausaetze/) e sulla batteria in [comprare batterie per e-bike](/magazin/e-bike-akkus-kaufen/). Tutti i kit sono nella [categoria kit di conversione](/shop/e-bike-umbausaetze/).\n\n## Kit o nuova e-bike? {#kit-or-new}\n\nUn kit conviene se la bici è buona e ti piace lavorarci. Una e-bike nuova conviene per un'unica garanzia, un partner di assistenza e una classificazione pedelec già fatta. Confronta il costo totale (kit, batteria, caricatore, freni, montaggio) con il prezzo di una bici completa.\n\n## Spedizione, garanzia legale e reso {#service}\n\nConsegniamo in Germania, in tutti gli Stati UE-27 e in Svizzera; in Germania con corriere espresso o con spedizione su bancale con sponda idraulica. Le batterie al litio sopra 100 Wh sono merci pericolose: sono trasportate secondo ADR classe 9 (UN 3480 / UN 3481) con spedizioniere. La spedizione gratuita da 199 € vale solo per piccoli ricambi e accessori, non per e-bike o moto elettriche complete.\n\nA cosa fare attenzione con lo spedizioniere lo spiega il nostro articolo sulla [spedizione di batterie al litio come merce pericolosa ADR classe 9](/magazin/lithium-akku-kaufen/). Vale la garanzia legale di due anni secondo il BGB tedesco. Il reso è regolato dalla nostra pagina sul [recesso](/widerruf/): il termine è di quattordici giorni dal giorno in cui hai preso possesso della merce. Rispondiamo volentieri su WhatsApp.\n\n## Conclusione: trovare il miglior kit di conversione\n\nPer trovare il miglior kit di conversione per e-bike, parti da dove pedali. Su strada scegli 250 W e controlla le regole; su terreno privato sono possibili kit più potenti. Poi conferma compatibilità, batteria e contenuto.\n\n## Domande frequenti: miglior kit di conversione per e-bike {#faq}\n\n### Qual è il miglior kit di conversione per e-bike?\n\nNon ce n'è uno per tutti. Per la classe pedelec il kit da 250 W con EN 15194 a 689 € è l'opzione elencata; mozzo e BBS01 sono anch'essi da 250 W, chiedi la conformità.\n\n### Un kit va bene per qualsiasi bici?\n\nNo. I centrali richiedono un movimento compatibile, i mozzi la giusta battuta e misura della ruota. Misura prima o chiedi a un'officina.\n\n### Un kit da 250 W è consentito su strada?\n\nSolo se la bici finita rispetta le regole: 250 W nominali continui e taglio a 25 km/h. La sola dicitura sul motore non basta.\n\n### La batteria è inclusa?\n\nIl kit pedelec da 250 W ne cita una. Per i soli kit Bafang il catalogo non la indica: chiedi.\n\n### Il modello è conforme come pedelec secondo EN 15194?\n\nI modelli di questo articolo indicano 250 W e 25 km/h. La classificazione come pedelec secondo EN 15194:2017+A1:2024 (250W, 25 km/h) vale solo per la rispettiva versione UE. Le versioni più potenti sono destinate esclusivamente all'uso su terreno privato e circuiti (solo off-road) e non sono ammesse nell'ambito di applicazione della StVZO tedesca (salvo presenza di un CoC L1e-B).",
+      "content": "Il **miglior kit di conversione per e-bike** è quello adatto al tuo telaio, al tuo uso e alla legge del luogo in cui pedali. Nel catalogo i kit vanno da 482 € (motore al mozzo Bafang) a 1.590 € (bundle da 3.000 W). Per la strada va bene solo una configurazione da 250 W con taglio a 25 km/h (15,5 mph nel Regno Unito). Questa guida confronta i kit, il contenuto e i controlli prima dell'ordine.\n\n> **Avviso:** i modelli di questo articolo sono pedelec. La classificazione come pedelec secondo EN 15194:2017+A1:2024 (250W, 25 km/h) vale solo per la rispettiva versione UE. Le versioni più potenti sono destinate esclusivamente all'uso su terreno privato e circuiti (solo off-road) e non sono ammesse nell'ambito di applicazione della StVZO tedesca (salvo presenza di un CoC L1e-B). I prezzi sono prezzi del negozio con IVA tedesca del 19 % inclusa; i dati tecnici provengono dal produttore e possono variare in base a versione e anno modello.\n\n## Miglior kit di conversione: come scegliere? {#choose}\n\nScegli in quattro passi: stabilisci dove pedali, verifica che il kit si adatti a telaio e ruota, decidi tra mozzo e motore centrale, conferma il contenuto della scatola. Un kit che non si adatta o supera il limite di legge non è mai il migliore, per quanto potente.\n\nUn kit bici elettrica con batteria è la soluzione più completa; per la strada serve comunque restare a 250 W e 25 km/h, oltre il kit è riservato al terreno privato.\n\n- **Dove:** strada pubblica o terreno privato cambiano i kit adatti.\n- **Telaio:** tipo di movimento centrale per il centrale, battuta per il mozzo.\n- **Batteria:** tensione e capacità devono adattarsi al controller.\n- **Freni:** più velocità e peso richiedono più frenata.\n- **Contenuto:** motore, controller, display, sensori e batteria non sono sempre tutti inclusi.\n\n| Modello | Prezzo | Potenza | Coppia | Tipo |\n|---|---|---|---|---|\n| [Bafang Hub Motor Kit](/shop/e-bike-umbausaetze/bafang-hub-motor-kit/) | 482 € | 250 W | n.d. | Motore al mozzo |\n| [Bafang BBS01](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) | 549 € | 250 W | 80 Nm | Motore centrale |\n| [250W Pedelec Kit (EN 15194)](/shop/e-bike-umbausaetze/250w-pedelec-umbausatz-en-15194/) | 689 € | 250 W | 55 Nm | Bundle |\n\n«n.d.» significa che il catalogo non indica il valore. Solo il kit pedelec da 250 W è elencato con EN 15194, taglio a 25 km/h e sensore di coppia. Il catalogo non dice se il Bafang BBS01 o il kit al mozzo includano una batteria: chiedi prima di ordinare. I prezzi sono del negozio con IVA tedesca.\n\n## Kit al mozzo o centrale? {#hub-mid}\n\nUn kit al mozzo sostituisce una ruota e si monta più facilmente; un kit centrale sta al movimento centrale e usa le marce. Il mozzo va bene per tragitti piani con poco lavoro. Il centrale sale meglio e tiene il peso al centro, ma stressa di più la catena.\n\nSe vuoi [comprare un motore al mozzo Bafang](/shop/e-bike-umbausaetze/bafang-hub-motor-kit/), costa 482 € per 250 W a 36 o 48 V. Il [kit Bafang BBS01](/shop/e-bike-umbausaetze/bafang-bbs01-mid-drive-kit/) è il centrale da 250 W a 549 € con 80 Nm. Per il confronto con le bici complete leggi la guida [comprare un motore per e-bike](/magazin/e-bike-motor-kaufen-mittelmotor/).\n\nCome è fatto e come si monta un kit con motore centrale lo mostra il video [Bafang 1,000W & 250W eBike conversion kit review II BBS01, BBSHD](https://www.youtube.com/watch?v=pYwigfka7_M) del canale Schematix (in inglese). Il BBS01 del video è la versione da 250 W presente anche nel nostro catalogo.\n\n## Kit pedelec 250 W o kit off-road: la differenza di legge {#legal}\n\nNell'UE la classe pedelec è di 250 W di potenza nominale continua e 25 km/h secondo EN 15194. Oltre, la bici non è più un pedelec. Vale per la bici finita, qualunque sia il kit.\n\nNel Regno Unito una bici elettrica non deve superare 250 watt continui e l'assistenza deve fermarsi a 15,5 mph; altrimenti è classificata come moto o ciclomotore, con omologazione, assicurazione e patente. Lo spiega GOV.UK: [Electric bikes: licensing, tax and insurance](https://www.gov.uk/electric-bike-rules) (in inglese). I kit più potenti sono destinati esclusivamente a terreni privati e piste (Off-Road only) e non sono ammessi nell'ambito della StVZO tedesca (salvo CoC L1e-B). Il testo tedesco sul limite di 250 W è nel [§ 1 StVG](https://www.gesetze-im-internet.de/stvg/__1.html) (in tedesco).\n\n| Modello | Prezzo | Potenza | Coppia | Tipo |\n|---|---|---|---|---|\n| [Bafang BBSHD](/shop/e-bike-umbausaetze/bafang-bbshd-mid-drive-kit/) | 601 € | 1000 W | 160 Nm | Motore centrale |\n| [Bafang BBS02](/shop/e-bike-umbausaetze/bafang-bbs02-mid-drive-kit/) | 659 € | 750 W | 120 Nm | Motore centrale |\n| [Bafang M620 Ultra](/shop/e-bike-umbausaetze/bafang-m620-ultra-mid-drive-motor/) | 989 € | 1000 W | 160 Nm | Motore centrale |\n| [Hyper Drive 2000W](/shop/e-bike-umbausaetze/hyper-drive-2000w-motor-52v-akku-bundle/) | 995 € | 2000 W | 125 Nm | Bundle |\n| [Ultra Drive 3000W](/shop/e-bike-umbausaetze/ultra-drive-3000w-motor-72v-batterie-bundle/) | 1.590 € | 3000 W | 165 Nm | Bundle |\n\nSe vuoi [comprare Bafang BBS02](/shop/e-bike-umbausaetze/bafang-bbs02-mid-drive-kit/), costa 659 € per 750 W e 120 Nm: ben oltre i 250 W, trattalo come kit off-road.\n\nNell'UE lo stabilisce il [regolamento (UE) n. 168/2013](https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32013R0168): le biciclette a pedalata assistita fino a 250 W di potenza nominale continua, con assistenza che si interrompe al più tardi a 25 km/h, sono escluse dal suo ambito. Un kit più potente come il BBS02 da 750 W trasforma invece la bici in un veicolo di categoria L, che senza omologazione non può circolare su strade pubbliche.\n\n## Cosa è incluso e quanto costa? {#cost}\n\nI kit partono da 482 € e salgono con potenza e batteria. Il kit pedelec da 250 W a 689 € riporta una batteria da 504 Wh, sensore di coppia e display OLED. I soli kit motore Bafang non citano la batteria: prevedi un pacco adatto e un caricabatterie.\n\nUn [display Bafang](/shop/e-bike-umbausaetze/bafang-e-bike-display/) separato costa 111 € e mostra velocità, batteria e livello di assistenza sui motori Bafang centrali e al mozzo. Verifica che il tuo kit non ne includa già uno. Le batterie di trazione oltre 100 Wh sono merci pericolose (ADR classe 9, UN 3480 / UN 3481) spedite tramite spedizioniere.\n\nSe paghi con Bitcoin o USDT ottieni il 5 % di sconto direttamente nel carrello. La tabella mostra il risparmio sul prezzo del prodotto, spedizione esclusa. La nostra guida [comprare una e-bike a rate](/magazin/e-bike-auf-raten-kaufen/) spiega tutti i metodi di pagamento; non offriamo un pagamento rateale proprio.\n\n| Modello | Prezzo | Risparmio al 5 % | Prezzo con sconto cripto |\n|---|---|---|---|\n| Bafang Hub Motor Kit | 482 € | 24,10 € | 457,90 € |\n| Bafang BBS01 | 549 € | 27,45 € | 521,55 € |\n| Bafang BBS02 | 659 € | 32,95 € | 626,05 € |\n| 250W Pedelec Kit | 689 € | 34,45 € | 654,55 € |\n| Bafang Display | 111 € | 5,55 € | 105,45 € |\n\n![Grafico a barre: prezzi del kit al mozzo Bafang, BBS01, BBS02 e kit pedelec 250 W in euro](/images/blog/blog-best-ebike-conversion-kit-preisvergleich.webp \"Prezzi dei kit in € secondo il catalogo\")\n\n## Montaggio ed errori frequenti {#install}\n\nMonta il kit su un telaio pulito e sano in quest'ordine: togli le vecchie parti, monta il motore, passa i cavi, fissa la batteria, poi prova freni e assistenza. Senza esperienza rivolgiti a un'officina. Motore allentato e cavo schiacciato causano molti problemi precoci.\n\n- **Misure sbagliate:** ordinare senza misurare movimento centrale o forcellini.\n- **Freni deboli:** vecchi pattini su una bici più pesante e veloce.\n- **Cavi:** schiacciati o che sfregano vicino allo sterzo.\n- **Acqua:** connettori aperti sotto la pioggia.\n- **Limiti:** impostare il controller per superare 250 W o 25 km/h su strada.\n\nDi più sui tipi nella guida [kit di conversione](/magazin/e-bike-motor-kaufen-mittelmotor/) e sulla batteria in [comprare batterie per e-bike](/magazin/e-bike-akkus-kaufen/). Tutti i kit sono nella [categoria kit di conversione](/shop/e-bike-umbausaetze/).\n\n## Kit o nuova e-bike? {#kit-or-new}\n\nUn kit conviene se la bici è buona e ti piace lavorarci. Una e-bike nuova conviene per un'unica garanzia, un partner di assistenza e una classificazione pedelec già fatta. Confronta il costo totale (kit, batteria, caricatore, freni, montaggio) con il prezzo di una bici completa.\n\n## Spedizione, garanzia legale e reso {#service}\n\nConsegniamo in Germania, in tutti gli Stati UE-27 e in Svizzera; in Germania con corriere espresso o con spedizione su bancale con sponda idraulica. Le batterie al litio sopra 100 Wh sono merci pericolose: sono trasportate secondo ADR classe 9 (UN 3480 / UN 3481) con spedizioniere. La spedizione gratuita da 199 € vale solo per piccoli ricambi e accessori, non per e-bike o moto elettriche complete.\n\nA cosa fare attenzione con lo spedizioniere lo spiega il nostro articolo sulla [spedizione di batterie al litio come merce pericolosa ADR classe 9](/magazin/lithium-akku-kaufen/). Vale la garanzia legale di due anni secondo il BGB tedesco. Il reso è regolato dalla nostra pagina sul [recesso](/widerruf/): il termine è di quattordici giorni dal giorno in cui hai preso possesso della merce. Rispondiamo volentieri su WhatsApp.\n\n## Conclusione: trovare il miglior kit di conversione\n\nPer trovare il miglior kit di conversione per e-bike, parti da dove pedali. Su strada scegli 250 W e controlla le regole; su terreno privato sono possibili kit più potenti. Poi conferma compatibilità, batteria e contenuto.\n\n## Domande frequenti: miglior kit di conversione per e-bike {#faq}\n\n### Qual è il miglior kit di conversione per e-bike?\n\nNon ce n'è uno per tutti. Per la classe pedelec il kit da 250 W con EN 15194 a 689 € è l'opzione elencata; mozzo e BBS01 sono anch'essi da 250 W, chiedi la conformità.\n\n### Un kit va bene per qualsiasi bici?\n\nNo. I centrali richiedono un movimento compatibile, i mozzi la giusta battuta e misura della ruota. Misura prima o chiedi a un'officina.\n\n### Un kit da 250 W è consentito su strada?\n\nSolo se la bici finita rispetta le regole: 250 W nominali continui e taglio a 25 km/h. La sola dicitura sul motore non basta.\n\n### La batteria è inclusa?\n\nIl kit pedelec da 250 W ne cita una. Per i soli kit Bafang il catalogo non la indica: chiedi.\n\n### Il modello è conforme come pedelec secondo EN 15194?\n\nI modelli di questo articolo indicano 250 W e 25 km/h. La classificazione come pedelec secondo EN 15194:2017+A1:2024 (250W, 25 km/h) vale solo per la rispettiva versione UE. Le versioni più potenti sono destinate esclusivamente all'uso su terreno privato e circuiti (solo off-road) e non sono ammesse nell'ambito di applicazione della StVZO tedesca (salvo presenza di un CoC L1e-B).",
       "imageAlt": "Grafica sul miglior kit di conversione: motore al mozzo 482 €, BBS01 549 €, kit 250 W 689 € secondo il catalogo"
     }
   ],
@@ -6453,12 +6572,13 @@
     "ticketId": "ID ticket:",
     "waFast": "Contatto diretto WhatsApp",
     "defCompany": "La vostra azienda",
-    "defName": "Richiedente"
+    "defName": "Richiedente",
+    "sendError": "Errore di connessione durante l’invio. Riprova."
   },
   "metaPages": {
     "about": {
       "title": "Chi siamo e officina di Monaco",
-      "description": "Scopri {shop}: fondata nel 2021 a Freising vicino a Monaco, specialista di e-moto, kit di conversione e spedizione di batterie ADR classe 9 in tutta l’UE."
+      "description": "Scopri {shop}: fondata nel 2021 a Freising vicino a Monaco, specialista di e-moto, kit di conversione e spedizione di batterie ADR classe 9 nell’UE."
     },
     "contact": {
       "title": "Contatti e officina di Monaco",
@@ -6494,7 +6614,7 @@
     },
     "compare": {
       "title": "Confronto modelli e potenze",
-      "description": "Confronto tecnico diretto tra pedelec 250 W EN 15194, kit da 2000 e 3000 W ed e-moto 72 V per uso off-road."
+      "description": "Confronto tecnico diretto tra pedelec 250 W EN 15194, kit da 2000 e 3000 W ed e-moto 72 V per uso off-road: potenza, coppia, batteria e prezzo."
     },
     "inquiry": {
       "title": "Richiesta confermata",

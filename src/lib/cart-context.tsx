@@ -2,7 +2,8 @@
 
 import React from 'react';
 import { createContext, useEffect, useState, useMemo, useContext } from 'react';
-import { SITE, SHOP, CartItem } from '@/src/config/site';
+import { SITE, SHOP } from '@/src/config/site-client';
+import type { CartItem } from '@/src/config/site';
 import type { Locale, Translations } from '@/src/lib/i18n';
 import { useLocale } from 'next-intl';
 
@@ -66,8 +67,8 @@ const defaultContextValue: CartContextType = {
 
 const CartContext = createContext<CartContextType>(defaultContextValue);
 
-// Page-level additions to the layout's trimmed messages: the full blog post or product
-// (body / description) that only its own page needs. See src/lib/client-messages.ts.
+// Page-level additions to the layout's trimmed messages: the products and guides a page shows,
+// with only the fields it shows. See src/lib/client-messages.ts.
 type MessagesPatch = { posts?: any[]; products?: any[] } | null;
 const MessagesPatchContext = createContext<MessagesPatch>(null);
 
@@ -79,7 +80,8 @@ export function I18nPatch({ posts, products, children }: { posts?: any[]; produc
 function mergeBySlug(base: any[] = [], extra: any[] = []) {
   if (!extra.length) return base;
   const bySlug = new Map(extra.map((x) => [x.slug, x]));
-  return base.map((x) => (bySlug.has(x.slug) ? { ...x, ...bySlug.get(x.slug) } : x));
+  const known = new Set(base.map((x) => x.slug));
+  return [...base.map((x) => (bySlug.has(x.slug) ? { ...x, ...bySlug.get(x.slug) } : x)), ...extra.filter((x) => !known.has(x.slug))];
 }
 
 export function CartProvider({ children, initialLocale, messages }: { children: React.ReactNode, initialLocale?: Locale, messages?: Translations }) {

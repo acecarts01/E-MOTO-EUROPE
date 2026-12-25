@@ -3,7 +3,7 @@
 import React from 'react';
 import { Link } from '@/src/i18n/routing';
 import { useI18n } from '@/src/lib/cart-context';
-import { SITE } from '@/src/config/site';
+import { SITE } from '@/src/config/site-client';
 
 interface LegalClientProps {
   type: 'agb' | 'datenschutz' | 'impressum' | 'widerruf' | 'batteriehinweise';
@@ -31,7 +31,7 @@ export function LegalClient({ type, content }: LegalClientProps) {
   return (
     <div className="container mx-auto px-4 py-24 max-w-4xl">
       <nav className="mb-8 flex items-center gap-2 text-sm text-slate-400">
-        <Link href="/" className="hover:text-white transition-colors">Home</Link>
+        <Link href="/" className="hover:text-white transition-colors">{t.nav?.home || 'Home'}</Link>
         <span>/</span>
         <span className="text-white font-medium">{title}</span>
       </nav>

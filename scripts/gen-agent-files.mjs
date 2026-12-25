@@ -1,7 +1,8 @@
 import fs from 'fs';
 import path from 'path';
+import crypto from 'crypto';
 import { fileURLToPath } from 'url';
-import { SITE, CONTACT, SHOP, BRAND, CATEGORIES, PRODUCTS, POSTS, FAQ, COMPLIANCE } from '../src/config/site.js';
+import { SITE, CONTACT, SHOP, BRAND, CATEGORIES, PRODUCTS, POSTS, FAQ, SEO, COMPLIANCE } from '../src/config/site.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -19,55 +20,66 @@ function ensureDir(dirPath) {
 }
 
 // 1. public/robots.txt
-const robotsTxt = `User-agent: *
-Disallow: /admin/
-Disallow: /order/
-Disallow: /thank-you-contact/
-Disallow: /thank-you-order/
-Disallow: /thank-you-wholesale/
+// Policy: search engines and AI search/assistant bots may read the shop (that is how AI answers can
+// cite it); bots that collect content to train AI models, build datasets or resell scraped data may not.
+const PRIVATE_PATHS = ['/admin/', '/order/', '/thank-you-contact/', '/thank-you-order/', '/thank-you-wholesale/',
+  '/*/thank-you-contact/', '/*/thank-you-order/', '/*/thank-you-wholesale/'];
+
+const SEARCH_BOTS = [
+  // search engines
+  'Googlebot', 'Googlebot-Image', 'Storebot-Google', 'Bingbot', 'DuckDuckBot', 'Applebot', 'YandexBot', 'Qwantbot',
+  'Bravebot', 'kagi-fetcher', 'SeznamBot', 'PetalBot',
+  // AI search indexes and assistants that fetch a page to answer a user, with a link back
+  'OAI-SearchBot', 'ChatGPT-User', 'OAI-AdsBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User',
+  'Google-Agent', 'MistralAI-User', 'MistralAI-Index', 'Amzn-SearchBot', 'Amzn-User', 'Meta-WebIndexer',
+  'Meta-ExternalFetcher', 'DuckAssistBot', 'YouBot',
+  // link previews
+  'facebookexternalhit', 'Twitterbot', 'LinkedInBot', 'Pinterestbot', 'WhatsApp', 'TelegramBot',
+];
+
+const TRAINING_BOTS = [
+  // OpenAI, Anthropic, Google, Apple, Amazon, Meta, Mistral
+  'GPTBot', 'ClaudeBot', 'anthropic-ai', 'Claude-Web', 'Google-Extended', 'GoogleOther', 'GoogleOther-Image',
+  'GoogleOther-Video', 'Applebot-Extended', 'Amazonbot', 'Meta-ExternalAgent', 'FacebookBot', 'MistralAI-Training',
+  // other model makers
+  'cohere-ai', 'cohere-training-data-crawler', 'AI2Bot', 'Ai2Bot-Dolma', 'xAI-Grok', 'GrokBot', 'DeepSeekBot',
+  'Bytespider', 'TikTokSpider', 'DoubaoBot', 'PanguBot', 'KimiBot', 'MoonshotBot', 'ChatGLM-Spider', 'QwenBot',
+  'TongyiBot', 'ERNIEBot', 'YiyanBot', 'YiBot', 'Hunyuan', 'YandexAdditional', 'YandexAdditionalBot', 'SBIntuitionsBot',
+  'ElevenlabsCrawler',
+  // public datasets
+  'CCBot', 'LAIONDownloader', 'laion-huggingface-processor', 'img2dataset', 'ICC-Crawler', 'Cotoyogi',
+  // scrapers and data resellers that feed AI training
+  'Diffbot', 'omgili', 'omgilibot', 'Webzio-Extended', 'ImagesiftBot', 'imageSpider', 'Timpibot', 'Kangaroo Bot',
+  'FriendlyCrawler', 'VelenPublicWebCrawler', 'Sidetrade indexer bot', 'Brightbot 1.0', 'Factset_spyderbot',
+  'SunriseTranscriptionReach', 'ISSCyberRiskCrawler', 'aiHitBot', 'Datenbank Crawler', 'Crawlspace', 'Scrapy',
+];
+
+const accessRules = ['Content-Signal: search=yes, ai-input=yes, ai-train=no', 'Allow: /', ...PRIVATE_PATHS.map((p) => `Disallow: ${p}`)].join('\n');
+
+const robotsTxt = `# robots.txt for ${DOMAIN}
+# Search and AI answers with a link back: yes. AI model training: no.
+
+User-agent: *
+${accessRules}
+
+# Search engines, AI search and assistants acting for a user
+${SEARCH_BOTS.map((b) => `User-agent: ${b}`).join('\n')}
+${accessRules}
+
+# General "no AI training" signal, read by crawlers without a named rule here
+User-agent: __usage_ai-training
+Disallow: /
+
+# AI training, dataset and scraping bots: not allowed
+${TRAINING_BOTS.map((b) => `User-agent: ${b}`).join('\n')}
+Disallow: /
+
 Sitemap: ${BASE_URL}/sitemap.xml
-
-Content-Signal: search=yes, ai-input=yes, ai-train=no
-
-# AI crawlers — welcome to index product and content pages
-User-agent: GPTBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Claude-Web
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Applebot
-Allow: /
-
-User-agent: Amazonbot
-Allow: /
-
-User-agent: Bytespider
-Allow: /
-
-User-agent: CCBot
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Meta-ExternalAgent
-Allow: /
-
-User-agent: cohere-ai
-Allow: /
+Agentmap: ${BASE_URL}/.well-known/ai-catalog.json
 
 # Agent-readable resources
 # llms.txt: ${BASE_URL}/llms.txt
+# Search for agents: ${BASE_URL}/.well-known/search?q={query}
 # API Catalog: ${BASE_URL}/.well-known/api-catalog
 # Agent Skills: ${BASE_URL}/.well-known/agent-skills/index.json
 # MCP Server Card: ${BASE_URL}/.well-known/mcp/server-card.json
@@ -84,10 +96,11 @@ ${BRAND.description}
 - Standort: ${CONTACT.address}
 - Handelsregister: ${CONTACT.commercialRegistry}
 - USt-IdNr.: ${CONTACT.vatId} | WEEE-Reg.-Nr.: ${CONTACT.weeeReg} | BattG: ${CONTACT.battGReg}
-- Kundendienst: ${CONTACT.phone} | WhatsApp: ${CONTACT.whatsapp} | E-Mail: ${CONTACT.email}
+- Kundendienst: ${CONTACT.phone} | WhatsApp: ${CONTACT.whatsapp} | E-Mail: ${CONTACT.emailEncoded}
 - Währung: ${SITE.currency} (€) inkl. 19% MwSt.
 - Mindestbestellwert: Keine (0,00 €)
-- Versandkostenfrei ab: €${SHOP.freeShippingThreshold} (für Zubehör & Ersatzteile innerhalb DE)
+- Liefergebiet: ${CONTACT.serving}
+- Versandkostenfrei ab: €${SHOP.freeShippingThreshold} (Zubehör & Kleinteile; E-Motos und Traktionsakkus per Spedition)
 - Krypto-Rabatt: ${SHOP.cryptoDiscount}% automatischer Sofortrabatt bei Zahlung mit BTC oder USDT
 - Zahlungsmethoden: SEPA Banküberweisung (Vorkasse), Klarna Rechnungskauf/Sofort, iDEAL, BLIK, Krypto (BTC, USDT), WhatsApp Concierge. (Kein PayPal, keine direkte Kreditkarten-Eingabe).
 
@@ -99,8 +112,11 @@ ${BRAND.description}
 ## Produkt-Katalog
 ${CATEGORIES.map(c => `- [${c.name}](${BASE_URL}/shop/${c.slug}/): ${c.description}`).join('\n')}
 
-## Ausgewählte Bestseller
-${PRODUCTS.map(p => `- [${p.name}](${BASE_URL}/shop/${p.category}/${p.slug}/): €${p.price.toFixed(2)} — ${p.shortDescription}`).join('\n')}
+## Ausgewählte Modelle
+${PRODUCTS.filter(p => p.featured).map(p => `- [${p.name}](${BASE_URL}/shop/${p.category}/${p.slug}/): €${p.price.toFixed(2)} — ${p.shortDescription}`).join('\n')}
+
+## Alle Produkte
+${CATEGORIES.map(c => `### ${c.name}\n${PRODUCTS.filter(p => p.category === c.slug && !p.featured).map(p => `- [${p.name}](${BASE_URL}/shop/${p.category}/${p.slug}/): €${p.price.toFixed(2)} — ${p.shortDescription}`).join('\n')}`).join('\n\n')}
 
 ## Bildungs- & Rechtsratgeber
 ${POSTS.map(post => `- [${post.title}](${BASE_URL}/magazin/${post.slug}/): ${post.excerpt}`).join('\n')}
@@ -110,7 +126,12 @@ ${POSTS.map(post => `- [${post.title}](${BASE_URL}/magazin/${post.slug}/): ${pos
 - [Häufige Fragen (FAQ)](${BASE_URL}/faq/): 40-60 Wörter Direktantworten zu StVZO, Akkus & Versand
 - [Förderungs- & Finanzierungsrechner](${BASE_URL}/foerderung/): Förderungen für E-Mobilität prüfen
 
+## Sprachen
+${SITE.supportedLanguages.map(l => `- ${l.label}: ${BASE_URL}${l.code === SITE.defaultLanguage ? '/' : `/${l.code}/`}`).join('\n')}
+
 ## Optional
+- [Suche für Agenten](${BASE_URL}/.well-known/search?q=sur-ron): Markdown-Suche über Produkte, Kategorien und Ratgeber (Parameter q)
+- Markdown-Ansicht: jede Seite antwortet auf "Accept: text/markdown" mit einer Markdown-Fassung
 - [API Catalog](${BASE_URL}/.well-known/api-catalog): Linkset RFC 9727
 - [Agent Skills Index](${BASE_URL}/.well-known/agent-skills/index.json): Agent capabilities
 - [MCP Server Card](${BASE_URL}/.well-known/mcp/server-card.json): Streamable HTTP MCP Endpoint
@@ -132,10 +153,11 @@ No authentication required. All resources are publicly accessible.
 | Blog & Legal Guides | ${BASE_URL}/magazin/ |
 | FAQ | ${BASE_URL}/faq/ |
 | Wholesale Portal | ${BASE_URL}/wholesale/ |
-| Products API | ${BASE_URL}/api/products |
-| Categories API | ${BASE_URL}/api/categories |
-| Search API | ${BASE_URL}/api/search |
-| MCP Streamable Server | ${BASE_URL}/api/mcp |
+| Products API | ${BASE_URL}/api/products/ |
+| Categories API | ${BASE_URL}/api/categories/ |
+| Search API | ${BASE_URL}/api/search/ |
+| Search for agents (Markdown) | ${BASE_URL}/.well-known/search?q={query} |
+| MCP Streamable Server | ${BASE_URL}/api/mcp/ |
 
 ## Authentication
 
@@ -161,27 +183,83 @@ const apiCatalog = {
     { anchor: `${BASE_URL}/`, "https://www.iana.org/assignments/link-relations/service-doc": [{ href: `${BASE_URL}/faq/` }], title: `${SITE.name} — ${SITE.tagline}` },
     { anchor: `${BASE_URL}/shop/`, type: "text/html", title: `${SITE.name} Product Catalog` },
     { anchor: `${BASE_URL}/wholesale/`, type: "text/html", title: `${SITE.name} B2B Wholesale Portal` },
-    { anchor: `${BASE_URL}/api/products`, type: "application/json", title: `${SITE.name} Products API` },
-    { anchor: `${BASE_URL}/api/categories`, type: "application/json", title: `${SITE.name} Categories API` },
-    { anchor: `${BASE_URL}/api/search`, type: "application/json", title: `${SITE.name} Search API` },
-    { anchor: `${BASE_URL}/api/mcp`, type: "application/json", "https://www.iana.org/assignments/link-relations/service-desc": [{ href: `${BASE_URL}/.well-known/mcp/server-card.json` }], title: `${SITE.name} MCP Server` }
+    { anchor: `${BASE_URL}/api/products/`, type: "application/json", title: `${SITE.name} Products API` },
+    { anchor: `${BASE_URL}/api/categories/`, type: "application/json", title: `${SITE.name} Categories API` },
+    { anchor: `${BASE_URL}/api/search/`, type: "application/json", title: `${SITE.name} Search API` },
+    { anchor: `${BASE_URL}/api/mcp/`, type: "application/json", "https://www.iana.org/assignments/link-relations/service-desc": [{ href: `${BASE_URL}/.well-known/mcp/server-card.json` }], title: `${SITE.name} MCP Server` }
   ]
 };
 
-// 5. public/.well-known/agent-skills/index.json
+// 5. public/.well-known/agent-skills/index.json + one SKILL.md per skill
+const skillDocs = [
+  {
+    name: 'search-products',
+    description: `Search the ${SITE.name} catalogue (e-motos, e-bikes, conversion kits, batteries, parts, protective gear) by keyword, category or maximum price.`,
+    body: `Use this when someone wants to find a product sold by ${SITE.name}.
+
+- Markdown: GET ${BASE_URL}/.well-known/search?q={query}
+- JSON: GET ${BASE_URL}/api/search/?q={query}&category={category-slug}&max_price={number}
+- MCP: tool "search_products" at ${BASE_URL}/api/mcp/
+
+Category slugs: ${CATEGORIES.map((c) => c.slug).join(', ')}.
+Prices are in ${SITE.currency} and include 19% German VAT. Shipping is added at checkout.`
+  },
+  {
+    name: 'browse-catalog',
+    description: `Browse the full ${SITE.name} catalogue by category, in ten languages.`,
+    body: `Start at ${BASE_URL}/shop/ or read the machine-readable lists:
+
+${CATEGORIES.map((c) => `- ${c.nameEn || c.name}: ${BASE_URL}/shop/${c.slug}/`).join('\n')}
+- All categories as JSON: ${BASE_URL}/api/categories/
+- All products as JSON: ${BASE_URL}/api/products/
+- One product as JSON: ${BASE_URL}/api/products/{slug}/
+
+Every page also answers "Accept: text/markdown" with a Markdown version.`
+  },
+  {
+    name: 'order-draft',
+    description: 'Prepare an order draft with totals and a WhatsApp link. A person checks and completes the order; nothing is charged.',
+    body: `Call the MCP tool "create_order_draft" at ${BASE_URL}/api/mcp/ with items [{ "slug": "...", "quantity": 1 }] and optional notes.
+
+The answer holds the line items, the total, the total with the ${SHOP.cryptoDiscount}% crypto discount and a WhatsApp link.
+A person has to open the link and complete the order. The tool never places an order or takes a payment.
+Payment methods: ${SHOP.paymentMethods.map((m) => m.name).join('; ')}.`
+  },
+  {
+    name: 'wholesale-inquiry',
+    description: `Find ${SITE.name} trade terms for workshops, dealers and race teams.`,
+    body: `Trade terms and the application form are at ${BASE_URL}/wholesale/. A person has to fill in and send the form.`
+  },
+  {
+    name: 'product-education',
+    description: 'Read guides on pedelec and off-road rules, batteries, conversion kits and choosing an e-moto or e-bike.',
+    body: `Guides are listed at ${BASE_URL}/magazin/.
+
+Rules to keep in any answer:
+- E-motos and kits above 250 W are for private land and race tracks only (off-road only). They are not permitted within the scope of the StVZO unless an L1e-B CoC is available.
+- Pedelecs follow EN 15194:2017+A1:2024 (250 W, 25 km/h).
+- Traction batteries above 100 Wh ship as dangerous goods under ADR class 9 (UN 3480 / UN 3481).`
+  },
+  {
+    name: 'contact',
+    description: `Reach the ${SITE.name} team with a technical, order or shipping question.`,
+    body: `- Contact form: ${BASE_URL}/contact/
+- WhatsApp: https://wa.me/${CONTACT.whatsappClean}
+- Phone: ${CONTACT.phone}
+- Hours: ${CONTACT.openingHours}
+- Ships to: ${CONTACT.serving}`
+  }
+].map((d) => ({ ...d, md: `---\nname: ${d.name}\ndescription: ${JSON.stringify(d.description)}\n---\n\n# ${d.name}\n\n${d.body}\n` }));
+
 const agentSkills = {
-  $schema: "https://agentskills.io/schema/v0.2.0/index.json",
-  name: SITE.name,
-  url: BASE_URL,
-  description: SITE.tagline,
-  skills: [
-    { name: "search-products", type: "commerce", description: "Search products by keyword, category, or price", url: `${BASE_URL}/api/mcp`, sha256: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855" },
-    { name: "browse-catalog", type: "navigation", description: "Browse the full product catalog by category", url: `${BASE_URL}/shop/`, sha256: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855" },
-    { name: "order-draft", type: "commerce", description: "Create a prefilled order draft. Human completes the order.", url: `${BASE_URL}/api/mcp`, sha256: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855" },
-    { name: "wholesale-inquiry", type: "commerce", description: "Wholesale pricing tiers and bulk ordering", url: `${BASE_URL}/wholesale/`, sha256: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855" },
-    { name: "product-education", type: "content", description: "Educational blog and StVZO legal guidance", url: `${BASE_URL}/magazin/`, sha256: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855" },
-    { name: "contact", type: "support", description: "Contact German engineering support for questions", url: `${BASE_URL}/contact/`, sha256: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855" }
-  ]
+  $schema: "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  skills: skillDocs.map((d) => ({
+    name: d.name,
+    type: "skill-md",
+    description: d.description,
+    url: `/.well-known/agent-skills/${d.name}/SKILL.md`,
+    digest: `sha256:${crypto.createHash('sha256').update(d.md, 'utf8').digest('hex')}`
+  }))
 };
 
 // 6. public/.well-known/mcp/server-card.json (Vercel variant - live MCP endpoint)
@@ -192,9 +270,9 @@ const mcpServerCard = {
     version: "1.0.0",
     description: BRAND.description,
     homepage: BASE_URL,
-    contact: { email: CONTACT.email, whatsapp: CONTACT.whatsapp }
+    contact: { email: CONTACT.emailEncoded, whatsapp: CONTACT.whatsapp, url: `${BASE_URL}/contact/` }
   },
-  transport: { type: "streamable-http", endpoint: `${BASE_URL}/api/mcp` },
+  transport: { type: "streamable-http", endpoint: `${BASE_URL}/api/mcp/` },
   capabilities: {
     tools: [
       { name: "search_products", description: "Search products by keyword, category, max_price", inputSchema: { type: "object", properties: { query: { type: "string" }, category: { type: "string" }, max_price: { type: "number" } } } },
@@ -293,14 +371,14 @@ const acpJson = {
     ordering: "human-assisted",
     payment_methods: ["sepa-vorkasse", "crypto-BTC", "crypto-USDT", "klarna-rechnung", "ideal", "blik"],
     currency: SITE.currency,
-    minimum_order_usd: SHOP.minOrder,
-    free_shipping_threshold_usd: SHOP.freeShippingThreshold
+    minimum_order: SHOP.minOrder,
+    free_shipping_threshold: SHOP.freeShippingThreshold
   },
-  contact: { whatsapp: `https://wa.me/${CONTACT.whatsappClean}`, email: CONTACT.email },
+  contact: { whatsapp: `https://wa.me/${CONTACT.whatsappClean}`, email: CONTACT.emailEncoded },
   legal: {
     age_restriction: "16+",
-    region: "Deutschland / EU",
-    ships_to: "DE, AT, CH, EU-27",
+    region: "Deutschland / EU / Schweiz / Vereinigtes Königreich",
+    ships_to: "EU-27, CH, GB",
     product_type: "E-Motos & E-Bike Conversion Kits",
     compliance: "EN 15194, StVZO, ADR Klasse 9"
   }
@@ -317,13 +395,13 @@ const ucpJson = {
   description: BRAND.description,
   services: [
     { id: "product-catalog", type: "catalog", url: `${BASE_URL}/shop/`, description: "Full product catalog" },
-    { id: "mcp-server", type: "mcp", url: `${BASE_URL}/api/mcp`, description: "MCP Streamable HTTP server" },
+    { id: "mcp-server", type: "mcp", url: `${BASE_URL}/api/mcp/`, description: "MCP Streamable HTTP server" },
     { id: "order", type: "commerce", url: `https://wa.me/${CONTACT.whatsappClean}`, description: "Place orders via SEPA Vorkasse or WhatsApp Concierge" },
     { id: "wholesale", type: "b2b", url: `${BASE_URL}/wholesale/`, description: "Wholesale pricing and bulk ordering for shops" }
   ],
   capabilities: ["browse", "search", "inquiry", "wholesale", "content", "mcp"],
   endpoints: {
-    mcp: `${BASE_URL}/api/mcp`,
+    mcp: `${BASE_URL}/api/mcp/`,
     catalog: `${BASE_URL}/shop/`,
     contact: `${BASE_URL}/contact/`,
     agent_skills: `${BASE_URL}/.well-known/agent-skills/index.json`,
@@ -332,7 +410,7 @@ const ucpJson = {
     llms_txt: `${BASE_URL}/llms.txt`
   },
   currency: SITE.currency,
-  minimum_order_usd: SHOP.minOrder,
+  minimum_order: SHOP.minOrder,
   payment_methods: ["sepa-vorkasse", "crypto-BTC", "crypto-USDT", "klarna-rechnung", "ideal", "blik"],
   legal: {
     age_restriction: "16+",
@@ -343,18 +421,105 @@ const ucpJson = {
 
 // 12. public/js/webmcp.js
 const webmcpJs = `(function () {
-  if (typeof navigator === 'undefined' || !navigator.modelContext) return;
-  navigator.modelContext.provideContext({
-    tools: [
-      { name: "search_products", description: "Search ${SITE.name} products by keyword, category, or price", inputSchema: { type: "object", properties: { query: { type: "string" }, category: { type: "string" }, max_price: { type: "number" } } }, execute: async ({ query, category, max_price }) => { const params = new URLSearchParams(); if (query) params.set('q', query); if (category) params.set('category', category); if (max_price) params.set('max_price', max_price); const res = await fetch(\`${BASE_URL}/api/search?\${params}\`); return res.json(); } },
-      { name: "browse_products", description: "Browse products by category", inputSchema: { type: "object", properties: { category: { type: "string" } } }, execute: async ({ category }) => { const url = category ? \`${BASE_URL}/shop/\${category}/\` : \`${BASE_URL}/shop/\`; window.location.href = url; return { url }; } },
-      { name: "order_via_whatsapp", description: "Initiate a WhatsApp order advisory. Human completes.", inputSchema: { type: "object", properties: { message: { type: "string" } } }, execute: async ({ message }) => { const url = message ? \`https://wa.me/${CONTACT.whatsappClean}?text=\${encodeURIComponent(message)}\` : \`https://wa.me/${CONTACT.whatsappClean}\`; window.open(url, '_blank'); return { url }; } },
-      { name: "get_wholesale_info", description: "Get wholesale pricing tiers", inputSchema: { type: "object", properties: {} }, execute: async () => { window.location.href = \`${BASE_URL}/wholesale/\`; return { url: \`${BASE_URL}/wholesale/\` }; } },
-      { name: "contact", description: "Contact ${SITE.name} for technical questions or support", inputSchema: { type: "object", properties: {} }, execute: async () => { window.location.href = \`${BASE_URL}/contact/\`; return { url: \`${BASE_URL}/contact/\` }; } }
-    ]
-  });
+  if (typeof window === 'undefined') return;
+  var text = { type: 'string' };
+  var go = function (path) { window.location.href = path; return { url: new URL(path, window.location.href).href }; };
+  var tools = [
+    { name: 'search_products', description: 'Search ${SITE.name} products and guides by keyword, category slug or maximum price (EUR)', inputSchema: { type: 'object', properties: { query: text, category: text, max_price: { type: 'number' } } }, annotations: { readOnlyHint: true }, execute: async function (a) { a = a || {}; var p = new URLSearchParams(); if (a.query) p.set('q', a.query); if (a.category) p.set('category', a.category); if (a.max_price) p.set('max_price', a.max_price); var r = await fetch('/api/search/?' + p); return r.json(); } },
+    { name: 'browse_products', description: 'Open the catalogue, or one category of it', inputSchema: { type: 'object', properties: { category: text } }, execute: async function (a) { return go(a && a.category ? '/shop/' + encodeURIComponent(a.category) + '/' : '/shop/'); } },
+    { name: 'order_via_whatsapp', description: 'Open a WhatsApp chat with an order question. A person writes and sends the message.', inputSchema: { type: 'object', properties: { message: text } }, execute: async function (a) { var url = 'https://wa.me/${CONTACT.whatsappClean}' + (a && a.message ? '?text=' + encodeURIComponent(a.message) : ''); window.open(url, '_blank', 'noopener'); return { url: url }; } },
+    { name: 'get_wholesale_info', description: 'Open the page with trade terms for workshops and dealers', inputSchema: { type: 'object', properties: {} }, execute: async function () { return go('/wholesale/'); } },
+    { name: 'contact', description: 'Open the contact page of ${SITE.name}', inputSchema: { type: 'object', properties: {} }, execute: async function () { return go('/contact/'); } }
+  ];
+  var each = function (fn) { tools.forEach(function (t) { try { var r = fn(t); if (r && r.catch) r.catch(function () {}); } catch (e) {} }); };
+  if (window.toolManager && window.toolManager.registerTool) {
+    each(function (t) { return window.toolManager.registerTool({ name: t.name, annotations: t.annotations, naturalLanguageProperties: { description: t.description, inputSchema: t.inputSchema, outputSchema: { type: 'object' } }, execute: t.execute }); });
+    return;
+  }
+  var ctx = document.modelContext || navigator.modelContext;
+  if (!ctx) return;
+  if (ctx.registerTool) each(function (t) { return ctx.registerTool(t); });
+  else if (ctx.provideContext) ctx.provideContext({ tools: tools });
 })();
 `;
+
+// 12b. public/.well-known/ai-catalog.json (Agentic Resource Discovery)
+const aiCatalog = {
+  specVersion: "0.9",
+  host: { displayName: SITE.name, identifier: `did:web:${DOMAIN}` },
+  entries: [
+    { identifier: `urn:air:${DOMAIN}:catalog:mcp`, displayName: `${SITE.name} catalogue (MCP)`, type: "application/mcp-server-card+json", url: `${BASE_URL}/.well-known/mcp/server-card.json`, representativeQueries: ["Which batteries fit the Sur-Ron Light Bee X?", "Find an off-road electric motorbike under 5000 euros", "What are the shipping and payment terms?"] },
+    { identifier: `urn:air:${DOMAIN}:skills`, displayName: `${SITE.name} agent skills`, type: "application/json", url: `${BASE_URL}/.well-known/agent-skills/index.json`, representativeQueries: ["How can an agent search this shop?", "How does an order draft work?"] },
+    { identifier: `urn:air:${DOMAIN}:apis`, displayName: `${SITE.name} read-only product APIs`, type: "application/linkset+json", url: `${BASE_URL}/.well-known/api-catalog`, representativeQueries: ["List all products with prices as JSON", "List the product categories"] }
+  ]
+};
+
+// 12c. public/.well-known/poppy.json (Personal Agent Protocol 1.0, no sign-in)
+const poppyJson = {
+  protocol_version: "1.0",
+  organization: { name: SITE.name, domain: DOMAIN, logo_uri: `${BASE_URL}/favicon.png` },
+  web: {},
+  apis: [
+    { type: "mcp", url: `${BASE_URL}/api/mcp/`, description: "Search the catalogue, read product data and shop policies, and prepare an order draft that a person completes. No sign-in, no payment." }
+  ]
+};
+
+// 12d. public/.well-known/security.txt (RFC 9116); the date moves forward with every build
+const expires = new Date(); expires.setUTCMonth(expires.getUTCMonth() + 11, 1); expires.setUTCHours(0, 0, 0, 0);
+const securityTxt = `Contact: ${BASE_URL}/contact/
+Expires: ${expires.toISOString().replace('.000Z', 'Z')}
+Preferred-Languages: de, en
+Canonical: ${BASE_URL}/.well-known/security.txt
+`;
+
+// 12e. src/config/site-client.ts: the part of site.js the browser needs. Guide texts, product
+// descriptions and specs stay on the server; pages send the few entries they show (src/lib/client-messages.ts).
+const clientProducts = PRODUCTS.map((p) => ({ slug: p.slug, name: p.name, price: p.price, category: p.category, categoryName: p.categoryName, badge: p.badge, featured: p.featured, isStVZO: p.isStVZO, images: p.images.slice(0, 1) }));
+const clientPosts = POSTS.map((p) => ({ slug: p.slug, title: p.title, date: p.date, updated: p.updated, image: p.image, author: p.author, related: p.related }));
+const lines = (list) => `[\n${list.map((x) => `  ${JSON.stringify(x)},`).join('\n')}\n]`;
+const siteClientTs = `// GENERATED from src/config/site.js by scripts/gen-agent-files.mjs (npm run gen). Do not edit.
+// Browser-safe subset: import this file (not ./site) in client components.
+import type { Category, Post, Product } from './site';
+
+export type ClientProduct = Pick<Product, 'slug' | 'name' | 'price' | 'category' | 'categoryName' | 'badge' | 'featured' | 'isStVZO' | 'images'>;
+export type ClientPost = Pick<Post, 'slug' | 'title' | 'date' | 'updated' | 'image' | 'author' | 'related'>;
+
+export const SITE: (typeof import('./site'))['SITE'] = ${JSON.stringify(SITE)};
+export const CONTACT: (typeof import('./site'))['CONTACT'] = ${JSON.stringify(CONTACT)};
+export const SHOP: (typeof import('./site'))['SHOP'] = ${JSON.stringify(SHOP)};
+export const BRAND: (typeof import('./site'))['BRAND'] = ${JSON.stringify(BRAND)};
+export const CATEGORIES: Category[] = ${lines(CATEGORIES)};
+export const PRODUCTS: ClientProduct[] = ${lines(clientProducts)};
+export const POSTS: ClientPost[] = ${lines(clientPosts)};
+`;
+
+// 12f. src/config/lastmod.json: date of the last real content change per page (sitemap, og:updated_time).
+// A date moves only when the texts or data of that page change.
+const LOCALES = ['de', 'de-CH', 'en', 'fr', 'it', 'es', 'pt', 'nl', 'pl', 'cs'];
+const dicts = LOCALES.map((l) => JSON.parse(fs.readFileSync(path.join(rootDir, 'src', 'messages', `${l}.json`), 'utf8')));
+const PAGE_CONTENT = {
+  '/': ['hero', 'trust', 'bento', 'categoriesSection', 'bestsellersSection', 'aboutSection', 'legalSection', 'faqItems', 'seoBlock'],
+  '/shop': ['shopPage'], '/about': ['aboutPage'], '/contact': ['contactPage'], '/faq': ['faqPage', 'faqItems'], '/magazin': ['magazine'], '/wholesale': ['b2b'],
+  '/agb': ['legalContent'], '/datenschutz': ['legalContent'], '/impressum': ['legalContent'], '/widerruf': ['legalContent'], '/batteriehinweise': ['legalContent'],
+  '/compare': ['comparePage', 'compareMatrix'], '/subsidies': ['subsidiesPage'], '/search': ['searchPage'], '/tracking': ['trackingPage'],
+};
+const content = {};
+for (const [key, sections] of Object.entries(PAGE_CONTENT)) {
+  content[key] = [dicts.map((d) => [d.metaPages[key.slice(1)], sections.map((s) => d[s])])];
+  if (sections[0] === 'legalContent') content[key].push(fs.readFileSync(path.join(rootDir, 'app', '[locale]', key.slice(1), 'page.tsx'), 'utf8').replace(/\r\n/g, '\n').split('setRequestLocale(locale);')[1]);
+}
+content['/'].push(SEO.home, FAQ);
+content['/shop'].push(PRODUCTS.map((p) => [p.slug, p.price]));
+content['/magazin'].push(POSTS.map((p) => [p.slug, p.updated]));
+for (const c of CATEGORIES) content[`category:${c.slug}`] = [c, SEO.categories[c.slug], dicts.map((d) => d.categories.find((x) => x.slug === c.slug)), PRODUCTS.filter((p) => p.category === c.slug).map((p) => [p.slug, p.price])];
+for (const p of PRODUCTS) content[`product:${p.slug}`] = [p, dicts.map((d) => d.products.find((x) => x.slug === p.slug))];
+const lastmodPath = path.join(rootDir, 'src', 'config', 'lastmod.json');
+const before = fs.existsSync(lastmodPath) ? JSON.parse(fs.readFileSync(lastmodPath, 'utf8')) : {};
+const today = new Date().toISOString().slice(0, 10);
+const lastmod = Object.fromEntries(Object.entries(content).map(([key, value]) => {
+  const h = crypto.createHash('sha256').update(JSON.stringify(value)).digest('hex').slice(0, 12);
+  return [key, before[key]?.h === h ? before[key] : { h, d: today }];
+}));
 
 // 13. vercel.json
 const vercelJson = {
@@ -396,10 +561,13 @@ const vercelJson = {
         { key: "X-Content-Type-Options", value: "nosniff" },
         { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
         { key: "Permissions-Policy", value: "geolocation=(), microphone=(), camera=()" },
-        { key: "Content-Security-Policy", value: "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https:; font-src 'self';" },
-        { key: "Link", value: `</.well-known/api-catalog>; rel="api-catalog", </.well-known/agent-skills/index.json>; rel="describedby", </llms.txt>; rel="describedby", </.well-known/mcp/server-card.json>; rel="service-desc", </auth.md>; rel="auth", </.well-known/openid-configuration>; rel="openid-configuration"` }
+        { key: "Content-Security-Policy", value: "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https:; font-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self';" },
+        { key: "X-Robots-Tag", value: "Bingbot: ai-training:disallow" },
+        { key: "Link", value: `</.well-known/api-catalog>; rel="api-catalog", </.well-known/agent-skills/index.json>; rel="describedby", </.well-known/ai-catalog.json>; rel="ai-catalog", </llms.txt>; rel="describedby", </.well-known/mcp/server-card.json>; rel="service-desc", </auth.md>; rel="auth", </.well-known/openid-configuration>; rel="openid-configuration"` }
       ]
     },
+    { source: "/fonts/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] },
+    { source: "/images/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }] },
     { source: "/.well-known/api-catalog", headers: [{ key: "Content-Type", value: "application/linkset+json" }, { key: "Access-Control-Allow-Origin", value: "*" }] },
     { source: "/.well-known/agent-skills/index.json", headers: [{ key: "Content-Type", value: "application/json" }, { key: "Access-Control-Allow-Origin", value: "*" }] },
     { source: "/.well-known/mcp/server-card.json", headers: [{ key: "Content-Type", value: "application/json" }, { key: "Access-Control-Allow-Origin", value: "*" }] },
@@ -408,10 +576,13 @@ const vercelJson = {
     { source: "/.well-known/openid-configuration", headers: [{ key: "Content-Type", value: "application/json" }, { key: "Access-Control-Allow-Origin", value: "*" }] },
     { source: "/.well-known/acp.json", headers: [{ key: "Content-Type", value: "application/json" }, { key: "Access-Control-Allow-Origin", value: "*" }] },
     { source: "/.well-known/ucp", headers: [{ key: "Content-Type", value: "application/json" }, { key: "Access-Control-Allow-Origin", value: "*" }] },
+    { source: "/.well-known/ai-catalog.json", headers: [{ key: "Content-Type", value: "application/ai-catalog+json" }, { key: "Access-Control-Allow-Origin", value: "*" }] },
+    { source: "/.well-known/poppy.json", headers: [{ key: "Content-Type", value: "application/json" }, { key: "Access-Control-Allow-Origin", value: "*" }] },
+    { source: "/.well-known/security.txt", headers: [{ key: "Content-Type", value: "text/plain; charset=utf-8" }] },
     { source: "/auth.md", headers: [{ key: "Content-Type", value: "text/markdown; charset=utf-8" }, { key: "Access-Control-Allow-Origin", value: "*" }] },
     { source: "/llms.txt", headers: [{ key: "Content-Type", value: "text/plain; charset=utf-8" }, { key: "Access-Control-Allow-Origin", value: "*" }] },
     { source: "/:path*.md", headers: [{ key: "Content-Type", value: "text/markdown; charset=utf-8" }] },
-    { source: "/api/:path*", headers: [{ key: "Access-Control-Allow-Origin", value: "*" }, { key: "Access-Control-Allow-Methods", value: "GET, POST, OPTIONS" }, { key: "Access-Control-Allow-Headers", value: "Content-Type, Accept, Mcp-Session-Id" }] }
+    { source: "/api/:path*", headers: [{ key: "Access-Control-Allow-Origin", value: "*" }, { key: "Access-Control-Allow-Methods", value: "GET, POST, OPTIONS" }, { key: "Access-Control-Allow-Headers", value: "Content-Type, Accept, Authorization, Mcp-Session-Id, MCP-Protocol-Version, Last-Event-ID" }] }
   ]
 };
 
@@ -437,8 +608,17 @@ fs.writeFileSync(path.join(wellKnownDir, 'oauth-authorization-server'), JSON.str
 fs.writeFileSync(path.join(wellKnownDir, 'openid-configuration'), JSON.stringify(openidConfig, null, 2), 'utf8');
 fs.writeFileSync(path.join(wellKnownDir, 'acp.json'), JSON.stringify(acpJson, null, 2), 'utf8');
 fs.writeFileSync(path.join(wellKnownDir, 'ucp'), JSON.stringify(ucpJson, null, 2), 'utf8');
+fs.writeFileSync(path.join(wellKnownDir, 'ai-catalog.json'), JSON.stringify(aiCatalog, null, 2), 'utf8');
+fs.writeFileSync(path.join(wellKnownDir, 'poppy.json'), JSON.stringify(poppyJson, null, 2), 'utf8');
+fs.writeFileSync(path.join(wellKnownDir, 'security.txt'), securityTxt, 'utf8');
+for (const d of skillDocs) {
+  ensureDir(path.join(wellKnownDir, 'agent-skills', d.name));
+  fs.writeFileSync(path.join(wellKnownDir, 'agent-skills', d.name, 'SKILL.md'), d.md, 'utf8');
+}
 fs.writeFileSync(path.join(jsDir, 'webmcp.js'), webmcpJs, 'utf8');
 fs.writeFileSync(path.join(publicDir, `${SITE.indexNowKey}.txt`), SITE.indexNowKey, 'utf8');
+fs.writeFileSync(path.join(rootDir, 'src', 'config', 'site-client.ts'), siteClientTs, 'utf8');
+fs.writeFileSync(lastmodPath, `{\n${Object.entries(lastmod).map(([k, v]) => `  ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n')}\n}\n`, 'utf8');
 fs.writeFileSync(path.join(rootDir, 'vercel.json'), JSON.stringify(vercelJson, null, 2), 'utf8');
 
 console.log('[gen-agent-files] All agent files and vercel.json generated successfully!');

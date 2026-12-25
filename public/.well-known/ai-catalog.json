@@ -1,0 +1,40 @@
+{
+  "specVersion": "0.9",
+  "host": {
+    "displayName": "E-MOTO EUROPE",
+    "identifier": "did:web:emoto-europe.com"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:emoto-europe.com:catalog:mcp",
+      "displayName": "E-MOTO EUROPE catalogue (MCP)",
+      "type": "application/mcp-server-card+json",
+      "url": "https://emoto-europe.com/.well-known/mcp/server-card.json",
+      "representativeQueries": [
+        "Which batteries fit the Sur-Ron Light Bee X?",
+        "Find an off-road electric motorbike under 5000 euros",
+        "What are the shipping and payment terms?"
+      ]
+    },
+    {
+      "identifier": "urn:air:emoto-europe.com:skills",
+      "displayName": "E-MOTO EUROPE agent skills",
+      "type": "application/json",
+      "url": "https://emoto-europe.com/.well-known/agent-skills/index.json",
+      "representativeQueries": [
+        "How can an agent search this shop?",
+        "How does an order draft work?"
+      ]
+    },
+    {
+      "identifier": "urn:air:emoto-europe.com:apis",
+      "displayName": "E-MOTO EUROPE read-only product APIs",
+      "type": "application/linkset+json",
+      "url": "https://emoto-europe.com/.well-known/api-catalog",
+      "representativeQueries": [
+        "List all products with prices as JSON",
+        "List the product categories"
+      ]
+    }
+  ]
+}

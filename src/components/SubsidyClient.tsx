@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { SITE } from '@/src/config/site';
+import { SITE } from '@/src/config/site-client';
 import { useCart } from '@/src/lib/cart-context';
 import { Calculator, CheckCircle2, Info, ArrowRight, Zap, ShieldCheck } from 'lucide-react';
 import { Link } from '@/src/i18n/routing';

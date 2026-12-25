@@ -47,6 +47,12 @@ const requiredAgentFiles = [
   'public/.well-known/acp.json',
   'public/.well-known/ucp',
   'public/js/webmcp.js',
+  'public/.well-known/ai-catalog.json',
+  'public/.well-known/poppy.json',
+  'public/.well-known/security.txt',
+  'app/.well-known/search/route.ts',
+  'src/config/site-client.ts',
+  'src/config/lastmod.json',
   `public/${SITE.indexNowKey}.txt`,
   'vercel.json'
 ];
@@ -97,7 +103,9 @@ if (fs.existsSync(serverCardPath)) {
 }
 
 // B7: Compliance scan for banned terms
-const bannedTerms = COMPLIANCE.bannedTerms;
+const bannedTerms = [...new Set([...COMPLIANCE.bannedTerms,
+  'Straßenzulassung überall', 'Ohne Führerschein im Straßenverkehr fahren', 'Legal auf jedem Radweg', 'Fahrrad-Status für 72V',
+  'Drossel per Tastendruck StVZO-konform', 'No license needed in Germany', 'Street legal everywhere'])];
 function scanDirectoryForBannedTerms(dir) {
   if (!fs.existsSync(dir)) return;
   const entries = fs.readdirSync(dir, { withFileTypes: true });
@@ -120,6 +128,19 @@ function scanDirectoryForBannedTerms(dir) {
 
 scanDirectoryForBannedTerms(path.join(rootDir, 'public'));
 scanDirectoryForBannedTerms(path.join(rootDir, 'src'));
+
+// B9: AI bots: training declined, search and assistants allowed
+{
+  const groups = fs.readFileSync(path.join(rootDir, 'public/robots.txt'), 'utf8').replace(/\r/g, '').split(/\n\s*\n/).map((g) => ({
+    agents: [...g.matchAll(/^User-agent:\s*(.+)$/gim)].map((m) => m[1].trim()), blocked: /^Disallow:\s*\/\s*$/im.test(g),
+  }));
+  const blocked = (a) => groups.some((g) => g.blocked && g.agents.includes(a));
+  const train = ['__usage_ai-training', 'GPTBot', 'ClaudeBot', 'Google-Extended', 'Applebot-Extended', 'CCBot', 'Bytespider', 'Meta-ExternalAgent', 'Amazonbot'].filter((a) => !blocked(a));
+  const find = ['*', 'Googlebot', 'Bingbot', 'OAI-SearchBot', 'ChatGPT-User', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot'].filter(blocked);
+  if (train.length) fail(`B9: robots.txt does not decline training for: ${train.join(', ')}`);
+  if (find.length) fail(`B9: robots.txt blocks search or assistant bots: ${find.join(', ')}`);
+  if (!train.length && !find.length) pass('B9: robots.txt declines AI training bots and allows search and assistant bots');
+}
 
 // Check Products have images and prices
 for (const p of PRODUCTS) {

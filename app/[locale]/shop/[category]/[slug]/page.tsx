@@ -1,11 +1,15 @@
 import React from 'react';
-import { getHrefLangAlternates, localizedUrl } from '@/src/lib/i18n';
-import { notFound } from 'next/navigation';
-import { PRODUCTS, SITE } from '@/src/config/site';
+import type { Metadata } from 'next';
+import { getTranslation, localizedUrl, type Locale } from '@/src/lib/i18n';
+import { lastmodOf, pageMetadata, productDescription } from '@/src/lib/seo';
+import { brandOf, breadcrumb, ORG_ID, returnPolicy, shippingDetails } from '@/src/lib/schema';
+import { relatedSlugs } from '@/src/lib/related';
+import { notFound, permanentRedirect } from 'next/navigation';
+import { POSTS, PRODUCTS, SITE } from '@/src/config/site';
 import { JsonLd } from '@/src/components/JsonLd';
 import { ProductClient } from '@/src/components/ProductClient';
 import { I18nPatch } from '@/src/lib/cart-context';
-import { fullProduct } from '@/src/lib/client-messages';
+import { fullProduct, postTexts, productTexts } from '@/src/lib/client-messages';
 
 import { setRequestLocale } from 'next-intl/server';
 import { routing } from '@/src/i18n/routing';
@@ -24,34 +28,22 @@ export async function generateMetadata({
   params,
 }: {
   params: Promise<{ category: string; slug: string; locale: string }>;
-}) {
+}): Promise<Metadata> {
   const { slug, locale } = await params;
   const product = PRODUCTS.find(p => p.slug === slug);
   if (!product) return {};
+  const loc = getTranslation(locale as Locale).products?.find((p: any) => p.slug === slug) || {};
+  const kw = loc.keywords;
 
-  let loc: any = {};
-  try {
-    const msgs = (await import(`@/src/messages/${locale}.json`)).default as any;
-    loc = (msgs.products || []).find((p: any) => p.slug === slug) || {};
-  } catch {}
-  const heading = loc.metaTitle || product.name;
-  const desc = loc.shortDescription || product.shortDescription;
-  const kw: string[] = loc.keywords ? [loc.keywords.primary, ...(loc.keywords.secondary || []), ...(loc.keywords.tags || [])] : [];
-
-  return {
-    title: `${heading} | ${SITE.name}`,
-    description: desc,
-    ...(kw.length ? { keywords: kw } : {}),
-    alternates: getHrefLangAlternates(`/shop/${product.category}/${product.slug}`, locale),
-    openGraph: {
-      title: `${heading} | ${SITE.name}`,
-      description: desc,
-      images: [{ url: `https://${SITE.domain}${product.images[0]}` }],
-    },
-    other: {
-      'og:updated_time': new Date().toISOString(),
-    },
-  };
+  return pageMetadata({
+    locale,
+    path: `/shop/${product.category}/${product.slug}`,
+    title: `${loc.metaTitle || product.name} | ${SITE.name}`,
+    description: productDescription(locale, loc.shortDescription || product.shortDescription),
+    updated: lastmodOf(`product:${slug}`),
+    image: { url: `https://${SITE.domain}${product.images[0]}`, alt: loc.name || product.name },
+    keywords: kw ? [kw.primary, ...(kw.secondary || []), ...(kw.tags || [])] : undefined,
+  });
 }
 
 export default async function ProductDetailPage({
@@ -59,44 +51,59 @@ export default async function ProductDetailPage({
 }: {
   params: Promise<{ category: string; slug: string; locale: string }>;
 }) {
-  const { slug, locale } = await params;
+  const { category, slug, locale } = await params;
   setRequestLocale(locale);
   const product = PRODUCTS.find(p => p.slug === slug);
 
   if (!product) {
     notFound();
   }
+  if (category !== product.category) permanentRedirect(new URL(localizedUrl(`/shop/${product.category}/${slug}`, locale)).pathname);
 
-  // Schema: Product
+  const t = getTranslation(locale as Locale);
+  const full = fullProduct(locale, slug);
+  const path = `/shop/${product.category}/${slug}`;
+  const categoryName = (t.categories || []).find((c: any) => c.slug === product.category)?.name || product.categoryName;
+  const related = relatedSlugs(slug);
+  const guides = POSTS.filter(p => (p.related || []).includes(slug)).slice(0, 4).map(p => p.slug);
+  const brand = brandOf(slug);
+  const shipping = shippingDetails(product);
+
   const productSchema = {
     '@context': 'https://schema.org',
     '@type': 'Product',
-    name: product.name,
-    description: product.description,
+    '@id': `${localizedUrl(path, locale)}#product`,
+    name: full.name,
+    description: full.description,
     image: product.images.map(img => `https://${SITE.domain}${img}`),
     sku: `EMO-${product.slug.toUpperCase()}`,
-    brand: {
-      '@type': 'Brand',
-      name: SITE.name
-    },
+    category: categoryName,
+    ...(brand ? { brand: { '@type': 'Brand', name: brand } } : {}),
+    additionalProperty: Object.entries(full.specs as Record<string, string>).map(([k, v]) => ({ '@type': 'PropertyValue', name: t.product?.specLabels?.[k] || k, value: v })),
     offers: {
       '@type': 'Offer',
-      url: localizedUrl(`/shop/${product.category}/${product.slug}`, locale),
+      url: localizedUrl(path, locale),
       priceCurrency: SITE.currency,
       price: product.price.toFixed(2),
       availability: 'https://schema.org/InStock',
-      seller: {
-        '@type': 'Organization',
-        name: SITE.legalName
-      }
-    }
+      itemCondition: 'https://schema.org/NewCondition',
+      seller: { '@type': 'Organization', '@id': ORG_ID, name: SITE.legalName },
+      hasMerchantReturnPolicy: returnPolicy(locale),
+      ...(shipping ? { shippingDetails: shipping } : {}),
+    },
   };
 
   return (
     <>
       <JsonLd data={productSchema} />
-      <I18nPatch products={[fullProduct(locale, slug)]}>
-        <ProductClient slug={slug} />
+      <JsonLd data={breadcrumb(locale, [
+        { name: t.nav?.home || 'Home', path: '/' },
+        { name: t.shopPage?.breadcrumb || 'Shop', path: '/shop' },
+        { name: categoryName, path: `/shop/${product.category}` },
+        { name: full.name, path },
+      ])} />
+      <I18nPatch products={[full, ...productTexts(locale, related)]} posts={postTexts(locale, guides)}>
+        <ProductClient slug={slug} related={related} />
       </I18nPatch>
     </>
   );

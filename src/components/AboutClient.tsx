@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { Link } from '@/src/i18n/routing';
-import { SITE, BRAND, CONTACT } from '@/src/config/site';
+import { SITE, BRAND, CONTACT } from '@/src/config/site-client';
 import { useCart } from '@/src/lib/cart-context';
 import {
   Building2,
@@ -82,9 +82,9 @@ export function AboutClient() {
               <span>{t.aboutPage?.diffTitle || '4. Unsere 4 Differenzierungsmerkmale'}</span>
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
-              {BRAND.differentiation.map((diff, i) => (
+              {(((t.aboutPage as any)?.differentiation || BRAND.differentiation) as string[]).map((diff, i) => (
                 <div key={i} className="p-4 bg-[#171920] rounded-lg border border-[#282A31] space-y-1">
-                  <div className="text-[#7FA8FF] font-mono font-bold text-xs">Vorteil 0{i + 1}</div>
+                  <div className="text-[#7FA8FF] font-mono font-bold text-xs">{(t.aboutPage as any)?.advantage || 'Vorteil'} 0{i + 1}</div>
                   <p className="text-slate-300 text-xs leading-relaxed">{diff}</p>
                 </div>
               ))}
@@ -100,7 +100,7 @@ export function AboutClient() {
               {BRAND.milestones.map((m, idx) => (
                 <div key={idx} className="flex items-start gap-4 p-3 bg-[#171920] rounded border border-[#26282F]">
                   <span className="text-[#7FA8FF] font-bold text-sm shrink-0">{m.year}</span>
-                  <span className="text-slate-300 font-sans">{m.event}</span>
+                  <span className="text-slate-300 font-sans">{(t.aboutPage as any)?.milestones?.[idx] || m.event}</span>
                 </div>
               ))}
             </div>

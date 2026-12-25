@@ -3,20 +3,11 @@ import { Metadata } from 'next';
 import { LegalClient } from '@/src/components/LegalClient';
 import { SITE } from '@/src/config/site';
 import { setRequestLocale } from 'next-intl/server';
-import { getHrefLangAlternates, pageMeta } from '@/src/lib/i18n';
+import { infoMetadata } from '@/src/lib/seo';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const alternates = getHrefLangAlternates('/datenschutz', locale);
-  
-  return {
-    ...pageMeta(locale, 'datenschutz'),
-    alternates: {
-      canonical: alternates.canonical,
-      languages: alternates.languages,
-    },
-    robots: { index: true, follow: true },
-  };
+  return infoMetadata(locale, 'datenschutz');
 }
 
 export default async function DatenschutzPage({ params }: { params: Promise<{ locale: string }> }) {

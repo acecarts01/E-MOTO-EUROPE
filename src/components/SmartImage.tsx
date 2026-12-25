@@ -11,6 +11,8 @@ interface SmartImageProps {
   priority?: boolean;
   className?: string;
   aspectRatio?: '4/3' | '16/9' | '1/1';
+  /** Displayed width per screen size, so that phones load small files. Default: a card in a 2-3 column grid. */
+  sizes?: string;
 }
 
 export function SmartImage({
@@ -21,6 +23,7 @@ export function SmartImage({
   priority = false,
   className = '',
   aspectRatio = '4/3',
+  sizes = '(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px',
 }: SmartImageProps) {
   const [error, setError] = useState(false);
 
@@ -38,6 +41,7 @@ export function SmartImage({
         alt={alt || 'E-MOTO EUROPE Component'}
         width={width}
         height={height}
+        sizes={sizes}
         priority={priority}
         loading={priority ? undefined : 'lazy'}
         className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"

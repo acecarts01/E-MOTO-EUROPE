@@ -20,22 +20,22 @@
       "title": "E-MOTO EUROPE B2B Wholesale Portal"
     },
     {
-      "anchor": "https://emoto-europe.com/api/products",
+      "anchor": "https://emoto-europe.com/api/products/",
       "type": "application/json",
       "title": "E-MOTO EUROPE Products API"
     },
     {
-      "anchor": "https://emoto-europe.com/api/categories",
+      "anchor": "https://emoto-europe.com/api/categories/",
       "type": "application/json",
       "title": "E-MOTO EUROPE Categories API"
     },
     {
-      "anchor": "https://emoto-europe.com/api/search",
+      "anchor": "https://emoto-europe.com/api/search/",
       "type": "application/json",
       "title": "E-MOTO EUROPE Search API"
     },
     {
-      "anchor": "https://emoto-europe.com/api/mcp",
+      "anchor": "https://emoto-europe.com/api/mcp/",
       "type": "application/json",
       "https://www.iana.org/assignments/link-relations/service-desc": [
         {

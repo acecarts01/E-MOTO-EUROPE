@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { useCart } from '@/src/lib/cart-context';
-import { SHOP, CONTACT } from '@/src/config/site';
+import { SHOP, CONTACT } from '@/src/config/site-client';
 import { Zap, Truck, ShieldCheck, MessageCircle, ChevronLeft, ChevronRight, Star } from 'lucide-react';
 
 export function AnnouncementBar() {

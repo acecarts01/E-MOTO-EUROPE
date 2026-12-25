@@ -3,9 +3,8 @@
 import { useI18n } from '@/src/lib/cart-context';
 
 import React, { useState, useEffect } from 'react';
-import { Link } from '@/src/i18n/routing';
-import { useRouter } from 'next/navigation';
-import { PRODUCTS, CATEGORIES, POSTS, Product } from '@/src/config/site';
+import { Link, useRouter } from '@/src/i18n/routing';
+import { PRODUCTS, CATEGORIES, POSTS } from '@/src/config/site-client';
 import { Search, X, Zap, ArrowRight, ShieldCheck, AlertTriangle } from 'lucide-react';
 
 interface SearchModalProps {
@@ -14,7 +13,8 @@ interface SearchModalProps {
 }
 
 export function SearchModal({ isOpen, onClose }: SearchModalProps) {
-  const { t } = useI18n();
+  const { t, locale } = useI18n();
+  const [texts, setTexts] = useState<{ products: any[]; posts: any[] }>({ products: [], posts: [] });
   const router = useRouter();
   const [query, setQuery] = useState('');
   const [filterStVZO, setFilterStVZO] = useState<'all' | 'stvzo' | 'offroad'>('all');
@@ -30,9 +30,19 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [isOpen, onClose]);
 
+  useEffect(() => {
+    if (!isOpen || texts.products.length) return;
+    fetch(`/api/search-index/${locale}/`).then((r) => (r.ok ? r.json() : null)).then((d) => d && setTexts(d)).catch(() => {});
+  }, [isOpen, locale, texts.products.length]);
+
   if (!isOpen) return null;
 
-  const filteredProducts = PRODUCTS.filter(p => {
+  const categoryName = (slug: string) => (t.categories || []).find((c: any) => c.slug === slug)?.name;
+
+  const filteredProducts = PRODUCTS.map(p => {
+    const loc = texts.products.find((x) => x.slug === p.slug);
+    return { ...p, name: loc?.name || p.name, shortDescription: loc?.shortDescription || '', categoryName: categoryName(p.category) || p.categoryName };
+  }).filter(p => {
     const q = query.toLowerCase().trim();
     const matchesQ = !q ||
       p.name.toLowerCase().includes(q) ||
@@ -50,7 +60,10 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
     return matchesQ && matchesStVZO && matchesCat;
   });
 
-  const filteredPosts = POSTS.filter(post => {
+  const filteredPosts = POSTS.map(p => {
+    const loc = texts.posts.find((x) => x.slug === p.slug);
+    return { ...p, title: loc?.title || p.title, excerpt: loc?.excerpt || '' };
+  }).filter(post => {
     const q = query.toLowerCase().trim();
     return q && (post.title.toLowerCase().includes(q) || post.excerpt.toLowerCase().includes(q));
   });
@@ -59,7 +72,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
     e.preventDefault();
     if (query.trim()) {
       onClose();
-      router.push(`/search/?q=${encodeURIComponent(query.trim())}`);
+      router.push({ pathname: "/search", query: { q: query.trim() } } as any);
     }
   };
 
@@ -135,11 +148,12 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
           <select
             value={selectedCategory}
             onChange={e => setSelectedCategory(e.target.value)}
+            aria-label={(t as any).ui?.allCategories}
             className="bg-[#191B22] border border-[#26282F] text-slate-300 text-[11px] rounded px-2.5 py-1 focus:outline-none"
           >
             <option value="all">{(t as any).ui?.allCategories}</option>
             {CATEGORIES.map(c => (
-              <option key={c.slug} value={c.slug}>{c.name}</option>
+              <option key={c.slug} value={c.slug}>{categoryName(c.slug) || c.name}</option>
             ))}
           </select>
         </div>
@@ -155,7 +169,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
               {filteredProducts.length > 0 && (
                 <div className="space-y-2">
                   <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider px-1">
-                    Passende Produkte ({filteredProducts.length})
+                    {t.searchPage?.productsFound || 'Produkte'} ({filteredProducts.length})
                   </div>
                   {filteredProducts.map(p => (
                     <Link
@@ -176,7 +190,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
                         <div className="text-xs font-extrabold text-[#7FA8FF] font-mono">
                           €{p.price.toFixed(2)}
                         </div>
-                        <div className="text-[10px] text-slate-400 font-mono">inkl. 19% MwSt.</div>
+                        <div className="text-[10px] text-slate-400 font-mono">{String(t.product?.vatNotice || 'inkl. 19% MwSt.').split(/[,;]/)[0]}</div>
                       </div>
                     </Link>
                   ))}
@@ -186,7 +200,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
               {filteredPosts.length > 0 && (
                 <div className="space-y-2 pt-2 border-t border-[#22242B]">
                   <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider px-1">
-                    Passende Rechts- & Technikartikel ({filteredPosts.length})
+                    {t.searchPage?.articlesFound || 'Magazin'} ({filteredPosts.length})
                   </div>
                   {filteredPosts.map(post => (
                     <Link
@@ -212,11 +226,11 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
         {/* Footer */}
         <div className="p-3 bg-[#0F1118] border-t border-[#24262D] text-center">
           <Link
-            href={`/search?q=${encodeURIComponent(query)}` as any}
+            href={{ pathname: "/search", query: { q: query } } as any}
             onClick={onClose}
             className="text-xs text-slate-400 hover:text-white inline-flex items-center gap-1 font-mono"
           >
-            <span>Erweiterte Suchseite aufrufen</span>
+            <span>{t.searchPage?.title || 'Suche'}</span>
             <ArrowRight className="w-3.5 h-3.5" />
           </Link>
         </div>

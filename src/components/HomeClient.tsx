@@ -2,8 +2,9 @@
 
 import React from 'react';
 import { Link } from '@/src/i18n/routing';
-import { SITE, CONTACT, BRAND, CATEGORIES, PRODUCTS, FAQ, SHOP } from '@/src/config/site';
-import { useCart } from '@/src/lib/cart-context';
+import { SITE, BRAND, CATEGORIES, PRODUCTS } from '@/src/config/site-client';
+import { useI18n } from '@/src/lib/cart-context';
+import { FEATURED_SLUGS } from '@/src/lib/featured';
 import { SmartImage } from '@/src/components/SmartImage';
 import Image from 'next/image';
 import { HeroSlider } from '@/src/components/HeroSlider';
@@ -31,16 +32,11 @@ const CATEGORY_IMAGES: Record<string, string> = {
 };
 
 export function HomeClient() {
-  const { t, locale } = useCart();
-  const FEATURED_SLUGS = [
-    'sur-ron-light-bee-x', 'talaria-x3', '2026-etm-rtr-sport-elektro-dirt-bike', 'ktm-freeride-e',
-    'cube-stereo-hybrid-160', 'specialized-turbo-levo', 'haibike-trekking', 'engwe-p275',
-    'hyper-drive-2000w-motor-52v-akku-bundle', 'bafang-bbs02-mid-drive-kit', '72v-42ah-traktionsakku-smart-bms-adr9', 'fox-v3-mx-helmet',
-  ];
+  const { t, locale } = useI18n();
   const localizedProducts: any[] = (t as any).products || [];
   const withLoc = (p: any) => {
     const lp = localizedProducts.find((x: any) => x.slug === p.slug) || {};
-    return { ...p, name: lp.name || p.name, shortDescription: lp.shortDescription || p.shortDescription, specs: lp.specs || p.specs, loc: lp };
+    return { ...p, name: lp.name || p.name, shortDescription: lp.shortDescription || '' };
   };
   const featuredProducts = FEATURED_SLUGS.map(slug => PRODUCTS.find(p => p.slug === slug)).filter(Boolean).map(p => withLoc(p));
   const minPrice = Math.min(...PRODUCTS.map(p => p.price));
@@ -257,7 +253,7 @@ export function HomeClient() {
             <p className="text-xs text-slate-300 leading-relaxed">
               {t.bento?.card2Text || 'Strikte Transparenz: 250W Pedelecs nach EN 15194 sind zu 100% straßenzugelassen. Motoren >250W sind reine Offroad-Sportgeräte.'}
             </p>
-            <Link href={"/magazin/stvzo-leitfaden-e-motos-deutschland" as any} className="text-xs font-mono text-white underline hover:text-[#7FA8FF] inline-block">
+            <Link href={"/magazin/talaria-strassenzulassung" as any} className="text-xs font-mono text-white underline hover:text-[#7FA8FF] inline-block">
               {t.legalBanner?.learnMore || 'Rechtsleitfaden lesen →'}
             </Link>
           </div>
@@ -556,7 +552,7 @@ export function HomeClient() {
         </div>
 
         <div className="space-y-4">
-          {((t.faqItems && t.faqItems.length ? t.faqItems : FAQ) as {question:string;answer:string}[]).map((item, idx) => (
+          {((t.faqItems || []) as {question:string;answer:string}[]).map((item, idx) => (
             <div key={idx} className="p-5 sm:p-6 bg-[#11131A] border border-white/10 rounded-2xl space-y-2">
               <h3 className="font-bold text-white text-sm sm:text-base font-mono">
                 {item.question}

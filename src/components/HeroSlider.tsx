@@ -131,7 +131,7 @@ export function HeroSlider({ slides, intervalMs = 6500, prevLabel = 'Previous', 
                 onClick={() => go(i)}
                 aria-label={s.title}
                 aria-current={i === index}
-                className="group h-6 min-w-[24px] px-1 flex items-center justify-center"
+                className="group h-6 min-w-[24px] shrink-0 px-1 flex items-center justify-center"
               >
                 <span aria-hidden="true" className={`block h-1.5 rounded-full transition-all ${i === index ? 'w-8 bg-[#FFB020]' : 'w-3 bg-white/40 group-hover:bg-white/70'}`} />
               </button>

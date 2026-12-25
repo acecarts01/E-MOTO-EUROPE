@@ -16,7 +16,7 @@
     {
       "id": "mcp-server",
       "type": "mcp",
-      "url": "https://emoto-europe.com/api/mcp",
+      "url": "https://emoto-europe.com/api/mcp/",
       "description": "MCP Streamable HTTP server"
     },
     {
@@ -41,7 +41,7 @@
     "mcp"
   ],
   "endpoints": {
-    "mcp": "https://emoto-europe.com/api/mcp",
+    "mcp": "https://emoto-europe.com/api/mcp/",
     "catalog": "https://emoto-europe.com/shop/",
     "contact": "https://emoto-europe.com/contact/",
     "agent_skills": "https://emoto-europe.com/.well-known/agent-skills/index.json",
@@ -50,7 +50,7 @@
     "llms_txt": "https://emoto-europe.com/llms.txt"
   },
   "currency": "EUR",
-  "minimum_order_usd": 0,
+  "minimum_order": 0,
   "payment_methods": [
     "sepa-vorkasse",
     "crypto-BTC",

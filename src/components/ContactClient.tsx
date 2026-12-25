@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { SITE, CONTACT } from '@/src/config/site';
+import { SITE, CONTACT } from '@/src/config/site-client';
 import { useCart } from '@/src/lib/cart-context';
 import {
   MapPin,
@@ -45,10 +45,10 @@ export function ContactClient() {
       if (data.success) {
         router.push('/thank-you-contact/');
       } else {
-        setErrorMsg(data.error || 'Fehler beim Absenden der Nachricht.');
+        setErrorMsg(data.error || (t as any).ui.sendError);
       }
     } catch {
-      setErrorMsg('Verbindungsfehler beim Absenden. Bitte versuchen Sie es erneut.');
+      setErrorMsg((t as any).ui.sendError);
     } finally {
       setIsSubmitting(false);
     }
@@ -256,7 +256,7 @@ export function ContactClient() {
                   </div>
                   <div>
                     <div className="font-bold text-white">{t.contactPage?.directEmail || 'E-Mail Ticketsystem'}</div>
-                    <div className="text-slate-300 font-mono mt-0.5">{CONTACT.email}</div>
+                    <div className="text-slate-300 font-mono mt-0.5" dangerouslySetInnerHTML={{ __html: CONTACT.emailEncoded }} />
                   </div>
                 </div>
 
@@ -266,7 +266,7 @@ export function ContactClient() {
                   </div>
                   <div>
                     <div className="font-bold text-white">{t.chat?.availabilityNotice || 'Öffnungszeiten'}</div>
-                    <div className="text-slate-400 mt-0.5">{CONTACT.openingHours}</div>
+                    <div className="text-slate-400 mt-0.5">{(t.contactPage as any)?.openingHours || CONTACT.openingHours}</div>
                   </div>
                 </div>
 

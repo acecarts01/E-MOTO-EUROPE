@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { Link } from '@/src/i18n/routing';
-import { SITE, CONTACT, SHOP, CATEGORIES } from '@/src/config/site';
+import { SITE, CONTACT, SHOP, CATEGORIES } from '@/src/config/site-client';
 import { useCart } from '@/src/lib/cart-context';
 import {
   Zap,
@@ -17,7 +17,7 @@ import {
 } from 'lucide-react';
 
 export function Footer() {
-  const { t } = useCart();
+  const { t, locale } = useCart();
 
   return (
     <footer className="bg-[#080A11] border-t border-[#1D1F26] text-slate-400 text-xs mt-20">
@@ -95,19 +95,19 @@ export function Footer() {
             </div>
             <ul className="space-y-2 text-xs">
               <li>
-                <Link href={'/shop' as any} className="hover:text-white transition-colors">
+                <Link prefetch={false} href={'/shop' as any} className="hover:text-white transition-colors">
                   {t.nav?.shop || 'Gesamter Katalog'}
                 </Link>
               </li>
               {CATEGORIES.map(cat => (
                 <li key={cat.slug}>
-                  <Link href={`/shop/${cat.slug}` as any} className="hover:text-white transition-colors">
-                    {cat.name}
+                  <Link prefetch={false} href={`/shop/${cat.slug}` as any} className="hover:text-white transition-colors">
+                    {(t.categories || []).find((c: any) => c.slug === cat.slug)?.name || cat.name}
                   </Link>
                 </li>
               ))}
               <li>
-                <Link href={'/shop/e-bike-umbausaetze' as any} className="hover:text-white transition-colors text-emerald-400">
+                <Link prefetch={false} href={'/shop/e-bike-umbausaetze' as any} className="hover:text-white transition-colors text-emerald-400">
                   {t.nav?.kits || '250W Pedelec (EN 15194)'}
                 </Link>
               </li>
@@ -121,37 +121,37 @@ export function Footer() {
             </div>
             <ul className="space-y-2 text-xs">
               <li>
-                <Link href={'/magazin' as any} className="hover:text-white transition-colors">
+                <Link prefetch={false} href={'/magazin' as any} className="hover:text-white transition-colors">
                   {t.nav?.legalGuides || 'Magazin & Rechtsleitfaden'}
                 </Link>
               </li>
               <li>
-                <Link href={'/compare' as any} className="hover:text-white transition-colors">
+                <Link prefetch={false} href={'/compare' as any} className="hover:text-white transition-colors">
                   {t.nav?.compare || 'Modell- & Motorenvergleich'}
                 </Link>
               </li>
               <li>
-                <Link href={'/subsidies' as any} className="hover:text-white transition-colors">
+                <Link prefetch={false} href={'/subsidies' as any} className="hover:text-white transition-colors">
                   {t.nav?.subsidies || 'E-Mobilitäts-Förderrechner'}
                 </Link>
               </li>
               <li>
-                <Link href={'/wholesale' as any} className="hover:text-white transition-colors">
+                <Link prefetch={false} href={'/wholesale' as any} className="hover:text-white transition-colors">
                   {t.nav?.b2b || 'B2B Händlerportal & Werkstätten'}
                 </Link>
               </li>
               <li>
-                <Link href={'/tracking' as any} className="hover:text-white transition-colors">
+                <Link prefetch={false} href={'/tracking' as any} className="hover:text-white transition-colors">
                   {t.footer?.tracking || 'Speditions- & Sendungsverfolgung'}
                 </Link>
               </li>
               <li>
-                <Link href={'/faq' as any} className="hover:text-white transition-colors">
+                <Link prefetch={false} href={'/faq' as any} className="hover:text-white transition-colors">
                   {t.nav?.faq || 'Häufige Fragen (FAQ)'}
                 </Link>
               </li>
               <li>
-                <Link href={'/contact' as any} className="hover:text-white transition-colors">
+                <Link prefetch={false} href={'/contact' as any} className="hover:text-white transition-colors">
                   {t.nav?.contact || 'Werkstatt & Vor-Ort-Termine'}
                 </Link>
               </li>
@@ -165,27 +165,27 @@ export function Footer() {
             </div>
             <ul className="space-y-2 text-xs">
               <li>
-                <Link href={'/impressum' as any} className="hover:text-white transition-colors font-medium">
+                <Link prefetch={false} href={'/impressum' as any} className="hover:text-white transition-colors font-medium">
                   {t.footer?.impressum || 'Impressum (§ 5 DDG)'}
                 </Link>
               </li>
               <li>
-                <Link href={'/datenschutz' as any} className="hover:text-white transition-colors font-medium">
+                <Link prefetch={false} href={'/datenschutz' as any} className="hover:text-white transition-colors font-medium">
                   {t.footer?.privacy || 'Datenschutzerklärung (DSGVO)'}
                 </Link>
               </li>
               <li>
-                <Link href={'/agb' as any} className="hover:text-white transition-colors font-medium">
+                <Link prefetch={false} href={'/agb' as any} className="hover:text-white transition-colors font-medium">
                   {t.footer?.terms || 'Allgemeine Geschäftsbedingungen (AGB)'}
                 </Link>
               </li>
               <li>
-                <Link href={'/widerruf' as any} className="hover:text-white transition-colors font-medium">
+                <Link prefetch={false} href={'/widerruf' as any} className="hover:text-white transition-colors font-medium">
                   {t.footer?.revocation || 'Widerrufsbelehrung & Formular'}
                 </Link>
               </li>
               <li>
-                <Link href={'/batteriehinweise' as any} className="hover:text-white transition-colors font-medium">
+                <Link prefetch={false} href={'/batteriehinweise' as any} className="hover:text-white transition-colors font-medium">
                   {t.footer?.batteryNotice || 'Batterie- & Entsorgung (BattG/ElektroG)'}
                 </Link>
               </li>
@@ -207,10 +207,10 @@ export function Footer() {
               {(t as any).ui?.footSepa}
             </span>
             <span className="bg-[#13151C] border border-[#26282F] px-2.5 py-1 rounded text-[11px] text-slate-300">
-              Bitcoin (BTC) -5% Rabatt
+              Bitcoin (BTC) -5%{locale.startsWith('de') ? ' Rabatt' : ''}
             </span>
             <span className="bg-[#13151C] border border-[#26282F] px-2.5 py-1 rounded text-[11px] text-slate-300">
-              USDT (TRC20/ERC20) -5% Rabatt
+              USDT (TRC20/ERC20) -5%{locale.startsWith('de') ? ' Rabatt' : ''}
             </span>
             <span className="bg-[#13151C] border border-[#26282F] px-2.5 py-1 rounded text-[11px] text-slate-300">
               Klarna Rechnungskauf / Sofort
@@ -232,7 +232,7 @@ export function Footer() {
         {/* Legal Registry Notice & Copyright */}
         <div className="border-t border-[#13151C] pt-6 flex flex-col md:flex-row items-center justify-between text-[11px] text-slate-400 gap-2 font-mono">
           <div>
-            © {new Date().getFullYear()} {SITE.legalName}. Alle Rechte vorbehalten.
+            © {new Date().getFullYear()} {SITE.legalName}. {t.footer?.rightsReserved || 'Alle Rechte vorbehalten.'}
           </div>
           <div className="flex flex-wrap gap-x-4 gap-y-1">
             <span>HRB: {CONTACT.commercialRegistry}</span>

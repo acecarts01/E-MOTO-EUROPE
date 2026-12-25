@@ -1,52 +1,139 @@
+# robots.txt for emoto-europe.com
+# Search and AI answers with a link back: yes. AI model training: no.
+
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
 Disallow: /admin/
 Disallow: /order/
 Disallow: /thank-you-contact/
 Disallow: /thank-you-order/
 Disallow: /thank-you-wholesale/
-Sitemap: https://emoto-europe.com/sitemap.xml
+Disallow: /*/thank-you-contact/
+Disallow: /*/thank-you-order/
+Disallow: /*/thank-you-wholesale/
 
-Content-Signal: search=yes, ai-input=yes, ai-train=no
-
-# AI crawlers — welcome to index product and content pages
-User-agent: GPTBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Claude-Web
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
+# Search engines, AI search and assistants acting for a user
+User-agent: Googlebot
+User-agent: Googlebot-Image
+User-agent: Storebot-Google
+User-agent: Bingbot
+User-agent: DuckDuckBot
 User-agent: Applebot
+User-agent: YandexBot
+User-agent: Qwantbot
+User-agent: Bravebot
+User-agent: kagi-fetcher
+User-agent: SeznamBot
+User-agent: PetalBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: OAI-AdsBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Agent
+User-agent: MistralAI-User
+User-agent: MistralAI-Index
+User-agent: Amzn-SearchBot
+User-agent: Amzn-User
+User-agent: Meta-WebIndexer
+User-agent: Meta-ExternalFetcher
+User-agent: DuckAssistBot
+User-agent: YouBot
+User-agent: facebookexternalhit
+User-agent: Twitterbot
+User-agent: LinkedInBot
+User-agent: Pinterestbot
+User-agent: WhatsApp
+User-agent: TelegramBot
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
+Disallow: /admin/
+Disallow: /order/
+Disallow: /thank-you-contact/
+Disallow: /thank-you-order/
+Disallow: /thank-you-wholesale/
+Disallow: /*/thank-you-contact/
+Disallow: /*/thank-you-order/
+Disallow: /*/thank-you-wholesale/
 
-User-agent: Amazonbot
-Allow: /
+# General "no AI training" signal, read by crawlers without a named rule here
+User-agent: __usage_ai-training
+Disallow: /
 
-User-agent: Bytespider
-Allow: /
-
-User-agent: CCBot
-Allow: /
-
+# AI training, dataset and scraping bots: not allowed
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Claude-Web
 User-agent: Google-Extended
-Allow: /
-
+User-agent: GoogleOther
+User-agent: GoogleOther-Image
+User-agent: GoogleOther-Video
+User-agent: Applebot-Extended
+User-agent: Amazonbot
 User-agent: Meta-ExternalAgent
-Allow: /
-
+User-agent: FacebookBot
+User-agent: MistralAI-Training
 User-agent: cohere-ai
-Allow: /
+User-agent: cohere-training-data-crawler
+User-agent: AI2Bot
+User-agent: Ai2Bot-Dolma
+User-agent: xAI-Grok
+User-agent: GrokBot
+User-agent: DeepSeekBot
+User-agent: Bytespider
+User-agent: TikTokSpider
+User-agent: DoubaoBot
+User-agent: PanguBot
+User-agent: KimiBot
+User-agent: MoonshotBot
+User-agent: ChatGLM-Spider
+User-agent: QwenBot
+User-agent: TongyiBot
+User-agent: ERNIEBot
+User-agent: YiyanBot
+User-agent: YiBot
+User-agent: Hunyuan
+User-agent: YandexAdditional
+User-agent: YandexAdditionalBot
+User-agent: SBIntuitionsBot
+User-agent: ElevenlabsCrawler
+User-agent: CCBot
+User-agent: LAIONDownloader
+User-agent: laion-huggingface-processor
+User-agent: img2dataset
+User-agent: ICC-Crawler
+User-agent: Cotoyogi
+User-agent: Diffbot
+User-agent: omgili
+User-agent: omgilibot
+User-agent: Webzio-Extended
+User-agent: ImagesiftBot
+User-agent: imageSpider
+User-agent: Timpibot
+User-agent: Kangaroo Bot
+User-agent: FriendlyCrawler
+User-agent: VelenPublicWebCrawler
+User-agent: Sidetrade indexer bot
+User-agent: Brightbot 1.0
+User-agent: Factset_spyderbot
+User-agent: SunriseTranscriptionReach
+User-agent: ISSCyberRiskCrawler
+User-agent: aiHitBot
+User-agent: Datenbank Crawler
+User-agent: Crawlspace
+User-agent: Scrapy
+Disallow: /
+
+Sitemap: https://emoto-europe.com/sitemap.xml
+Agentmap: https://emoto-europe.com/.well-known/ai-catalog.json
 
 # Agent-readable resources
 # llms.txt: https://emoto-europe.com/llms.txt
+# Search for agents: https://emoto-europe.com/.well-known/search?q={query}
 # API Catalog: https://emoto-europe.com/.well-known/api-catalog
 # Agent Skills: https://emoto-europe.com/.well-known/agent-skills/index.json
 # MCP Server Card: https://emoto-europe.com/.well-known/mcp/server-card.json

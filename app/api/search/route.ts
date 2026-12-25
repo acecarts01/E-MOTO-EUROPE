@@ -1,85 +1,23 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { PRODUCTS, POSTS, CATEGORIES, SITE } from '@/src/config/site';
+import { SITE } from '@/src/config/site';
+import { search } from '@/src/lib/search';
 
+// GET /api/search/?q=&category=&max_price=&lang=&limit=  (public, read-only JSON)
 export async function GET(req: NextRequest) {
-  const { searchParams } = new URL(req.url);
-  const q = (searchParams.get('q') || '').toLowerCase().trim();
+  const p = req.nextUrl.searchParams;
+  const q = (p.get('q') || '').trim().slice(0, 300);
+  const category = p.get('category');
+  const maxPrice = Number(p.get('max_price')) || null;
+  const asked = Boolean(q || category || maxPrice);
+  const r = asked ? search({ q, category, maxPrice, lang: p.get('lang'), limit: Number(p.get('limit')) || 200 }) : { lang: 'de', total: 0, hits: [] };
 
-  if (!q) {
-    return NextResponse.json({
-      query: '',
-      results: {
-        products: [],
-        posts: [],
-        categories: []
-      }
-    }, {
-      headers: {
-        'Content-Type': 'application/json',
-        'Access-Control-Allow-Origin': '*'
-      }
-    });
-  }
-
-  const matchingProducts = PRODUCTS.filter(p =>
-    p.name.toLowerCase().includes(q) ||
-    p.description.toLowerCase().includes(q) ||
-    p.shortDescription.toLowerCase().includes(q) ||
-    p.badge.toLowerCase().includes(q) ||
-    (p.isStVZO && q.includes('stvzo')) ||
-    (!p.isStVZO && (q.includes('offroad') || q.includes('72v') || q.includes('moto')))
-  ).map(p => ({
-    type: 'product',
-    slug: p.slug,
-    name: p.name,
-    price: p.price,
-    currency: SITE.currency,
-    category: p.category,
-    categoryName: p.categoryName,
-    isStVZO: p.isStVZO,
-    url: `https://${SITE.domain}/shop/${p.category}/${p.slug}/`
-  }));
-
-  const matchingPosts = POSTS.filter(post =>
-    post.title.toLowerCase().includes(q) ||
-    post.excerpt.toLowerCase().includes(q) ||
-    post.content.toLowerCase().includes(q)
-  ).map(post => ({
-    type: 'post',
-    slug: post.slug,
-    title: post.title,
-    excerpt: post.excerpt,
-    url: `https://${SITE.domain}/magazin/${post.slug}/`
-  }));
-
-  const matchingCategories = CATEGORIES.filter(c =>
-    c.name.toLowerCase().includes(q) ||
-    c.description.toLowerCase().includes(q)
-  ).map(c => ({
-    type: 'category',
-    slug: c.slug,
-    name: c.name,
-    url: `https://${SITE.domain}/shop/${c.slug}/`
-  }));
-
+  const products = r.hits.filter((h) => h.type === 'product').map((h) => ({ type: 'product', slug: h.slug, name: h.name, price: h.price, currency: SITE.currency, category: h.category, categoryName: h.categoryName, isStVZO: h.isStVZO, legalNotice: h.legalNotice, url: h.url }));
+  const posts = r.hits.filter((h) => h.type === 'guide').map((h) => ({ type: 'post', slug: h.slug, title: h.name, excerpt: h.text, url: h.url }));
+  const categories = r.hits.filter((h) => h.type === 'category').map((h) => ({ type: 'category', slug: h.slug, name: h.name, url: h.url }));
   return NextResponse.json({
     query: q,
-    counts: {
-      products: matchingProducts.length,
-      posts: matchingPosts.length,
-      categories: matchingCategories.length,
-      total: matchingProducts.length + matchingPosts.length + matchingCategories.length
-    },
-    results: {
-      products: matchingProducts,
-      posts: matchingPosts,
-      categories: matchingCategories
-    }
-  }, {
-    headers: {
-      'Content-Type': 'application/json',
-      'Access-Control-Allow-Origin': '*',
-      'Cache-Control': 'public, max-age=60'
-    }
-  });
+    language: r.lang,
+    counts: { products: products.length, posts: posts.length, categories: categories.length, total: r.total },
+    results: { products, posts, categories },
+  }, { headers: { 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'public, max-age=60' } });
 }

@@ -1,9 +1,9 @@
 'use client';
 
 import React, { useState } from 'react';
-import { PRODUCTS, CATEGORIES, SITE } from '@/src/config/site';
+import { PRODUCTS, CATEGORIES, SITE } from '@/src/config/site-client';
 import { SmartImage } from '@/src/components/SmartImage';
-import { useCart } from '@/src/lib/cart-context';
+import { useCart, useI18n } from '@/src/lib/cart-context';
 import {
   Filter,
   ShieldCheck,
@@ -15,7 +15,8 @@ import {
 import { Link } from '@/src/i18n/routing';
 
 export function ShopIndexClient() {
-  const { addItem, t, locale } = useCart();
+  const { addItem } = useCart();
+  const { t } = useI18n();
   const [selectedCat, setSelectedCat] = useState<string>('all');
   const [filterStVZO, setFilterStVZO] = useState<'all' | 'stvzo' | 'offroad'>('all');
   const [sortBy, setSortBy] = useState<'featured' | 'price-asc' | 'price-desc'>('featured');
@@ -31,8 +32,9 @@ export function ShopIndexClient() {
     return {
       ...p,
       name: loc.name || p.name,
-      shortDescription: loc.shortDescription || p.shortDescription,
-      legalNotice: loc.legalNotice || p.legalNotice,
+      shortDescription: loc.shortDescription || '',
+      specs: loc.specs || {},
+      categoryName: localizedCategories.find((c: any) => c.slug === p.category)?.name || p.categoryName,
     };
   });
 
@@ -203,11 +205,11 @@ export function ShopIndexClient() {
                   <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider mb-1">
                     {p.categoryName}
                   </div>
-                  <h3 className="text-xs font-bold text-white group-hover:text-[#7FA8FF] transition-colors line-clamp-2 leading-snug">
-                    <Link href={`/shop/${p.category}/${p.slug}` as any}>
+                  <h2 className="text-xs font-bold text-white group-hover:text-[#7FA8FF] transition-colors line-clamp-2 leading-snug">
+                    <Link prefetch={false} href={`/shop/${p.category}/${p.slug}` as any}>
                       {p.name}
                     </Link>
-                  </h3>
+                  </h2>
                   <p className="text-[11px] text-slate-400 mt-1.5 line-clamp-2 leading-snug">
                     {p.shortDescription}
                   </p>
@@ -216,7 +218,7 @@ export function ShopIndexClient() {
                 <div className="bg-[#171920] p-2 rounded text-[10px] font-mono text-slate-300 space-y-0.5">
                   {p.specs.power && (
                     <div className="flex justify-between">
-                      <span className="text-slate-400">Power:</span>
+                      <span className="text-slate-400">{(t.product as any)?.specLabels?.power || 'Leistung'}:</span>
                       <span className="text-white font-medium">{p.specs.power}</span>
                     </div>
                   )}
@@ -256,6 +258,7 @@ export function ShopIndexClient() {
                       )}
                     </button>
                     <Link
+                      prefetch={false}
                       href={`/shop/${p.category}/${p.slug}` as any}
                       className="p-2 bg-[#1F2128] hover:bg-[#282A31] text-slate-300 hover:text-white rounded transition-colors"
                       aria-label={t.shopPage?.viewProduct}

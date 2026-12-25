@@ -4,22 +4,12 @@ import { SITE, CONTACT } from '@/src/config/site';
 import { JsonLd } from '@/src/components/JsonLd';
 import { ContactClient } from '@/src/components/ContactClient';
 import { setRequestLocale } from 'next-intl/server';
-import { getHrefLangAlternates, localizedUrl, pageMeta, getTranslation, type Locale } from '@/src/lib/i18n';
+import { localizedUrl, pageMeta } from '@/src/lib/i18n';
+import { infoMetadata } from '@/src/lib/seo';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const alternates = getHrefLangAlternates('/contact', locale);
-  
-  return {
-    ...pageMeta(locale, 'contact'),
-    alternates: {
-      canonical: alternates.canonical,
-      languages: alternates.languages,
-    },
-    other: {
-      'og:updated_time': new Date().toISOString(),
-    },
-  };
+  return infoMetadata(locale, 'contact');
 }
 
 export default async function ContactPage({ params }: { params: Promise<{ locale: string }> }) {

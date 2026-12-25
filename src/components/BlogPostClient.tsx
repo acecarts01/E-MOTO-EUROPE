@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { Link } from '@/src/i18n/routing';
-import { POSTS, PRODUCTS, SITE, CONTACT } from '@/src/config/site';
+import { POSTS, PRODUCTS } from '@/src/config/site-client';
 import { SmartImage } from '@/src/components/SmartImage';
 import { useI18n } from '@/src/lib/cart-context';
 import { Calendar, Clock, ArrowLeft, ArrowRight, ShieldCheck, Zap } from 'lucide-react';
@@ -20,14 +20,16 @@ export function BlogPostClient({ slug }: { slug: string }) {
   const loc = localizedPosts.find((lp: any) => lp.slug === slug) || ({} as any);
 
   // Merge base data with localized metadata
+  // (the page sends the full entry of this one guide, already with its German fallback)
   const post = {
     ...basePost,
     title: loc.title || basePost.title,
-    excerpt: loc.excerpt || basePost.excerpt,
-    category: loc.category || basePost.category,
-    readTime: loc.readTime || basePost.readTime,
-    content: loc.content || basePost.content, // Fallback to base content (German)
-    imageAlt: loc.imageAlt || basePost.imageAlt || loc.title || basePost.title,
+    excerpt: loc.excerpt || '',
+    category: loc.category || '',
+    readTime: loc.readTime || '',
+    content: (loc.content || '') as string,
+    tags: (loc.tags || []) as string[],
+    imageAlt: loc.imageAlt || loc.title || basePost.title,
   };
 
   const h2s = extractHeadings(post.content).filter((h) => h.level === 2);
@@ -45,7 +47,7 @@ export function BlogPostClient({ slug }: { slug: string }) {
     : PRODUCTS.slice(0, 3);
   const relatedProducts = relatedList.map(rp => {
     const rLoc = localizedProducts.find((lp: any) => lp.slug === rp.slug) || ({} as any);
-    return { ...rp, name: rLoc.name || rp.name };
+    return { ...rp, name: rLoc.name || rp.name, categoryName: (t.categories || []).find((c: any) => c.slug === rp.category)?.name || rp.categoryName };
   });
 
   return (
@@ -99,6 +101,7 @@ export function BlogPostClient({ slug }: { slug: string }) {
             src={post.image}
             alt={post.imageAlt}
             priority={true}
+            sizes="(max-width: 896px) 100vw, 832px"
             aspectRatio="16/9"
           />
         </div>
@@ -127,10 +130,10 @@ export function BlogPostClient({ slug }: { slug: string }) {
 
           <PostContent content={post.content} />
 
-          {(locale === 'de' || locale === 'de-CH') && basePost.tags && basePost.tags.length > 0 && (
-            <div className="post-tags mt-8 flex flex-wrap gap-2" aria-label="Schlagwörter">
+          {(locale === 'de' || locale === 'de-CH') && post.tags.length > 0 && (
+            <div className="post-tags mt-8 flex flex-wrap gap-2" aria-label="Tags">
               <span className="text-xs font-mono uppercase tracking-widest text-slate-400 mr-1 self-center">Schlagwörter:</span>
-              {basePost.tags.map((tag: string) => (
+              {post.tags.map((tag: string) => (
                 <span key={tag} className="text-xs px-2.5 py-1 rounded-full border border-white/10 bg-white/[0.03] text-slate-300">{tag}</span>
               ))}
             </div>

@@ -4,22 +4,12 @@ import { SITE, BRAND } from '@/src/config/site';
 import { JsonLd } from '@/src/components/JsonLd';
 import { AboutClient } from '@/src/components/AboutClient';
 import { setRequestLocale } from 'next-intl/server';
-import { getHrefLangAlternates, localizedUrl, pageMeta, getTranslation, type Locale } from '@/src/lib/i18n';
+import { localizedUrl } from '@/src/lib/i18n';
+import { infoMetadata } from '@/src/lib/seo';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const alternates = getHrefLangAlternates('/about', locale);
-  
-  return {
-    ...pageMeta(locale, 'about'),
-    alternates: {
-      canonical: alternates.canonical,
-      languages: alternates.languages,
-    },
-    other: {
-      'og:updated_time': new Date().toISOString(),
-    },
-  };
+  return infoMetadata(locale, 'about');
 }
 
 export default async function AboutPage({ params }: { params: Promise<{ locale: string }> }) {

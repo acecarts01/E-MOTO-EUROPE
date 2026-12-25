@@ -3,22 +3,11 @@ import { Metadata } from 'next';
 import { SITE } from '@/src/config/site';
 import { SubsidyClient } from '@/src/components/SubsidyClient';
 import { setRequestLocale } from 'next-intl/server';
-import { getHrefLangAlternates, pageMeta, getTranslation, type Locale } from '@/src/lib/i18n';
+import { infoMetadata } from '@/src/lib/seo';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const alternates = getHrefLangAlternates('/subsidies', locale);
-  
-  return {
-    ...pageMeta(locale, 'subsidies'),
-    alternates: {
-      canonical: alternates.canonical,
-      languages: alternates.languages,
-    },
-    other: {
-      'og:updated_time': new Date().toISOString(),
-    },
-  };
+  return infoMetadata(locale, 'subsidies');
 }
 
 export default async function SubsidyPage({ params }: { params: Promise<{ locale: string }> }) {

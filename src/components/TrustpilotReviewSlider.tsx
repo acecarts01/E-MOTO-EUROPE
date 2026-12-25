@@ -4,6 +4,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Link } from '@/src/i18n/routing';
 import { TRUSTPILOT_STATS, TRUSTPILOT_REVIEWS, TrustpilotReview } from '@/src/data/reviews';
 import { useCart, useI18n } from '@/src/lib/cart-context';
+import { PRODUCTS } from '@/src/config/site-client';
 import {
   Star,
   CheckCircle2,
@@ -404,7 +405,7 @@ export function TrustpilotReviewSlider() {
                           Gekaufter Artikel:
                         </div>
                         <Link
-                          href={`/shop/${review.category === 'parts' ? 'komponenten-drivetrain' : review.category === 'akkus' ? 'akkus-ladetechnik' : review.category === 'kits' ? 'e-bike-umbausaetze' : 'komplette-e-motos'}/${review.productSlug}/` as any}
+                          href={`/shop/${PRODUCTS.find((p) => p.slug === review.productSlug)?.category || 'komplette-e-motos'}/${review.productSlug}/` as any}
                           className="text-xs font-mono font-bold text-[#FFB020] hover:underline line-clamp-1 block"
                         >
                           {review.productName} →

@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { Link } from '@/src/i18n/routing';
-import { CATEGORIES, PRODUCTS, POSTS, SITE } from '@/src/config/site';
+import { CATEGORIES, PRODUCTS, POSTS } from '@/src/config/site-client';
 import { SmartImage } from '@/src/components/SmartImage';
 import { useI18n } from '@/src/lib/cart-context';
 import { ChevronRight, ShieldCheck, AlertTriangle } from 'lucide-react';
@@ -23,6 +23,7 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
     name: locCat.name || baseCategory.name,
     description: locCat.description || baseCategory.description,
     legalStatus: locCat.legalStatus || baseCategory.legalStatus,
+    subcategories: ((locCat as any).subcategories || baseCategory.subcategories) as string[],
   };
 
   const catSlugs = PRODUCTS.filter((pp) => pp.category === catSlug).map((pp) => pp.slug);
@@ -38,7 +39,7 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
     return {
       ...p,
       name: loc.name || p.name,
-      shortDescription: loc.shortDescription || p.shortDescription,
+      shortDescription: loc.shortDescription || '',
     };
   });
 
@@ -113,7 +114,7 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
               <div className="p-5 flex-1 flex flex-col justify-between space-y-4">
                 <div>
                   <h2 className="text-sm font-bold text-white group-hover:text-[#7FA8FF] transition-colors line-clamp-2 leading-snug font-mono">
-                    <Link href={`/shop/${p.category}/${p.slug}/` as any}>
+                    <Link prefetch={false} href={`/shop/${p.category}/${p.slug}/` as any}>
                       {p.name}
                     </Link>
                   </h2>
@@ -133,6 +134,7 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
                   </div>
 
                   <Link
+                    prefetch={false}
                     href={`/shop/${p.category}/${p.slug}/` as any}
                     className="px-3.5 py-2 bg-white/[0.03] hover:bg-[#285FE8] text-slate-300 hover:text-white text-xs font-mono font-bold rounded-lg border border-white/10 transition-all flex items-center gap-1.5"
                   >

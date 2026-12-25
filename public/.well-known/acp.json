@@ -28,17 +28,17 @@
       "blik"
     ],
     "currency": "EUR",
-    "minimum_order_usd": 0,
-    "free_shipping_threshold_usd": 199
+    "minimum_order": 0,
+    "free_shipping_threshold": 199
   },
   "contact": {
     "whatsapp": "https://wa.me/4917689234510",
-    "email": "support@emoto-europe.com"
+    "email": "support&#64;emoto-europe.com"
   },
   "legal": {
     "age_restriction": "16+",
-    "region": "Deutschland / EU",
-    "ships_to": "DE, AT, CH, EU-27",
+    "region": "Deutschland / EU / Schweiz / Vereinigtes Königreich",
+    "ships_to": "EU-27, CH, GB",
     "product_type": "E-Motos & E-Bike Conversion Kits",
     "compliance": "EN 15194, StVZO, ADR Klasse 9"
   }

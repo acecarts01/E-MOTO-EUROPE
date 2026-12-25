@@ -1,281 +1,158 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { PRODUCTS, CATEGORIES, SHOP, SITE, BRAND, CONTACT } from '@/src/config/site';
+import { search } from '@/src/lib/search';
+
+// MCP server (Streamable HTTP, stateless, JSON answers). Read-only tools plus an order draft that a person completes.
+const VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
+const LANGS = 'de, en, fr, it, es, pt, nl, pl, cs, de-CH';
 
 const corsHeaders = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
-  'Access-Control-Allow-Headers': 'Content-Type, Accept, Mcp-Session-Id',
+  'Access-Control-Allow-Headers': 'Content-Type, Accept, Authorization, Mcp-Session-Id, Mcp-Protocol-Version',
 };
+
+const readOnly = { readOnlyHint: true, openWorldHint: false };
+const TOOLS = [
+  {
+    name: 'search_products',
+    description: `Search products by keyword, category or maximum price. Answers in the language of the query, or in "lang" (${LANGS}).`,
+    inputSchema: { type: 'object', properties: { query: { type: 'string' }, category: { type: 'string', enum: CATEGORIES.map((c) => c.slug) }, max_price: { type: 'number' }, lang: { type: 'string' }, limit: { type: 'integer', minimum: 1, maximum: 100, default: 20 } } },
+    annotations: readOnly,
+  },
+  {
+    name: 'get_product',
+    description: 'Get full product details by slug',
+    inputSchema: { type: 'object', required: ['slug'], properties: { slug: { type: 'string' } } },
+    annotations: readOnly,
+  },
+  { name: 'list_categories', description: 'List all product categories', inputSchema: { type: 'object', properties: {} }, annotations: readOnly },
+  { name: 'get_policies', description: 'Get shipping, payment, returns policies and StVZO legal status', inputSchema: { type: 'object', properties: {} }, annotations: readOnly },
+  {
+    name: 'create_order_draft',
+    description: 'Create prefilled order URL. Human completes — never captures payment.',
+    inputSchema: {
+      type: 'object',
+      required: ['items'],
+      properties: {
+        items: { type: 'array', minItems: 1, items: { type: 'object', required: ['slug'], properties: { slug: { type: 'string' }, quantity: { type: 'integer', minimum: 1, maximum: 99, default: 1 } } } },
+        notes: { type: 'string' },
+      },
+    },
+    annotations: readOnly,
+  },
+];
+
+const productUrl = (p: { category: string; slug: string }) => `https://${SITE.domain}/shop/${p.category}/${p.slug}/`;
+const text = (data: unknown, isError = false) => ({ content: [{ type: 'text', text: typeof data === 'string' ? data : JSON.stringify(data) }], ...(isError ? { isError: true } : {}) });
+
+function callTool(name: string, args: any) {
+  if (name === 'search_products') {
+    const r = search({ q: String(args.query || ''), category: args.category || null, maxPrice: Number(args.max_price) || null, lang: args.lang, limit: 200 });
+    return text(r.hits.filter((h) => h.type === 'product').slice(0, Math.min(Number(args.limit) || 20, 100)).map((h) => ({
+      slug: h.slug, name: h.name, price: h.price, currency: SITE.currency, category: h.category, isStVZO: h.isStVZO, legalNotice: h.legalNotice, url: h.url,
+    })));
+  }
+  if (name === 'get_product') {
+    const product = PRODUCTS.find((p) => p.slug === args.slug);
+    return product ? text({ ...product, currency: SITE.currency, url: productUrl(product) }) : text(`No product with the slug "${String(args.slug).slice(0, 100)}". Use search_products to find slugs.`, true);
+  }
+  if (name === 'list_categories') {
+    return text(CATEGORIES.map((c) => ({ slug: c.slug, name: c.name, description: c.description, legalStatus: c.legalStatus, productCount: PRODUCTS.filter((p) => p.category === c.slug).length, url: `https://${SITE.domain}/shop/${c.slug}/` })));
+  }
+  if (name === 'get_policies') {
+    return text({
+      currency: SITE.currency,
+      minimumOrder: SHOP.minOrder,
+      freeShippingThreshold: SHOP.freeShippingThreshold,
+      domesticShipping: SHOP.shippingFee,
+      euShipping: SHOP.shippingFeeEU,
+      shipsTo: 'EU-27, Switzerland, United Kingdom',
+      withdrawal: `14 days, see https://${SITE.domain}/widerruf/`,
+      cryptoDiscount: `${SHOP.cryptoDiscount}% for BTC and USDT`,
+      paymentMethods: SHOP.paymentMethods.map((m) => m.name),
+      dangerousGoodsADR: SHOP.dangerousGoodsNotice,
+      compliance: { legalNotice: 'Reine Offroad-Sportgeräte sind nicht im Geltungsbereich der StVZO zugelassen. 250W Pedelec-Kits entsprechen EN 15194:2017+A1:2024.' },
+    });
+  }
+  if (name === 'create_order_draft') {
+    const items: { slug?: string; quantity?: number }[] = Array.isArray(args.items) ? args.items.slice(0, 50) : [];
+    const lines: string[] = [];
+    const unknown: string[] = [];
+    let total = 0;
+    for (const item of items) {
+      const p = PRODUCTS.find((x) => x.slug === item?.slug);
+      if (!p) { unknown.push(String(item?.slug).slice(0, 100)); continue; }
+      const qty = Math.min(Math.max(1, Math.floor(Number(item.quantity)) || 1), 99);
+      total += p.price * qty;
+      lines.push(`${qty}x ${p.name} (€${(p.price * qty).toFixed(2)})`);
+    }
+    if (!lines.length) return text(`No known product in "items"${unknown.length ? `: ${unknown.join(', ')}` : ''}. Use search_products to find slugs.`, true);
+    const discount = total * (SHOP.cryptoDiscount / 100);
+    const summary = `Bestellentwurf ${SITE.name}:\n${lines.join('\n')}\nGesamt: €${total.toFixed(2)} (Krypto-Preis mit 5% Rabatt: €${(total - discount).toFixed(2)})\nHinweis: ${String(args.notes || '').slice(0, 500)}`;
+    return text({
+      summary,
+      subtotal: Number(total.toFixed(2)),
+      cryptoDiscount5Percent: Number(discount.toFixed(2)),
+      cryptoTotal: Number((total - discount).toFixed(2)),
+      currency: SITE.currency,
+      ...(unknown.length ? { unknownItems: unknown } : {}),
+      whatsappOrderUrl: `https://wa.me/${CONTACT.whatsappClean}?text=${encodeURIComponent(summary)}`,
+      humanCompletionRequired: true,
+      paymentNote: 'Payment is completed via SEPA Vorkasse, Klarna or Crypto. No card auto-charge.',
+    });
+  }
+  return null;
+}
+
+/** One JSON-RPC message in, one answer out (null for notifications, which get no answer). */
+function handle(msg: any) {
+  if (!msg || typeof msg !== 'object' || typeof msg.method !== 'string') return { jsonrpc: '2.0', id: msg?.id ?? null, error: { code: -32600, message: 'Invalid request' } };
+  const { id, method, params = {} } = msg;
+  if (id === undefined || id === null) return null;
+  const ok = (result: unknown) => ({ jsonrpc: '2.0', id, result });
+  if (method === 'initialize') {
+    return ok({
+      protocolVersion: VERSIONS.includes(params?.protocolVersion) ? params.protocolVersion : VERSIONS[0],
+      capabilities: { tools: { listChanged: false } },
+      serverInfo: { name: SITE.name, version: '1.1.0', description: BRAND.description },
+      instructions: 'Search the catalogue, read product details and policies, and prepare an order draft that a person completes. Always pass on the legal notice of a product.',
+    });
+  }
+  if (method === 'ping') return ok({});
+  if (method === 'tools/list') return ok({ tools: TOOLS });
+  if (method === 'tools/call') {
+    const result = callTool(String(params?.name), params?.arguments || {});
+    return result ? ok(result) : { jsonrpc: '2.0', id, error: { code: -32602, message: `Unknown tool: ${String(params?.name).slice(0, 100)}` } };
+  }
+  return { jsonrpc: '2.0', id, error: { code: -32601, message: `Method not found: ${method.slice(0, 100)}` } };
+}
 
 export async function OPTIONS() {
   return new NextResponse(null, { status: 204, headers: corsHeaders });
 }
 
-export async function GET() {
+export async function GET(req: NextRequest) {
+  // MCP clients ask for an event stream with GET; this server has none to offer.
+  if ((req.headers.get('accept') || '').includes('text/event-stream')) return new NextResponse(null, { status: 405, headers: { ...corsHeaders, Allow: 'POST, OPTIONS' } });
   return NextResponse.json({
     status: 'online',
     protocol: 'mcp-streamable-http',
-    version: '1.0.0',
+    protocolVersions: VERSIONS,
     server: SITE.name,
-    endpoint: `https://${SITE.domain}/api/mcp`,
-    tools: ['search_products', 'get_product', 'list_categories', 'get_policies', 'create_order_draft']
+    endpoint: `https://${SITE.domain}/api/mcp/`,
+    tools: TOOLS.map((t) => t.name),
   }, { headers: corsHeaders });
 }
 
 export async function POST(req: NextRequest) {
+  let body: any;
   try {
-    const body = await req.json();
-    const { id = 1, method, params = {} } = body;
-
-    // Handle MCP JSON-RPC protocol
-    if (method === 'initialize') {
-      return NextResponse.json({
-        jsonrpc: '2.0',
-        id,
-        result: {
-          protocolVersion: '2025-03-26',
-          capabilities: {
-            tools: { listChanged: false },
-            resources: { listChanged: false }
-          },
-          serverInfo: {
-            name: SITE.name,
-            version: '1.0.0',
-            description: BRAND.description
-          }
-        }
-      }, { headers: corsHeaders });
-    }
-
-    if (method === 'tools/list') {
-      return NextResponse.json({
-        jsonrpc: '2.0',
-        id,
-        result: {
-          tools: [
-            {
-              name: 'search_products',
-              description: 'Search products by keyword, category, max_price',
-              inputSchema: {
-                type: 'object',
-                properties: {
-                  query: { type: 'string' },
-                  category: { type: 'string' },
-                  max_price: { type: 'number' }
-                }
-              }
-            },
-            {
-              name: 'get_product',
-              description: 'Get full product details by slug',
-              inputSchema: {
-                type: 'object',
-                required: ['slug'],
-                properties: {
-                  slug: { type: 'string' }
-                }
-              }
-            },
-            {
-              name: 'list_categories',
-              description: 'List all product categories',
-              inputSchema: {
-                type: 'object',
-                properties: {}
-              }
-            },
-            {
-              name: 'get_policies',
-              description: 'Get shipping, payment, returns policies and StVZO legal status',
-              inputSchema: {
-                type: 'object',
-                properties: {}
-              }
-            },
-            {
-              name: 'create_order_draft',
-              description: 'Create prefilled order URL. Human completes — never captures payment.',
-              inputSchema: {
-                type: 'object',
-                properties: {
-                  items: { type: 'array' },
-                  notes: { type: 'string' }
-                }
-              }
-            }
-          ]
-        }
-      }, { headers: corsHeaders });
-    }
-
-    if (method === 'tools/call') {
-      const toolName = params.name;
-      const args = params.arguments || {};
-
-      if (toolName === 'search_products') {
-        const q = (args.query || '').toLowerCase();
-        const cat = args.category;
-        const maxP = args.max_price;
-
-        let results = PRODUCTS.filter(p => {
-          const matchQ = !q || p.name.toLowerCase().includes(q) || p.description.toLowerCase().includes(q) || p.shortDescription.toLowerCase().includes(q);
-          const matchCat = !cat || p.category === cat;
-          const matchP = !maxP || p.price <= maxP;
-          return matchQ && matchCat && matchP;
-        });
-
-        return NextResponse.json({
-          jsonrpc: '2.0',
-          id,
-          result: {
-            content: [{
-              type: 'text',
-              text: JSON.stringify(results.map(p => ({
-                slug: p.slug,
-                name: p.name,
-                price: p.price,
-                currency: SITE.currency,
-                category: p.category,
-                isStVZO: p.isStVZO,
-                legalNotice: p.legalNotice,
-                url: `https://${SITE.domain}/shop/${p.category}/${p.slug}/`
-              })))
-            }]
-          }
-        }, { headers: corsHeaders });
-      }
-
-      if (toolName === 'get_product') {
-        const product = PRODUCTS.find(p => p.slug === args.slug);
-        if (!product) {
-          return NextResponse.json({
-            jsonrpc: '2.0',
-            id,
-            error: { code: -32602, message: `Product with slug '${args.slug}' not found` }
-          }, { headers: corsHeaders });
-        }
-        return NextResponse.json({
-          jsonrpc: '2.0',
-          id,
-          result: {
-            content: [{
-              type: 'text',
-              text: JSON.stringify({
-                ...product,
-                currency: SITE.currency,
-                url: `https://${SITE.domain}/shop/${product.category}/${product.slug}/`
-              })
-            }]
-          }
-        }, { headers: corsHeaders });
-      }
-
-      if (toolName === 'list_categories') {
-        return NextResponse.json({
-          jsonrpc: '2.0',
-          id,
-          result: {
-            content: [{
-              type: 'text',
-              text: JSON.stringify(CATEGORIES.map(c => ({
-                slug: c.slug,
-                name: c.name,
-                description: c.description,
-                legalStatus: c.legalStatus,
-                productCount: PRODUCTS.filter(p => p.category === c.slug).length,
-                url: `https://${SITE.domain}/shop/${c.slug}/`
-              })))
-            }]
-          }
-        }, { headers: corsHeaders });
-      }
-
-      if (toolName === 'get_policies') {
-        return NextResponse.json({
-          jsonrpc: '2.0',
-          id,
-          result: {
-            content: [{
-              type: 'text',
-              text: JSON.stringify({
-                currency: SITE.currency,
-                minimumOrder: SHOP.minOrder,
-                freeShippingThreshold: SHOP.freeShippingThreshold,
-                domesticShipping: SHOP.shippingFee,
-                euShipping: SHOP.shippingFeeEU,
-                cryptoDiscount: `${SHOP.cryptoDiscount}% for BTC and USDT`,
-                paymentMethods: SHOP.paymentMethods.map(m => m.name),
-                dangerousGoodsADR: SHOP.dangerousGoodsNotice,
-                compliance: {
-                  legalNotice: 'Reine Offroad-Sportgeräte sind nicht im Geltungsbereich der StVZO zugelassen. 250W Pedelec-Kits entsprechen EN 15194:2017+A1:2024.'
-                }
-              })
-            }]
-          }
-        }, { headers: corsHeaders });
-      }
-
-      if (toolName === 'create_order_draft') {
-        const items = args.items || [];
-        const notes = args.notes || '';
-        let total = 0;
-        const lineItems: string[] = [];
-
-        items.forEach((item: { slug: string; quantity?: number }) => {
-          const p = PRODUCTS.find(prod => prod.slug === item.slug);
-          if (p) {
-            const qty = item.quantity || 1;
-            total += p.price * qty;
-            lineItems.push(`${qty}x ${p.name} (€${(p.price * qty).toFixed(2)})`);
-          }
-        });
-
-        const cryptoDiscountAmount = total * (SHOP.cryptoDiscount / 100);
-        const cryptoTotal = total - cryptoDiscountAmount;
-
-        const summaryText = `Bestellentwurf ${SITE.name}:\n${lineItems.join('\n')}\nGesamt: €${total.toFixed(2)} (Krypto-Preis mit 5% Rabatt: €${cryptoTotal.toFixed(2)})\nHinweis: ${notes}`;
-        const whatsappUrl = `https://wa.me/${CONTACT.whatsappClean}?text=${encodeURIComponent(summaryText)}`;
-
-        return NextResponse.json({
-          jsonrpc: '2.0',
-          id,
-          result: {
-            content: [{
-              type: 'text',
-              text: JSON.stringify({
-                summary: summaryText,
-                subtotal: total,
-                cryptoDiscount5Percent: cryptoDiscountAmount,
-                cryptoTotal: cryptoTotal,
-                currency: SITE.currency,
-                whatsappOrderUrl: whatsappUrl,
-                humanCompletionRequired: true,
-                paymentNote: 'Payment is completed via SEPA Vorkasse, Klarna or Crypto. No card auto-charge.'
-              })
-            }]
-          }
-        }, { headers: corsHeaders });
-      }
-
-      return NextResponse.json({
-        jsonrpc: '2.0',
-        id,
-        error: { code: -32601, message: `Unknown tool: ${toolName}` }
-      }, { headers: corsHeaders });
-    }
-
-    return NextResponse.json({
-      jsonrpc: '2.0',
-      id,
-      error: { code: -32600, message: `Unsupported method: ${method}` }
-    }, { headers: corsHeaders });
-
-  } catch (error: unknown) {
-    const errMessage = error instanceof Error ? error.message : 'Invalid JSON-RPC payload';
-    return NextResponse.json({
-      jsonrpc: '2.0',
-      id: null,
-      error: { code: -32700, message: errMessage }
-    }, { status: 400, headers: corsHeaders });
+    body = await req.json();
+  } catch {
+    return NextResponse.json({ jsonrpc: '2.0', id: null, error: { code: -32700, message: 'Parse error' } }, { status: 400, headers: corsHeaders });
   }
+  const answers = (Array.isArray(body) ? body.slice(0, 20) : [body]).map(handle).filter(Boolean);
+  if (!answers.length) return new NextResponse(null, { status: 202, headers: corsHeaders });
+  return NextResponse.json(Array.isArray(body) ? answers : answers[0], { headers: corsHeaders });
 }

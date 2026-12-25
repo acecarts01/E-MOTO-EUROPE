@@ -28,17 +28,13 @@ export async function middleware(request: NextRequest) {
   const accept = request.headers.get('accept') || '';
 
   if (prefersMarkdownOverHtml(accept)) {
-    const url = new URL(request.url);
-    const pathname = url.pathname;
-    
-    // Provide Markdown representation for agents querying LLM representation
-    if (pathname === '/' || pathname === '/shop' || pathname === '/shop/') {
-      return new NextResponse(
-        `# E-MOTO EUROPE — Markdown View\n\nEuropas Spezialist für High-Performance E-Motos, E-MTB Umbausätze & Custom Tuning.\n\nFull catalog and resources available at https://emoto-europe.com/llms.txt and https://emoto-europe.com/.well-known/api-catalog`,
-        { headers: { 'Content-Type': 'text/markdown; charset=utf-8' } }
-      );
-    }
+    // Every page has a Markdown version for AI agents (app/api/md/route.ts)
+    const md = new URL('/api/md/', request.url);
+    md.searchParams.set('p', request.nextUrl.pathname);
+    return NextResponse.rewrite(md);
   }
 
-  return intlMiddleware(request);
+  const response = intlMiddleware(request);
+  response.headers.append('Vary', 'Accept');
+  return response;
 }

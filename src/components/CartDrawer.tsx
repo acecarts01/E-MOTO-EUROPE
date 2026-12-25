@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { useCart } from '@/src/lib/cart-context';
-import { SHOP, SITE, CONTACT } from '@/src/config/site';
+import { SHOP, SITE, CONTACT } from '@/src/config/site-client';
 import {
   X,
   Plus,
@@ -123,10 +123,10 @@ export function CartDrawer() {
         closeCart();
         router.push(resData.redirect || '/thank-you-order/');
       } else {
-        setErrorMsg(resData.error || 'Fehler beim Absenden des Auftrags.');
+        setErrorMsg(resData.error || (t as any).ui.sendError);
       }
     } catch {
-      setErrorMsg('Verbindungsfehler beim Absenden. Bitte versuchen Sie es erneut.');
+      setErrorMsg((t as any).ui.sendError);
     } finally {
       setIsSubmitting(false);
     }
@@ -168,12 +168,12 @@ export function CartDrawer() {
             {isFreeShipping ? (
               <div className="flex items-center gap-2 text-emerald-400 font-medium">
                 <CheckCircle2 className="w-4 h-4 shrink-0" />
-                <span>Kostenloser Paketversand erreicht! (€199+ Schwelle)</span>
+                <span>{(t.cart as any).freeReached}</span>
               </div>
             ) : (
               <div>
                 <div className="flex items-center justify-between text-slate-300 mb-1.5 font-mono">
-                  <span>Noch €{freeShippingGap.toFixed(2)} bis zum Gratisversand</span>
+                  <span>{String((t.cart as any).freeGap).replace('{amount}', freeShippingGap.toFixed(2))}</span>
                   <Truck className="w-3.5 h-3.5 text-[#7FA8FF]" />
                 </div>
                 <div className="w-full h-1.5 bg-[#25272E] rounded-full overflow-hidden">
@@ -266,7 +266,7 @@ export function CartDrawer() {
                       type="button"
                       onClick={() => removeItem(item.slug)}
                       className="absolute top-2 right-2 text-slate-400 hover:text-red-400 p-1"
-                      aria-label={`${item.name} aus dem Warenkorb entfernen`}
+                      aria-label={String((t.cart as any).removeItem).replace('{name}', item.name)}
                     >
                       <Trash2 className="w-4 h-4" />
                     </button>
@@ -479,7 +479,7 @@ export function CartDrawer() {
                     <span>{t.checkout.submitting}</span>
                   ) : (
                     <span>
-                      Bestellung absenden —{' '}
+                      {(t.cart as any).submitOrder} —{' '}
                       {selectedPayment.startsWith('crypto') ? `€${cryptoTotal.toFixed(2)}` : `€${total.toFixed(2)}`}
                     </span>
                   )}
@@ -509,7 +509,7 @@ export function CartDrawer() {
                   <span className="text-base text-[#7FA8FF]">€{total.toFixed(2)}</span>
                 </div>
                 <div className="flex justify-between text-[11px] text-amber-300 font-bold bg-[#21232A] p-1.5 rounded">
-                  <span>Krypto-Preis (5% gespart):</span>
+                  <span>{(t.cart as any).cryptoSaved}</span>
                   <span>€{cryptoTotal.toFixed(2)}</span>
                 </div>
               </div>
@@ -524,7 +524,7 @@ export function CartDrawer() {
               </button>
 
               <div className="text-[10px] text-center text-slate-400 font-mono">
-                {SHOP.taxNotice}
+                {t.product?.vatNotice || SHOP.taxNotice}
               </div>
             </div>
           )}

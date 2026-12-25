@@ -1,7 +1,12 @@
 import React from 'react';
 import { Metadata } from 'next';
 import { SITE, BRAND, CONTACT, PRODUCTS, FAQ, SEO } from '@/src/config/site';
-import { getHrefLangAlternates } from '@/src/lib/i18n';
+import { localizedUrl } from '@/src/lib/i18n';
+import { lastmodOf, pageMetadata } from '@/src/lib/seo';
+import { returnPolicy, SHIPS_TO } from '@/src/lib/schema';
+import { I18nPatch } from '@/src/lib/cart-context';
+import { productTexts } from '@/src/lib/client-messages';
+import { FEATURED_SLUGS } from '@/src/lib/featured';
 import { JsonLd } from '@/src/components/JsonLd';
 import { HomeClient } from '@/src/components/HomeClient';
 import { setRequestLocale } from 'next-intl/server';
@@ -12,41 +17,10 @@ const PRICES = PRODUCTS.map(p => p.price);
 const MIN_PRICE = Math.min(...PRICES);
 const MAX_PRICE = Math.max(...PRICES);
 
-const baseMetadata: Metadata = {
-  title: `${SITE.name} | High-Performance E-Motos & Umbausätze kaufen`,
-  description: 'Europas Fachbetrieb für High-Performance E-Motos, E-MTB Umbausätze (1000W–5000W), 72V Lithium-Akkus nach ADR Klasse 9 und EN-15194-konforme Pedelecs.',
-  openGraph: {
-    type: 'website',
-    siteName: SITE.name,
-    title: `${SITE.name} | E-Motos & High-Power Umbausätze`,
-    description: 'Europas führende Plattform für E-Motos, 72V Traktionsbatterien und StVZO-konforme Umbausätze.',
-    url: `https://${SITE.domain}/`,
-    images: [{ url: `https://${SITE.domain}/images/og-home.jpg` }],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: `${SITE.name} | E-Motos & Powertrains`,
-    description: 'Europas Spezialist für E-Motos, 72V Traktionsbatterien und StVZO Umbausätze.',
-    images: [`https://${SITE.domain}/images/og-home.jpg`],
-  },
-  other: {
-    'og:updated_time': new Date().toISOString(),
-  }
-};
-
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const alt = getHrefLangAlternates('/', locale);
-  const withAlt = { ...baseMetadata, alternates: { canonical: alt.canonical, languages: alt.languages } };
-  const seo = (SEO.home as Record<string, { title: string; description: string }>)[locale];
-  if (!seo) return withAlt;
-  return {
-    ...withAlt,
-    title: seo.title,
-    description: seo.description,
-    openGraph: { ...baseMetadata.openGraph, title: seo.title, description: seo.description },
-    twitter: { ...baseMetadata.twitter, title: seo.title, description: seo.description },
-  };
+  const seo = (SEO.home as Record<string, { title: string; description: string }>)[locale] ?? SEO.home.de;
+  return pageMetadata({ locale, path: '/', title: seo.title, description: seo.description, updated: lastmodOf('/') });
 }
 
 export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {
@@ -85,7 +59,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         telephone: CONTACT.phone,
         email: 'support&#64;emoto-europe.com',
         priceRange: `€${MIN_PRICE} - €${MAX_PRICE}`,
-        areaServed: ['DE', 'AT', 'CH', 'FR', 'IT', 'ES', 'NL', 'BE', 'PL', 'CZ', 'PT'],
+        areaServed: SHIPS_TO,
+        hasMerchantReturnPolicy: returnPolicy(locale),
         numberOfItems: PRODUCTS.length,
         knowsAbout: [
           'Electric Off-Road Motorbikes',
@@ -112,7 +87,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         publisher: { '@id': `https://${SITE.domain}/#organization` },
         potentialAction: {
           '@type': 'SearchAction',
-          target: `https://${SITE.domain}/search/?q={search_term_string}`,
+          target: `${localizedUrl('/search', locale)}?q={search_term_string}`,
           'query-input': 'required name=search_term_string',
         },
       },
@@ -134,7 +109,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   return (
     <>
       <JsonLd data={homeSchema} />
-      <HomeClient />
+      <I18nPatch products={productTexts(locale, FEATURED_SLUGS, ['name', 'shortDescription'])}>
+        <HomeClient />
+      </I18nPatch>
     </>
   );
 }
