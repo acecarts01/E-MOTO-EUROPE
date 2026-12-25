@@ -1,0 +1,153 @@
+# Semrush Keyword Overview bulk, db=it, full run for product-149 to product-168, 24-25 Dec 2026, every row refreshed until Updated = Now (keyword|intent|volume|kd)
+acceleratore mezza manopola e-bike offerta|I|n/a|25
+acceleratore pollice bici elettrica offerta|I|n/a|15
+acceleratore pollice bici elettrica prezzo|T|n/a|9
+batteria bici elettrica 52v 17.5ah offerta|I|n/a|13
+comprare acceleratore mezza manopola e-bike|C|n/a|25
+comprare acceleratore pollice bici elettrica|C|n/a|9
+comprare batteria bici elettrica 52v 17.5ah|C|n/a|19
+comprare caricabatterie bici elettrica 36v|C|n/a|17
+comprare caricabatterie bici elettrica 48v|C|n/a|14
+comprare caricabatterie sur ron light bee|I|n/a|9
+comprare caricabatterie sur ron ultra bee|I|n/a|9
+torp tc1000 offerta|I|n/a|8
+acceleratore mezza manopola e-bike prezzo|T|n/a|7
+batteria bici elettrica 36v 20ah offerta|IT|n/a|23
+batteria bici elettrica 48v 20ah offerta|I|n/a|10
+batteria bici elettrica 52v 17.5ah prezzo|T|n/a|10
+batteria bici elettrica telaio offerta|IT|n/a|14
+caricabatterie bici elettrica 36v offerta|IT|n/a|14
+caricabatterie bici elettrica 36v prezzo|T|n/a|11
+caricabatterie bici elettrica 48v offerta|IT|n/a|11
+caricabatterie sur ron light bee offerta|I|n/a|6
+caricabatterie sur ron ultra bee offerta|I|n/a|10
+comprare batteria bici elettrica 36v 20ah|C|n/a|21
+comprare batteria bici elettrica 48v 20ah|C|n/a|13
+batteria bici elettrica 36v 20ah prezzo|T|n/a|23
+batteria bici elettrica 48v 20ah prezzo|T|n/a|8
+batteria bici elettrica telaio prezzo|T|n/a|9
+caricabatterie batteria bici elettrica|I|n/a|16
+caricabatterie bici elettrica 48v prezzo|T|n/a|12
+caricabatterie sur ron light bee prezzo|T|n/a|25
+caricabatterie sur ron ultra bee prezzo|T|n/a|9
+comprare acceleratore pollice bafang|I|n/a|26
+comprare batteria bici elettrica 52v|C|n/a|14
+comprare batteria bici elettrica telaio|C|n/a|17
+comprare batteria sur ron hyper bee|I|n/a|6
+comprare batteria sur ron ultra bee|I|n/a|8
+comprare caricabatterie sur ron|IT|n/a|11
+acceleratore mezza manopola e-bike|I|n/a|11
+acceleratore pollice bafang offerta|I|n/a|13
+acceleratore pollice bafang prezzo|T|n/a|26
+batteria bici elettrica 52v 17.5ah|I|n/a|26
+batteria bici elettrica 52v offerta|IT|n/a|13
+batteria bici elettrica 52v prezzo|T|n/a|13
+batteria sur ron hyper bee offerta|I|n/a|8
+batteria sur ron ultra bee offerta|IT|n/a|8
+caricabatterie talaria 60v offerta|I|n/a|14
+caricabatterie talaria 60v prezzo|T|n/a|12
+comprare caricabatterie talaria 60v|N|n/a|19
+comprare caricabatterie ultra bee|I|n/a|22
+batteria sur ron ultra bee prezzo|T|n/a|11
+batteria bici elettrica 36v 20ah|C|50|10
+batteria bici elettrica 48v 20ah|I|30|5
+batteria talaria sting r offerta|I|n/a|13
+batteria talaria sting r prezzo|T|n/a|9
+caricabatterie sur ron light bee|I|n/a|10
+caricabatterie sur ron offerta|IT|n/a|10
+caricabatterie sur ron ultra bee|IT|n/a|11
+caricabatterie talaria offerta|IT|n/a|14
+caricabatterie ultra bee prezzo|T|n/a|19
+comprare batteria talaria sting|C|n/a|17
+comprare batteria talaria sting r|C|n/a|15
+comprare caricabatterie talaria|IT|n/a|14
+caricabatterie ultra bee offerta|IT|n/a|8
+comprare batteria ewatt sur ron|N|n/a|10
+batteria ewatt sur ron offerta|TN|n/a|7
+batteria ewatt sur ron prezzo|TN|n/a|7
+batteria talaria sting offerta|I|n/a|13
+caricabatterie 42v 3a offerta|I|n/a|19
+caricabatterie 48v 5a offerta|IT|n/a|11
+caricabatterie 84v 4a offerta|IT|n/a|19
+caricabatterie sur ron prezzo|T|n/a|7
+caricabatterie surron offerta|IT|n/a|11
+caricabatterie surron prezzo|T|n/a|11
+caricabatterie talaria prezzo|TN|n/a|14
+comprare caricabatterie 42v 3a|IT|n/a|14
+comprare caricabatterie 48v 5a|IT|n/a|14
+comprare caricabatterie 84v 4a|IT|n/a|11
+display torp|I|n/a|13
+acceleratore pollice bafang|I|n/a|9
+batteria sur ron ultra bee|I|n/a|13
+batteria talaria mx5 prezzo|T|n/a|13
+batteria talaria x3 offerta|I|n/a|10
+batteria ultra bee offerta|IT|n/a|10
+caricabatterie 42v 3a prezzo|T|n/a|18
+caricabatterie 48v 5a prezzo|T|n/a|11
+caricabatterie 60v offerta|I|n/a|14
+caricabatterie 84v 4a prezzo|T|n/a|19
+comprare batteria hyper bee|I|n/a|8
+comprare batteria talaria x3|C|n/a|16
+comprare batteria ultra bee|I|n/a|9
+comprare caricabatterie 36v|T|n/a|22
+comprare caricabatterie 48v|C|n/a|10
+comprare caricabatterie 60v|IT|n/a|10
+comprare caricabatterie 72v|C|n/a|14
+comprare caricabatterie 84v|C|n/a|16
+torp tc1000 prezzo|T|n/a|8
+caricabatterie 48v|I|90|9
+batteria 60v 28ah offerta|I|n/a|14
+batteria hyper bee offerta|I|n/a|7
+batteria sur ron hyper bee|IT|n/a|12
+batteria talaria x3 prezzo|T|n/a|10
+batteria ultra bee prezzo|T|n/a|10
+caricabatterie 36v offerta|IT|n/a|19
+caricabatterie 36v prezzo|T|n/a|20
+caricabatterie 48v offerta|IT|n/a|16
+caricabatterie 48v prezzo|T|n/a|8
+caricabatterie 60v prezzo|T|n/a|10
+caricabatterie 72v offerta|I|n/a|16
+caricabatterie 84v offerta|IT|n/a|14
+caricabatterie 84v prezzo|T|n/a|12
+caricabatterie talaria 60v|IT|n/a|21
+comprare batteria 60v 28ah|C|n/a|16
+comprare batteria talaria|C|n/a|17
+caricabatterie 48v 5a|I|0|5
+batteria 36v offerta|IT|n/a|15
+batteria 60v 28ah prezzo|T|n/a|7
+batteria bafang offerta|I|n/a|15
+batteria bafang prezzo|T|n/a|11
+batteria ewatt offerta|TN|n/a|7
+batteria ewatt prezzo|TN|n/a|8
+batteria ewatt sur ron|IT|n/a|8
+batteria talaria offerta|IT|n/a|15
+batteria talaria prezzo|T|n/a|14
+batteria talaria sting r|I|n/a|13
+caricabatterie 42v 3a|IT|n/a|13
+caricabatterie 84v 4a|IT|n/a|20
+comprare batteria 36v|C|n/a|15
+comprare batteria 48v|IT|n/a|9
+comprare batteria 60v|I|n/a|14
+comprare batteria bafang|C|n/a|18
+comprare display torp|I|n/a|8
+comprare torp tc1000|I|n/a|8
+display torp offerta|IT|n/a|11
+comprare batteria ewatt|IT|n/a|7
+batteria 48v prezzo|T|20|6
+batteria hailong|I|10|14
+caricabatterie 72v|IT|0|4
+batteria 36v prezzo|T|n/a|14
+batteria 48v offerta|IT|n/a|13
+batteria 60v 28ah|I|n/a|15
+batteria 60v offerta|IT|n/a|11
+batteria 60v prezzo|T|n/a|9
+batteria hyper bee prezzo|T|n/a|11
+batteria sur ron hyper bee prezzo|T|n/a|8
+batteria talaria mx5|I|n/a|15
+batteria talaria mx5 offerta|I|n/a|13
+batteria talaria sting prezzo|T|n/a|10
+batteria talaria x3|I|n/a|15
+caricabatterie 72v prezzo|T|n/a|15
+comprare batteria talaria mx5|I|n/a|14
+comprare caricabatterie surron|N|n/a|20
+display torp prezzo|T|n/a|8

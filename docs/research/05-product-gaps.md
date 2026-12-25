@@ -66,7 +66,8 @@ product-149 to product-168 (all prices in EUR, white-background photos, full ADR
 | product-167 | Bafang Daumengas für BBS01, BBS02, BBSHD & M620 | 29 € | Bafang BBS01, BBS02, BBSHD, M620 |
 | product-168 | FT378X Halbgriff-Gas mit Griffen (Bafang-kompatibel) | 49 € | Bafang (Higo) |
 
-Keywords on these 20 pages are provisional (from the 24 Dec parts-demand pull). The full Semrush run for them is the next step.
+Keywords on these 20 pages come from the full Semrush run of 24–25 Dec 2026 (Keyword Overview bulk, 9 markets, every row
+refreshed until Updated = Now). The picks per page and market are in 10-product-keyword-map.md.
 
 ### Still open: add later
 
@@ -88,6 +89,6 @@ Keywords on these 20 pages are provisional (from the 24 Dec parts-demand pull). 
 | Talaria Komodo battery | Talaria Komodo | Not yet sourced | Not listed by the Talaria parts supplier yet |
 | 48V 13Ah budget battery | Entry Bafang and hub kits | Seen at UPP | Lower price point next to the 48V 20Ah pack |
 
-Keyword note for the full run: the Light Bee battery searches (surron battery, sur ron light bee battery,
+Keyword note: the Light Bee battery searches (surron battery, sur ron light bee battery,
 surron akku, sur ron light bee akku, light bee akku, batterie sur ron light bee) belong on product-71. They were
 not given to the new pages, so the pages do not compete with each other.

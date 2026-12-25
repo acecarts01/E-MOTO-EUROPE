@@ -1,0 +1,102 @@
+# Semrush Keyword Overview bulk, db=pt, full run for product-149 to product-168, 24-25 Dec 2026, every row refreshed until Updated = Now (keyword|intent|volume|kd)
+acelerador meio punho bicicleta eletrica|I|n/a|20
+acelerador meio punho bicicleta eletrica preço|T|n/a|22
+bateria 60v 28ah|I|n/a|13
+bateria bicicleta eletrica 36v 20ah preço|T|n/a|18
+bateria bicicleta eletrica 48v 20ah preço|T|n/a|7
+bateria bicicleta eletrica 52v 17.5ah preço|T|n/a|28
+comprar acelerador meio punho bicicleta eletrica|IT|n/a|22
+comprar bateria bicicleta eletrica 36v|T|n/a|16
+comprar bateria bicicleta eletrica 36v 20ah|T|n/a|18
+comprar bateria bicicleta eletrica 48v 20ah|T|n/a|14
+comprar bateria bicicleta eletrica 52v 17.5ah|IT|n/a|21
+comprar bateria lítio bicicleta eletrica|T|n/a|10
+acelerador bicicleta eletrica preço|T|n/a|23
+bateria bicicleta eletrica 36v 20ah|I|n/a|20
+bateria bicicleta eletrica 36v preço|TN|n/a|7
+bateria bicicleta eletrica 48v 20ah|IT|n/a|24
+bateria bicicleta eletrica 48v preço|T|n/a|10
+bateria bicicleta eletrica 52v 17.5ah|I|n/a|26
+bateria lítio bicicleta eletrica preço|T|n/a|10
+carregador sur ron light bee preço|T|n/a|8
+carregador sur ron ultra bee preço|TN|n/a|9
+comprar acelerador bicicleta eletrica|T|n/a|22
+comprar bateria bicicleta eletrica 48v|T|n/a|22
+comprar carregador sur ron light bee|T|n/a|10
+comprar carregador sur ron ultra bee|T|n/a|9
+ecrã torp preço|T|n/a|11
+acelerador polegar bafang preço|T|n/a|22
+bateria sur ron hyper bee preço|T|n/a|8
+bateria sur ron ultra bee preço|T|n/a|10
+bateria talaria sting r preço|TN|n/a|10
+carregador sur ron light bee|I|n/a|10
+carregador sur ron ultra bee|IT|n/a|20
+carregador talaria 60v preço|TN|n/a|11
+comprar acelerador polegar bafang|IT|n/a|22
+comprar bateria ewatt sur ron|T|n/a|10
+comprar bateria sur ron ultra bee|T|n/a|8
+comprar bateria talaria sting|TN|n/a|11
+comprar bateria talaria sting r|TN|n/a|10
+comprar carregador bateria 48v|T|n/a|10
+comprar carregador sur ron|T|n/a|11
+comprar carregador talaria 60v|T|n/a|10
+acelerador polegar bafang|I|n/a|28
+bateria ewatt sur ron preço|T|n/a|10
+bateria sur ron hyper bee|IT|n/a|12
+bateria sur ron ultra bee|I|n/a|10
+bateria talaria mx5 preço|T|n/a|12
+bateria talaria sting preço|TN|n/a|11
+bateria talaria x3 preço|T|n/a|14
+carregador 60v preço|T|n/a|9
+carregador bateria 48v preço|T|n/a|10
+carregador sur ron preço|T|n/a|9
+carregador talaria preço|TN|n/a|12
+comprar bateria 60v 28ah|T|n/a|10
+comprar bateria talaria x3|T|n/a|11
+comprar bateria ultra bee|T|n/a|23
+comprar carregador 42v 3a|T|n/a|27
+comprar carregador 48v 5a|T|n/a|8
+comprar carregador 84v 4a|T|n/a|11
+comprar carregador talaria|TN|n/a|12
+bateria 60v 28ah preço|T|n/a|10
+bateria ewatt sur ron|IN|n/a|14
+bateria hailong preço|T|n/a|21
+bateria talaria mx5|N|n/a|12
+bateria talaria preço|TN|n/a|12
+bateria talaria sting r|N|n/a|11
+bateria ultra bee preço|T|n/a|10
+carregador 36v preço|T|n/a|18
+carregador 42v 3a preço|T|n/a|18
+carregador 48v 5a preço|T|n/a|17
+carregador 48v preço|T|n/a|11
+carregador 72v preço|T|n/a|10
+carregador 84v 4a preço|T|n/a|8
+carregador talaria 60v|I|n/a|11
+comprar bateria 36v|T|n/a|12
+comprar bateria hailong|T|n/a|20
+comprar bateria talaria|TN|n/a|14
+comprar carregador 36v|T|n/a|15
+comprar carregador 48v|T|n/a|9
+comprar carregador 60v|T|n/a|11
+comprar carregador 72v|T|n/a|12
+comprar torp tc1000|T|n/a|9
+bateria 36v preço|T|n/a|12
+bateria 48v preço|T|n/a|13
+bateria 52v|I|n/a|24
+bateria 52v preço|T|n/a|20
+bateria 60v preço|T|n/a|12
+bateria bafang|IT|n/a|18
+bateria segway x260|TN|n/a|21
+bateria talaria x3|IT|n/a|14
+carregador 42v 3a|IT|n/a|18
+carregador 48v 5a|I|n/a|18
+carregador 72v|I|n/a|10
+carregador 84v 4a|IT|n/a|9
+comprar bateria 48v|T|n/a|15
+comprar bateria 52v|T|n/a|20
+comprar bateria 60v|T|n/a|13
+comprar bateria sur ron hyper bee|IT|n/a|9
+comprar bateria talaria mx5|TN|n/a|11
+comprar ecrã torp|T|n/a|11
+ecrã torp|IT|n/a|14
+torp tc1000 preço|T|n/a|11

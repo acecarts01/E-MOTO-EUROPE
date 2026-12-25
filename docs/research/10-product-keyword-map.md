@@ -1916,307 +1916,311 @@ Semrush bulk pulls of 2026-12-24 (raw: docs/research/raw/semrush-products-2026-1
 | pt | **torp tc500 preço** _[generated]_ | – ⚠ 0/5 | – |
 | cs | **torp tc500 cena** _[generated]_ | – ⚠ 0/5 | – |
 
-## New batteries, chargers & parts (product-149 to product-168, 24 Dec 2026, provisional)
+## New batteries, chargers & parts (product-149 to product-168, full Semrush run 24–25 Dec 2026)
 
-Keywords from the 24 Dec 2026 parts-demand pull (9 markets). These are provisional: the full Semrush run for these
-20 pages comes next and may change the primaries. AT and CH reuse the DE keywords until they are measured.
+Semrush Keyword Overview bulk in 9 markets (DE, UK, FR, IT, ES, PT, NL, PL, CZ); every row was refreshed until it showed
+Updated = Now. Picking rules: primary and secondaries are Transactional or Commercial only, pure T (buying intent) first;
+KD 1–20 first, 21–28 only when nothing fits at 20 or below, never above 28; the primary is the highest real volume, and a
+no-volume keyword is primary only when the page has no T/C keyword with volume (labelled below). Tags may be any intent
+with KD 28 or below. Every keyword sits on one page only. AT and CH reuse the DE keywords (not measured separately).
+Format: keyword volume/KD [intent]; – means no volume yet.
 
 ### Sur-Ron Light Bee Ladegerät 60V 12A (Original) (product-149, Chargers)
 
-| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+| Locale | Primary | Secondaries | Held (not placed, reason) |
 |---|---|---|---|
-| de | **60v ladegerät 50/7** | sur ron ladegerät –/7; surron ladegerät –/8; sur ron light bee ladegerät –/5 ⚠ 3/5 | – |
-| de-CH | **60v ladegerät** _[generated]_ | ⚠ 0/5 | – |
-| en | **sur ron battery charger 20/2** | surron charger 590/6; sur ron charger 50/3; sur ron light bee charger 20/2; sur ron light bee x charger –/6; 60v charger 70/7  | – |
-| fr | **chargeur surron 140/5** _(I measured; no T/C with volume at KD ≤28 yet)_ | chargeur 60v 30/8 ⚠ 1/5 | chargeur sur ron 20/– |
-| it | **caricabatterie surron –/13** | caricabatterie sur ron –/12; caricabatterie 60v 0/6 ⚠ 2/5 | – |
-| es | **cargador sur ron –/9** _(I measured; no T/C with volume at KD ≤28 yet)_ | cargador surron –/12 ⚠ 1/5 | cargador 60v 20/– |
-| nl | **surron oplader 10/3** _(I measured; no T/C with volume at KD ≤28 yet)_ | sur ron oplader –/9; oplader 60v 0/3 ⚠ 2/5 | – |
-| pl | **ładowarka 60v 30/13** | ⚠ 0/5 | – |
-| pt | **carregador sur ron –/28** _(I measured; no T/C with volume at KD ≤28 yet)_ | carregador 60v 10/2 ⚠ 1/5 | – |
-| cs | **nabíječka 60v 20/2** | nabíječka sur ron –/8 ⚠ 1/5 | – |
+| de | **60v ladegerät 50/7 [IT]** _(mixed intent; no pure T with volume fits)_ | sur ron light bee ladegerät kaufen –/4 [T]; sur ron light bee ladegerät preis –/4 [T]; sur ron ladegerät kaufen –/6 [T]; sur ron ladegerät preis –/6 [T]; surron ladegerät kaufen –/7 [T]  | sur ron ladegerät –/7 [I] (I/N only); surron ladegerät –/8 [I] (I/N only) |
+| de-CH | **60v ladegerät** _[generated]_ | ⚠ 0/5 | sur ron ladegerät (I/N only); surron ladegerät (I/N only) |
+| en | **sur ron battery charger 20/2 [T]** | sur ron charger for sale 20/2 [T]; buy sur ron light bee charger –/5 [T]; sur ron light bee charger for sale –/5 [T]; sur ron light bee x charger price –/5 [T]; sur ron light bee x charger for sale –/5 [T]  | sur ron light bee x charger –/6 [I] (I/N only) |
+| fr | **chargeur sur ron 20/2 [IT]** _(mixed intent; no pure T with volume fits)_ | chargeur sur ron light bee prix –/6 [T]; acheter chargeur sur ron light bee –/6 [T]; chargeur surron prix –/8 [T]; chargeur 60v prix –/8 [T]; chargeur sur ron prix –/8 [T]  | – |
+| it | **caricabatterie surron prezzo –/11 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | caricabatterie sur ron prezzo –/7 [T]; caricabatterie 60v prezzo –/10 [T]; caricabatterie sur ron light bee prezzo –/25 [T]; caricabatterie sur ron offerta –/10 [IT]; comprare caricabatterie 60v –/10 [IT]  | caricabatterie sur ron –/12 [I] (I/N only) |
+| es | **cargador sur ron precio –/8 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | comprar cargador sur ron –/8 [T]; cargador surron precio –/8 [T]; cargador 60v precio –/8 [T]; cargador sur ron light bee precio –/8 [T]; comprar cargador sur ron light bee –/8 [T]  | cargador surron –/12 [I] (I/N only) |
+| nl | **surron oplader prijs –/7 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | sur ron light bee oplader prijs –/8 [T]; sur ron oplader prijs –/10 [T]; sur ron light bee oplader kopen –/10 [T]; oplader 60v kopen –/11 [T]; oplader 60v prijs –/11 [T]  | – |
+| pl | **ładowarka 60v 30/13 [IT]** _(mixed intent; no pure T with volume fits)_ | ładowarka sur ron light bee –/19 [IT]; kup ładowarkę 60v –/22 [IT]; ładowarka 60v cena –/23 [IT]; kup ładowarkę sur ron –/14 [C] ⚠ 4/5 | – |
+| pt | **carregador 60v 10/2 [IT]** _(mixed intent; no pure T with volume fits)_ | carregador sur ron light bee preço –/8 [T]; carregador sur ron preço –/9 [T]; carregador 60v preço –/9 [T]; comprar carregador sur ron light bee –/10 [T]; comprar carregador sur ron –/11 [T]  | – |
+| cs | **nabíječka 60v 20/2 [IT]** _(mixed intent; no pure T with volume fits)_ | nabíječka sur ron light bee prodej –/6 [IT]; nabíječka 60v cena –/8 [IT]; nabíječka 60v prodej –/8 [IT] ⚠ 3/5 | – |
 
 ### Sur-Ron Ultra Bee Ladegerät (Original) (product-150, Chargers)
 
-| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+| Locale | Primary | Secondaries | Held (not placed, reason) |
 |---|---|---|---|
-| de | **ultra bee ladegerät –/9** | sur ron ultra bee ladegerät 0/0 ⚠ 1/5 | – |
-| de-CH | **ultra bee ladegerät** _[generated]_ | ⚠ 0/5 | – |
-| en | **ultra bee charger 110/5** | ⚠ 0/5 | – |
-| fr | **chargeur ultra bee 0/0** | ⚠ 0/5 | – |
-| it | **caricabatterie ultra bee –/11** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| es | **cargador ultra bee –/22** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| nl | **sur ron ultra bee oplader kopen** _[generated]_ | ⚠ 0/5 | – |
-| pl | **ładowarka sur ron ultra bee cena** _[generated]_ | ⚠ 0/5 | – |
-| pt | **carregador sur ron ultra bee preço** _[generated]_ | ⚠ 0/5 | – |
-| cs | **nabíječka sur ron ultra bee cena** _[generated]_ | ⚠ 0/5 | – |
+| de | **sur ron ultra bee ladegerät preis –/4 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | sur ron ultra bee ladegerät kaufen –/4 [T]; ultra bee ladegerät kaufen –/5 [T]; ultra bee ladegerät preis –/5 [T]; sur ron ultra bee ladegerät günstig –/4 [IT]; ultra bee ladegerät –/9 [IT]  | – |
+| de-CH | **sur ron ultra bee ladegerät preis** _[generated]_ | ⚠ 0/5 | – |
+| en | **ultra bee charger 110/5 [IT]** _(mixed intent; no pure T with volume fits)_ | sur ron ultra bee charger 50/4 [IT]; ultra bee charger price –/6 [T]; ultra bee charger for sale –/6 [T]; sur ron ultra bee charger price –/6 [T]; buy ultra bee charger –/7 [T]  | – |
+| fr | **chargeur sur ron ultra bee prix –/6 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | acheter chargeur sur ron ultra bee –/6 [T]; chargeur ultra bee prix –/7 [T]; acheter chargeur ultra bee –/7 [T]; chargeur ultra bee pas cher –/6 [IT] ⚠ 4/5 | – |
+| it | **caricabatterie sur ron ultra bee prezzo –/9 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | caricabatterie ultra bee prezzo –/19 [T]; caricabatterie ultra bee offerta –/8 [IT]; caricabatterie sur ron ultra bee –/11 [IT] ⚠ 3/5 | – |
+| es | **cargador ultra bee precio –/9 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | comprar cargador ultra bee –/9 [T]; comprar cargador sur ron ultra bee –/11 [T]; cargador sur ron ultra bee precio –/25 [T] ⚠ 3/5 | – |
+| nl | **sur ron ultra bee oplader prijs –/8 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | sur ron ultra bee oplader kopen –/11 [T]; sur ron ultra bee oplader –/13 [IT] ⚠ 2/5 | – |
+| pl | **ładowarka sur ron ultra bee sklep –/6 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | ładowarka ultra bee cena –/7 [IT]; ładowarka sur ron ultra bee cena –/8 [IT]; ładowarka sur ron ultra bee –/10 [IT]; kup ładowarkę ultra bee –/11 [IT] ⚠ 4/5 | – |
+| pt | **comprar carregador sur ron ultra bee –/9 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | carregador sur ron ultra bee preço –/9 [TN]; carregador sur ron ultra bee –/20 [IT] ⚠ 2/5 | – |
+| cs | **nabíječka ultra bee cena –/7 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | koupit nabíječku ultra bee –/9 [C] ⚠ 1/5 | – |
 
 ### Sur-Ron Ultra Bee Akku 74V 55Ah (Original) (product-151, Batteries)
 
-| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+| Locale | Primary | Secondaries | Held (not placed, reason) |
 |---|---|---|---|
-| de | **sur ron ultra bee akku 110/8** | ultra bee akku 30/3 ⚠ 1/5 | – |
+| de | **sur ron ultra bee akku 110/8 [IT]** _(mixed intent; no pure T with volume fits)_ | sur ron ultra bee akku kaufen –/4 [T]; sur ron ultra bee akku preis –/5 [T]; ultra bee akku kaufen –/8 [T]; ultra bee akku preis –/26 [T]; ultra bee akku günstig –/6 [IT]  | – |
 | de-CH | **sur ron ultra bee akku** _[generated]_ | ⚠ 0/5 | – |
-| en | **ultra bee battery 170/3** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | sur ron ultra bee battery 110/– |
-| fr | **batterie ultra bee 40/3** | ⚠ 0/5 | – |
-| it | **batteria ultra bee –/10** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| es | **bateria ultra bee –/12** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| nl | **ultra bee accu –/13** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| pl | **akumulator sur ron ultra bee cena** _[generated]_ | ⚠ 0/5 | – |
-| pt | **bateria ultra bee –/11** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| cs | **baterie sur ron ultra bee cena** _[generated]_ | ⚠ 0/5 | – |
+| en | **ultra bee battery price 10/1 [T]** | sur ron ultra bee battery price –/3 [T]; ultra bee battery for sale –/6 [T]; buy sur ron ultra bee battery –/8 [T]; sur ron ultra bee battery for sale –/8 [T]; buy ultra bee battery –/9 [T]  | – |
+| fr | **batterie ultra bee 40/3 [IT]** _(mixed intent; no pure T with volume fits)_ | acheter batterie sur ron ultra bee –/7 [T]; batterie ultra bee prix –/8 [T]; batterie sur ron ultra bee prix –/9 [T]; acheter batterie ultra bee –/11 [T]; batterie sur ron ultra bee pas cher –/7 [IT]  | – |
+| it | **batteria ultra bee prezzo –/10 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | batteria sur ron ultra bee prezzo –/11 [T]; batteria sur ron ultra bee offerta –/8 [IT]; batteria ultra bee offerta –/10 [IT] ⚠ 3/5 | – |
+| es | **bateria sur ron ultra bee precio –/6 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | bateria ultra bee precio –/8 [T]; comprar bateria ultra bee –/8 [T]; comprar bateria sur ron ultra bee –/8 [T]; bateria ultra bee oferta –/8 [IT] ⚠ 4/5 | – |
+| nl | **sur ron ultra bee accu prijs –/7 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | ultra bee accu prijs –/9 [T]; sur ron ultra bee accu kopen –/10 [T]; ultra bee accu kopen –/11 [T] ⚠ 3/5 | – |
+| pl | **akumulator ultra bee –/11 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | kupić akumulator ultra bee –/12 [C] ⚠ 1/5 | – |
+| pt | **comprar bateria sur ron ultra bee –/8 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | bateria ultra bee preço –/10 [T]; bateria sur ron ultra bee preço –/10 [T]; comprar bateria ultra bee –/23 [T] ⚠ 3/5 | – |
+| cs | **koupit baterii ultra bee –/11 [C]** _(no T/C keyword with volume; best measured no-volume T/C)_ | ⚠ 0/5 | – |
 
 ### Sur-Ron Hyper Bee Akku 50,4V 25Ah (Original, MY2025) (product-152, Batteries)
 
-| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+| Locale | Primary | Secondaries | Held (not placed, reason) |
 |---|---|---|---|
-| de | **sur ron hyper bee akku –/10** | ⚠ 0/5 | – |
-| de-CH | **sur ron hyper bee akku** _[generated]_ | ⚠ 0/5 | – |
-| en | **hyper bee battery 30/4** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| fr | **batterie hyper bee –/9** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| it | **batteria hyper bee –/16** | ⚠ 0/5 | – |
-| es | **bateria hyper bee –/22** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| nl | **sur ron hyper bee accu kopen** _[generated]_ | ⚠ 0/5 | – |
-| pl | **akumulator sur ron hyper bee cena** _[generated]_ | ⚠ 0/5 | – |
-| pt | **bateria sur ron hyper bee preço** _[generated]_ | ⚠ 0/5 | – |
-| cs | **baterie sur ron hyper bee cena** _[generated]_ | ⚠ 0/5 | – |
+| de | **sur ron hyper bee akku kaufen –/4 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | sur ron hyper bee akku preis –/10 [T]; sur ron hyper bee akku –/10 [IT]; sur ron hyper bee akku günstig –/10 [IT] ⚠ 3/5 | – |
+| de-CH | **sur ron hyper bee akku kaufen** _[generated]_ | ⚠ 0/5 | – |
+| en | **hyper bee battery price –/6 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | sur ron hyper bee battery price –/6 [T]; sur ron hyper bee battery for sale –/8 [T]; buy hyper bee battery –/9 [T]; buy sur ron hyper bee battery –/11 [T]; hyper bee battery for sale –/6 [IT]  | sur ron hyper bee battery (I/N only) |
+| fr | **acheter batterie sur ron hyper bee –/6 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | batterie hyper bee prix –/7 [T]; acheter batterie hyper bee –/7 [T]; batterie sur ron hyper bee prix –/8 [T] ⚠ 3/5 | – |
+| it | **batteria sur ron hyper bee prezzo –/8 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | batteria hyper bee prezzo –/11 [T]; batteria sur ron hyper bee –/12 [IT]; batteria hyper bee –/16 [IT] ⚠ 3/5 | – |
+| es | **bateria sur ron hyper bee precio –/8 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | comprar bateria hyper bee –/10 [T]; comprar bateria sur ron hyper bee –/10 [T] ⚠ 2/5 | – |
+| nl | **sur ron hyper bee accu prijs –/5 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | sur ron hyper bee accu kopen –/14 [T] ⚠ 1/5 | – |
+| pl | **kup akumulator hyper bee –/8 [C]** _(no T/C keyword with volume; best measured no-volume T/C)_ | akumulator sur ron hyper bee –/12 [IT] ⚠ 1/5 | – |
+| pt | **bateria sur ron hyper bee preço –/8 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | comprar bateria sur ron hyper bee –/9 [IT]; bateria sur ron hyper bee –/12 [IT] ⚠ 2/5 | – |
+| cs | **baterie sur ron hyper bee prodej –/6 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | koupit baterii hyper bee –/9 [C] ⚠ 1/5 | – |
 
 ### Torp TC1000 2.0 Controller für Sur-Ron & Talaria (product-153, Components)
 
-| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+| Locale | Primary | Secondaries | Held (not placed, reason) |
 |---|---|---|---|
-| de | **torp tc1000 30/0** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| de-CH | **torp tc1000** _[generated]_ | ⚠ 0/5 | – |
-| en | **torp tc1000 90/7** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| fr | **torp tc1000 10/1** _(I measured; no T/C with volume at KD ≤28 yet)_ | controleur sur ron 90/4 ⚠ 1/5 | – |
-| it | **torp tc1000 20/4** | ⚠ 0/5 | – |
-| es | **torp tc1000 20/3** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| nl | **torp tc1000 20/5** | ⚠ 0/5 | – |
-| pl | **torp tc1000 –/7** | ⚠ 0/5 | – |
-| pt | **torp tc1000 –/13** | ⚠ 0/5 | – |
-| cs | **torp tc1000 –/13** | ⚠ 0/5 | – |
+| de | **torp tc1000 preis –/6 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | torp tc1000 kaufen –/7 [T] ⚠ 1/5 | – |
+| de-CH | **torp tc1000 preis** _[generated]_ | ⚠ 0/5 | – |
+| en | **torp tc1000 price 20/4 [T]** | torp tc1000 for sale –/7 [T] ⚠ 1/5 | – |
+| fr | **torp tc1000 prix –/8 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | controleur sur ron prix –/7 [T]; acheter controleur sur ron –/7 [T]; acheter torp tc1000 –/8 [T]; controleur sur ron pas cher –/6 [IT]; torp tc1000 pas cher –/7 [IT]  | – |
+| it | **torp tc1000 20/4 [IT]** _(mixed intent; no pure T with volume fits)_ | torp tc1000 prezzo –/8 [T] ⚠ 1/5 | – |
+| es | **torp tc1000 precio –/10 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | comprar torp tc1000 –/10 [T] ⚠ 1/5 | – |
+| nl | **torp tc1000 20/5 [IT]** _(mixed intent; no pure T with volume fits)_ | torp tc1000 kopen –/12 [T]; torp tc1000 prijs –/12 [T] ⚠ 2/5 | – |
+| pl | **kup torp tc1000 –/6 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | torp tc1000 sklep –/6 [IT]; torp tc1000 –/7 [IT] ⚠ 2/5 | – |
+| pt | **comprar torp tc1000 –/9 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | torp tc1000 preço –/11 [T]; torp tc1000 –/13 [IT] ⚠ 2/5 | – |
+| cs | **torp tc1000 –/13 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | řídicí jednotka torp –/8 [IT] ⚠ 1/5 | – |
 
 ### Torp Farbdisplay für TC500 & TC1000 (product-154, Components)
 
-| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+| Locale | Primary | Secondaries | Held (not placed, reason) |
 |---|---|---|---|
-| de | **torp display kaufen** _[generated]_ | ⚠ 0/5 | – |
+| de | **torp display kaufen –/6 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | torp display preis –/7 [T]; torp display günstig –/7 [IT] ⚠ 2/5 | – |
 | de-CH | **torp display kaufen** _[generated]_ | ⚠ 0/5 | – |
-| en | **torp display for sale** _[generated]_ | ⚠ 0/5 | – |
-| fr | **écran torp prix** _[generated]_ | ⚠ 0/5 | – |
-| it | **display torp prezzo** _[generated]_ | ⚠ 0/5 | – |
-| es | **pantalla torp precio** _[generated]_ | ⚠ 0/5 | – |
-| nl | **torp display kopen** _[generated]_ | ⚠ 0/5 | – |
-| pl | **wyświetlacz torp cena** _[generated]_ | ⚠ 0/5 | – |
-| pt | **ecrã torp preço** _[generated]_ | ⚠ 0/5 | – |
-| cs | **displej torp cena** _[generated]_ | ⚠ 0/5 | – |
+| en | **torp display 20/2 [IT]** _(mixed intent; no pure T with volume fits)_ | torp display for sale –/6 [T]; torp display price –/7 [T]; buy torp display –/8 [T] ⚠ 3/5 | – |
+| fr | **écran torp prix –/8 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | acheter écran torp –/8 [T]; écran torp –/9 [IT] ⚠ 2/5 | – |
+| it | **display torp prezzo –/8 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | display torp offerta –/11 [IT] ⚠ 1/5 | – |
+| es | **pantalla torp precio –/11 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | pantalla torp oferta –/11 [T]; comprar pantalla torp –/12 [T]; pantalla torp –/12 [IT] ⚠ 3/5 | – |
+| nl | **torp display 30/5 [IT]** _(mixed intent; no pure T with volume fits)_ | torp display prijs –/14 [T]; torp display kopen –/11 [IT] ⚠ 2/5 | – |
+| pl | **wyświetlacz torp sklep –/5 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | kup wyświetlacz torp –/6 [IT]; wyświetlacz torp –/7 [IT] ⚠ 2/5 | – |
+| pt | **ecrã torp preço –/11 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | comprar ecrã torp –/11 [T]; ecrã torp –/14 [IT] ⚠ 2/5 | – |
+| cs | **displej torp –/8 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | koupit displej torp –/8 [IT] ⚠ 1/5 | – |
 
 ### Talaria Ladegerät 60V 12A (Original, EU-Stecker) (product-155, Chargers)
 
-| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+| Locale | Primary | Secondaries | Held (not placed, reason) |
 |---|---|---|---|
-| de | **talaria ladegerät –/12** | talaria sting ladegerät –/11; ladegerät 60v 12a –/11 ⚠ 2/5 | – |
-| de-CH | **talaria ladegerät** _[generated]_ | ⚠ 0/5 | – |
-| en | **talaria charger 170/4** _(I measured; no T/C with volume at KD ≤28 yet)_ | talaria sting charger 140/3; talaria battery charger 20/1; 60v battery charger 50/8 ⚠ 3/5 | – |
-| fr | **chargeur talaria 70/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| it | **caricabatterie talaria –/16** | ⚠ 0/5 | – |
-| es | **cargador talaria –/12** | ⚠ 0/5 | – |
-| nl | **talaria oplader** _[generated]_ | ⚠ 0/5 | – |
-| pl | **ładowarka talaria –/11** | ⚠ 0/5 | – |
-| pt | **carregador talaria –/13** | ⚠ 0/5 | – |
-| cs | **nabíječka talaria –/9** | ⚠ 0/5 | – |
+| de | **talaria ladegerät 60v preis –/8 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | talaria sting ladegerät kaufen –/7 [T]; talaria ladegerät 60v kaufen –/8 [T]; talaria sting ladegerät preis –/10 [T]; talaria ladegerät preis –/11 [T]; ladegerät 60v 12a kaufen –/11 [T]  | – |
+| de-CH | **talaria ladegerät 60v preis** _[generated]_ | ⚠ 0/5 | – |
+| en | **talaria charger 60v for sale –/3 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | talaria charger for sale –/4 [T]; talaria sting charger for sale –/4 [T]; buy talaria battery charger –/4 [T]; buy talaria charger 60v –/4 [T]; talaria charger 60v price –/4 [T]  | – |
+| fr | **chargeur talaria 60v prix –/6 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | acheter chargeur talaria 60v –/10 [T]; acheter chargeur talaria –/12 [T]; chargeur talaria prix –/13 [T]; chargeur talaria 60v pas cher –/6 [IT]; chargeur talaria 60v –/7 [IT]  | – |
+| it | **caricabatterie talaria 60v prezzo –/12 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | caricabatterie talaria prezzo –/14 [TN]; caricabatterie talaria offerta –/14 [IT]; comprare caricabatterie talaria –/14 [IT]; caricabatterie talaria –/16 [IT]; caricabatterie talaria 60v –/21 [IT]  | – |
+| es | **cargador talaria 60v precio –/10 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | comprar cargador talaria –/11 [T]; comprar cargador talaria 60v –/13 [T]; cargador talaria 60v oferta –/10 [IT]; cargador talaria precio –/11 [TN]; cargador talaria oferta –/11 [TN]  | – |
+| nl | **talaria oplader 60v prijs –/11 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | talaria oplader prijs –/12 [T]; talaria oplader 60v kopen –/13 [T]; talaria oplader kopen –/14 [T]; talaria oplader –/20 [IT] ⚠ 4/5 | – |
+| pl | **ładowarka talaria –/11 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | kup ładowarkę talaria –/15 [IT] ⚠ 1/5 | – |
+| pt | **comprar carregador talaria 60v –/10 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | carregador talaria 60v preço –/11 [TN]; carregador talaria preço –/12 [TN]; comprar carregador talaria –/12 [TN]; carregador talaria –/13 [IT] ⚠ 4/5 | – |
+| cs | **nabíječka talaria 60v cena –/7 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | nabíječka talaria cena –/8 [IT]; nabíječka talaria 60v –/8 [IT]; nabíječka talaria –/9 [IT]; koupit nabíječku talaria –/12 [C] ⚠ 4/5 | – |
 
 ### Talaria Sting R MX4 Akku 60V 43,2Ah (Original) (product-156, Batteries)
 
-| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+| Locale | Primary | Secondaries | Held (not placed, reason) |
 |---|---|---|---|
-| de | **talaria batterie 20/3** _(I measured; no T/C with volume at KD ≤28 yet)_ | talaria akku 20/5; talaria mx4 akku –/18; talaria ersatzakku –/9 ⚠ 3/5 | – |
-| de-CH | **talaria batterie** _[generated]_ | ⚠ 0/5 | – |
-| en | **talaria mx4 battery 20/6** | talaria sting battery 140/3; talaria sting r battery 90/2; talaria battery 70/2 ⚠ 3/5 | – |
-| fr | **batterie talaria sting r prix** _[generated]_ | batterie talaria sting 0/1 ⚠ 1/5 | batterie talaria 70/– |
-| it | **batteria talaria sting 20/8** _(I measured; no T/C with volume at KD ≤28 yet)_ | batteria talaria 20/9 ⚠ 1/5 | – |
-| es | **bateria talaria 20/4** | bateria talaria sting 0/2 ⚠ 1/5 | – |
-| nl | **talaria sting accu –/11** _(I measured; no T/C with volume at KD ≤28 yet)_ | talaria accu –/11; talaria batterij –/9 ⚠ 2/5 | – |
-| pl | **akumulator talaria –/8** | bateria talaria –/11 ⚠ 1/5 | – |
-| pt | **bateria talaria sting –/12** | bateria talaria –/13 ⚠ 1/5 | – |
-| cs | **baterie talaria –/9** | ⚠ 0/5 | – |
+| de | **talaria batterie preis –/6 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | talaria sting r akku kaufen –/6 [T]; talaria ersatzakku preis –/7 [T]; talaria mx4 akku kaufen –/9 [T]; talaria batterie kaufen –/10 [T]; talaria akku preis –/10 [T]  | talaria mx4 akku –/18 [I] (I/N only) |
+| de-CH | **talaria batterie preis** _[generated]_ | ⚠ 0/5 | talaria mx4 akku (I/N only) |
+| en | **talaria sting battery for sale 20/3 [T]** | talaria mx4 battery 20/6 [T]; talaria mx4 battery price 10/5 [T]; talaria sting r mx4 battery price –/3 [T]; buy talaria sting battery –/5 [T]; talaria sting battery price –/5 [T]  | – |
+| fr | **batterie talaria sting prix –/8 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | acheter batterie talaria sting –/8 [T]; batterie talaria sting r prix –/8 [T]; acheter batterie talaria sting r –/8 [T]; acheter batterie talaria –/9 [T]; batterie talaria prix –/10 [T]  | – |
+| it | **batteria talaria 20/9 [IT]** _(mixed intent; no pure T with volume fits)_ | batteria talaria sting r prezzo –/9 [T]; batteria talaria sting prezzo –/10 [T]; batteria talaria prezzo –/14 [T]; batteria talaria offerta –/15 [IT]; comprare batteria talaria sting r –/15 [C]  | – |
+| es | **bateria talaria 20/4 [TN]** _(mixed intent; no pure T with volume fits)_ | bateria talaria sting 0/2 [TN]; bateria talaria sting r precio –/9 [TN]; comprar bateria talaria sting r –/9 [TN]; bateria talaria sting r –/10 [IT]; bateria talaria precio –/11 [TN]  | – |
+| nl | **talaria sting r accu prijs –/7 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | talaria sting accu prijs –/9 [T]; talaria sting r accu kopen –/9 [T]; talaria batterij prijs –/10 [T]; talaria accu prijs –/11 [T]; talaria batterij kopen –/11 [T]  | – |
+| pl | **kup akumulator talaria –/14 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | akumulator talaria cena –/6 [IT]; akumulator talaria sklep –/6 [IT]; akumulator talaria –/8 [IT] ⚠ 3/5 | – |
+| pt | **bateria talaria sting r preço –/10 [TN]** _(no T/C keyword with volume; best measured no-volume T/C)_ | comprar bateria talaria sting r –/10 [TN]; bateria talaria sting preço –/11 [TN]; comprar bateria talaria sting –/11 [TN]; bateria talaria sting –/12 [TN]; bateria talaria preço –/12 [TN]  | – |
+| cs | **baterie talaria sting r –/8 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | baterie talaria –/9 [IT]; baterie talaria prodej –/11 [C]; koupit baterii talaria –/12 [C] ⚠ 3/5 | – |
 
 ### Talaria MX5 (Sting Pro) Akku 72V (Original) (product-157, Batteries)
 
-| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+| Locale | Primary | Secondaries | Held (not placed, reason) |
 |---|---|---|---|
-| de | **talaria mx5 akku 30/6** | ⚠ 0/5 | – |
+| de | **talaria mx5 akku 30/6 [IC]** _(mixed intent; no pure T with volume fits)_ | talaria mx5 akku preis –/7 [T]; talaria mx5 akku 72v kaufen –/8 [T]; talaria mx5 akku 72v preis –/10 [T]; talaria mx5 akku kaufen –/13 [T]; talaria mx5 akku günstig –/10 [IC]  | – |
 | de-CH | **talaria mx5 akku** _[generated]_ | ⚠ 0/5 | – |
-| en | **talaria mx5 battery 20/3** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| fr | **batterie talaria mx5 72v prix** _[generated]_ | batterie talaria mx5 0/4 ⚠ 1/5 | – |
-| it | **batteria talaria mx5 prezzo** _[generated]_ | ⚠ 0/5 | – |
-| es | **bateria talaria mx5 –/11** | ⚠ 0/5 | – |
-| nl | **talaria mx5 accu kopen** _[generated]_ | ⚠ 0/5 | – |
-| pl | **akumulator talaria mx5 cena** _[generated]_ | ⚠ 0/5 | – |
-| pt | **bateria talaria mx5 preço** _[generated]_ | ⚠ 0/5 | – |
-| cs | **baterie talaria mx5 cena** _[generated]_ | ⚠ 0/5 | – |
+| en | **talaria mx5 battery 72v for sale –/4 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | buy talaria mx5 battery 72v –/6 [T]; talaria mx5 battery 72v price –/6 [T]; talaria mx5 battery price –/7 [T]; talaria mx5 battery for sale –/8 [T]; buy talaria mx5 battery –/9 [T]  | – |
+| fr | **acheter batterie talaria mx5 –/6 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | acheter batterie talaria mx5 72v –/6 [T]; batterie talaria mx5 72v prix –/7 [T]; batterie talaria mx5 prix –/8 [T] ⚠ 3/5 | – |
+| it | **batteria talaria mx5 prezzo –/13 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | ⚠ 0/5 | – |
+| es | **bateria talaria mx5 72v precio –/9 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | comprar bateria talaria mx5 72v –/9 [T]; bateria talaria mx5 72v –/9 [IT]; bateria talaria mx5 precio –/10 [TN]; bateria talaria mx5 –/11 [TN] ⚠ 4/5 | – |
+| nl | **talaria mx5 accu kopen –/11 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | ⚠ 0/5 | – |
+| pl | **akumulator talaria mx5 sklep –/10 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | kup akumulator talaria mx5 –/19 [C] ⚠ 1/5 | – |
+| pt | **bateria talaria mx5 preço –/12 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | comprar bateria talaria mx5 –/11 [TN] ⚠ 1/5 | – |
+| cs | **koupit baterii talaria mx5 –/18 [C]** _(no T/C keyword with volume; best measured no-volume T/C)_ | ⚠ 0/5 | – |
 
 ### Talaria X3 Akku 60V 40Ah (Original) (product-158, Batteries)
 
-| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+| Locale | Primary | Secondaries | Held (not placed, reason) |
 |---|---|---|---|
-| de | **talaria x3 akku kaufen** _[generated]_ | ⚠ 0/5 | – |
-| de-CH | **talaria x3 akku kaufen** _[generated]_ | ⚠ 0/5 | – |
-| en | **talaria x3 battery for sale** _[generated]_ | ⚠ 0/5 | – |
-| fr | **batterie talaria x3 prix** _[generated]_ | ⚠ 0/5 | – |
-| it | **batteria talaria x3 prezzo** _[generated]_ | ⚠ 0/5 | – |
-| es | **bateria talaria x3 precio** _[generated]_ | ⚠ 0/5 | – |
-| nl | **talaria x3 accu kopen** _[generated]_ | ⚠ 0/5 | – |
-| pl | **akumulator talaria x3 cena** _[generated]_ | ⚠ 0/5 | – |
-| pt | **bateria talaria x3 preço** _[generated]_ | ⚠ 0/5 | – |
-| cs | **baterie talaria x3 cena** _[generated]_ | ⚠ 0/5 | – |
+| de | **talaria x3 akku 10/3 [IT]** _(mixed intent; no pure T with volume fits)_ | talaria x3 akku preis –/6 [T]; talaria x3 akku kaufen –/7 [T]; talaria x3 akku günstig –/10 [IT] ⚠ 3/5 | – |
+| de-CH | **talaria x3 akku** _[generated]_ | ⚠ 0/5 | – |
+| en | **talaria x3 battery price –/7 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | buy talaria x3 battery –/9 [T]; talaria x3 battery for sale –/9 [T] ⚠ 2/5 | – |
+| fr | **batterie talaria x3 prix –/8 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | acheter batterie talaria x3 –/9 [T] ⚠ 1/5 | – |
+| it | **batteria talaria x3 prezzo –/10 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | comprare batteria talaria x3 –/16 [C] ⚠ 1/5 | – |
+| es | **bateria talaria x3 oferta –/10 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | bateria talaria x3 –/11 [IT] ⚠ 1/5 | – |
+| nl | **talaria x3 accu prijs –/9 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | talaria x3 accu kopen –/12 [T]; talaria x3 accu –/14 [IT] ⚠ 2/5 | – |
+| pl | **kup akumulator talaria x3 –/8 [C]** _(no T/C keyword with volume; best measured no-volume T/C)_ | ⚠ 0/5 | – |
+| pt | **comprar bateria talaria x3 –/11 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | bateria talaria x3 preço –/14 [T]; bateria talaria x3 –/14 [IT] ⚠ 2/5 | – |
+| cs | **baterie talaria x3 –/8 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | baterie talaria x3 prodej –/8 [IT]; koupit baterii talaria x3 –/12 [C] ⚠ 2/5 | – |
 
 ### EWATT L6065 Akku 60V 65Ah für Sur-Ron Light Bee (product-159, Batteries)
 
-| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+| Locale | Primary | Secondaries | Held (not placed, reason) |
 |---|---|---|---|
-| de | **sur ron akku 60v 20/2** | ewatt akku –/8; sur ron ersatzakku –/9 ⚠ 2/5 | – |
-| de-CH | **sur ron akku 60v** _[generated]_ | ⚠ 0/5 | – |
-| en | **ewatt battery 20/0** _(I measured; no T/C with volume at KD ≤28 yet)_ | sur ron 60v battery 10/2; light bee battery 20/3 ⚠ 2/5 | – |
-| fr | **batterie ewatt –/8** | ⚠ 0/5 | – |
-| it | **batteria ewatt –/16** | ⚠ 0/5 | – |
-| es | **bateria ewatt –/8** | ⚠ 0/5 | – |
-| nl | **ewatt accu sur ron kopen** _[generated]_ | ⚠ 0/5 | – |
-| pl | **akumulator ewatt sur ron cena** _[generated]_ | ⚠ 0/5 | – |
-| pt | **bateria ewatt sur ron preço** _[generated]_ | ⚠ 0/5 | – |
-| cs | **baterie ewatt sur ron cena** _[generated]_ | ⚠ 0/5 | – |
+| de | **sur ron akku 60v 20/2 [IT]** _(mixed intent; no pure T with volume fits)_ | sur ron akku 60v kaufen –/5 [T]; sur ron akku 60v preis –/5 [T]; ewatt akku preis –/6 [T]; sur ron ersatzakku preis –/6 [T]; ewatt akku sur ron kaufen –/8 [T]  | ewatt akku –/8 [I] (I/N only); sur ron ersatzakku –/9 [I] (I/N only) |
+| de-CH | **sur ron akku 60v** _[generated]_ | ⚠ 0/5 | ewatt akku (I/N only); sur ron ersatzakku (I/N only) |
+| en | **ewatt battery sur ron price –/3 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | ewatt battery sur ron for sale –/3 [T]; sur ron 60v battery price –/6 [T]; ewatt battery for sale –/7 [T]; sur ron 60v battery for sale –/7 [T]; buy ewatt battery sur ron –/7 [T]  | – |
+| fr | **acheter batterie ewatt –/6 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | batterie ewatt sur ron prix –/6 [T]; batterie ewatt prix –/7 [T]; acheter batterie ewatt sur ron –/7 [T]; batterie ewatt –/8 [TN]; batterie ewatt sur ron –/8 [IT]  | – |
+| it | **batteria ewatt offerta –/7 [TN]** _(no T/C keyword with volume; best measured no-volume T/C)_ | comprare batteria ewatt –/7 [IT]; batteria ewatt sur ron prezzo –/7 [TN]; batteria ewatt sur ron offerta –/7 [TN]; batteria ewatt prezzo –/8 [TN]; batteria ewatt sur ron –/8 [IT]  | – |
+| es | **bateria ewatt sur ron precio –/7 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | comprar bateria ewatt sur ron –/9 [T]; bateria ewatt oferta –/7 [TN]; bateria ewatt sur ron oferta –/7 [IT]; bateria ewatt –/8 [IT]; comprar bateria ewatt –/10 [TN]  | – |
+| nl | **ewatt accu sur ron prijs –/9 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | ewatt accu sur ron kopen –/12 [T] ⚠ 1/5 | – |
+| pl | **akumulator ewatt sur ron sklep –/5 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | ewatt akumulator cena –/19 [IT] ⚠ 1/5 | – |
+| pt | **bateria ewatt sur ron preço –/10 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | comprar bateria ewatt sur ron –/10 [T] ⚠ 1/5 | – |
+| cs | **baterie ewatt cena –/13 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | ewatt baterie koupit –/25 [T] ⚠ 1/5 | – |
 
 ### E-Bike Akku 36V 20Ah Unterrohr (LG M50L, 720 Wh) (product-160, Batteries)
 
-| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+| Locale | Primary | Secondaries | Held (not placed, reason) |
 |---|---|---|---|
-| de | **36v akku 590/22** _(I measured; no T/C with volume at KD ≤28 yet)_ | unterrohr akku e bike –/12 ⚠ 1/5 | – |
-| de-CH | **36v akku** _[generated]_ | ⚠ 0/5 | – |
-| en | **36v ebike battery 720/8** _(I measured; no T/C with volume at KD ≤28 yet)_ | electric bike battery 36v 720/4; 36v battery 590/15 ⚠ 2/5 | – |
-| fr | **batterie 36v 590/12** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| it | **batteria 36v 210/10** | ⚠ 0/5 | – |
-| es | **bateria 36v 140/14** _(I measured; no T/C with volume at KD ≤28 yet)_ | bateria bicicleta electrica 36v 20/6 ⚠ 1/5 | – |
-| nl | **bafang accu 36v 30/9** | 36v accu 140/9; accu elektrische fiets 36v –/12; fietsaccu 36v 20/11 ⚠ 3/5 | – |
-| pl | **bateria 36v 170/12** _(I measured; no T/C with volume at KD ≤28 yet)_ | akumulator do roweru elektrycznego 36v 20/13 ⚠ 1/5 | akumulator 36v 390/– |
-| pt | **bateria 36v 90/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | bateria bicicleta eletrica 36v –/13 ⚠ 1/5 | – |
-| cs | **baterie 36v 210/8** _(I measured; no T/C with volume at KD ≤28 yet)_ | baterie elektrokolo 36v 20/5 ⚠ 1/5 | – |
+| de | **e bike akku 36v 20ah preis –/19 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | unterrohr akku e bike kaufen –/10 [T]; unterrohr akku e bike preis –/18 [T]; e bike akku 36v 20ah kaufen –/25 [T]; 36v akku preis –/27 [T]; unterrohr akku e bike –/12 [IT]  | – |
+| de-CH | **e bike akku 36v 20ah preis** _[generated]_ | ⚠ 0/5 | – |
+| en | **36v battery price 10/3 [T]** | 36v ebike battery for sale 0/1 [T]; ebike battery 36v 20ah for sale –/6 [T]; 36v ebike battery price –/8 [T]; electric bike battery 36v price –/8 [T]; buy 36v ebike battery –/9 [T]  | – |
+| fr | **batterie velo electrique 36v 20ah prix –/13 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | acheter batterie velo electrique 36v 20ah –/15 [T]; acheter batterie 36v –/16 [T]; batterie 36v prix –/20 [T]; batterie 36v pas cher 0/5 [IT]; batterie velo electrique 36v 20ah pas cher –/13 [IT]  | – |
+| it | **batteria 36v 210/10 [IT]** _(mixed intent; no pure T with volume fits)_ | batteria bici elettrica 36v 20ah 50/10 [C]; batteria 36v prezzo –/14 [T]; batteria bici elettrica 36v 20ah prezzo –/23 [T]; batteria 36v offerta –/15 [IT]; batteria bici elettrica 36v 20ah offerta –/23 [IT]  | – |
+| es | **bateria bicicleta electrica 36v 20ah 20/8 [IT]** _(mixed intent; no pure T with volume fits)_ | bateria 36v precio 0/1 [T]; bateria bicicleta electrica 36v precio –/11 [T]; comprar bateria bicicleta electrica 36v –/11 [T]; bateria bicicleta electrica 36v 20ah precio –/12 [T]; comprar bateria bicicleta electrica 36v 20ah –/12 [T]  | – |
+| nl | **bafang accu 36v 30/9 [C]** _(mixed intent; no pure T with volume fits)_ | fietsaccu 36v 20/11 [C]; bafang accu 36v prijs –/9 [T]; e-bike accu 36v 20ah kopen –/9 [T]; accu elektrische fiets 36v prijs –/11 [T]; accu elektrische fiets 36v –/12 [T]  | – |
+| pl | **akumulator do roweru elektrycznego 36v sklep –/11 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | akumulator do roweru elektrycznego 36v cena –/13 [IT]; bateria do roweru elektrycznego 36v 20ah sklep –/18 [IT]; akumulator 36v cena –/23 [IT]; akumulator 36v sklep –/14 [C]; kup akumulator 36v –/23 [C]  | – |
+| pt | **bateria 36v preço –/12 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | comprar bateria 36v –/12 [T]; comprar bateria bicicleta eletrica 36v –/16 [T]; bateria bicicleta eletrica 36v 20ah preço –/18 [T]; comprar bateria bicicleta eletrica 36v 20ah –/18 [T]; bateria bicicleta eletrica 36v preço –/7 [TN]  | – |
+| cs | **baterie elektrokolo 36v prodej –/12 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | baterie elektrokolo 36v cena –/9 [IT]; koupit baterii na elektrokolo 36v –/9 [IT]; baterie 36v cena –/11 [IT]; baterie elektrokolo 36v 20ah –/11 [IT]; baterie elektrokolo 36v 20ah cena –/11 [IT]  | – |
 
 ### E-Bike Akku 48V 20Ah Unterrohr (LG M50L, 960 Wh) (product-161, Batteries)
 
-| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+| Locale | Primary | Secondaries | Held (not placed, reason) |
 |---|---|---|---|
-| de | **48v akku 720/12** _(I measured; no T/C with volume at KD ≤28 yet)_ | bafang akku 210/10; hailong akku 50/9; e bike ersatzakku 480/13 ⚠ 3/5 | – |
-| de-CH | **48v akku** _[generated]_ | ⚠ 0/5 | – |
-| en | **48v ebike battery 1,300/13** | 48v battery 1,600/19; hailong battery 110/16; bafang battery 90/13 ⚠ 3/5 | – |
-| fr | **batterie bafang 90/11** _(I measured; no T/C with volume at KD ≤28 yet)_ | batterie hailong 20/8 ⚠ 1/5 | batterie 48v 720/– |
-| it | **batteria 48v 390/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | batteria bafang 20/10 ⚠ 1/5 | – |
-| es | **bateria 48v 390/13** _(I measured; no T/C with volume at KD ≤28 yet)_ | bateria bicicleta electrica 48v 20/8 ⚠ 1/5 | bateria hailong 20/–; bateria bafang 20/– |
-| nl | **bafang accu 1,300/14** | 48v accu 320/10; hailong accu 20/8; accu elektrische fiets 48v –/12; fietsaccu 48v 20/10; bafang accu 48v 20/6  | – |
-| pl | **akumulator 48v 720/9** _(I measured; no T/C with volume at KD ≤28 yet)_ | bateria 48v –/15; akumulator do roweru elektrycznego 48v 20/7; bateria bafang 90/9 ⚠ 3/5 | bateria hailong 30/– |
-| pt | **bateria 48v 140/8** | bateria bicicleta eletrica 48v –/23; bateria hailong –/15; bateria lítio bicicleta eletrica –/10 ⚠ 3/5 | – |
-| cs | **baterie 48v 320/9** _(I measured; no T/C with volume at KD ≤28 yet)_ | baterie elektrokolo 48v 10/2; baterie hailong –/16; baterie bafang 0/3 ⚠ 3/5 | – |
+| de | **bafang akku kaufen 20/4 [T]** | e bike ersatzakku kaufen 20/18 [T]; 48v akku kaufen 20/21 [T]; hailong akku 50/9 [IT]; bafang akku preis –/10 [T]; e bike ersatzakku preis 0/11 [T]  | – |
+| de-CH | **bafang akku kaufen** _[generated]_ | ⚠ 0/5 | – |
+| en | **ebike battery 48v 20ah 20/3 [T]** | 48v battery price 20/4 [T]; 48v battery for sale 20/7 [T]; 48v ebike battery 1,300/13 [IT]; 48v ebike battery for sale 0/3 [T]; ebike battery 48v 20ah for sale –/3 [T]  | – |
+| fr | **acheter batterie velo electrique 48v 20ah –/10 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | acheter batterie 48v 0/8 [T]; batterie velo electrique 48v 20ah prix –/11 [T]; batterie 48v prix –/14 [T]; batterie hailong prix –/15 [T]; acheter batterie hailong –/15 [T]  | – |
+| it | **batteria 48v prezzo 20/6 [T]** | batteria bici elettrica 48v 20ah prezzo –/8 [T]; batteria bafang prezzo –/11 [T]; comprare batteria 48v –/9 [IT]; batteria 48v offerta –/13 [IT]; comprare batteria bici elettrica 48v 20ah –/13 [C]  | – |
+| es | **bateria 48v precio 20/8 [T]** | bateria bicicleta electrica 48v 20ah 20/7 [IT]; bateria bicicleta electrica 48v 20/8 [IT]; bateria hailong 20/18 [IT]; comprar bateria 48v 0/9 [T]; bateria bicicleta electrica 48v 20ah precio –/11 [T]  | – |
+| nl | **bafang accu kopen 70/11 [T]** | hailong accu 20/8 [IT]; bafang accu 1,300/14 [C]; fietsaccu 48v 20/10 [C]; 48v accu kopen 0/4 [T]; e-bike accu 48v 20ah prijs –/6 [T]  | accu elektrische fiets 48v –/12 [IT] (spare) |
+| pl | **bateria hailong 30/19 [IT]** _(mixed intent; no pure T with volume fits)_ | bateria bafang sklep –/15 [IT]; bateria do roweru elektrycznego 48v 20ah –/16 [IT]; bateria hailong cena –/27 [IT]; akumulator 48v sklep –/13 [C]; bateria 48v sklep –/14 [C]  | bateria 48v –/15 [I] (I/N only) |
+| pt | **bateria 48v 140/8 [IT]** _(mixed intent; no pure T with volume fits)_ | bateria bicicleta eletrica 48v 20ah preço –/7 [T]; bateria bicicleta eletrica 48v preço –/10 [T]; bateria lítio bicicleta eletrica preço –/10 [T]; comprar bateria lítio bicicleta eletrica –/10 [T]; bateria 48v preço –/13 [T]  | bateria bicicleta eletrica 48v –/23 [IT] (spare) |
+| cs | **baterie elektrokolo 48v 10/2 [IT]** _(mixed intent; no pure T with volume fits)_ | baterie hailong prodej –/18 [T]; koupit baterii na elektrokolo 48v –/8 [IT]; baterie elektrokolo 48v 20ah –/9 [IT]; baterie elektrokolo 48v 20ah prodej –/9 [IT]; baterie 48v prodej –/14 [IT]  | baterie hailong –/16 [I] (I/N only) |
 
 ### E-Bike Akku 52V 17,5Ah Unterrohr (Sanyo, 910 Wh) (product-162, Batteries)
 
-| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+| Locale | Primary | Secondaries | Held (not placed, reason) |
 |---|---|---|---|
-| de | **e bike akku rahmen 20/18** | ⚠ 0/5 | – |
+| de | **e bike akku rahmen 20/18 [IT]** _(mixed intent; no pure T with volume fits)_ | e bike akku rahmen kaufen –/11 [T]; e bike akku 52v 17.5ah kaufen –/12 [T]; e bike akku rahmen preis –/14 [T]; e bike akku 52v 17.5ah preis –/26 [T]; e bike akku rahmen günstig –/17 [IT]  | – |
 | de-CH | **e bike akku rahmen** _[generated]_ | ⚠ 0/5 | – |
-| en | **ebike battery 52v 17.5ah for sale** _[generated]_ | ⚠ 0/5 | – |
-| fr | **batterie velo electrique 52v 20/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | batterie velo electrique cadre 0/6 ⚠ 1/5 | – |
-| it | **batteria bici elettrica 52v –/10** _(I measured; no T/C with volume at KD ≤28 yet)_ | batteria bici elettrica telaio –/11 ⚠ 1/5 | – |
-| es | **bateria 52v 30/8** | bateria bicicleta electrica 52v 0/3; bateria bicicleta electrica cuadro –/12 ⚠ 2/5 | – |
-| nl | **e-bike accu 52v 17.5ah kopen** _[generated]_ | ⚠ 0/5 | – |
-| pl | **bateria 52v 140/9** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| pt | **bateria 52v** _[generated]_ | ⚠ 0/5 | – |
-| cs | **baterie elektrokolo 52v 17.5ah cena** _[generated]_ | ⚠ 0/5 | – |
+| en | **buy ebike battery 52v 17.5ah –/8 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | ebike battery 52v 17.5ah for sale –/8 [T]; ebike battery 52v 17.5ah price –/10 [C] ⚠ 2/5 | – |
+| fr | **acheter batterie velo electrique 52v –/13 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | batterie velo electrique cadre prix –/12 [T]; acheter batterie velo electrique cadre –/12 [T]; batterie velo electrique 52v prix –/20 [T]; acheter batterie velo electrique 52v 17.5ah –/20 [T]; batterie velo electrique 52v 17.5ah prix –/25 [T]  | – |
+| it | **batteria bici elettrica 52v 17.5ah prezzo –/10 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | batteria bici elettrica telaio prezzo –/9 [T]; batteria bici elettrica 52v prezzo –/13 [T]; batteria bici elettrica telaio –/11 [IT]; batteria bici elettrica 52v offerta –/13 [IT]; batteria bici elettrica telaio offerta –/14 [IT]  | – |
+| es | **bateria 52v 30/8 [C]** _(mixed intent; no pure T with volume fits)_ | bateria bicicleta electrica 52v precio –/9 [T]; bateria 52v precio –/10 [T]; comprar bateria 52v –/11 [T]; bateria bicicleta electrica cuadro precio –/12 [T]; comprar bateria bicicleta electrica 52v –/14 [T]  | bateria bicicleta electrica cuadro –/12 [I] (I/N only) |
+| nl | **e-bike accu 52v 17.5ah prijs –/14 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | e-bike accu 52v 17.5ah kopen –/20 [T] ⚠ 1/5 | – |
+| pl | **bateria 52v sklep –/14 [C]** _(no T/C keyword with volume; best measured no-volume T/C)_ | akumulator 52v cena –/23 [IT]; kup baterię 52v –/25 [C] ⚠ 2/5 | – |
+| pt | **bateria 52v preço –/20 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | comprar bateria 52v –/20 [T]; bateria bicicleta eletrica 52v 17.5ah preço –/28 [T]; comprar bateria bicicleta eletrica 52v 17.5ah –/21 [IT] ⚠ 3/5 | – |
+| cs | **koupit baterii 52v –/24 [C]** _(no T/C keyword with volume; best measured no-volume T/C)_ | ⚠ 0/5 | – |
 
 ### Akku 60V 28Ah (LG MJ1, 16S8P) inkl. Ladegerät (product-163, Batteries)
 
-| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+| Locale | Primary | Secondaries | Held (not placed, reason) |
 |---|---|---|---|
-| de | **60v akku 170/24** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| de-CH | **60v akku** _[generated]_ | ⚠ 0/5 | – |
-| en | **60v battery 390/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| fr | **batterie 60v 110/7** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| it | **batteria 60v 20/6** | ⚠ 0/5 | – |
-| es | **bateria 60v 90/7** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| nl | **60v accu 20/4** | ⚠ 0/5 | – |
-| pl | **bateria 60v 210/11** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| pt | **bateria 60v 20/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| cs | **baterie 60v 28ah cena** _[generated]_ | ⚠ 0/5 | – |
+| de | **akku 60v 28ah preis –/10 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | akku 60v 28ah kaufen –/10 [T]; 60v akku preis –/12 [T]; 60v akku kaufen –/14 [T]; akku 60v 28ah –/10 [IT]; akku 60v 28ah günstig –/10 [IT]  | – |
+| de-CH | **akku 60v 28ah preis** _[generated]_ | ⚠ 0/5 | – |
+| en | **60v battery price 20/18 [T]** | 60v battery for sale –/8 [T]; buy 60v battery –/10 [T]; 60v 28ah battery for sale –/22 [T]; buy 60v 28ah battery –/25 [T]; 60v 28ah battery price –/25 [T]  | – |
+| fr | **acheter batterie 60v 28ah –/9 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | batterie 60v prix –/12 [T]; acheter batterie 60v –/16 [T]; batterie 60v 28ah prix –/19 [T]; batterie 60v 28ah –/12 [IT] ⚠ 4/5 | – |
+| it | **batteria 60v 20/6 [IT]** _(mixed intent; no pure T with volume fits)_ | batteria 60v 28ah prezzo –/7 [T]; batteria 60v prezzo –/9 [T]; batteria 60v offerta –/11 [IT]; comprare batteria 60v 28ah –/16 [C] ⚠ 4/5 | – |
+| es | **bateria 60v precio –/10 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | bateria 60v 28ah precio –/10 [T]; comprar bateria 60v –/12 [T]; comprar bateria 60v 28ah –/12 [T]; bateria 60v 28ah –/8 [IT]; bateria 60v oferta –/9 [IT]  | – |
+| nl | **60v accu 20/4 [IT]** _(mixed intent; no pure T with volume fits)_ | 60v accu prijs –/8 [T]; 60v 28ah accu prijs –/8 [T]; 60v accu kopen –/11 [T]; 60v 28ah accu kopen –/11 [T] ⚠ 4/5 | – |
+| pl | **akumulator 60v 28ah sklep –/11 [C]** _(no T/C keyword with volume; best measured no-volume T/C)_ | bateria 60v cena –/23 [IT]; bateria 60v sklep –/17 [C]; kup akumulator 60v –/21 [C] ⚠ 3/5 | – |
+| pt | **bateria 60v 28ah preço –/10 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | comprar bateria 60v 28ah –/10 [T]; bateria 60v preço –/12 [T]; comprar bateria 60v –/13 [T] ⚠ 3/5 | – |
+| cs | **koupit baterii 60v 28ah –/11 [C]** _(no T/C keyword with volume; best measured no-volume T/C)_ | koupit baterii 60v –/13 [IT]; baterie 60v cena –/14 [IT] ⚠ 2/5 | – |
 
 ### E-Bike Ladegerät 42V 3A für 36V Akkus (DC 5521) (product-164, Chargers)
 
-| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+| Locale | Primary | Secondaries | Held (not placed, reason) |
 |---|---|---|---|
-| de | **36v ladegerät 170/11** _(I measured; no T/C with volume at KD ≤28 yet)_ | e bike ladegerät 36v 90/9; 42v ladegerät 20/8 ⚠ 2/5 | – |
-| de-CH | **36v ladegerät** _[generated]_ | ⚠ 0/5 | – |
-| en | **36v ebike charger 90/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | 36v charger 110/13 ⚠ 1/5 | – |
-| fr | **chargeur 36v 140/11** _(I measured; no T/C with volume at KD ≤28 yet)_ | chargeur velo electrique 36v 140/17; chargeur batterie 36v 70/10 ⚠ 2/5 | – |
-| it | **caricabatterie bici elettrica 36v 40/8** | caricabatterie 36v 30/8 ⚠ 1/5 | – |
-| es | **cargador 36v 50/9** _(I measured; no T/C with volume at KD ≤28 yet)_ | cargador bicicleta electrica 36v 20/6 ⚠ 1/5 | – |
-| nl | **oplader 36v 20/7** | ⚠ 0/5 | – |
-| pl | **ładowarka 36v 210/7** | ładowarka do roweru elektrycznego 36v 210/8 ⚠ 1/5 | – |
-| pt | **carregador 36v 10/11** | ⚠ 0/5 | – |
-| cs | **nabíječka 36v 110/7** | ⚠ 0/5 | – |
+| de | **e bike ladegerät 36v 90/9 [IT]** _(mixed intent; no pure T with volume fits)_ | ladegerät 42v 3a kaufen –/10 [T]; e bike ladegerät 36v kaufen –/11 [T]; ladegerät 42v 3a preis –/11 [T]; e bike ladegerät 36v preis –/12 [T]; 36v ladegerät kaufen –/13 [T]  | – |
+| de-CH | **e bike ladegerät 36v** _[generated]_ | ⚠ 0/5 | – |
+| en | **36v ebike charger for sale –/10 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | 36v charger price –/7 [T]; buy 36v ebike charger –/11 [T]; 36v ebike charger price –/11 [T]; 36v charger for sale –/11 [T]; buy 36v charger –/12 [T]  | – |
+| fr | **chargeur batterie 36v 70/10 [IC]** _(mixed intent; no pure T with volume fits)_ | chargeur 42v 3a 20/7 [IT]; acheter chargeur velo electrique 36v –/13 [T]; chargeur batterie 36v prix –/14 [T]; acheter chargeur batterie 36v –/14 [T]; acheter chargeur 42v 3a –/14 [T]  | – |
+| it | **caricabatterie bici elettrica 36v 40/8 [IT]** _(mixed intent; no pure T with volume fits)_ | caricabatterie bici elettrica 36v prezzo –/11 [T]; caricabatterie 42v 3a prezzo –/18 [T]; caricabatterie 36v prezzo –/20 [T]; comprare caricabatterie 36v –/22 [T]; caricabatterie 42v 3a –/13 [IT]  | – |
+| es | **cargador bicicleta electrica 36v 20/6 [IT]** _(mixed intent; no pure T with volume fits)_ | cargador bicicleta electrica 36v precio –/10 [T]; cargador 36v precio –/11 [T]; comprar cargador 36v –/11 [T]; comprar cargador bicicleta electrica 36v –/13 [T]; cargador 42v 3a precio –/13 [T]  | – |
+| nl | **oplader 36v 20/7 [IT]** _(mixed intent; no pure T with volume fits)_ | oplader 36v prijs –/12 [T]; oplader 42v 3a prijs –/13 [T]; oplader 36v kopen –/14 [T]; oplader 42v 3a kopen –/14 [T]; oplader 42v 3a –/12 [IT]  | – |
+| pl | **ładowarka 36v 210/7 [IT]** _(mixed intent; no pure T with volume fits)_ | ładowarka do roweru elektrycznego 36v cena –/10 [IT]; ładowarka do roweru elektrycznego 36v sklep –/10 [IT]; ładowarka 36v cena –/19 [IT] ⚠ 3/5 | – |
+| pt | **carregador 36v 10/11 [IT]** _(mixed intent; no pure T with volume fits)_ | comprar carregador 36v –/15 [T]; carregador 36v preço –/18 [T]; carregador 42v 3a preço –/18 [T]; comprar carregador 42v 3a –/27 [T]; carregador 42v 3a –/18 [IT]  | – |
+| cs | **nabíječka 36v 110/7 [IT]** _(mixed intent; no pure T with volume fits)_ | nabíječka 36v prodej –/9 [IT]; nabíječka 36v cena –/11 [IT]; nabíječka 42v 3a –/12 [IT]; nabíječka 42v 3a cena –/13 [IT]; nabíječka 42v 3a prodej –/13 [IT]  | – |
 
 ### E-Bike Ladegerät 54,6V 5A für 48V Akkus (Aluminium) (product-165, Chargers)
 
-| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+| Locale | Primary | Secondaries | Held (not placed, reason) |
 |---|---|---|---|
-| de | **48v ladegerät 320/10** _(I measured; no T/C with volume at KD ≤28 yet)_ | 54.6v ladegerät 20/22 ⚠ 1/5 | – |
-| de-CH | **48v ladegerät** _[generated]_ | ⚠ 0/5 | – |
-| en | **48v ebike charger 170/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | 48v charger 210/9; ebike battery charger 48v 170/6 ⚠ 2/5 | – |
-| fr | **chargeur batterie velo electrique 480/10** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | chargeur 48v 170/–; chargeur batterie 48v 140/– |
-| it | **caricabatterie bici elettrica 48v 140/8** | ⚠ 0/5 | caricabatterie 48v 90/– |
-| es | **cargador 48v 70/8** _(I measured; no T/C with volume at KD ≤28 yet)_ | cargador bicicleta electrica 48v 20/8; cargador bateria bicicleta electrica 20/12 ⚠ 2/5 | – |
-| nl | **bafang oplader 720/11** | oplader 48v 20/5; fiets oplader 170/10; accu oplader elektrische fiets –/12 ⚠ 3/5 | – |
-| pl | **ładowarka 48v 320/7** _(I measured; no T/C with volume at KD ≤28 yet)_ | ładowarka do roweru elektrycznego 48v 10/5; ładowarka bafang –/10 ⚠ 2/5 | – |
-| pt | **carregador 48v 20/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | carregador bateria 48v –/12 ⚠ 1/5 | – |
-| cs | **nabíječka 48v 170/7** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
+| de | **ladegerät 48v 5a 20/7 [IT]** _(mixed intent; no pure T with volume fits)_ | 48v ladegerät preis –/10 [T]; ladegerät 48v 5a preis –/10 [T]; ladegerät 48v 5a kaufen –/11 [T]; 48v ladegerät kaufen –/12 [T]; 54.6v ladegerät kaufen –/14 [T]  | – |
+| de-CH | **ladegerät 48v 5a** _[generated]_ | ⚠ 0/5 | – |
+| en | **48v 5a charger 20/1 [IT]** _(mixed intent; no pure T with volume fits)_ | buy 48v charger 0/3 [T]; 48v 5a charger for sale –/4 [T]; ebike battery charger 48v for sale –/9 [T]; 48v 5a charger price –/9 [T]; 48v charger for sale –/10 [T]  | – |
+| fr | **acheter chargeur 48v 5a –/12 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | chargeur 48v prix –/13 [T]; chargeur batterie 48v prix –/13 [T]; chargeur batterie velo electrique prix –/14 [T]; acheter chargeur batterie 48v –/14 [T]; chargeur 48v 5a prix –/14 [T]  | – |
+| it | **caricabatterie bici elettrica 48v 140/8 [IT]** _(mixed intent; no pure T with volume fits)_ | caricabatterie 48v prezzo –/8 [T]; caricabatterie 48v 5a prezzo –/11 [T]; caricabatterie bici elettrica 48v prezzo –/12 [T]; caricabatterie bici elettrica 48v offerta –/11 [IT]; caricabatterie 48v 5a offerta –/11 [IT]  | – |
+| es | **cargador bicicleta electrica 48v 20/8 [IT]** _(mixed intent; no pure T with volume fits)_ | cargador bateria bicicleta electrica 20/12 [C]; comprar cargador 48v 5a –/10 [T]; comprar cargador 48v –/11 [T]; comprar cargador bateria bicicleta electrica –/11 [T]; cargador 48v 5a precio –/11 [T]  | – |
+| nl | **fiets oplader kopen 30/11 [T]** | bafang oplader 720/11 [IT]; fiets oplader 170/10 [IT]; oplader 48v prijs –/8 [T]; oplader 48v 5a prijs –/8 [T]; accu oplader elektrische fiets prijs –/11 [T]  | – |
+| pl | **ładowarka do roweru elektrycznego 48v 10/5 [C]** _(mixed intent; no pure T with volume fits)_ | ładowarka bafang cena –/9 [IT]; ładowarka bafang –/10 [IT]; ładowarka do roweru elektrycznego 48v cena –/10 [IT]; ładowarka bafang sklep –/10 [IT]; ładowarka 48v cena –/11 [IT]  | – |
+| pt | **comprar carregador 48v 5a –/8 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | comprar carregador 48v –/9 [T]; carregador bateria 48v preço –/10 [T]; comprar carregador bateria 48v –/10 [T]; carregador 48v preço –/11 [T]; carregador 48v 5a preço –/17 [T]  | – |
+| cs | **nabíječka 48v 5a prodej –/8 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | nabíječka 48v prodej –/12 [IT] ⚠ 1/5 | – |
 
 ### Ladegerät 84V 4A für 72V Akkus (XLR 3-Pin) (product-166, Chargers)
 
-| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+| Locale | Primary | Secondaries | Held (not placed, reason) |
 |---|---|---|---|
-| de | **84v ladegerät –/10** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| de-CH | **84v ladegerät** _[generated]_ | ⚠ 0/5 | – |
-| en | **72v charger 110/5** _(I measured; no T/C with volume at KD ≤28 yet)_ | 72v battery charger 20/3; 84v charger 20/20 ⚠ 2/5 | – |
-| fr | **chargeur 72v 20/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | chargeur 84v 20/6 ⚠ 1/5 | – |
-| it | **caricabatterie 84v –/13** | ⚠ 0/5 | caricabatterie 72v 0/– |
-| es | **cargador 72v 20/3** | ⚠ 0/5 | – |
-| nl | **oplader 72v –/13** | ⚠ 0/5 | – |
-| pl | **ładowarka 72v 20/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| pt | **carregador 72v** _[generated]_ | ⚠ 0/5 | – |
-| cs | **nabíječka 72v –/10** | ⚠ 0/5 | – |
+| de | **84v ladegerät preis –/11 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | ladegerät 84v 4a preis –/13 [T]; 84v ladegerät kaufen –/15 [T]; ladegerät 84v 4a kaufen –/20 [T]; ladegerät 84v 4a –/14 [IT]; ladegerät 84v 4a günstig –/19 [IT]  | – |
+| de-CH | **84v ladegerät preis** _[generated]_ | ⚠ 0/5 | – |
+| en | **84v charger 20/20 [IT]** _(mixed intent; no pure T with volume fits)_ | buy 72v battery charger –/7 [T]; 72v battery charger for sale –/7 [T]; buy 72v charger –/8 [T]; buy 84v 4a charger –/8 [T]; 84v 4a charger price –/8 [T]  | – |
+| fr | **chargeur 84v 20/6 [IC]** _(mixed intent; no pure T with volume fits)_ | chargeur 72v prix –/9 [T]; acheter chargeur 84v –/11 [T]; chargeur 84v 4a prix –/12 [T]; acheter chargeur 72v –/14 [T]; chargeur 84v prix –/14 [T]  | – |
+| it | **caricabatterie 84v prezzo –/12 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | caricabatterie 72v prezzo –/15 [T]; caricabatterie 84v 4a prezzo –/19 [T]; caricabatterie 72v 0/4 [IT]; comprare caricabatterie 84v 4a –/11 [IT]; caricabatterie 84v –/13 [IT]  | – |
+| es | **cargador 72v 20/3 [IT]** _(mixed intent; no pure T with volume fits)_ | cargador 72v precio –/8 [T]; comprar cargador 72v –/10 [T]; comprar cargador 84v –/11 [T]; comprar cargador 84v 4a –/23 [T]; cargador 84v precio –/25 [T]  | – |
+| nl | **oplader 72v prijs –/11 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | oplader 72v kopen –/13 [T]; oplader 84v 4a kopen –/14 [T]; oplader 72v –/13 [IT] ⚠ 3/5 | – |
+| pl | **ładowarka 72v cena –/13 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | ładowarka 84v 4a cena –/16 [IT]; kup ładowarkę 84v –/18 [IT] ⚠ 2/5 | – |
+| pt | **carregador 84v 4a preço –/8 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | carregador 72v preço –/10 [T]; comprar carregador 84v 4a –/11 [T]; comprar carregador 72v –/12 [T]; carregador 84v 4a –/9 [IT] ⚠ 4/5 | – |
+| cs | **nabíječka 84v 4a –/8 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | nabíječka 72v cena –/8 [IT]; nabíječka 84v 4a cena –/8 [IT]; nabíječka 72v –/10 [IT] ⚠ 3/5 | – |
 
 ### Bafang Daumengas für BBS01, BBS02, BBSHD & M620 (product-167, Conversion Kits & Motors)
 
-| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+| Locale | Primary | Secondaries | Held (not placed, reason) |
 |---|---|---|---|
-| de | **e bike daumengas 90/6** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| de-CH | **e bike daumengas** _[generated]_ | ⚠ 0/5 | – |
-| en | **thumb throttle 210/8** | ⚠ 0/5 | – |
-| fr | **accelerateur pouce bafang prix** _[generated]_ | ⚠ 0/5 | gachette accelerateur velo electrique 20/– |
-| it | **acceleratore pollice bici elettrica –/7** | ⚠ 0/5 | – |
-| es | **acelerador de pulgar bicicleta electrica –/12** | ⚠ 0/5 | – |
-| nl | **duimgas e bike 20/8** | ⚠ 0/5 | – |
-| pl | **manetka gazu do roweru elektrycznego 210/19** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| pt | **acelerador polegar bafang preço** _[generated]_ | ⚠ 0/5 | – |
-| cs | **palcový plyn bafang cena** _[generated]_ | ⚠ 0/5 | – |
+| de | **bafang daumengas preis –/6 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | e bike daumengas kaufen –/10 [T]; e bike daumengas preis –/10 [T]; bafang daumengas kaufen –/18 [T]; bafang daumengas günstig –/10 [IT]; e bike daumengas günstig –/11 [IT]  | – |
+| de-CH | **bafang daumengas preis** _[generated]_ | ⚠ 0/5 | – |
+| en | **thumb throttle 210/8 [IT]** _(mixed intent; no pure T with volume fits)_ | bafang thumb throttle 20/3 [IT]; thumb throttle price 0/3 [T]; buy bafang thumb throttle –/9 [T]; bafang thumb throttle price –/9 [T]; buy thumb throttle –/10 [T]  | – |
+| fr | **accelerateur pouce bafang prix –/12 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | gachette accelerateur velo electrique prix –/12 [T]; acheter accelerateur pouce bafang –/14 [T]; acheter gachette accelerateur velo electrique –/19 [T]; gachette accelerateur velo electrique pas cher –/11 [IT]; accelerateur pouce bafang –/13 [IT]  | – |
+| it | **acceleratore pollice bici elettrica prezzo –/9 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | acceleratore pollice bafang prezzo –/26 [T]; acceleratore pollice bici elettrica –/7 [IT]; comprare acceleratore pollice bici elettrica –/9 [C] ⚠ 3/5 | – |
+| es | **acelerador pulgar bafang precio –/8 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | acelerador de pulgar bicicleta electrica precio –/8 [T]; comprar acelerador de pulgar bicicleta electrica –/22 [T]; acelerador de pulgar bicicleta electrica –/12 [IT]; acelerador pulgar bafang –/25 [IT]; acelerador pulgar bafang oferta –/27 [IT]  | – |
+| nl | **duimgas e bike 20/8 [IT]** _(mixed intent; no pure T with volume fits)_ | bafang duimgas prijs –/8 [T]; bafang duimgas kopen –/9 [T]; duimgas e bike prijs –/10 [T]; duimgas e bike kopen –/13 [T]; bafang duimgas –/12 [IT]  | – |
+| pl | **manetka kciukowa bafang –/18 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | kup manetkę gazu –/10 [IT]; manetka gazu do roweru elektrycznego sklep –/21 [IT]; manetka gazu do roweru elektrycznego cena –/22 [IT] ⚠ 3/5 | – |
+| pt | **acelerador polegar bafang preço –/22 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | comprar acelerador polegar bafang –/22 [IT] ⚠ 1/5 | – |
+| cs | **palcový plyn bafang prodej –/10 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | ⚠ 0/5 | – |
 
 ### FT378X Halbgriff-Gas mit Griffen (Bafang-kompatibel) (product-168, Conversion Kits & Motors)
 
-| Locale | Primary | Secondaries | Held (KD >28 / n.a.) |
+| Locale | Primary | Secondaries | Held (not placed, reason) |
 |---|---|---|---|
-| de | **halbgriff gas e bike kaufen** _[generated]_ | ⚠ 0/5 | – |
+| de | **halbgriff gas e bike kaufen –/23 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | ⚠ 0/5 | – |
 | de-CH | **halbgriff gas e bike kaufen** _[generated]_ | ⚠ 0/5 | – |
-| en | **half twist throttle ebike for sale** _[generated]_ | ⚠ 0/5 | – |
-| fr | **accelerateur velo electrique 260/10** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| it | **acceleratore mezza manopola e-bike prezzo** _[generated]_ | ⚠ 0/5 | – |
-| es | **acelerador bicicleta electrica 70/8** _(I measured; no T/C with volume at KD ≤28 yet)_ | ⚠ 0/5 | – |
-| nl | **half draaigas e-bike kopen** _[generated]_ | ⚠ 0/5 | – |
-| pl | **manetka półobrotowa rower elektryczny cena** _[generated]_ | ⚠ 0/5 | – |
-| pt | **acelerador bicicleta eletrica 30/19** | ⚠ 0/5 | – |
-| cs | **poloviční otočný plyn elektrokolo cena** _[generated]_ | ⚠ 0/5 | – |
+| en | **half twist throttle ebike for sale –/7 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | half twist throttle ebike price –/9 [T]; buy half twist throttle ebike –/11 [T] ⚠ 2/5 | – |
+| fr | **acheter accelerateur velo electrique –/12 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | accelerateur velo electrique prix –/13 [T]; acheter accelerateur demi poignee velo electrique –/26 [T] ⚠ 2/5 | – |
+| it | **acceleratore mezza manopola e-bike prezzo –/7 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | comprare acceleratore mezza manopola e-bike –/25 [C] ⚠ 1/5 | – |
+| es | **comprar acelerador bicicleta electrica 0/3 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | acelerador bicicleta electrica precio –/11 [T]; comprar acelerador media maneta bicicleta electrica –/18 [T]; acelerador media maneta bicicleta electrica precio –/26 [T] ⚠ 3/5 | – |
+| nl | **half draaigas e-bike prijs –/12 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | half draaigas e-bike kopen –/24 [T]; half draaigas e-bike –/16 [IT] ⚠ 2/5 | – |
+| pl | **manetka półobrotowa rower elektryczny –/11 [IT]** _(no T/C keyword with volume; best measured no-volume T/C)_ | manetka półobrotowa rower elektryczny cena –/23 [IT]; manetka półobrotowa rower elektryczny sklep –/20 [C] ⚠ 2/5 | – |
+| pt | **acelerador bicicleta eletrica 30/19 [IT]** _(mixed intent; no pure T with volume fits)_ | comprar acelerador bicicleta eletrica –/22 [T]; acelerador meio punho bicicleta eletrica preço –/22 [T]; acelerador bicicleta eletrica preço –/23 [T]; comprar acelerador meio punho bicicleta eletrica –/22 [IT] ⚠ 4/5 | – |
+| cs | **poloviční otočný plyn elektrokolo prodej –/9 [T]** _(no T/C keyword with volume; best measured no-volume T/C)_ | poloviční otočný plyn elektrokolo cena –/9 [IT] ⚠ 1/5 | – |
