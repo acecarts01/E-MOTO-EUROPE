@@ -285,7 +285,7 @@ export function HomeClient() {
       </section>
 
       {/* 3. CATEGORIES HUB */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="cv-auto max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4 mb-8">
           <div>
             <span className="text-xs font-mono text-[#7FA8FF] uppercase tracking-widest font-bold">
@@ -359,7 +359,7 @@ export function HomeClient() {
       </section>
 
       {/* 4. ASYMMETRICAL OFFSET PRODUCT SHOWCASE */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="cv-auto max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4 mb-8">
           <div>
             <span className="text-xs font-mono text-[#FFB020] uppercase tracking-widest font-bold">
@@ -459,7 +459,7 @@ export function HomeClient() {
       <TrustpilotReviewSlider />
 
       {/* 5. AUTHORITY & MUNICH WORKSHOP SECTION */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="cv-auto max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-[#11131A] border border-white/10 rounded-2xl p-6 sm:p-12 relative overflow-hidden shadow-2xl">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             
@@ -538,7 +538,7 @@ export function HomeClient() {
       </section>
 
       {/* 6. FAQ DIRECT-ANSWER ACCORDION */}
-      <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+      <section className="cv-auto max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         <div className="text-center space-y-2">
           <span className="text-xs font-mono text-[#7FA8FF] uppercase tracking-widest font-bold">
             {t.faqPage?.breadcrumb || 'TRANSPARENZ & DIREKTANTWORTEN'}

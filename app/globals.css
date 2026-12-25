@@ -104,6 +104,8 @@ h1, h2 { text-transform: uppercase; }
 }
 
 /* ── Brand utilities ── */
+/* Sections below the first screen: laid out only when they come near the viewport */
+.cv-auto { content-visibility: auto; contain-intrinsic-size: auto 900px; }
 .volt-glow { box-shadow: 0 0 0 1px rgba(47, 107, 255, 0.45), 0 10px 36px -10px rgba(47, 107, 255, 0.6); }
 .ember-glow { box-shadow: 0 0 0 1px rgba(255, 176, 32, 0.4), 0 10px 36px -10px rgba(255, 176, 32, 0.5); }
 

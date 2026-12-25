@@ -32,10 +32,10 @@ export function CookieBanner() {
             </div>
             <p className="text-[11px] text-slate-400 leading-relaxed">
               {t.compliance?.cookieText}{' '}
-              <Link href={'/datenschutz' as any} className="text-white underline hover:text-[#7FA8FF]">
+              <Link prefetch={false} href={'/datenschutz' as any} className="text-white underline hover:text-[#7FA8FF]">
                 {t.footer?.privacy}
               </Link>{' · '}
-              <Link href={'/impressum' as any} className="text-white underline hover:text-[#7FA8FF]">
+              <Link prefetch={false} href={'/impressum' as any} className="text-white underline hover:text-[#7FA8FF]">
                 {t.legalContent?.impressumTitle}
               </Link>
             </p>
