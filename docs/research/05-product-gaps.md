@@ -69,7 +69,7 @@ product-149 to product-168 (all prices in EUR, white-background photos, full ADR
 Keywords on these 20 pages come from the full Semrush run of 24–25 Dec 2026 (Keyword Overview bulk, 9 markets, every row
 refreshed until Updated = Now). The picks per page and market are in 10-product-keyword-map.md.
 
-### Still open: add later
+### Still open on 24 Dec 2026 (closed or decided in section E)
 
 | Gap | Fits | What we found | Why not now |
 |---|---|---|---|
@@ -92,3 +92,125 @@ refreshed until Updated = Now). The picks per page and market are in 10-product-
 Keyword note: the Light Bee battery searches (surron battery, sur ron light bee battery,
 surron akku, sur ron light bee akku, light bee akku, batterie sur ron light bee) belong on product-71. They were
 not given to the new pages, so the pages do not compete with each other.
+
+## E. Gaps closed on 25 Dec 2026 (56 products, product-169 to product-224)
+
+The open items of sections A, B and D were sourced and added. The catalogue now has 221 products. All pages have texts in the
+10 languages, two photos on a white background, and the ADR class 9 / off-road / EN 15194 wording that fits the product.
+
+**Original and upgrade batteries and chargers for e-motos (section D)**
+
+| Page | Product | Price | Price source |
+|---|---|---|---|
+| product-169 | EWATT Akku 81V 45Ah für Sur-Ron Light Bee | 3.499 € | elmox.de |
+| product-170 | E Ride Pro SS Akku 72V 50Ah | 2.249 € | revrides.com |
+| product-171 | E Ride Pro SS Ladegerät 72V | 349 € | innercityscooters.com |
+| product-172 | Segway X260 Akku 60V 32Ah | 1.499 € | segway.la |
+| product-173 | Segway X260 Ladegerät 67,2V 10A | 219 € | segway.la |
+| product-174 | Talaria MX5 / Sting Pro Ladegerät 72V 15A | 319 € | cmpoparts.com |
+| product-175 | Talaria Komodo Akku 97V 45Ah | 2.790 € | cmpoparts.com |
+| product-176 | Stark Varg Ladegerät 3,3 kW | 599 € | starkfuture.com |
+| product-177 | Zero FX / FXS Akku Power Pack 3,6 kWh | 3.190 € | Zero Motorcycles accessory listing |
+
+**Bosch and Shimano batteries and chargers (section D)**
+
+| Page | Product | Price | Price source |
+|---|---|---|---|
+| product-178 | Bosch PowerTube 625 Akku horizontal (BBP3760) | 499 € | bike-discount.de |
+| product-179 | Bosch PowerTube 750 Akku horizontal (BBP3770) | 569 € | bike-discount.de |
+| product-180 | Bosch PowerPack 545 Frame Akku (BBP3551) | 519 € | bike-discount.de |
+| product-181 | Bosch PowerPack 800 Frame Akku (BBP3583) | 735 € | bike-discount.de |
+| product-182 | Bosch PowerPack 500 Frame Akku (BBS275) | 539 € | bike-discount.de |
+| product-183 | Bosch PowerMore 250 Akku Range Extender | 372 € | bike-discount.de |
+| product-184 | Bosch 4A Ladegerät (BPC3400) | 89 € | bike-discount.de |
+| product-185 | Shimano STEPS BT-E8036 Akku 630 Wh | 689 € | bike-discount.de |
+| product-186 | Shimano STEPS BT-E8020 Akku 504 Wh | 429 € | bike-discount.de |
+| product-187 | Shimano STEPS EC-E6002 Ladegerät | 47 € | bike-discount.de |
+
+**ENGWE, Fiido, ADO and Himiway batteries and chargers (section D)**
+
+| Page | Product | Price | Price source |
+|---|---|---|---|
+| product-188 | ENGWE EP-2 Pro / Engine X / Engine Pro Akku 48V 16Ah | 359 € | engwe-bikes-eu.com |
+| product-189 | ENGWE L20 Akku 48V 13Ah | 299 € | engwe-bikes-eu.com |
+| product-190 | ENGWE M20 Akku 48V 13Ah | 269 € | engwe-bikes-eu.com |
+| product-191 | ENGWE E26 Akku 48V 16Ah | 359 € | engwe-bikes-eu.com |
+| product-192 | ENGWE T14 Akku 48V 10Ah | 199 € | engwe-bikes-eu.com |
+| product-193 | ENGWE Ladegerät 48V 2A | 55 € | engwe-bikes-eu.com |
+| product-194 | Fiido C11 / C11 Pro Akku 48V 499 Wh | 267 € | eu.fiido.com |
+| product-195 | Fiido M1 Pro Akku 48V | 282 € | eu.fiido.com |
+| product-196 | Fiido Titan Akku 48V 14,5Ah | 349 € | eu.fiido.com |
+| product-197 | Fiido C21 / C22 / Air Akku Range Extender 208,8 Wh | 242 € | eu.fiido.com |
+| product-198 | ADO Air Akku 36V 9,6Ah | 399 € | adoebike.com |
+| product-199 | Himiway Zebra / D5 Akku 48V 20Ah | 599 € | himiwaybike.com |
+| product-200 | Himiway Cruiser / D3 Akku 48V 17,5Ah | 569 € | himiwaybike.com |
+
+**Standalone chargers and the budget kit battery (section D)**
+
+| Page | Product | Price | Price source |
+|---|---|---|---|
+| product-201 | E-Bike Ladegerät 58,8V für 52V Akkus (DC 5521) | 59 € | UPP battery product listing |
+| product-202 | Ladegerät 67,2V 3A für 60V Akkus (DC 5521) | 59 € | UPP battery product listing |
+| product-203 | E-Bike Akku 48V 13Ah Unterrohr (624 Wh) | 249 € | UPP battery product listing |
+
+**Helmets and goggles (sections A and B)**
+
+| Page | Product | Price | Price source |
+|---|---|---|---|
+| product-204 | Alpinestars SM5 Solid Helmet | 249 € | eu.alpinestars.com |
+| product-205 | Airoh Twist 3 Helmet | 209 € | motostorm.it |
+| product-206 | Bell MX-10 MIPS Helmet | 199 € | motostorm.it |
+| product-207 | O'Neal 3SRS Solid Helmet | 149 € | motostorm.it |
+| product-208 | Fox V1 Youth Helmet | 199 € | foxracing.de |
+| product-209 | Leatt Moto 3.5 Junior Helmet Kit | 229 € | leatt.com |
+| product-210 | Fox Main Core Goggle | 34 € | bike-discount.de |
+| product-211 | Fox Youth Main Goggle | 29 € | motostorm.it |
+| product-212 | Leatt Velocity 4.5 Iriz Goggle | 79 € | leatt.com |
+| product-213 | Leatt Velocity 6.5 Iriz Goggle | 129 € | leatt.com |
+| product-214 | Alpinestars Vision 5 Goggle | 54 € | eu.alpinestars.com |
+
+**Youth e-motos and pit bikes (section B)**
+
+| Page | Product | Price | Price source |
+|---|---|---|---|
+| product-215 | Revvi 16" Plus Kids E-Bike | 799 € | innercityscooters.com |
+| product-216 | Revvi 18" Kids E-Bike | 1.249 € | innercityscooters.com |
+| product-217 | Revvi 20" Plus Kids E-Bike | 1.699 € | innercityscooters.com |
+| product-218 | Strike Shadow 48V Kids Dirt Bike | 2.190 € | revrides.com |
+| product-219 | Strike Shadow SX 60V Pit Bike | 2.690 € | revrides.com |
+
+**New e-bike models (section A)**
+
+| Page | Product | Price | Price source |
+|---|---|---|---|
+| product-220 | Cube Nuroad Hybrid C:62 SLX 400X FE | 5.049 € | lucky-bike.de |
+| product-221 | ENGWE N1 Pro | 1.599 € | engwe-bikes-eu.com |
+| product-222 | Fiido C11 Pro | 1.099 € | eu.fiido.com |
+
+**Conversion kits with battery (section B)**
+
+| Page | Product | Price | Price source |
+|---|---|---|---|
+| product-223 | Bafang BBS01 Umbausatz 36V mit Akku 20Ah | 898 € | house bundle: sum of the two shop prices (549 + 349) |
+| product-224 | Bafang BBS02 Umbausatz 48V mit Akku 20Ah | 1.108 € | house bundle: sum of the two shop prices (659 + 449) |
+
+### Looked at and left out
+
+| Item | Reason |
+|---|---|
+| Fox V2 helmet | Only the older ECE 22.05 version is on sale; the shop sells ECE 22.06 helmets |
+| Leatt 4.5 helmet | Discontinued, ECE 22.05 only |
+| Cube Acid Hybrid | Old name of the Cube Reaction Hybrid, which is already in the shop |
+| Himiway C5 | 750 W model without an EU 250 W version |
+| KTM Freeride E battery and charger | No dealer lists the spare battery or charger with a price |
+| Talaria Sting (non-R) | Same bike as the Talaria MX3 page that already exists |
+| Sur-Ron upgrades | A collection page, not a product |
+| Sur-Ron Light Bee original battery 60V 40Ah | Would compete with product-71 (Sur-Ron Battery OEM) |
+| Sur-Ron FOC controller (2025) | Would compete with product-72 (Sur-Ron Controller) |
+| E-bike throttles, hub motor | Already in the shop (product-167, product-168, Bafang Hub Motor Kit) |
+
+### Keywords on these pages
+
+The pages went live with 79 measured keywords from the existing Semrush data (KD 1–28, unused anywhere else on the site).
+Where no measured keyword existed, the primary keyword is a model name plus a buying word, marked [generated] in the registers.
+Empty secondary and tag slots stay empty until the full Semrush run for these pages.

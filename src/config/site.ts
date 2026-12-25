@@ -35,6 +35,7 @@ export interface ProductSpec {
   input?: string;
   dimensions?: string;
   included?: string;
+  usage?: string;
 }
 
 export interface Product {
@@ -254,12 +255,12 @@ export const CATEGORIES: Category[] = [
     slug: 'akkus-ladetechnik',
     name: 'Akkus & Ladetechnik (ADR 9)',
     nameEn: 'Batteries & Chargers (ADR Class 9)',
-    description: 'Gefahrgut-zertifizierte 52V, 60V und 72V Lithium-Traktionsbatterien mit Smart-BMS und Schnellladegeräte.',
+    description: 'Gefahrgut-zertifizierte 36V bis 72V Lithium-Traktionsbatterien mit Smart-BMS und Schnellladegeräte.',
     legalStatus: 'ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) Speditionsversand',
     icon: 'BatteryCharging',
     image: '/images/cat-batteries.webp',
     subcategories: [
-      '52V & 60V Unterrohr- und Rahmentaschenakkus',
+      '36V bis 60V Unterrohr- und Rahmentaschenakkus',
       '72V High-Ampere Traktionsbatterien (Molicel / Samsung)',
       'CNC-Aluminium Schnellladegeräte (bis 15A)'
     ]
@@ -4292,6 +4293,1314 @@ export const PRODUCTS: Product[] = [
       "/images/products/e-bike-halbgriff-gas-ft378x.webp",
       "/images/products/e-bike-halbgriff-gas-ft378x-2.webp"
     ]
+  },
+  {
+    "slug": "ewatt-akku-81v-45ah-sur-ron-light-bee",
+    "name": "EWATT Akku 81V 45Ah für Sur-Ron Light Bee",
+    "price": 3499.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "EWATT 81V Akku kaufen: Ersatzakku 81 V / 45 Ah für Sur-Ron Light Bee. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der EWATT Upgrade-Akku hebt die Sur-Ron Light Bee auf 81 V und speichert 3645 Wh, deutlich mehr als der 60-V-Serienakku. Technische Eckdaten: Spannung 81 V; Kapazität 45 Ah · 3645 Wh; Spitzenleistung 32 kW; Kompatibilität Sur-Ron Light Bee mit 72-V-Controller; Gewicht 18 kg. Er liefert bis zu 32 kW und braucht einen 72-V-Controller wie den Torp TC1000; mit dem Serien-Controller läuft er nicht. Ein 20-A-Schnellladegerät liegt bei, der Hersteller gibt 2 Jahre Garantie. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie EWATT Akku 81V 45Ah für Sur-Ron Light Bee mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "EWATT",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "81 V",
+      "capacity": "45 Ah · 3645 Wh",
+      "peakPower": "32 kW",
+      "compatibility": "Sur-Ron Light Bee mit 72-V-Controller",
+      "weight": "18 kg",
+      "dimensions": "42,2 × 14 × 16 cm",
+      "included": "Schnellladegerät 20 A, Stromkabel"
+    },
+    "images": [
+      "/images/products/ewatt-akku-81v-45ah-sur-ron-light-bee.webp",
+      "/images/products/ewatt-akku-81v-45ah-sur-ron-light-bee-2.webp"
+    ]
+  },
+  {
+    "slug": "e-ride-pro-ss-akku-72v-50ah",
+    "name": "E Ride Pro SS Akku 72V 50Ah",
+    "price": 2249.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "E Ride Pro SS Akku kaufen: Ersatzakku 72 V / 50 Ah für E Ride Pro SS 3.0. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Dieser OEM-Akku vom Typ A mit 72 V und 50 Ah ist der Serienakku der E Ride Pro SS 3.0 und speichert 3600 Wh. Technische Eckdaten: Spannung 72 V; Kapazität 50 Ah · 3600 Wh; Kompatibilität E Ride Pro SS 3.0; Ausstattung Type A. Er dient als Ersatz für einen gealterten Akku oder als Zweitakku für lange Trainingstage; geladen wird er mit dem 72-V-Ladegerät der E Ride Pro. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie E Ride Pro SS Akku 72V 50Ah mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "E Ride Pro Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "72 V",
+      "capacity": "50 Ah · 3600 Wh",
+      "compatibility": "E Ride Pro SS 3.0",
+      "features": "Type A"
+    },
+    "images": [
+      "/images/products/e-ride-pro-ss-akku-72v-50ah.webp",
+      "/images/products/e-ride-pro-ss-akku-72v-50ah-2.webp"
+    ]
+  },
+  {
+    "slug": "e-ride-pro-ladegeraet-72v",
+    "name": "E Ride Pro SS Ladegerät 72V",
+    "price": 349.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "E Ride Pro Ladegerät kaufen: Ladegerät 72 V für E Ride Pro SS 3.0 & SR. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das 72-V-Ladegerät im Aluminiumgehäuse mit Lüfter lädt den Akku der E Ride Pro SS und der weiteren 72-V-Modelle der Marke. Technische Eckdaten: Spannung 72 V; Kompatibilität E Ride Pro SS 3.0 · 72 V. Es eignet sich als Ersatz oder als Zweitlader für Werkstatt und Transporter. Die passende Steckerausführung stimmen wir vor dem Versand mit Ihnen ab. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Bei E-MOTO Europe bestellen Sie E Ride Pro SS Ladegerät 72V mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Versandkostenfrei ab 199 € Bestellwert (Kleinteile & Zubehör).",
+    "badge": "E Ride Pro Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Netzladegerät ohne Akku, kein Gefahrgut. Nur für Lithium-Ionen-Akkus mit passender Nennspannung verwenden und nicht unbeaufsichtigt laden.",
+    "specs": {
+      "voltage": "72 V",
+      "compatibility": "E Ride Pro SS 3.0 · 72 V"
+    },
+    "images": [
+      "/images/products/e-ride-pro-ladegeraet-72v.webp",
+      "/images/products/e-ride-pro-ladegeraet-72v-2.webp"
+    ]
+  },
+  {
+    "slug": "segway-x260-akku-60v-32ah",
+    "name": "Segway X260 Akku 60V 32Ah",
+    "price": 1499.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Segway X260 Akku kaufen: Ersatzakku 60 V / 32 Ah (1,92 kWh) für Segway X260. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der originale Segway Akku mit 60 V und 32 Ah versorgt die X260 mit 1,92 kWh und lässt sich für das Laden herausnehmen. Technische Eckdaten: Spannung 60 V; Kapazität 32 Ah · 1920 Wh; Kompatibilität Segway X260; BMS Überstromschutz 100 A; Ausstattung Ladezeit ca. 3–4 Std.. Ein Überstromschutz bei 100 A sichert den Akku ab, eine volle Ladung dauert 3 bis 4 Stunden (Teilenummer BB.00.0005.10). Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Segway X260 Akku 60V 32Ah mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Segway Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "60 V",
+      "capacity": "32 Ah · 1920 Wh",
+      "compatibility": "Segway X260",
+      "bms": "Überstromschutz 100 A",
+      "features": "Ladezeit ca. 3–4 Std."
+    },
+    "images": [
+      "/images/products/segway-x260-akku-60v-32ah.webp",
+      "/images/products/segway-x260-akku-60v-32ah-2.webp"
+    ]
+  },
+  {
+    "slug": "segway-x260-ladegeraet-67v-10a",
+    "name": "Segway X260 Ladegerät 67,2V 10A",
+    "price": 219.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Segway X260 Ladegerät kaufen: Ladegerät 67,2 V / 10 A für Segway X260. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das Segway Ladegerät liefert 67,2 V bei 10 A und lädt den 60-V-Akku der X260 mit rund 700 W. Technische Eckdaten: Ausgang 67,2 V · 10 A; Leistung 700 W; Eingang 100–240 V; Kompatibilität Segway X260. Der Weitbereichseingang von 100 bis 240 V passt in ganz Europa; die Ausführung des Netzsteckers klären wir vor dem Versand mit Ihnen. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Bei E-MOTO Europe bestellen Sie Segway X260 Ladegerät 67,2V 10A mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Versandkostenfrei ab 199 € Bestellwert (Kleinteile & Zubehör).",
+    "badge": "Segway Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Netzladegerät ohne Akku, kein Gefahrgut. Nur für Lithium-Ionen-Akkus mit passender Nennspannung verwenden und nicht unbeaufsichtigt laden.",
+    "specs": {
+      "output": "67,2 V · 10 A",
+      "power": "700 W",
+      "input": "100–240 V",
+      "compatibility": "Segway X260"
+    },
+    "images": [
+      "/images/products/segway-x260-ladegeraet-67v-10a.webp",
+      "/images/products/segway-x260-ladegeraet-67v-10a-2.webp"
+    ]
+  },
+  {
+    "slug": "talaria-mx5-ladegeraet-72v-15a",
+    "name": "Talaria MX5 / Sting Pro Ladegerät 72V 15A",
+    "price": 319.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Talaria MX5 Ladegerät kaufen: Ladegerät 72 V / 15 A für Talaria MX5 / Sting Pro. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das originale Talaria Ladegerät mit 72 V und 15 A ist das passende Gegenstück zum 72-V-Akku der MX5, die auch als Sting Pro verkauft wird. Technische Eckdaten: Spannung 72 V; Strom 15 A; Anschluss EU-Stecker; Kompatibilität Talaria MX5 / Sting Pro (TL5500) · Sting Pro L1e. Es kommt mit zweipoligem EU-Stecker und passt an die MX5/Sting Pro (TL5500) und die Sting Pro L1e; für die 60-V-Modelle Sting R und X3 ist es nicht geeignet. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Bei E-MOTO Europe bestellen Sie Talaria MX5 / Sting Pro Ladegerät 72V 15A mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Versandkostenfrei ab 199 € Bestellwert (Kleinteile & Zubehör).",
+    "badge": "Talaria Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Netzladegerät ohne Akku, kein Gefahrgut. Nur für Lithium-Ionen-Akkus mit passender Nennspannung verwenden und nicht unbeaufsichtigt laden.",
+    "specs": {
+      "voltage": "72 V",
+      "current": "15 A",
+      "connector": "EU-Stecker",
+      "compatibility": "Talaria MX5 / Sting Pro (TL5500) · Sting Pro L1e"
+    },
+    "images": [
+      "/images/products/talaria-mx5-ladegeraet-72v-15a.webp",
+      "/images/products/talaria-mx5-ladegeraet-72v-15a-2.webp"
+    ]
+  },
+  {
+    "slug": "talaria-komodo-akku-97v-45ah",
+    "name": "Talaria Komodo Akku 97V 45Ah",
+    "price": 2790.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Talaria Komodo Akku kaufen: Ersatzakku 97,2 V / 45 Ah für Talaria Komodo. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Mit 97,2 V, 45 Ah und Samsung-50S-Zellen ist dieser originale Akku der größte Energiespeicher im Talaria Programm. Technische Eckdaten: Spannung 97,2 V; Kapazität 45 Ah · 4,37 kWh; Zellen Samsung 50S; Gewicht 24,5 kg; Kompatibilität Talaria Komodo. Er speichert 4,37 kWh, wiegt 24,5 kg und wird bei der Komodo als Ersatz- oder Wechselakku eingesetzt (Teilenummer 115200295). Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Talaria Komodo Akku 97V 45Ah mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Talaria Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "97,2 V",
+      "capacity": "45 Ah · 4,37 kWh",
+      "cells": "Samsung 50S",
+      "weight": "24,5 kg",
+      "compatibility": "Talaria Komodo"
+    },
+    "images": [
+      "/images/products/talaria-komodo-akku-97v-45ah.webp",
+      "/images/products/talaria-komodo-akku-97v-45ah-2.webp"
+    ]
+  },
+  {
+    "slug": "stark-varg-ladegeraet-3-3kw",
+    "name": "Stark Varg Ladegerät 3,3 kW",
+    "price": 599.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Stark Varg Ladegerät: Ladegerät 3,3 kW für Stark Varg EX, MX & SM. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das 3,3-kW-Ladegerät von Stark Future ist die EU-Version (STD-CH-8000-EU) und lädt den Akku der Stark Varg an 240 V in rund 2 Stunden. Technische Eckdaten: Leistung 3,3 kW; Kompatibilität Stark Varg EX · MX 1.2 · MX 1.0 · SM; Ausstattung Ladezeit ca. 2 Std. an 240 V. Es passt zu EX, MX 1.2, MX 1.0 und SM und lässt sich im passenden Montageständer befestigen, der nicht zum Lieferumfang gehört. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Bei E-MOTO Europe bestellen Sie Stark Varg Ladegerät 3,3 kW mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Versandkostenfrei ab 199 € Bestellwert (Kleinteile & Zubehör).",
+    "badge": "Stark Future Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Netzladegerät ohne Akku, kein Gefahrgut. Nur für Lithium-Ionen-Akkus mit passender Nennspannung verwenden und nicht unbeaufsichtigt laden.",
+    "specs": {
+      "power": "3,3 kW",
+      "compatibility": "Stark Varg EX · MX 1.2 · MX 1.0 · SM",
+      "features": "Ladezeit ca. 2 Std. an 240 V",
+      "included": "Netzkabel und Ladekabel zum Motorrad (ohne Ständer)"
+    },
+    "images": [
+      "/images/products/stark-varg-ladegeraet-3-3kw.webp",
+      "/images/products/stark-varg-ladegeraet-3-3kw-2.webp"
+    ]
+  },
+  {
+    "slug": "zero-fx-power-pack-3-6kwh",
+    "name": "Zero FX / FXS Akku Power Pack 3,6 kWh",
+    "price": 3190.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Zero FX Akku kaufen: Ersatzakku 3,6 kWh (Z-Force) für Zero FX & FXS. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das Z-Force Power Pack ist das wechselbare 3,6-kWh-Akkumodul für die Zero FX und FXS mit modularem Akkufach. Technische Eckdaten: Kapazität 3,6 kWh; Kompatibilität Zero FX / FXS mit modularem Akkufach; Ausstattung Z-Force Power Pack. Zwei Module zusammen verdoppeln die Kapazität auf 7,2 kWh; das zweite Modul lässt sich außerhalb des Motorrads aufbewahren und tauschen. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Zero FX / FXS Akku Power Pack 3,6 kWh mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Zero Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "capacity": "3,6 kWh",
+      "compatibility": "Zero FX / FXS mit modularem Akkufach",
+      "features": "Z-Force Power Pack"
+    },
+    "images": [
+      "/images/products/zero-fx-power-pack-3-6kwh.webp",
+      "/images/products/zero-fx-power-pack-3-6kwh-2.webp"
+    ]
+  },
+  {
+    "slug": "bosch-powertube-625-horizontal",
+    "name": "Bosch PowerTube 625 Akku horizontal (BBP3760)",
+    "price": 499.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Bosch PowerTube 625 Akku kaufen: Ersatzakku 36 V / 625 Wh für Bosch smart system. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der Bosch PowerTube 625 in horizontaler Bauform (BBP3760, EB12100011) sitzt im Unterrohr und passt zu E-Bikes mit dem Bosch smart System. Technische Eckdaten: Spannung 36 V; Kapazität 16,7 Ah · 625 Wh; Kompatibilität Bosch smart system; Abmessungen 415 × 84 × 65 mm; Gewicht 3,6 kg. Mit 415 mm Länge ist er kürzer als der PowerTube 750; prüfen Sie vor dem Kauf Einbaulage und Bauform Ihres alten Akkus. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Bosch PowerTube 625 Akku horizontal (BBP3760) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Bosch Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "36 V",
+      "capacity": "16,7 Ah · 625 Wh",
+      "compatibility": "Bosch smart system",
+      "dimensions": "415 × 84 × 65 mm",
+      "weight": "3,6 kg"
+    },
+    "images": [
+      "/images/products/bosch-powertube-625-horizontal.webp",
+      "/images/products/bosch-powertube-625-horizontal-2.webp"
+    ]
+  },
+  {
+    "slug": "bosch-powertube-750-horizontal",
+    "name": "Bosch PowerTube 750 Akku horizontal (BBP3770)",
+    "price": 569.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Bosch PowerTube 750 Akku kaufen: Ersatzakku 36 V / 750 Wh für Bosch smart system. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der Bosch PowerTube 750 (BBP3770, EB1210000X) ist mit 750 Wh die große Unterrohr-Lösung für lange Touren mit dem Bosch smart System. Technische Eckdaten: Spannung 36 V; Kapazität 20,1 Ah · 750 Wh; Kompatibilität Bosch smart system; Abmessungen 484 × 84 × 65 mm; Ausstattung Montagesatz separat. Er ist 484 mm lang und für den horizontalen Einbau gedacht; mit dem Bosch 4A Charger dauert eine volle Ladung rund 6 Stunden. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Bosch PowerTube 750 Akku horizontal (BBP3770) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Bosch Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "36 V",
+      "capacity": "20,1 Ah · 750 Wh",
+      "compatibility": "Bosch smart system",
+      "dimensions": "484 × 84 × 65 mm",
+      "features": "Montagesatz separat"
+    },
+    "images": [
+      "/images/products/bosch-powertube-750-horizontal.webp",
+      "/images/products/bosch-powertube-750-horizontal-2.webp"
+    ]
+  },
+  {
+    "slug": "bosch-powerpack-545-frame",
+    "name": "Bosch PowerPack 545 Frame Akku (BBP3551)",
+    "price": 519.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Bosch PowerPack 545 Akku kaufen: Ersatzakku 36 V / 545 Wh für Bosch smart system. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der Bosch PowerPack 545 Frame (BBP3551, EB1210004M) wird außen am Rahmen eingesetzt und ist mit 3,0 kg der leichte Rahmenakku im smart System. Technische Eckdaten: Spannung 36 V; Kapazität 14,4 Ah · 545 Wh; Kompatibilität Bosch smart system; Abmessungen 338 × 93 × 81 mm; Gewicht 3,0 kg. Er lässt sich zum Laden mit einem Griff abnehmen und ist die richtige Wahl, wenn Ihr Rad bereits eine Rahmenhalterung für PowerPack-Akkus hat. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Bosch PowerPack 545 Frame Akku (BBP3551) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Bosch Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "36 V",
+      "capacity": "14,4 Ah · 545 Wh",
+      "compatibility": "Bosch smart system",
+      "dimensions": "338 × 93 × 81 mm",
+      "weight": "3,0 kg"
+    },
+    "images": [
+      "/images/products/bosch-powerpack-545-frame.webp",
+      "/images/products/bosch-powerpack-545-frame-2.webp"
+    ]
+  },
+  {
+    "slug": "bosch-powerpack-800-frame",
+    "name": "Bosch PowerPack 800 Frame Akku (BBP3583)",
+    "price": 735.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Bosch PowerPack 800 Akku kaufen: Ersatzakku 36 V / 800 Wh für Bosch smart system. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der Bosch PowerPack 800 Frame (BBP3583, EB12100067) bringt 800 Wh in den Rahmenhalter und bietet damit am meisten Energie unter den PowerPack-Rahmenakkus im Shop. Technische Eckdaten: Spannung 36 V; Kapazität 22,2 Ah · 800 Wh; Kompatibilität Bosch smart system; Abmessungen 345 × 95 × 100 mm; Gewicht 3,99 kg. Bei 345 × 95 × 100 mm wiegt er 3,99 kg; er ist für E-Bikes mit smart System bestimmt und nicht mit dem älteren Bosch eBike-System 2 kombinierbar. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Bosch PowerPack 800 Frame Akku (BBP3583) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Bosch Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "36 V",
+      "capacity": "22,2 Ah · 800 Wh",
+      "compatibility": "Bosch smart system",
+      "dimensions": "345 × 95 × 100 mm",
+      "weight": "3,99 kg"
+    },
+    "images": [
+      "/images/products/bosch-powerpack-800-frame.webp",
+      "/images/products/bosch-powerpack-800-frame-2.webp"
+    ]
+  },
+  {
+    "slug": "bosch-powerpack-500-frame",
+    "name": "Bosch PowerPack 500 Frame Akku (BBS275)",
+    "price": 539.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Bosch PowerPack 500 Akku kaufen: Ersatzakku 36 V / 500 Wh für Bosch eBike system 2. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der Bosch PowerPack 500 Frame (BBS275, 0275007530) versorgt ältere E-Bikes mit Bosch eBike-System 2, also Active und Performance Line ab Modelljahr 2014. Technische Eckdaten: Spannung 36 V; Kapazität 500 Wh; Kompatibilität Bosch eBike-System 2 · Active & Performance Line ab 2014. Er ersetzt einen schwachen PowerPack 300, 400 oder 500 am Rahmen; für Räder mit smart System ist stattdessen der PowerPack 545 oder 800 vorgesehen. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Bosch PowerPack 500 Frame Akku (BBS275) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Bosch Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "36 V",
+      "capacity": "500 Wh",
+      "compatibility": "Bosch eBike-System 2 · Active & Performance Line ab 2014"
+    },
+    "images": [
+      "/images/products/bosch-powerpack-500-frame.webp",
+      "/images/products/bosch-powerpack-500-frame-2.webp"
+    ]
+  },
+  {
+    "slug": "bosch-powermore-250",
+    "name": "Bosch PowerMore 250 Akku Range Extender",
+    "price": 372.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Bosch PowerMore 250 Akku kaufen: Ersatzakku Range Extender 250 Wh für Bosch smart system. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der Bosch PowerMore 250 ist ein Zusatzakku für den Flaschenhalterplatz und verlängert die Reichweite kompatibler E-Bikes mit smart System um 250 Wh. Technische Eckdaten: Kapazität 250 Wh; Kompatibilität Bosch smart system; Ausstattung Range Extender. Fragen Sie vor dem Kauf nach der Freigabe für Ihr Modell, denn der Range Extender braucht einen passenden Anschluss am Rahmen und die Freigabe des Fahrradherstellers. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Bosch PowerMore 250 Akku Range Extender mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Bosch Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "capacity": "250 Wh",
+      "compatibility": "Bosch smart system",
+      "features": "Range Extender"
+    },
+    "images": [
+      "/images/products/bosch-powermore-250.webp",
+      "/images/products/bosch-powermore-250-2.webp"
+    ]
+  },
+  {
+    "slug": "bosch-4a-charger",
+    "name": "Bosch 4A Ladegerät (BPC3400)",
+    "price": 89.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Bosch Ladegerät für E-Bike: Ladegerät 36 V / 4 A für Bosch smart system. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das Bosch 4A Ladegerät (BPC3400, EB12900000) ist das Standardladegerät für PowerTube-, PowerPack- und PowerMore-Akkus im smart System. Technische Eckdaten: Ausgang 36 V · 4 A; Eingang 220–240 V; Kompatibilität Bosch smart system; Gewicht 700 g. Einen PowerTube 750 lädt es in rund 6 Stunden; für Akkus des älteren Bosch eBike-Systems 2 ist es nicht geeignet, weil Stecker und System abweichen. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Bei E-MOTO Europe bestellen Sie Bosch 4A Ladegerät (BPC3400) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Versandkostenfrei ab 199 € Bestellwert (Kleinteile & Zubehör).",
+    "badge": "Bosch Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Netzladegerät ohne Akku, kein Gefahrgut. Nur für Lithium-Ionen-Akkus mit passender Nennspannung verwenden und nicht unbeaufsichtigt laden.",
+    "specs": {
+      "output": "36 V · 4 A",
+      "input": "220–240 V",
+      "compatibility": "Bosch smart system",
+      "weight": "700 g"
+    },
+    "images": [
+      "/images/products/bosch-4a-charger.webp",
+      "/images/products/bosch-4a-charger-2.webp"
+    ]
+  },
+  {
+    "slug": "shimano-bt-e8036-akku-630wh",
+    "name": "Shimano STEPS BT-E8036 Akku 630 Wh",
+    "price": 689.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Shimano BT-E8036 Akku kaufen: Ersatzakku 36 V / 630 Wh für Shimano STEPS. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der Shimano BT-E8036 ist der große Unterrohr-Akku der STEPS-Reihe und speichert 630 Wh bei 36 V und 17,5 Ah. Technische Eckdaten: Spannung 36 V; Kapazität 17,5 Ah · 630 Wh; Kompatibilität Shimano STEPS · BM-E8030 / BM-E8031; Zertifizierung IPX5; Gewicht 3,7 kg. Er sitzt in den Halterungen BM-E8030 oder BM-E8031, ist nach IPX5 gegen Strahlwasser geschützt und lädt in rund 6 Stunden, passend sind die Ladegeräte EC-E6000, EC-E6002 und EC-E8004. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Shimano STEPS BT-E8036 Akku 630 Wh mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Shimano Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "36 V",
+      "capacity": "17,5 Ah · 630 Wh",
+      "compatibility": "Shimano STEPS · BM-E8030 / BM-E8031",
+      "certification": "IPX5",
+      "weight": "3,7 kg"
+    },
+    "images": [
+      "/images/products/shimano-bt-e8036-akku-630wh.webp",
+      "/images/products/shimano-bt-e8036-akku-630wh-2.webp"
+    ]
+  },
+  {
+    "slug": "shimano-bt-e8020-akku-504wh",
+    "name": "Shimano STEPS BT-E8020 Akku 504 Wh",
+    "price": 429.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Shimano BT-E8020 Akku kaufen: Ersatzakku 36 V / 504 Wh für Shimano STEPS. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der Shimano BT-E8020 ist ein Unterrohr-Akku für STEPS-Räder mit der Halterung BM-E8020 und liefert 504 Wh bei 36 V und 14 Ah. Technische Eckdaten: Spannung 36 V; Kapazität 14 Ah · 504 Wh; Kompatibilität Shimano STEPS · BM-E8020; Gewicht 3,05 kg. Mit 3,05 kg ist er gut 600 g leichter als der BT-E8036; die Halterungen sind nicht untereinander tauschbar, schauen Sie deshalb auf die Nummer Ihrer Akkuhalterung. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Shimano STEPS BT-E8020 Akku 504 Wh mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Shimano Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "36 V",
+      "capacity": "14 Ah · 504 Wh",
+      "compatibility": "Shimano STEPS · BM-E8020",
+      "weight": "3,05 kg"
+    },
+    "images": [
+      "/images/products/shimano-bt-e8020-akku-504wh.webp",
+      "/images/products/shimano-bt-e8020-akku-504wh-2.webp"
+    ]
+  },
+  {
+    "slug": "shimano-ec-e6002-ladegeraet",
+    "name": "Shimano STEPS EC-E6002 Ladegerät",
+    "price": 47.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Shimano EC-E6002 Ladegerät kaufen: Ladegerät EC-E6002 für Shimano STEPS. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das kompakte Shimano EC-E6002 lädt fast die gesamte STEPS-Akkufamilie und wiegt nur 530 g, ideal für Rucksack, Büro oder Ferienwohnung. Technische Eckdaten: Kompatibilität BT-E6000 · E6001 · E6010 · E8010 · E8014 · E8016 · E8020 · E8035 · E8036; Gewicht 530 g; Ausstattung 504 Wh in ca. 7,5 Std.. Für den Akku mit 504 Wh braucht es rund 7,5 Stunden. Das Netzkabel (SM-BCC1) ist nicht enthalten und wird separat benötigt. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Bei E-MOTO Europe bestellen Sie Shimano STEPS EC-E6002 Ladegerät mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Versandkostenfrei ab 199 € Bestellwert (Kleinteile & Zubehör).",
+    "badge": "Shimano Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Netzladegerät ohne Akku, kein Gefahrgut. Nur für Lithium-Ionen-Akkus mit passender Nennspannung verwenden und nicht unbeaufsichtigt laden.",
+    "specs": {
+      "compatibility": "BT-E6000 · E6001 · E6010 · E8010 · E8014 · E8016 · E8020 · E8035 · E8036",
+      "weight": "530 g",
+      "features": "504 Wh in ca. 7,5 Std."
+    },
+    "images": [
+      "/images/products/shimano-ec-e6002-ladegeraet.webp",
+      "/images/products/shimano-ec-e6002-ladegeraet-2.webp"
+    ]
+  },
+  {
+    "slug": "engwe-akku-48v-16ah-ep-2-pro-engine",
+    "name": "ENGWE EP-2 Pro / Engine X / Engine Pro Akku 48V 16Ah",
+    "price": 359.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "ENGWE EP-2 Pro Akku kaufen: Ersatzakku 48 V / 16 Ah für ENGWE EP-2 Pro, Engine X & Engine Pro. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Dieser ENGWE Akku mit 48 V und 16 Ah passt in drei Modelle der Marke: EP-2 Pro, Engine X und Engine Pro. Technische Eckdaten: Spannung 48 V; Kapazität 16 Ah · 768 Wh; Kompatibilität ENGWE EP-2 Pro · Engine X · Engine Pro (16 Ah); Ausstattung Ladezeit ca. 6–6,5 Std.. Gegenüber der 13-Ah-Version bietet er 768 statt 624 Wh. Geben Sie bei der Bestellung Ihr Modell und die bisherige Kapazität an, dann prüfen wir die Passform (SKU LTNNZ16A). Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie ENGWE EP-2 Pro / Engine X / Engine Pro Akku 48V 16Ah mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "ENGWE Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "48 V",
+      "capacity": "16 Ah · 768 Wh",
+      "compatibility": "ENGWE EP-2 Pro · Engine X · Engine Pro (16 Ah)",
+      "features": "Ladezeit ca. 6–6,5 Std."
+    },
+    "images": [
+      "/images/products/engwe-akku-48v-16ah-ep-2-pro-engine.webp",
+      "/images/products/engwe-akku-48v-16ah-ep-2-pro-engine-2.webp"
+    ]
+  },
+  {
+    "slug": "engwe-l20-akku-48v-13ah",
+    "name": "ENGWE L20 Akku 48V 13Ah",
+    "price": 299.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "ENGWE L20 Akku kaufen: Ersatzakku 48 V / 13 Ah (624 Wh) für ENGWE L20. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der Akku DCL20L48V13A ist der originale Energiespeicher des Kompaktrads ENGWE L20 mit 48 V, 13 Ah und 624 Wh. Technische Eckdaten: Spannung 48 V; Kapazität 13 Ah · 624 Wh; Kompatibilität ENGWE L20. Er bringt ein L20 mit nachlassender Reichweite wieder auf Werksniveau und eignet sich auch als geladene Reserve für lange Wochen im Alltag. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie ENGWE L20 Akku 48V 13Ah mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "ENGWE Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "48 V",
+      "capacity": "13 Ah · 624 Wh",
+      "compatibility": "ENGWE L20"
+    },
+    "images": [
+      "/images/products/engwe-l20-akku-48v-13ah.webp",
+      "/images/products/engwe-l20-akku-48v-13ah-2.webp"
+    ]
+  },
+  {
+    "slug": "engwe-m20-akku-48v-13ah",
+    "name": "ENGWE M20 Akku 48V 13Ah",
+    "price": 269.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "ENGWE M20 Akku kaufen: Ersatzakku 48 V / 13 Ah (624 Wh) für ENGWE M20. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der Akku PJM200003 für das ENGWE M20 kommt mit Equalizer, damit das Rad zwei Akkus gleichzeitig nutzen kann. Technische Eckdaten: Spannung 48 V; Kapazität 13 Ah · 624 Wh; Kompatibilität ENGWE M20; Ausstattung Ladezeit ca. 5 Std.. Mit einem zweiten 13-Ah-Pack verdoppelt sich die Kapazität des M20 auf 1248 Wh; der Equalizer gleicht dabei die Spannung beider Akkus aus. Geladen ist er in rund 5 Stunden. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie ENGWE M20 Akku 48V 13Ah mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "ENGWE Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "48 V",
+      "capacity": "13 Ah · 624 Wh",
+      "compatibility": "ENGWE M20",
+      "features": "Ladezeit ca. 5 Std.",
+      "included": "Equalizer für den Zwei-Akku-Betrieb"
+    },
+    "images": [
+      "/images/products/engwe-m20-akku-48v-13ah.webp",
+      "/images/products/engwe-m20-akku-48v-13ah-2.webp"
+    ]
+  },
+  {
+    "slug": "engwe-e26-akku-48v-16ah",
+    "name": "ENGWE E26 Akku 48V 16Ah",
+    "price": 359.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "ENGWE E26 Akku kaufen: Ersatzakku 48 V / 16 Ah (768 Wh) für ENGWE E26. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der ENGWE E26 fährt mit diesem 48-V-Akku (DCE26TC48V16A), der 16 Ah und 768 Wh für das 26-Zoll-Fatbike bereitstellt. Technische Eckdaten: Spannung 48 V; Kapazität 16 Ah · 768 Wh; Kompatibilität ENGWE E26; Ausstattung Ladezeit ca. 6–6,5 Std.. Eine volle Ladung dauert 6 bis 6,5 Stunden. Das Ladegerät gehört nicht zum Lieferumfang; nutzen Sie das vorhandene 48-V-Gerät Ihres E26. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie ENGWE E26 Akku 48V 16Ah mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "ENGWE Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "48 V",
+      "capacity": "16 Ah · 768 Wh",
+      "compatibility": "ENGWE E26",
+      "features": "Ladezeit ca. 6–6,5 Std."
+    },
+    "images": [
+      "/images/products/engwe-e26-akku-48v-16ah.webp",
+      "/images/products/engwe-e26-akku-48v-16ah-2.webp"
+    ]
+  },
+  {
+    "slug": "engwe-t14-akku-48v-10ah",
+    "name": "ENGWE T14 Akku 48V 10Ah",
+    "price": 199.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "ENGWE T14 Akku kaufen: Ersatzakku 48 V / 10 Ah (480 Wh) für ENGWE T14. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Klein und leicht zu wechseln: Dieser 48-V-Akku mit 10 Ah und 480 Wh ist für das 14-Zoll-Faltrad ENGWE T14 gebaut. Technische Eckdaten: Spannung 48 V; Kapazität 10 Ah · 480 Wh; Kompatibilität ENGWE T14. Ein zweiter Akku im Rucksack verlängert den Pendelweg, ohne dass das Faltrad mehr Platz braucht. Er passt nur in das T14, nicht in L20 oder M20. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie ENGWE T14 Akku 48V 10Ah mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "ENGWE Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "48 V",
+      "capacity": "10 Ah · 480 Wh",
+      "compatibility": "ENGWE T14"
+    },
+    "images": [
+      "/images/products/engwe-t14-akku-48v-10ah.webp",
+      "/images/products/engwe-t14-akku-48v-10ah-2.webp"
+    ]
+  },
+  {
+    "slug": "engwe-ladegeraet-48v-2a",
+    "name": "ENGWE Ladegerät 48V 2A",
+    "price": 55.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "ENGWE Ladegerät kaufen: Ladegerät 48 V / 2 A für ENGWE EP-2 Pro, Engine X, M20 & L20. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das ENGWE Ladegerät mit 2 A Ladestrom und EU-Stecker gibt es passend für EP-2 Pro und Engine X oder für M20 und L20. Technische Eckdaten: Spannung 48 V; Strom 2 A; Anschluss EU-Stecker; Kompatibilität ENGWE EP-2 Pro · Engine X · M20 · L20. Die beiden Ausführungen unterscheiden sich am Ladestecker, nennen Sie uns bei der Bestellung daher Ihr ENGWE Modell. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Bei E-MOTO Europe bestellen Sie ENGWE Ladegerät 48V 2A mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Versandkostenfrei ab 199 € Bestellwert (Kleinteile & Zubehör).",
+    "badge": "ENGWE Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Netzladegerät ohne Akku, kein Gefahrgut. Nur für Lithium-Ionen-Akkus mit passender Nennspannung verwenden und nicht unbeaufsichtigt laden.",
+    "specs": {
+      "voltage": "48 V",
+      "current": "2 A",
+      "connector": "EU-Stecker",
+      "compatibility": "ENGWE EP-2 Pro · Engine X · M20 · L20"
+    },
+    "images": [
+      "/images/products/engwe-ladegeraet-48v-2a.webp",
+      "/images/products/engwe-ladegeraet-48v-2a-2.webp"
+    ]
+  },
+  {
+    "slug": "fiido-c11-akku-499wh",
+    "name": "Fiido C11 / C11 Pro Akku 48V 499 Wh",
+    "price": 267.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Fiido C11 Akku kaufen: Ersatzakku 48 V / 499,2 Wh für Fiido C11 & C11 Pro. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der 48-V-Akku mit 499,2 Wh gehört in das Citybike Fiido C11 und in das C11 Pro. Technische Eckdaten: Spannung 48 V; Kapazität 499,2 Wh; Kompatibilität Fiido C11 · C11 Pro; Anschluss DC- oder 3-Pin-Ladebuchse, je nach Baujahr. Je nach Baujahr hat das Rad eine DC-Buchse oder einen 3-Pin-Anschluss zum Laden. Nennen Sie uns bei der Bestellung Ihre Ladebuchse, damit die richtige Version kommt. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Fiido C11 / C11 Pro Akku 48V 499 Wh mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Fiido Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "48 V",
+      "capacity": "499,2 Wh",
+      "compatibility": "Fiido C11 · C11 Pro",
+      "connector": "DC- oder 3-Pin-Ladebuchse, je nach Baujahr"
+    },
+    "images": [
+      "/images/products/fiido-c11-akku-499wh.webp",
+      "/images/products/fiido-c11-akku-499wh-2.webp"
+    ]
+  },
+  {
+    "slug": "fiido-m1-pro-akku-48v",
+    "name": "Fiido M1 Pro Akku 48V",
+    "price": 282.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Fiido M1 Pro Akku kaufen: Ersatzakku 48 V (MY2024 / MY2025) für Fiido M1 Pro. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Für das Fiido M1 Pro gibt es zwei Akkuversionen: eine für Räder bis Modelljahr 2024 und eine für die Version ab 2025. Technische Eckdaten: Spannung 48 V; Kompatibilität Fiido M1 Pro · Version bis 2024 oder ab 2025. Nennen Sie uns das Modelljahr oder Kaufdatum Ihres M1 Pro, dann liefern wir den passenden 48-V-Akku samt Schlüsselsatz. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Fiido M1 Pro Akku 48V mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Fiido Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "48 V",
+      "compatibility": "Fiido M1 Pro · Version bis 2024 oder ab 2025"
+    },
+    "images": [
+      "/images/products/fiido-m1-pro-akku-48v.webp",
+      "/images/products/fiido-m1-pro-akku-48v-2.webp"
+    ]
+  },
+  {
+    "slug": "fiido-titan-akku-48v",
+    "name": "Fiido Titan Akku 48V 14,5Ah",
+    "price": 349.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Fiido Titan Akku kaufen: Ersatzakku 48 V / 14,5 Ah (696 Wh) für Fiido Titan. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der Fiido Titan kann mehrere Akkus gleichzeitig tragen, und dieses Pack mit 48 V, 14,5 Ah und 696 Wh ist der Baustein dafür. Technische Eckdaten: Spannung 48 V; Kapazität 14,5 Ah · 696 Wh; Kompatibilität Fiido Titan. Nutzen Sie es als Ersatz für den Hauptakku oder als Zusatzakku für lange Touren mit Gepäck auf dem Fatbike. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Fiido Titan Akku 48V 14,5Ah mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Fiido Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "48 V",
+      "capacity": "14,5 Ah · 696 Wh",
+      "compatibility": "Fiido Titan"
+    },
+    "images": [
+      "/images/products/fiido-titan-akku-48v.webp",
+      "/images/products/fiido-titan-akku-48v-2.webp"
+    ]
+  },
+  {
+    "slug": "fiido-c21-air-range-extender-akku",
+    "name": "Fiido C21 / C22 / Air Akku Range Extender 208,8 Wh",
+    "price": 242.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Fiido C21 Akku kaufen: Ersatzakku Range Extender 208,8 Wh für Fiido C21, C22 & Air. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der Range Extender von Fiido ergänzt den fest verbauten Akku von C21, C22 und Air um 208,8 Wh. Technische Eckdaten: Kapazität 208,8 Wh; Kompatibilität Fiido C21 · C22 · Air; Ausstattung Range Extender. Er sitzt am Flaschenhalterplatz und wird mit Halterung, Kabel, Schlüsseln und Schrauben geliefert, wie auf dem Produktbild zu sehen. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Fiido C21 / C22 / Air Akku Range Extender 208,8 Wh mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Fiido Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "capacity": "208,8 Wh",
+      "compatibility": "Fiido C21 · C22 · Air",
+      "features": "Range Extender"
+    },
+    "images": [
+      "/images/products/fiido-c21-air-range-extender-akku.webp",
+      "/images/products/fiido-c21-air-range-extender-akku-2.webp"
+    ]
+  },
+  {
+    "slug": "ado-air-akku-36v-9-6ah",
+    "name": "ADO Air Akku 36V 9,6Ah",
+    "price": 399.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "ADO Air Akku kaufen: Ersatzakku 36 V / 9,6 Ah für ADO Air 20, Air 28 & Air Carbon. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Bei der ADO Air Serie steckt der Akku in der Sattelstütze: 36 V und 9,6 Ah aus Blueway-Zellen, erhältlich in Schwarz oder Silber. Technische Eckdaten: Spannung 36 V; Kapazität 9,6 Ah; Zellen Blueway · 10S2P · 4800 mAh; Kompatibilität ADO Air 20s · 20 Lite · 20 Pro · 28 · A28 Lite · 28 Pro · Air Carbon; Material Sattelstützen-Akku in Schwarz oder Silber. Er passt in Air 20s, 20 Lite, 20 Pro, 28, A28 Lite, 28 Pro und Air Carbon (Teilenummer 3-1102-A20A-07 schwarz, -08 silber) und wird zum Laden mitsamt der Stütze herausgezogen. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie ADO Air Akku 36V 9,6Ah mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "ADO Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "36 V",
+      "capacity": "9,6 Ah",
+      "cells": "Blueway · 10S2P · 4800 mAh",
+      "compatibility": "ADO Air 20s · 20 Lite · 20 Pro · 28 · A28 Lite · 28 Pro · Air Carbon",
+      "material": "Sattelstützen-Akku in Schwarz oder Silber"
+    },
+    "images": [
+      "/images/products/ado-air-akku-36v-9-6ah.webp",
+      "/images/products/ado-air-akku-36v-9-6ah-2.webp"
+    ]
+  },
+  {
+    "slug": "himiway-zebra-d5-akku-48v-20ah",
+    "name": "Himiway Zebra / D5 Akku 48V 20Ah",
+    "price": 599.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Himiway Zebra Akku kaufen: Ersatzakku 48 V / 20 Ah (960 Wh) für Himiway Zebra & D5. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Mit 960 Wh ist der Akku des Himiway Zebra (D5) einer der größten Fatbike-Akkus im Shop, bestückt mit Zellen von Samsung oder LG. Technische Eckdaten: Spannung 48 V; Kapazität 20 Ah · 960 Wh; Kompatibilität Himiway D5 · D5 ST · Zebra · Zebra ST; Zellen Samsung / LG; Gewicht ca. 5,4 kg. Er passt in D5, D5 ST, Zebra und Zebra ST, wiegt rund 5,4 kg und ist in 6 bis 7 Stunden geladen. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Himiway Zebra / D5 Akku 48V 20Ah mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Himiway Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "48 V",
+      "capacity": "20 Ah · 960 Wh",
+      "compatibility": "Himiway D5 · D5 ST · Zebra · Zebra ST",
+      "cells": "Samsung / LG",
+      "weight": "ca. 5,4 kg",
+      "features": "Ladezeit ca. 6–7 Std."
+    },
+    "images": [
+      "/images/products/himiway-zebra-d5-akku-48v-20ah.webp",
+      "/images/products/himiway-zebra-d5-akku-48v-20ah-2.webp"
+    ]
+  },
+  {
+    "slug": "himiway-cruiser-akku-48v-17-5ah",
+    "name": "Himiway Cruiser / D3 Akku 48V 17,5Ah",
+    "price": 569.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "Himiway Cruiser Akku kaufen: Ersatzakku 48 V / 17,5 Ah (840 Wh) für Himiway Cruiser & D3. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der Himiway Cruiser, auch als D3 geführt, nutzt diesen Akku mit 48 V, 17,5 Ah und 840 Wh in beiden Rahmenformen. Technische Eckdaten: Spannung 48 V; Kapazität 17,5 Ah · 840 Wh; Kompatibilität Himiway D3 · D3 ST · Cruiser · Cruiser ST; Gewicht ca. 5,2 kg. Er passt in Cruiser, Cruiser ST, D3 und D3 ST, wiegt rund 5,2 kg und lässt sich abschließen und herausnehmen; mit dem Zebra-Akku ist er nicht austauschbar. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Himiway Cruiser / D3 Akku 48V 17,5Ah mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Himiway Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung.",
+    "specs": {
+      "voltage": "48 V",
+      "capacity": "17,5 Ah · 840 Wh",
+      "compatibility": "Himiway D3 · D3 ST · Cruiser · Cruiser ST",
+      "weight": "ca. 5,2 kg"
+    },
+    "images": [
+      "/images/products/himiway-cruiser-akku-48v-17-5ah.webp",
+      "/images/products/himiway-cruiser-akku-48v-17-5ah-2.webp"
+    ]
+  },
+  {
+    "slug": "e-bike-ladegeraet-58-8v-52v-akku",
+    "name": "E-Bike Ladegerät 58,8V für 52V Akkus (DC 5521)",
+    "price": 59.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "58,8V Ladegerät kaufen: Ladegerät 58,8 V für Li-ion 52 V (14S). Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das Ladegerät mit 58,8 V Ladeschlussspannung ist für 52-V-Akkus mit 14 Zellen in Reihe gemacht und hat einen DC-5521-Rundstecker. Technische Eckdaten: Ausgang 58,8 V; Anschluss DC 5521; Kompatibilität Li-ion 52 V (14S). Es dient als Ersatz- oder Zweitgerät, zum Beispiel für den 52-V-Akku aus unserem Shop; ein Lader für 48-V-Akkus lädt ein 52-V-Pack nicht voll. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Bei E-MOTO Europe bestellen Sie E-Bike Ladegerät 58,8V für 52V Akkus (DC 5521) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Versandkostenfrei ab 199 € Bestellwert (Kleinteile & Zubehör).",
+    "badge": "DC 5521",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Netzladegerät ohne Akku, kein Gefahrgut. Nur für Lithium-Ionen-Akkus mit passender Nennspannung verwenden und nicht unbeaufsichtigt laden.",
+    "specs": {
+      "output": "58,8 V",
+      "connector": "DC 5521",
+      "compatibility": "Li-ion 52 V (14S)"
+    },
+    "images": [
+      "/images/products/e-bike-ladegeraet-58-8v-52v-akku.webp",
+      "/images/products/e-bike-ladegeraet-58-8v-52v-akku-2.webp"
+    ]
+  },
+  {
+    "slug": "ladegeraet-67-2v-3a-60v-akku",
+    "name": "Ladegerät 67,2V 3A für 60V Akkus (DC 5521)",
+    "price": 59.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "67,2V Ladegerät kaufen: Ladegerät 67,2 V / 3 A für Li-ion 60 V (16S). Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "67,2 V Ladeschlussspannung und 3 A Ladestrom machen dieses Gerät zum passenden Lader für 60-V-Akkus mit 16 Zellen in Reihe. Technische Eckdaten: Ausgang 67,2 V · 3 A; Anschluss DC 5521; Kompatibilität Li-ion 60 V (16S). Einen 60-V-Akku mit 28 Ah lädt es rechnerisch in gut 9 Stunden; vergleichen Sie vor dem Kauf Spannung und Stecker mit dem Typenschild Ihres alten Geräts. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Bei E-MOTO Europe bestellen Sie Ladegerät 67,2V 3A für 60V Akkus (DC 5521) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Versandkostenfrei ab 199 € Bestellwert (Kleinteile & Zubehör).",
+    "badge": "DC 5521",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Netzladegerät ohne Akku, kein Gefahrgut. Nur für Lithium-Ionen-Akkus mit passender Nennspannung verwenden und nicht unbeaufsichtigt laden.",
+    "specs": {
+      "output": "67,2 V · 3 A",
+      "connector": "DC 5521",
+      "compatibility": "Li-ion 60 V (16S)"
+    },
+    "images": [
+      "/images/products/ladegeraet-67-2v-3a-60v-akku.webp",
+      "/images/products/ladegeraet-67-2v-3a-60v-akku-2.webp"
+    ]
+  },
+  {
+    "slug": "e-bike-akku-48v-13ah-unterrohr",
+    "name": "E-Bike Akku 48V 13Ah Unterrohr (624 Wh)",
+    "price": 249.0,
+    "category": "akkus-ladetechnik",
+    "categoryName": "Akkus & Ladetechnik (ADR 9)",
+    "shortDescription": "E-Bike Akku 48V 13Ah kaufen: Unterrohr-Akku 624 Wh für 48-V-Antriebe bis 1000 W. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der günstige Einstieg in den Selbstumbau: ein Unterrohr-Akku mit 48 V, 13 Ah und 624 Wh für Antriebe von 250 bis 1000 W. Technische Eckdaten: Spannung 48 V (Ladeschluss 54,6 V, Abschaltung 36,4 V); Kapazität 13 Ah · 624 Wh; Zellen 18650 · 13S5P · 2500 mAh; BMS 25 A Dauer; Anschluss Anderson. Das BMS liefert 25 A Dauerstrom, das Gehäuse ist nach IP65 geschützt und geladen wird mit maximal 3 A; für stärkere 1500-W-Antriebe ist unser 48-V-Akku mit 20 Ah die bessere Wahl. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Eine Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) hängt von der gewählten Konfiguration ab. Bei E-MOTO Europe bestellen Sie E-Bike Akku 48V 13Ah Unterrohr (624 Wh) mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "48V · 624 Wh",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung. Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur bei entsprechender Konfiguration. Leistungsstärkere Konfigurationen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "voltage": "48 V (Ladeschluss 54,6 V, Abschaltung 36,4 V)",
+      "capacity": "13 Ah · 624 Wh",
+      "cells": "18650 · 13S5P · 2500 mAh",
+      "bms": "25 A Dauer",
+      "connector": "Anderson",
+      "dimensions": "458 × 65 × 104 mm",
+      "weight": "4,25 kg",
+      "included": "Ladegerät 54,6 V / 2 A"
+    },
+    "images": [
+      "/images/products/e-bike-akku-48v-13ah-unterrohr.webp",
+      "/images/products/e-bike-akku-48v-13ah-unterrohr-2.webp"
+    ]
+  },
+  {
+    "slug": "alpinestars-sm5-solid-helmet",
+    "name": "Alpinestars SM5 Solid Helmet",
+    "price": 249.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Alpinestars SM5 Helm kaufen: Motocross-Helm mit ECE 22.06 & 5-D EPS. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der Alpinestars SM5 Solid ist der Einstieg in die Motocross-Helme der Marke: einfarbig mattschwarz, mit dem Schnitt der größeren Modelle. Technische Eckdaten: Zertifizierung ECE 22.06; Material Thermogespritztes Polymer; Ausstattung EPS mit 5 Dichten, Größen XS–2XL. Fünf EPS-Dichten nehmen leichte und harte Stöße unterschiedlich auf, die Schale besteht aus thermogespritztem Polymer. So eignet er sich für erste Runden auf der Strecke ebenso wie für den Trail. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Alpinestars SM5 Solid Helmet mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Alpinestars",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "certification": "ECE 22.06",
+      "material": "Thermogespritztes Polymer",
+      "features": "EPS mit 5 Dichten, Größen XS–2XL"
+    },
+    "images": [
+      "/images/products/alpinestars-sm5-solid-helmet.webp",
+      "/images/products/alpinestars-sm5-solid-helmet-2.webp"
+    ]
+  },
+  {
+    "slug": "airoh-twist-3-helmet",
+    "name": "Airoh Twist 3 Helmet",
+    "price": 209.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Airoh Twist 3 Helm kaufen: Motocross-Helm mit ECE 22.06, 1380 g & DD. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der Airoh Twist 3 wiegt nur rund 1380 g und bleibt damit auch bei langen Stints angenehm im Nacken. Technische Eckdaten: Zertifizierung ECE 22.06; Material HRT-Thermoplast, 2 Schalengrößen; Gewicht 1380 g ± 50 g; Ausstattung Doppel-D-Verschluss, Notfall-Polsterentnahme (AEFR). Zwei Schalengrößen halten ihn kompakt, die Wangenpolster lassen sich nach einem Sturz von Helfern herausziehen, und im Innenraum ist Platz für ein Bluetooth-Gerät vorbereitet. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Airoh Twist 3 Helmet mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Airoh",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "certification": "ECE 22.06",
+      "material": "HRT-Thermoplast, 2 Schalengrößen",
+      "weight": "1380 g ± 50 g",
+      "features": "Doppel-D-Verschluss, Notfall-Polsterentnahme (AEFR)"
+    },
+    "images": [
+      "/images/products/airoh-twist-3-helmet.webp",
+      "/images/products/airoh-twist-3-helmet-2.webp"
+    ]
+  },
+  {
+    "slug": "bell-mx-10-mips-helmet",
+    "name": "Bell MX-10 MIPS Helmet",
+    "price": 199.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Bell Helm: Motocross-Helm mit MIPS, ECE 22.06 & 1300 g. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der Bell MX-10 MIPS verbindet eine Polycarbonatschale mit dem MIPS-System, das Drehkräfte bei schrägen Stößen verringern soll. Technische Eckdaten: Zertifizierung ECE 22.06; Material Polycarbonat; Gewicht 1300 g; Ausstattung MIPS, Flying-Bridge-Visier, Größen XS–XXL. Das Flying-Bridge-Visier und die Belüftungskanäle führen Luft über den Kopf; das ausziehbare Innenfutter hält den Helm nach staubigen Tagen frisch. Mit rund 1300 g zählt er zu den leichten Helmen dieser Preisklasse. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Bell MX-10 MIPS Helmet mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Bell",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "certification": "ECE 22.06",
+      "material": "Polycarbonat",
+      "weight": "1300 g",
+      "features": "MIPS, Flying-Bridge-Visier, Größen XS–XXL"
+    },
+    "images": [
+      "/images/products/bell-mx-10-mips-helmet.webp",
+      "/images/products/bell-mx-10-mips-helmet-2.webp"
+    ]
+  },
+  {
+    "slug": "oneal-3srs-solid-helmet",
+    "name": "O'Neal 3SRS Solid Helmet",
+    "price": 149.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "O'Neal 3SRS Helm kaufen: Motocross-Helm mit ECE 22.06 & 1320 g. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der O'Neal 3SRS Solid ist ein preiswerter Erwachsenenhelm mit aktueller ECE-22.06-Zulassung in schlichtem Mattschwarz. Technische Eckdaten: Zertifizierung ECE 22.06; Material ABS, 2 Schalen- und 2 EPS-Größen; Gewicht 1320 g ± 50 g; Ausstattung Doppel-D-Verschluss, Airflaps-kompatibel. Zwei Schalen- und zwei EPS-Größen sorgen für guten Sitz, der Doppel-D-Verschluss ist renntauglich und die O'Neal Airflaps gegen Brillenbeschlag lassen sich nachrüsten. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie O'Neal 3SRS Solid Helmet mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "O'Neal",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "certification": "ECE 22.06",
+      "material": "ABS, 2 Schalen- und 2 EPS-Größen",
+      "weight": "1320 g ± 50 g",
+      "features": "Doppel-D-Verschluss, Airflaps-kompatibel"
+    },
+    "images": [
+      "/images/products/oneal-3srs-solid-helmet.webp",
+      "/images/products/oneal-3srs-solid-helmet-2.webp"
+    ]
+  },
+  {
+    "slug": "fox-v1-youth-helmet",
+    "name": "Fox V1 Youth Helmet",
+    "price": 199.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Fox V1 Youth Helm kaufen: Motocross-Helm für Kinder mit MIPS & ECE 22.06. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Der Fox V1 Youth ist die Kinderversion des V1 und damit der passende Helm für junge Fahrer auf Kinder-E-Motos und kleinen Dirt Bikes. Technische Eckdaten: Zertifizierung ECE 22.06 / DOT; Material Polycarbonat; Ausstattung MIPS, Visier mit Sollbruchstelle. MIPS ist ab Werk verbaut und das Visier löst sich bei einem Sturz, um Drehkräfte zu begrenzen. Messen Sie den Kopfumfang, bevor Sie bestellen, und kaufen Sie nicht auf Zuwachs. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Fox V1 Youth Helmet mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Fox Racing",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "certification": "ECE 22.06 / DOT",
+      "material": "Polycarbonat",
+      "features": "MIPS, Visier mit Sollbruchstelle"
+    },
+    "images": [
+      "/images/products/fox-v1-youth-helmet.webp",
+      "/images/products/fox-v1-youth-helmet-2.webp"
+    ]
+  },
+  {
+    "slug": "leatt-moto-3-5-junior-helmet-kit",
+    "name": "Leatt Moto 3.5 Junior Helmet Kit",
+    "price": 229.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Leatt Moto 3.5 Junior Helm kaufen: Motocross-Helm für Kinder mit Vizion 3.5 & ECE 22.06. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Im Leatt Moto 3.5 Junior Kit stecken Helm und Brille Vizion 3.5 in einem Karton, farblich aufeinander abgestimmt in Rot. Technische Eckdaten: Zertifizierung ECE 22.06 / DOT; Ausstattung 360°-Turbine-Technologie, Größen S / M / L. Kleine Turbinen aus Leatts 360°-Turbine-Technologie sitzen in der Schale und sollen Stoß- und Drehkräfte verringern. Für Eltern heißt das: ein Kauf, eine Passform, kein Rätseln über die passende Brille. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Leatt Moto 3.5 Junior Helmet Kit mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Leatt",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "certification": "ECE 22.06 / DOT",
+      "features": "360°-Turbine-Technologie, Größen S / M / L",
+      "included": "Helm und Brille Vizion 3.5"
+    },
+    "images": [
+      "/images/products/leatt-moto-3-5-junior-helmet-kit.webp",
+      "/images/products/leatt-moto-3-5-junior-helmet-kit-2.webp"
+    ]
+  },
+  {
+    "slug": "fox-main-core-goggle",
+    "name": "Fox Main Core Goggle",
+    "price": 34.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Motocross Brille: Motocross-Brille mit Lexan & EN 1938:2010. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Die Fox Main Core ist die unkomplizierte Alltagsbrille für Training und Trail, hier in Schwarz mit klarer Scheibe. Technische Eckdaten: Zertifizierung EN 1938:2010; Material Lexan; Ausstattung VLS-Wechselscheibe, dreilagiger Gesichtsschaum. Die Lexan-Scheibe lässt sich über das VLS-System wechseln und der dreilagige Schaum nimmt Schweiß auf. Sie erfüllt EN 1938:2010 und passt in übliche Motocross-Helme. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Fox Main Core Goggle mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Fox Racing",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "certification": "EN 1938:2010",
+      "material": "Lexan",
+      "features": "VLS-Wechselscheibe, dreilagiger Gesichtsschaum"
+    },
+    "images": [
+      "/images/products/fox-main-core-goggle.webp",
+      "/images/products/fox-main-core-goggle-2.webp"
+    ]
+  },
+  {
+    "slug": "fox-youth-main-goggle",
+    "name": "Fox Youth Main Goggle",
+    "price": 29.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Motocross Brille Kinder kaufen: Motocross-Brille für Kinder von 4 bis 14 Jahren, EN 1938:2010. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Leuchtend gelb und kleiner geschnitten: Die Fox Youth Main ist für schmalere Kindergesichter gemacht und passt zum Fox V1 Youth Helm. Technische Eckdaten: Zertifizierung EN 1938:2010; Einsatz Kinder von 4 bis 14 Jahren. Das Band ist verstellbar und die klare Scheibe lässt sich ersetzen, wenn sie nach vielen Runden verkratzt ist. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Fox Youth Main Goggle mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Fox Racing",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "certification": "EN 1938:2010",
+      "usage": "Kinder von 4 bis 14 Jahren"
+    },
+    "images": [
+      "/images/products/fox-youth-main-goggle.webp",
+      "/images/products/fox-youth-main-goggle-2.webp"
+    ]
+  },
+  {
+    "slug": "leatt-velocity-4-5-iriz-goggle",
+    "name": "Leatt Velocity 4.5 Iriz Goggle",
+    "price": 79.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Leatt Velocity 4.5 Brille kaufen: Motocross-Brille mit Iriz, 170° & EN 1938:2010. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Die Leatt Velocity 4.5 Iriz bringt eine verspiegelte Doppelscheibe mit Anti-Fog-Innenseite und 170° Sichtfeld auf die Strecke. Technische Eckdaten: Zertifizierung EN 1938:2010 · ANSI Z87.1; Ausstattung Doppelscheibe mit Anti-Fog, 170° Sichtfeld, Band 40 mm. Leatt prüft die Scheibe nach dem ballistischen Standard für Schutzbrillen (ANSI Z87.1), dazu kommt die EN 1938:2010. Das 40-mm-Band mit Silikon hält am Helm. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Leatt Velocity 4.5 Iriz Goggle mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Leatt",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "certification": "EN 1938:2010 · ANSI Z87.1",
+      "features": "Doppelscheibe mit Anti-Fog, 170° Sichtfeld, Band 40 mm"
+    },
+    "images": [
+      "/images/products/leatt-velocity-4-5-iriz-goggle.webp",
+      "/images/products/leatt-velocity-4-5-iriz-goggle-2.webp"
+    ]
+  },
+  {
+    "slug": "leatt-velocity-6-5-iriz-goggle",
+    "name": "Leatt Velocity 6.5 Iriz Goggle",
+    "price": 129.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Leatt Velocity 6.5 Brille kaufen: Motocross-Brille mit Iriz, Roll-Off & EN 1938. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Die Leatt Velocity 6.5 Iriz ist die Rennbrille der Serie: Doppelscheibe, dreilagiger Schaum und vorbereitete Aufnahme für ein Roll-Off-System. Technische Eckdaten: Zertifizierung EN 1938 · ANSI Z87.1-2015; Ausstattung Doppelscheibe, dreilagiger Schaum, Roll-Off-fähig. Wer im Schlamm fährt, rüstet das Roll-Off-Set nach und zieht einfach eine frische Folie vor. Gegenüber der 4.5 ist sie die Version für Fahrer, die Rennen fahren. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Leatt Velocity 6.5 Iriz Goggle mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Leatt",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "certification": "EN 1938 · ANSI Z87.1-2015",
+      "features": "Doppelscheibe, dreilagiger Schaum, Roll-Off-fähig"
+    },
+    "images": [
+      "/images/products/leatt-velocity-6-5-iriz-goggle.webp",
+      "/images/products/leatt-velocity-6-5-iriz-goggle-2.webp"
+    ]
+  },
+  {
+    "slug": "alpinestars-vision-5-goggle",
+    "name": "Alpinestars Vision 5 Goggle",
+    "price": 54.0,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Alpinestars Vision 5 Brille kaufen: Motocross-Brille mit Anti-Fog & 100 % UVA. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Die Alpinestars Vision 5 in der Farbe Hone Rot/Weiß sitzt dank flexiblem Polyflex-Rahmen auch in engen Helmöffnungen. Technische Eckdaten: Material Polyflex-Rahmen; Ausstattung Anti-Fog-Scheibe mit 100 % UVA-Schutz, 17-mm-Schaum, Band 45 mm. 17 mm Schaum dichten gegen Staub ab, das 45-mm-Band trägt innen Silikon. Farblich passt sie zu roten Protektoren und zum SM5 Helm. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Größen und Farbvarianten stimmen wir vor dem Versand mit Ihnen ab. Schutzausrüstung ersetzt keine sichere Fahrweise. Bei E-MOTO Europe bestellen Sie Alpinestars Vision 5 Goggle mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Alpinestars",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Schutzausrüstung – Größenauswahl und Eignung vor dem Kauf prüfen.",
+    "specs": {
+      "material": "Polyflex-Rahmen",
+      "features": "Anti-Fog-Scheibe mit 100 % UVA-Schutz, 17-mm-Schaum, Band 45 mm"
+    },
+    "images": [
+      "/images/products/alpinestars-vision-5-goggle.webp",
+      "/images/products/alpinestars-vision-5-goggle-2.webp"
+    ]
+  },
+  {
+    "slug": "revvi-16-plus-kids-e-bike",
+    "name": "Revvi 16\" Plus Kids E-Bike",
+    "price": 799.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Revvi 16 Plus kaufen: leichtes 16-Zoll-E-Bike für Kinder bis 50 kg, nur für Privatgelände. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das Revvi 16 Plus ist ein leichtes Kinder-E-Bike mit Drehgriff und drei einstellbaren Geschwindigkeitsstufen für die ersten Runden auf Hof, Wiese und privater Strecke. Technische Eckdaten: Akku 36 V, herausnehmbar; Typ / Rahmen Aluminium; Bremsen Scheibenbremse hinten; Räder 16\"; Einsatz Fahrergewicht bis 50 kg. Eltern wählen die Stufe passend zum Können, der Akku reicht für bis zu eine Stunde Fahrzeit und lässt sich zum Laden herausnehmen. Der Sattel ist höhenverstellbar. Fahren Sie nur mit Helm, Handschuhen und Aufsicht. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Revvi 16\" Plus Kids E-Bike mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Revvi",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "battery": "36 V, herausnehmbar",
+      "frame": "Aluminium",
+      "brakes": "Scheibenbremse hinten",
+      "rim": "16\"",
+      "usage": "Fahrergewicht bis 50 kg"
+    },
+    "images": [
+      "/images/products/revvi-16-plus-kids-e-bike.webp",
+      "/images/products/revvi-16-plus-kids-e-bike-2.webp"
+    ]
+  },
+  {
+    "slug": "revvi-18-kids-e-bike",
+    "name": "Revvi 18\" Kids E-Bike",
+    "price": 1249.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Elektro Motorrad Kinder ab 8 Jahre: vollgefedertes 18-Zoll-E-Bike für Kinder von 8 bis 12 Jahren, Off-Road only. Versand EU, CH & UK.",
+    "description": "Für Kinder von 8 bis 12 Jahren, denen das 16-Zoll-Rad zu klein wird, bringt das Revvi 18 einen bürstenlosen 500-W-Motor und Federung vorn und hinten mit. Technische Eckdaten: Leistung 500 W; Akku 36 V; Höchstgeschwindigkeit 15 / 21,5 / 32 km/h (3 Stufen); Bremsen Hydraulische Scheibenbremsen; Räder 18\". Je nach Stufe fährt es bis zu 1 Stunde 20 Minuten und ist nach etwa 1 Stunde 50 Minuten geladen. Klappbare Fußrasten im MX-Stil und verstellbare Bremshebel erleichtern den Umstieg auf ein größeres Bike. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Revvi 18\" Kids E-Bike mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Revvi",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "500 W",
+      "battery": "36 V",
+      "topSpeed": "15 / 21,5 / 32 km/h (3 Stufen)",
+      "brakes": "Hydraulische Scheibenbremsen",
+      "rim": "18\"",
+      "usage": "Kinder von 8 bis 12 Jahren"
+    },
+    "images": [
+      "/images/products/revvi-18-kids-e-bike.webp",
+      "/images/products/revvi-18-kids-e-bike-2.webp"
+    ]
+  },
+  {
+    "slug": "revvi-20-plus-kids-e-bike",
+    "name": "Revvi 20\" Plus Kids E-Bike",
+    "price": 1699.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Revvi 20 Plus kaufen: 48-V-Offroad-Bike für junge Fahrer bis 75 kg, nur für Privatgelände. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das Revvi 20 Plus ist mit 48 V, 1500 W Spitzenleistung und 132 Nm das stärkste 20-Zoll-Rad der Marke für fortgeschrittene junge Fahrer. Technische Eckdaten: Leistung 1000 W / 1500 W Peak; Drehmoment 132 Nm; Akku 48 V / 15 Ah; Höchstgeschwindigkeit 22 / 32 / 43 km/h; Gewicht 28 kg. Vorn arbeitet eine einstellbare EXHO-Luftgabel, hinten ein Fastace-Federbein mit Zug- und Druckstufe. Der Akku sitzt geschützt im Rahmen und ist in etwa einer Minute getauscht; geladen wird er auf Wunsch direkt am Rad. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Revvi 20\" Plus Kids E-Bike mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Revvi",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "1000 W / 1500 W Peak",
+      "torque": "132 Nm",
+      "battery": "48 V / 15 Ah",
+      "topSpeed": "22 / 32 / 43 km/h",
+      "weight": "28 kg",
+      "brakes": "Hydraulische Scheibenbremsen",
+      "rim": "20\"",
+      "usage": "Fahrergewicht bis 75 kg"
+    },
+    "images": [
+      "/images/products/revvi-20-plus-kids-e-bike.webp",
+      "/images/products/revvi-20-plus-kids-e-bike-2.webp"
+    ]
+  },
+  {
+    "slug": "strike-shadow-48v-kids-dirt-bike",
+    "name": "Strike Shadow 48V Kids Dirt Bike",
+    "price": 2190.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Strike Shadow 48V kaufen: 3000-W-Dirt-Bike für Jugendliche und kleinere Fahrer, Off-Road only. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Die Strike Shadow 48V ist die Einstiegsversion der Shadow Baureihe: niedriger Sitz, kleine Räder und 3000 W Spitzenleistung für Jugendliche und kleinere Erwachsene. Technische Eckdaten: Leistung 3000 W Peak; Akku 48 V / 23,4 Ah; Höchstgeschwindigkeit 53–56 km/h; Controller 48 V / 70 A; Fahrwerk Hydraulische Gabel und Federbein. Die Höchstgeschwindigkeit lässt sich für weniger geübte Fahrer herunterregeln. Kraft überträgt eine robuste 420er-Kette, das EM06-Display zeigt Tempo und Akkustand. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Strike Shadow 48V Kids Dirt Bike mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Strike Cycles",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "3000 W Peak",
+      "battery": "48 V / 23,4 Ah",
+      "topSpeed": "53–56 km/h",
+      "controller": "48 V / 70 A",
+      "suspension": "Hydraulische Gabel und Federbein",
+      "rim": "14\" / 12\"",
+      "included": "Ladegerät 48 V / 6 A"
+    },
+    "images": [
+      "/images/products/strike-shadow-48v-kids-dirt-bike.webp",
+      "/images/products/strike-shadow-48v-kids-dirt-bike-2.webp"
+    ]
+  },
+  {
+    "slug": "strike-shadow-sx-60v-pit-bike",
+    "name": "Strike Shadow SX 60V Pit Bike",
+    "price": 2690.0,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Strike Shadow SX kaufen: 60-V-Pit-Bike mit 5000 W für Strecke und Privatgelände, Off-Road only. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Die Strike Shadow SX füllt die Lücke zwischen Kinder-Dirt-Bike und ausgewachsener E-Cross: 60 V, 5000 W Spitze und größere 17/14-Zoll-Räder. Technische Eckdaten: Leistung 5000 W Peak; Akku 60 V / 27 Ah; Höchstgeschwindigkeit bis 80 km/h; Controller 60 V / 70 A; Fahrwerk Hydraulische Gabel und Federbein. Wer mehr will, findet bei uns auch die Shadow mit 72 V und 7 kW. Die SX bleibt leichter zu beherrschen und eignet sich für Pit-Bike-Strecken, Trainingsgelände und den eigenen Hof. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Strike Shadow SX 60V Pit Bike mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Strike Cycles",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "5000 W Peak",
+      "battery": "60 V / 27 Ah",
+      "topSpeed": "bis 80 km/h",
+      "controller": "60 V / 70 A",
+      "suspension": "Hydraulische Gabel und Federbein",
+      "rim": "70/100-17 · 90/100-14",
+      "included": "Ladegerät 60 V / 6 A"
+    },
+    "images": [
+      "/images/products/strike-shadow-sx-60v-pit-bike.webp",
+      "/images/products/strike-shadow-sx-60v-pit-bike-2.webp"
+    ]
+  },
+  {
+    "slug": "cube-nuroad-hybrid",
+    "name": "Cube Nuroad Hybrid C:62 SLX 400X FE",
+    "price": 5049.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Cube Nuroad Hybrid kaufen: Carbon-Gravel-E-Bike mit Bosch SX Motor und nur 14,9 kg. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das Cube Nuroad Hybrid ist ein Gravel-E-Bike mit C:62-SLX-Carbonrahmen, das mit 14,9 kg fast wie ein unmotorisiertes Rennrad fährt. Technische Eckdaten: Motor Bosch Performance SX; Drehmoment 60 Nm; Akku 400 Wh; Höchstgeschwindigkeit 25 km/h; Gewicht 14,9 kg. Der Bosch Performance SX unterstützt mit 60 Nm bis 25 km/h und schaltet darüber leise ab. Die Ausstattung FE bringt Schutzbleche und Licht für den Weg zur Arbeit mit, geschaltet wird elektronisch mit Shimano GRX Di2. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Cube Nuroad Hybrid C:62 SLX 400X FE mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Cube",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "motor": "Bosch Performance SX",
+      "torque": "60 Nm",
+      "battery": "400 Wh",
+      "topSpeed": "25 km/h",
+      "weight": "14,9 kg",
+      "frame": "Carbon",
+      "features": "Shimano GRX Di2"
+    },
+    "images": [
+      "/images/products/cube-nuroad-hybrid.webp",
+      "/images/products/cube-nuroad-hybrid-2.webp"
+    ]
+  },
+  {
+    "slug": "engwe-n1-pro",
+    "name": "ENGWE N1 Pro",
+    "price": 1599.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "ENGWE N1 Pro kaufen: Carbon-Citybike mit 250-W-Mittelmotor, 80 Nm und 19 kg. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das ENGWE N1 Pro kombiniert Carbonrahmen und Ananda Mittelmotor mit 250 W und 80 Nm in einem Citybike, das nur 19 kg wiegt. Technische Eckdaten: Leistung 250 W; Drehmoment 80 Nm; Akku 36 V · 10 Ah · 360 Wh; Reichweite bis 100 km; Höchstgeschwindigkeit 25 km/h. Der Akku mit 36 V und 360 Wh ist in 1,5 bis 2 Stunden wieder voll. Der Hersteller nennt eine Körpergröße von 165 bis 189 cm und 120 kg Zuladung; geschaltet wird mit sieben Shimano-Gängen. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie ENGWE N1 Pro mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "ENGWE",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "80 Nm",
+      "battery": "36 V · 10 Ah · 360 Wh",
+      "range": "bis 100 km",
+      "topSpeed": "25 km/h",
+      "weight": "19 kg",
+      "frame": "Carbon",
+      "brakes": "Hydraulische Scheibenbremsen",
+      "rim": "700 × 42C"
+    },
+    "images": [
+      "/images/products/engwe-n1-pro.webp",
+      "/images/products/engwe-n1-pro-2.webp"
+    ]
+  },
+  {
+    "slug": "fiido-c11-pro",
+    "name": "Fiido C11 Pro",
+    "price": 1099.0,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Fiido C11 Pro kaufen: Citybike mit tiefem Einstieg, 250 W und bis zu 104 km Reichweite. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Das Fiido C11 Pro ist ein Citybike mit tiefem Einstieg, dessen Mivice Drehmomentsensor die Unterstützung an den Tretdruck anpasst. Technische Eckdaten: Leistung 250 W; Drehmoment 55 Nm; Akku 48 V · 499,2 Wh; Reichweite bis 104 km; Höchstgeschwindigkeit 25 km/h. Gegenüber dem C11 kommt das Pro mit hydraulischen Scheibenbremsen und Drehmomentsensor. Es ist nach IP54 geschützt, trägt 120 kg und passt laut Hersteller Fahrern von 155 bis 195 cm. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Die Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) gilt nur für die jeweilige EU-Ausführung. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Fiido C11 Pro mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Fiido",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur für die entsprechende EU-Ausführung. Leistungsstärkere Ausführungen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "55 Nm",
+      "battery": "48 V · 499,2 Wh",
+      "range": "bis 104 km",
+      "topSpeed": "25 km/h",
+      "weight": "24,5 kg",
+      "frame": "City",
+      "brakes": "Hydraulische Scheibenbremsen",
+      "sensor": "Drehmomentsensor"
+    },
+    "images": [
+      "/images/products/fiido-c11-pro.webp",
+      "/images/products/fiido-c11-pro-2.webp"
+    ]
+  },
+  {
+    "slug": "bafang-bbs01-36v-kit-mit-akku",
+    "name": "Bafang BBS01 Umbausatz 36V mit Akku 20Ah",
+    "price": 898.0,
+    "category": "e-bike-umbausaetze",
+    "categoryName": "E-Bike Umbausätze & Motoren",
+    "shortDescription": "Bafang BBS01 Umbausatz mit Akku kaufen: Mittelmotor-Umbausatz 250 W mit passendem 36-V-Akku (720 Wh). Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Dieses Paket bringt alles für den Umbau eines normalen Fahrrads mit: den Bafang BBS01 Mittelmotor und unseren 36-V-Unterrohr-Akku mit 20 Ah und LG-M50L-Zellen. Technische Eckdaten: Leistung 250 W; Drehmoment 80 Nm; Spannung 36 V; Akku LG M50L · 20 Ah · 720 Wh; Motor Mittelmotor. Motor und Akku sind aufeinander abgestimmt, das 42-V-Ladegerät und die Halteschiene mit XT60-Kabel gehören dazu. Prüfen Sie vor dem Kauf Tretlagerbreite und Platz im Rahmendreieck; bei der Auswahl helfen wir Ihnen gern. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Eine Einstufung als Pedelec nach EN 15194:2017+A1:2024 (250W, 25 km/h) hängt von der gewählten Konfiguration ab. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Bafang BBS01 Umbausatz 36V mit Akku 20Ah mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Bafang + 720 Wh",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung. Pedelec-Einstufung nach EN 15194:2017+A1:2024 (250W, 25 km/h) nur bei entsprechender Konfiguration. Leistungsstärkere Konfigurationen: Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "250 W",
+      "torque": "80 Nm",
+      "voltage": "36 V",
+      "battery": "LG M50L · 20 Ah · 720 Wh",
+      "motor": "Mittelmotor"
+    },
+    "images": [
+      "/images/products/bafang-bbs01-36v-kit-mit-akku.webp",
+      "/images/products/bafang-bbs01-36v-kit-mit-akku-2.webp"
+    ]
+  },
+  {
+    "slug": "bafang-bbs02-48v-kit-mit-akku",
+    "name": "Bafang BBS02 Umbausatz 48V mit Akku 20Ah",
+    "price": 1108.0,
+    "category": "e-bike-umbausaetze",
+    "categoryName": "E-Bike Umbausätze & Motoren",
+    "shortDescription": "Bafang BBS02 Umbausatz mit Akku kaufen: 750-W-Mittelmotor-Umbausatz mit 48-V-Akku (960 Wh), Off-Road only. Versand EU, CH & UK.",
+    "description": "Für Umbauten mit deutlich mehr Schub kombiniert dieses Paket den Bafang BBS02 mit 750 W und 120 Nm mit unserem 48-V-Akku mit 20 Ah. Technische Eckdaten: Leistung 750 W; Drehmoment 120 Nm; Spannung 48 V; Akku LG M50L · 20 Ah · 960 Wh; Motor Mittelmotor. Der Akku liefert 50 A Dauerstrom und damit mehr, als der BBS02 abruft; Ladegerät 54,6 V und Halteschiene mit XT60-Kabel liegen bei. Mit 750 W ist ein so umgebautes Rad kein Pedelec. Angaben nach Herstellerangabe; je nach Ausführung und Baujahr können Werte abweichen. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Bei E-MOTO Europe bestellen Sie Bafang BBS02 Umbausatz 48V mit Akku 20Ah mit Versand nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlung per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT). Der Versand erfolgt per Spedition mit Hebebühne.",
+    "badge": "Bafang + 960 Wh",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "ADR Klasse 9 Gefahrgut (UN 3480 / UN 3481) – Speditionsversand mit Gefahrgutkennzeichnung. Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).",
+    "specs": {
+      "power": "750 W",
+      "torque": "120 Nm",
+      "voltage": "48 V",
+      "battery": "LG M50L · 20 Ah · 960 Wh",
+      "motor": "Mittelmotor"
+    },
+    "images": [
+      "/images/products/bafang-bbs02-48v-kit-mit-akku.webp",
+      "/images/products/bafang-bbs02-48v-kit-mit-akku-2.webp"
+    ]
   }
 ];
 
@@ -7926,8 +9235,8 @@ export const SEO = {
       'de': {
         primary: 'e bike akku kaufen',
         secondary: ['e bike akku 36v', 'e bike akku 52v', 'e bike akku preis', 'e bike akku günstig', 'e bike akku angebot'],
-        title: 'E-Bike Akku kaufen – 52V, 60V & 72V | E-MOTO EUROPE',
-        description: 'E-Bike Akku kaufen: 52V, 60V und 72V Lithium-Akkus mit Smart-BMS. Traktionsakkus über 100Wh als Gefahrgut ADR Klasse 9 (UN 3480) per Spedition.'
+        title: 'E-Bike Akku kaufen – 36V bis 72V | E-MOTO EUROPE',
+        description: 'E-Bike Akku kaufen: 36V bis 72V Lithium-Akkus mit Smart-BMS. Traktionsakkus über 100Wh als Gefahrgut ADR Klasse 9 (UN 3480) per Spedition.'
       },
       'de-CH': {
         primary: 'e bike akku kaufen',
@@ -7938,49 +9247,49 @@ export const SEO = {
       'en': {
         primary: 'ebike battery for sale',
         secondary: ['cheap ebike battery', '72v battery price', 'buy ebike battery', 'ebike battery price', 'ebike battery deal'],
-        title: 'E-Bike Battery for Sale – 52V to 72V | E-MOTO EUROPE',
-        description: 'E-bike battery for sale: 52V, 60V and 72V lithium packs with smart BMS and chargers. Packs over 100Wh ship as ADR Class 9 dangerous goods (UN 3480).'
+        title: 'E-Bike Battery for Sale – 36V to 72V | E-MOTO EUROPE',
+        description: 'E-bike battery for sale: 36V to 72V lithium packs with smart BMS and chargers. Packs over 100Wh ship as ADR Class 9 dangerous goods (UN 3480).'
       },
       'fr': {
         primary: 'batterie velo electrique prix',
         secondary: ['acheter batterie velo electrique', 'batterie velo electrique pas cher', 'batterie velo electrique promo', 'batterie velo electrique en vente', 'commander batterie velo electrique'],
-        title: 'Batterie vélo électrique prix – 52V à 72V | E-MOTO EUROPE',
-        description: 'Batterie vélo électrique : prix des batteries lithium 52V, 60V et 72V avec BMS. Expédition en marchandise dangereuse ADR classe 9 (UN 3480).'
+        title: 'Batterie vélo électrique prix – 36V à 72V | E-MOTO EUROPE',
+        description: 'Batterie vélo électrique : prix des batteries lithium 36V à 72V avec BMS. Expédition en marchandise dangereuse ADR classe 9 (UN 3480).'
       },
       'it': {
         primary: 'batteria bici elettrica prezzo',
         secondary: ['acquista batteria bici elettrica', 'batteria bici elettrica offerta', 'batteria bici elettrica in vendita', 'batteria bici elettrica online', 'rivenditore batteria bici elettrica'],
         title: 'Batteria bici elettrica prezzo | E-MOTO EUROPE',
-        description: 'Batteria bici elettrica: prezzi di batterie al litio 52V, 60V e 72V con BMS smart. Spedizione come merce pericolosa ADR classe 9 (UN 3480).'
+        description: 'Batteria bici elettrica: prezzi di batterie al litio da 36V a 72V con BMS smart. Spedizione come merce pericolosa ADR classe 9 (UN 3480).'
       },
       'es': {
         primary: 'comprar bateria bicicleta electrica',
         secondary: ['bateria bicicleta electrica precio', 'bateria bicicleta electrica oferta', 'bateria bicicleta electrica en venta', 'bateria bicicleta electrica online', 'distribuidor bateria bicicleta electrica'],
         title: 'Comprar batería bicicleta eléctrica | E-MOTO EUROPE',
-        description: 'Comprar batería para bicicleta eléctrica: baterías de litio 52V, 60V y 72V con BMS inteligente. Envío como mercancía peligrosa ADR clase 9 (UN 3480).'
+        description: 'Comprar batería para bicicleta eléctrica: baterías de litio de 36V a 72V con BMS inteligente. Envío como mercancía peligrosa ADR clase 9 (UN 3480).'
       },
       'nl': {
         primary: 'accu elektrische fiets kopen',
         secondary: ['accu elektrische fiets prijs', 'accu elektrische fiets aanbieding', 'accu elektrische fiets kosten', 'accu elektrische fiets bestellen', 'accu elektrische fiets dealer'],
-        title: 'Accu elektrische fiets kopen – 52V-72V | E-MOTO EUROPE',
-        description: 'Accu elektrische fiets kopen: lithium-accu\'s van 52V, 60V en 72V met smart BMS. Verzending als gevaarlijke stof ADR klasse 9 (UN 3480).'
+        title: 'Accu elektrische fiets kopen – 36V-72V | E-MOTO EUROPE',
+        description: 'Accu elektrische fiets kopen: lithium-accu\'s van 36V tot 72V met smart BMS. Verzending als gevaarlijke stof ADR klasse 9 (UN 3480).'
       },
       'pl': {
         primary: 'bateria do roweru elektrycznego cena',
         secondary: ['kup bateria do roweru elektrycznego', 'bateria do roweru elektrycznego sklep', 'bateria do roweru elektrycznego sprzedaż', 'bateria do roweru elektrycznego promocja', 'zamów bateria do roweru elektrycznego'],
         title: 'Bateria do roweru elektrycznego cena | E-MOTO EUROPE',
-        description: 'Bateria do roweru elektrycznego: ceny akumulatorów litowych 52V, 60V i 72V ze smart BMS. Wysyłka jako towar niebezpieczny ADR klasa 9 (UN 3480).'
+        description: 'Bateria do roweru elektrycznego: ceny akumulatorów litowych od 36V do 72V ze smart BMS. Wysyłka jako towar niebezpieczny ADR klasa 9 (UN 3480).'
       },
       'pt': {
         // no Semrush keyword passes KD 1-28 / vol >= 10 here (checked 22 Dec 2026)
         title: 'Baterias e carregadores (ADR 9) | E-MOTO EUROPE',
-        description: 'Baterias de lítio 52 V, 60 V e 72 V com BMS e carregadores rápidos. Transporte de mercadorias perigosas ADR classe 9 (UN 3480 / UN 3481) por transportadora.'
+        description: 'Baterias de lítio de 36 V a 72 V com BMS e carregadores rápidos. Transporte de mercadorias perigosas ADR classe 9 (UN 3480 / UN 3481) por transportadora.'
       },
       'cs': {
         primary: 'nabíječka na elektrokolo',
         secondary: [],
         title: 'Nabíječka na elektrokolo a baterie | E-MOTO EUROPE',
-        description: 'Nabíječka na elektrokolo a lithiové baterie 52 V, 60 V a 72 V s BMS. Přeprava nebezpečného zboží ADR třídy 9 (UN 3480 / UN 3481) spedicí po EU.'
+        description: 'Nabíječka na elektrokolo a lithiové baterie 36 V až 72 V s BMS. Přeprava nebezpečného zboží ADR třídy 9 (UN 3480 / UN 3481) spedicí po EU.'
       }
     },
     'komponenten-drivetrain': {

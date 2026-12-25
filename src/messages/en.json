@@ -545,7 +545,7 @@
       "description": "Lithium traction batteries with smart BMS, shipped as dangerous goods under ADR Class 9 (UN 3480 / UN 3481).",
       "legalStatus": "ADR Class 9 dangerous goods (UN 3480 / UN 3481), freight shipping",
       "subcategories": [
-        "52V & 60V downtube and frame-bag batteries",
+        "36V to 60V downtube and frame-bag batteries",
         "72V high-current traction batteries (Molicel / Samsung)",
         "CNC aluminium fast chargers (up to 15A)"
       ]
@@ -6158,6 +6158,1111 @@
         ]
       },
       "metaTitle": "Half twist throttle eBike for sale – FT378X"
+    },
+    {
+      "slug": "ewatt-akku-81v-45ah-sur-ron-light-bee",
+      "name": "EWATT Battery 81V 45Ah for Sur-Ron Light Bee",
+      "shortDescription": "EWATT 81V battery for sale: 81 V / 45 Ah replacement battery for the Sur-Ron Light Bee. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The EWATT upgrade battery takes the Sur-Ron Light Bee to 81 V and stores 3,645 Wh, far more than the 60 V stock battery. Key specifications: Voltage 81 V; Capacity 45 Ah · 3645 Wh; Peak power 32 kW; Compatibility Sur-Ron Light Bee with a 72 V controller; Weight 18 kg. It delivers up to 32 kW and needs a 72 V controller such as the Torp TC1000; it does not run on the stock controller. A 20 A fast charger is included and the manufacturer gives a 2-year warranty. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order EWATT Battery 81V 45Ah for Sur-Ron Light Bee from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "81 V",
+        "capacity": "45 Ah · 3645 Wh",
+        "peakPower": "32 kW",
+        "compatibility": "Sur-Ron Light Bee with a 72 V controller",
+        "weight": "18 kg",
+        "dimensions": "42.2 × 14 × 16 cm",
+        "included": "20 A fast charger, power cable"
+      },
+      "keywords": {
+        "primary": "ewatt 81v battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "EWATT 81V battery for sale – 45Ah"
+    },
+    {
+      "slug": "e-ride-pro-ss-akku-72v-50ah",
+      "name": "E Ride Pro SS Battery 72V 50Ah",
+      "shortDescription": "E Ride Pro SS battery for sale: 72 V / 50 Ah replacement battery for the E Ride Pro SS 3.0. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "This Type A OEM battery with 72 V and 50 Ah is the stock battery of the E Ride Pro SS 3.0 and stores 3,600 Wh. Key specifications: Voltage 72 V; Capacity 50 Ah · 3600 Wh; Compatibility E Ride Pro SS 3.0; Features Type A. Use it to replace an aged pack or as a second battery for long training days; it charges with the E Ride Pro 72 V charger. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order E Ride Pro SS Battery 72V 50Ah from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "72 V",
+        "capacity": "50 Ah · 3600 Wh",
+        "compatibility": "E Ride Pro SS 3.0",
+        "features": "Type A"
+      },
+      "keywords": {
+        "primary": "e ride pro ss battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "E Ride Pro SS battery for sale – 72V 50Ah"
+    },
+    {
+      "slug": "e-ride-pro-ladegeraet-72v",
+      "name": "E Ride Pro SS Charger 72V",
+      "shortDescription": "E Ride Pro charger for sale: 72 V charger for E Ride Pro SS 3.0 & SR. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "This 72 V charger in a fan-cooled aluminium housing charges the battery of the E Ride Pro SS and the brand's other 72 V models. Key specifications: Voltage 72 V; Compatibility E Ride Pro SS 3.0 · 72 V. Use it as a replacement or as a second charger for the workshop or van. We agree the right mains plug version with you before dispatch. Manufacturer figures; values may differ by version and model year. Order E Ride Pro SS Charger 72V from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Free shipping from €199 order value (small parts & accessories).",
+      "legalNotice": "Mains charger without battery, not dangerous goods. Use only with lithium-ion batteries of the matching nominal voltage and never charge unattended.",
+      "specs": {
+        "voltage": "72 V",
+        "compatibility": "E Ride Pro SS 3.0 · 72 V"
+      },
+      "keywords": {
+        "primary": "e ride pro charger for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "E Ride Pro charger for sale – SS 3.0 72V"
+    },
+    {
+      "slug": "segway-x260-akku-60v-32ah",
+      "name": "Segway X260 Battery 60V 32Ah",
+      "shortDescription": "Segway X260 battery: 60 V / 32 Ah (1.92 kWh) replacement battery for the Segway X260. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The genuine Segway battery with 60 V and 32 Ah supplies the X260 with 1.92 kWh and can be removed for charging. Key specifications: Voltage 60 V; Capacity 32 Ah · 1920 Wh; Compatibility Segway X260; BMS 100 A overcurrent protection; Features charging time approx. 3–4 h. Overcurrent protection at 100 A guards the pack and a full charge takes 3 to 4 hours (part number BB.00.0005.10). Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Segway X260 Battery 60V 32Ah from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "60 V",
+        "capacity": "32 Ah · 1920 Wh",
+        "compatibility": "Segway X260",
+        "bms": "100 A overcurrent protection",
+        "features": "charging time approx. 3–4 h"
+      },
+      "keywords": {
+        "primary": "segway x260 battery",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Segway X260 battery – 1.92 kWh 60V 32Ah"
+    },
+    {
+      "slug": "segway-x260-ladegeraet-67v-10a",
+      "name": "Segway X260 Charger 67.2V 10A",
+      "shortDescription": "Segway X260 charger for sale: 67.2 V / 10 A charger for Segway X260. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Segway charger delivers 67.2 V at 10 A and charges the X260's 60 V battery with around 700 W. Key specifications: Output 67.2 V · 10 A; Power 700 W; Input 100–240 V; Compatibility Segway X260. The wide-range input from 100 to 240 V works across Europe; we agree the mains plug version with you before dispatch. Manufacturer figures; values may differ by version and model year. Order Segway X260 Charger 67.2V 10A from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Free shipping from €199 order value (small parts & accessories).",
+      "legalNotice": "Mains charger without battery, not dangerous goods. Use only with lithium-ion batteries of the matching nominal voltage and never charge unattended.",
+      "specs": {
+        "output": "67.2 V · 10 A",
+        "power": "700 W",
+        "input": "100–240 V",
+        "compatibility": "Segway X260"
+      },
+      "keywords": {
+        "primary": "segway x260 charger for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Segway X260 charger for sale – 67.2V"
+    },
+    {
+      "slug": "talaria-mx5-ladegeraet-72v-15a",
+      "name": "Talaria MX5 / Sting Pro Charger 72V 15A",
+      "shortDescription": "Talaria MX5 charger for sale: 72 V / 15 A charger for Talaria MX5 / Sting Pro. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The genuine Talaria charger with 72 V and 15 A is the match for the 72 V battery of the MX5, also sold as the Sting Pro. Key specifications: Voltage 72 V; Current 15 A; Connector EU plug; Compatibility Talaria MX5 / Sting Pro (TL5500) · Sting Pro L1e. It comes with a two-pin EU plug and fits the MX5/Sting Pro (TL5500) and Sting Pro L1e; it is not suitable for the 60 V Sting R and X3 models. Manufacturer figures; values may differ by version and model year. Order Talaria MX5 / Sting Pro Charger 72V 15A from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Free shipping from €199 order value (small parts & accessories).",
+      "legalNotice": "Mains charger without battery, not dangerous goods. Use only with lithium-ion batteries of the matching nominal voltage and never charge unattended.",
+      "specs": {
+        "voltage": "72 V",
+        "current": "15 A",
+        "connector": "EU plug",
+        "compatibility": "Talaria MX5 / Sting Pro (TL5500) · Sting Pro L1e"
+      },
+      "keywords": {
+        "primary": "talaria mx5 charger for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Talaria MX5 charger for sale – Sting Pro"
+    },
+    {
+      "slug": "talaria-komodo-akku-97v-45ah",
+      "name": "Talaria Komodo Battery 97V 45Ah",
+      "shortDescription": "Talaria Komodo battery for sale: 97.2 V / 45 Ah replacement battery for the Talaria Komodo. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "With 97.2 V, 45 Ah and Samsung 50S cells, this genuine pack is the largest battery in the Talaria range. Key specifications: Voltage 97.2 V; Capacity 45 Ah · 4.37 kWh; Cells Samsung 50S; Weight 24.5 kg; Compatibility Talaria Komodo. It stores 4.37 kWh, weighs 24.5 kg and serves the Komodo as a replacement or swap battery (part number 115200295). Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Talaria Komodo Battery 97V 45Ah from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "97.2 V",
+        "capacity": "45 Ah · 4.37 kWh",
+        "cells": "Samsung 50S",
+        "weight": "24.5 kg",
+        "compatibility": "Talaria Komodo"
+      },
+      "keywords": {
+        "primary": "talaria komodo battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Talaria Komodo battery for sale – 4.37 kWh"
+    },
+    {
+      "slug": "stark-varg-ladegeraet-3-3kw",
+      "name": "Stark Varg Charger 3.3 kW",
+      "shortDescription": "Stark Varg charger for sale: 3.3 kW charger for Stark Varg EX, MX & SM. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "Stark Future's 3.3 kW charger is the EU version (STD-CH-8000-EU) and charges the Stark Varg battery in around 2 hours at 240 V. Key specifications: Power 3.3 kW; Compatibility Stark Varg EX · MX 1.2 · MX 1.0 · SM; Features charging time approx. 2 h at 240 V. It fits the EX, MX 1.2, MX 1.0 and SM and can be mounted in the matching bike stand, which is not included. Manufacturer figures; values may differ by version and model year. Order Stark Varg Charger 3.3 kW from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Free shipping from €199 order value (small parts & accessories).",
+      "legalNotice": "Mains charger without battery, not dangerous goods. Use only with lithium-ion batteries of the matching nominal voltage and never charge unattended.",
+      "specs": {
+        "power": "3.3 kW",
+        "compatibility": "Stark Varg EX · MX 1.2 · MX 1.0 · SM",
+        "features": "charging time approx. 2 h at 240 V",
+        "included": "mains cord and bike charging cable (stand not included)"
+      },
+      "keywords": {
+        "primary": "stark varg charger for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Stark Varg charger for sale – EX, MX, SM"
+    },
+    {
+      "slug": "zero-fx-power-pack-3-6kwh",
+      "name": "Zero FX / FXS Battery Power Pack 3.6 kWh",
+      "shortDescription": "Zero FX battery for sale: 3.6 kWh (Z-Force) replacement battery for the Zero FX & FXS. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Z-Force Power Pack is the swappable 3.6 kWh battery module for the Zero FX and FXS with a modular battery bay. Key specifications: Capacity 3.6 kWh; Compatibility Zero FX / FXS with modular battery bay; Features Z-Force Power Pack. Two modules together double the capacity to 7.2 kWh, and the second module can be stored off the bike and swapped in. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Zero FX / FXS Battery Power Pack 3.6 kWh from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "capacity": "3.6 kWh",
+        "compatibility": "Zero FX / FXS with modular battery bay",
+        "features": "Z-Force Power Pack"
+      },
+      "keywords": {
+        "primary": "zero fx battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Zero FX battery for sale – Power Pack"
+    },
+    {
+      "slug": "bosch-powertube-625-horizontal",
+      "name": "Bosch PowerTube 625 Battery horizontal (BBP3760)",
+      "shortDescription": "Bosch PowerTube 625 battery for sale: 36 V / 625 Wh replacement battery for the Bosch smart system. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Bosch PowerTube 625 in the horizontal version (BBP3760, EB12100011) sits inside the downtube and fits e-bikes with the Bosch smart system. Key specifications: Voltage 36 V; Capacity 16.7 Ah · 625 Wh; Compatibility Bosch smart system; Dimensions 415 × 84 × 65 mm; Weight 3.6 kg. At 415 mm long it is shorter than the PowerTube 750; check the mounting position and shape of your old battery before you buy. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Bosch PowerTube 625 Battery horizontal (BBP3760) from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "36 V",
+        "capacity": "16.7 Ah · 625 Wh",
+        "compatibility": "Bosch smart system",
+        "dimensions": "415 × 84 × 65 mm",
+        "weight": "3.6 kg"
+      },
+      "keywords": {
+        "primary": "bosch powertube 625 battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Bosch PowerTube 625 battery for sale"
+    },
+    {
+      "slug": "bosch-powertube-750-horizontal",
+      "name": "Bosch PowerTube 750 Battery horizontal (BBP3770)",
+      "shortDescription": "Bosch PowerTube 750 battery for sale: 36 V / 750 Wh replacement battery for the Bosch smart system. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Bosch PowerTube 750 (BBP3770, EB1210000X) with 750 Wh is the large downtube option for long rides with the Bosch smart system. Key specifications: Voltage 36 V; Capacity 20.1 Ah · 750 Wh; Compatibility Bosch smart system; Dimensions 484 × 84 × 65 mm; Features mounting kit sold separately. It is 484 mm long and made for horizontal mounting; a full charge with the Bosch 4A Charger takes around 6 hours. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Bosch PowerTube 750 Battery horizontal (BBP3770) from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "36 V",
+        "capacity": "20.1 Ah · 750 Wh",
+        "compatibility": "Bosch smart system",
+        "dimensions": "484 × 84 × 65 mm",
+        "features": "mounting kit sold separately"
+      },
+      "keywords": {
+        "primary": "bosch powertube 750 battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Bosch PowerTube 750 battery for sale"
+    },
+    {
+      "slug": "bosch-powerpack-545-frame",
+      "name": "Bosch PowerPack 545 Frame Battery (BBP3551)",
+      "shortDescription": "Bosch PowerPack 545 battery for sale: 36 V / 545 Wh replacement battery for the Bosch smart system. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Bosch PowerPack 545 Frame (BBP3551, EB1210004M) mounts on the outside of the frame and, at 3.0 kg, is the light frame battery in the smart system. Key specifications: Voltage 36 V; Capacity 14.4 Ah · 545 Wh; Compatibility Bosch smart system; Dimensions 338 × 93 × 81 mm; Weight 3.0 kg. It lifts off for charging and is the right choice if your bike already has a frame mount for PowerPack batteries. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Bosch PowerPack 545 Frame Battery (BBP3551) from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "36 V",
+        "capacity": "14.4 Ah · 545 Wh",
+        "compatibility": "Bosch smart system",
+        "dimensions": "338 × 93 × 81 mm",
+        "weight": "3.0 kg"
+      },
+      "keywords": {
+        "primary": "bosch powerpack 545 battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Bosch PowerPack 545 battery for sale"
+    },
+    {
+      "slug": "bosch-powerpack-800-frame",
+      "name": "Bosch PowerPack 800 Frame Battery (BBP3583)",
+      "shortDescription": "Bosch PowerPack 800 battery for sale: 36 V / 800 Wh replacement battery for the Bosch smart system. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Bosch PowerPack 800 Frame (BBP3583, EB12100067) brings 800 Wh to the frame mount, the most energy of the PowerPack frame batteries in our shop. Key specifications: Voltage 36 V; Capacity 22.2 Ah · 800 Wh; Compatibility Bosch smart system; Dimensions 345 × 95 × 100 mm; Weight 3.99 kg. At 345 × 95 × 100 mm it weighs 3.99 kg; it is made for e-bikes with the smart system and cannot be combined with the older Bosch eBike system 2. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Bosch PowerPack 800 Frame Battery (BBP3583) from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "36 V",
+        "capacity": "22.2 Ah · 800 Wh",
+        "compatibility": "Bosch smart system",
+        "dimensions": "345 × 95 × 100 mm",
+        "weight": "3.99 kg"
+      },
+      "keywords": {
+        "primary": "bosch powerpack 800 battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Bosch PowerPack 800 battery for sale"
+    },
+    {
+      "slug": "bosch-powerpack-500-frame",
+      "name": "Bosch PowerPack 500 Frame Battery (BBS275)",
+      "shortDescription": "Bosch PowerPack 500 battery for sale: 36 V / 500 Wh replacement battery for the Bosch eBike system 2. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Bosch PowerPack 500 Frame (BBS275, 0275007530) powers older e-bikes with the Bosch eBike system 2, meaning Active and Performance Line from model year 2014. Key specifications: Voltage 36 V; Capacity 500 Wh; Compatibility Bosch eBike system 2 · Active & Performance Line from 2014. It replaces a weak PowerPack 300, 400 or 500 on the frame; bikes with the smart system need the PowerPack 545 or 800 instead. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Bosch PowerPack 500 Frame Battery (BBS275) from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "36 V",
+        "capacity": "500 Wh",
+        "compatibility": "Bosch eBike system 2 · Active & Performance Line from 2014"
+      },
+      "keywords": {
+        "primary": "bosch powerpack 500 battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Bosch PowerPack 500 battery for sale"
+    },
+    {
+      "slug": "bosch-powermore-250",
+      "name": "Bosch PowerMore 250 Battery Range Extender",
+      "shortDescription": "Bosch PowerMore 250 battery for sale: Range Extender 250 Wh replacement battery for the Bosch smart system. Ships to the EU, CH & UK.",
+      "description": "The Bosch PowerMore 250 is an add-on battery for the bottle-cage position and extends the range of compatible smart system e-bikes by 250 Wh. Key specifications: Capacity 250 Wh; Compatibility Bosch smart system; Features Range Extender. Ask about approval for your model before you buy, because the range extender needs a matching port on the frame and the bike maker's approval. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Bosch PowerMore 250 Battery Range Extender from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "capacity": "250 Wh",
+        "compatibility": "Bosch smart system",
+        "features": "Range Extender"
+      },
+      "keywords": {
+        "primary": "bosch powermore 250 battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Bosch PowerMore 250 battery for sale"
+    },
+    {
+      "slug": "bosch-4a-charger",
+      "name": "Bosch 4A Charger (BPC3400)",
+      "shortDescription": "Bosch 4A charger for sale: 36 V / 4 A charger for Bosch smart system. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Bosch 4A Charger (BPC3400, EB12900000) is the standard charger for PowerTube, PowerPack and PowerMore batteries in the smart system. Key specifications: Output 36 V · 4 A; Input 220–240 V; Compatibility Bosch smart system; Weight 700 g. It charges a PowerTube 750 in around 6 hours; it is not suitable for batteries of the older Bosch eBike system 2, as the plug and system differ. Manufacturer figures; values may differ by version and model year. Order Bosch 4A Charger (BPC3400) from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Free shipping from €199 order value (small parts & accessories).",
+      "legalNotice": "Mains charger without battery, not dangerous goods. Use only with lithium-ion batteries of the matching nominal voltage and never charge unattended.",
+      "specs": {
+        "output": "36 V · 4 A",
+        "input": "220–240 V",
+        "compatibility": "Bosch smart system",
+        "weight": "700 g"
+      },
+      "keywords": {
+        "primary": "bosch 4a charger for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Bosch 4A charger for sale – BPC3400"
+    },
+    {
+      "slug": "shimano-bt-e8036-akku-630wh",
+      "name": "Shimano STEPS BT-E8036 Battery 630 Wh",
+      "shortDescription": "Shimano BT-E8036 battery for sale: 36 V / 630 Wh replacement battery for the Shimano STEPS. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Shimano BT-E8036 is the large in-tube battery of the STEPS range and stores 630 Wh at 36 V and 17.5 Ah. Key specifications: Voltage 36 V; Capacity 17.5 Ah · 630 Wh; Compatibility Shimano STEPS · BM-E8030 / BM-E8031; Certification IPX5; Weight 3.7 kg. It sits in the BM-E8030 or BM-E8031 mount, is protected against water jets to IPX5 and charges in around 6 hours with the EC-E6000, EC-E6002 or EC-E8004 charger. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Shimano STEPS BT-E8036 Battery 630 Wh from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "36 V",
+        "capacity": "17.5 Ah · 630 Wh",
+        "compatibility": "Shimano STEPS · BM-E8030 / BM-E8031",
+        "certification": "IPX5",
+        "weight": "3.7 kg"
+      },
+      "keywords": {
+        "primary": "shimano bt-e8036 battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Shimano BT-E8036 battery for sale – STEPS"
+    },
+    {
+      "slug": "shimano-bt-e8020-akku-504wh",
+      "name": "Shimano STEPS BT-E8020 Battery 504 Wh",
+      "shortDescription": "Shimano BT-E8020 battery for sale: 36 V / 504 Wh replacement battery for the Shimano STEPS. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Shimano BT-E8020 is an in-tube battery for STEPS bikes with the BM-E8020 mount and delivers 504 Wh at 36 V and 14 Ah. Key specifications: Voltage 36 V; Capacity 14 Ah · 504 Wh; Compatibility Shimano STEPS · BM-E8020; Weight 3.05 kg. At 3.05 kg it is a good 600 g lighter than the BT-E8036; the mounts are not interchangeable, so check the number on your battery mount. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Shimano STEPS BT-E8020 Battery 504 Wh from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "36 V",
+        "capacity": "14 Ah · 504 Wh",
+        "compatibility": "Shimano STEPS · BM-E8020",
+        "weight": "3.05 kg"
+      },
+      "keywords": {
+        "primary": "shimano bt-e8020 battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Shimano BT-E8020 battery for sale – STEPS"
+    },
+    {
+      "slug": "shimano-ec-e6002-ladegeraet",
+      "name": "Shimano STEPS EC-E6002 Charger",
+      "shortDescription": "Shimano EC-E6002 charger for sale: EC-E6002 charger for Shimano STEPS. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The compact Shimano EC-E6002 charges almost the whole STEPS battery family and weighs just 530 g, ideal for a backpack, the office or a holiday home. Key specifications: Compatibility BT-E6000 · E6001 · E6010 · E8010 · E8014 · E8016 · E8020 · E8035 · E8036; Weight 530 g; Features 504 Wh in approx. 7.5 h. It takes around 7.5 hours for the 504 Wh battery. The mains cable (SM-BCC1) is not included and is needed separately. Manufacturer figures; values may differ by version and model year. Order Shimano STEPS EC-E6002 Charger from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Free shipping from €199 order value (small parts & accessories).",
+      "legalNotice": "Mains charger without battery, not dangerous goods. Use only with lithium-ion batteries of the matching nominal voltage and never charge unattended.",
+      "specs": {
+        "compatibility": "BT-E6000 · E6001 · E6010 · E8010 · E8014 · E8016 · E8020 · E8035 · E8036",
+        "weight": "530 g",
+        "features": "504 Wh in approx. 7.5 h"
+      },
+      "keywords": {
+        "primary": "shimano ec-e6002 charger for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Shimano EC-E6002 charger for sale – STEPS"
+    },
+    {
+      "slug": "engwe-akku-48v-16ah-ep-2-pro-engine",
+      "name": "ENGWE EP-2 Pro / Engine X / Engine Pro Battery 48V 16Ah",
+      "shortDescription": "ENGWE EP-2 Pro battery for sale: 48 V / 16 Ah replacement battery for the ENGWE EP-2 Pro, Engine X & Engine Pro. Ships to the EU, CH & UK.",
+      "description": "This ENGWE battery with 48 V and 16 Ah fits three of the brand's models: EP-2 Pro, Engine X and Engine Pro. Key specifications: Voltage 48 V; Capacity 16 Ah · 768 Wh; Compatibility ENGWE EP-2 Pro · Engine X · Engine Pro (16 Ah); Features charging time approx. 6–6.5 h. Compared with the 13 Ah version it offers 768 instead of 624 Wh. Tell us your model and current capacity when ordering and we check the fit (SKU LTNNZ16A). Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order ENGWE EP-2 Pro / Engine X / Engine Pro Battery 48V 16Ah from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "48 V",
+        "capacity": "16 Ah · 768 Wh",
+        "compatibility": "ENGWE EP-2 Pro · Engine X · Engine Pro (16 Ah)",
+        "features": "charging time approx. 6–6.5 h"
+      },
+      "keywords": {
+        "primary": "engwe ep-2 pro battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "ENGWE EP-2 Pro battery for sale – 48V 16Ah"
+    },
+    {
+      "slug": "engwe-l20-akku-48v-13ah",
+      "name": "ENGWE L20 Battery 48V 13Ah",
+      "shortDescription": "ENGWE L20 battery for sale: 48 V / 13 Ah (624 Wh) replacement battery for the ENGWE L20. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The DCL20L48V13A pack is the original battery of the compact ENGWE L20 with 48 V, 13 Ah and 624 Wh. Key specifications: Voltage 48 V; Capacity 13 Ah · 624 Wh; Compatibility ENGWE L20. It brings an L20 with fading range back to factory level and also works as a charged spare for busy weeks of daily riding. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order ENGWE L20 Battery 48V 13Ah from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "48 V",
+        "capacity": "13 Ah · 624 Wh",
+        "compatibility": "ENGWE L20"
+      },
+      "keywords": {
+        "primary": "engwe l20 battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "ENGWE L20 battery for sale – 624 Wh 48V 13Ah"
+    },
+    {
+      "slug": "engwe-m20-akku-48v-13ah",
+      "name": "ENGWE M20 Battery 48V 13Ah",
+      "shortDescription": "ENGWE M20 battery for sale: 48 V / 13 Ah (624 Wh) replacement battery for the ENGWE M20. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The PJM200003 battery for the ENGWE M20 comes with an equalizer so the bike can use two batteries at once. Key specifications: Voltage 48 V; Capacity 13 Ah · 624 Wh; Compatibility ENGWE M20; Features charging time approx. 5 h. A second 13 Ah pack doubles the M20's capacity to 1,248 Wh, with the equalizer balancing the voltage of both packs. It charges in around 5 hours. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order ENGWE M20 Battery 48V 13Ah from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "48 V",
+        "capacity": "13 Ah · 624 Wh",
+        "compatibility": "ENGWE M20",
+        "features": "charging time approx. 5 h",
+        "included": "equalizer for dual-battery use"
+      },
+      "keywords": {
+        "primary": "engwe m20 battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "ENGWE M20 battery for sale – 624 Wh 48V 13Ah"
+    },
+    {
+      "slug": "engwe-e26-akku-48v-16ah",
+      "name": "ENGWE E26 Battery 48V 16Ah",
+      "shortDescription": "ENGWE E26 battery for sale: 48 V / 16 Ah (768 Wh) replacement battery for the ENGWE E26. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The ENGWE E26 runs on this 48 V battery (DCE26TC48V16A), which provides 16 Ah and 768 Wh for the 26-inch fat-tyre bike. Key specifications: Voltage 48 V; Capacity 16 Ah · 768 Wh; Compatibility ENGWE E26; Features charging time approx. 6–6.5 h. A full charge takes 6 to 6.5 hours. The charger is not included; use the existing 48 V unit of your E26. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order ENGWE E26 Battery 48V 16Ah from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "48 V",
+        "capacity": "16 Ah · 768 Wh",
+        "compatibility": "ENGWE E26",
+        "features": "charging time approx. 6–6.5 h"
+      },
+      "keywords": {
+        "primary": "engwe e26 battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "ENGWE E26 battery for sale – 768 Wh 48V 16Ah"
+    },
+    {
+      "slug": "engwe-t14-akku-48v-10ah",
+      "name": "ENGWE T14 Battery 48V 10Ah",
+      "shortDescription": "ENGWE T14 battery for sale: 48 V / 10 Ah (480 Wh) replacement battery for the ENGWE T14. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "Small and easy to swap: this 48 V battery with 10 Ah and 480 Wh is built for the 14-inch ENGWE T14 folding bike. Key specifications: Voltage 48 V; Capacity 10 Ah · 480 Wh; Compatibility ENGWE T14. A second pack in your backpack extends the commute without the folding bike taking up more space. It fits the T14 only, not the L20 or M20. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order ENGWE T14 Battery 48V 10Ah from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "48 V",
+        "capacity": "10 Ah · 480 Wh",
+        "compatibility": "ENGWE T14"
+      },
+      "keywords": {
+        "primary": "engwe t14 battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "ENGWE T14 battery for sale – 480 Wh 48V 10Ah"
+    },
+    {
+      "slug": "engwe-ladegeraet-48v-2a",
+      "name": "ENGWE Charger 48V 2A",
+      "shortDescription": "ENGWE charger for sale: 48 V / 2 A charger for ENGWE EP-2 Pro, Engine X, M20 & L20. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The ENGWE charger with 2 A charging current and EU plug comes in a version for the EP-2 Pro and Engine X or for the M20 and L20. Key specifications: Voltage 48 V; Current 2 A; Connector EU plug; Compatibility ENGWE EP-2 Pro · Engine X · M20 · L20. The two versions differ at the charging plug, so tell us your ENGWE model when you order. Manufacturer figures; values may differ by version and model year. Order ENGWE Charger 48V 2A from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Free shipping from €199 order value (small parts & accessories).",
+      "legalNotice": "Mains charger without battery, not dangerous goods. Use only with lithium-ion batteries of the matching nominal voltage and never charge unattended.",
+      "specs": {
+        "voltage": "48 V",
+        "current": "2 A",
+        "connector": "EU plug",
+        "compatibility": "ENGWE EP-2 Pro · Engine X · M20 · L20"
+      },
+      "keywords": {
+        "primary": "engwe charger for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "ENGWE charger for sale – 48V 2A"
+    },
+    {
+      "slug": "fiido-c11-akku-499wh",
+      "name": "Fiido C11 / C11 Pro Battery 48V 499 Wh",
+      "shortDescription": "Fiido C11 battery for sale: 48 V / 499.2 Wh replacement battery for the Fiido C11 & C11 Pro. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "This 48 V battery with 499.2 Wh belongs in the Fiido C11 city bike and in the C11 Pro. Key specifications: Voltage 48 V; Capacity 499.2 Wh; Compatibility Fiido C11 · C11 Pro; Connector DC or 3-pin charging port, depending on version. Depending on the version, the bike has a DC port or a 3-pin port for charging. Tell us which charging port you have when ordering so the right version ships. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Fiido C11 / C11 Pro Battery 48V 499 Wh from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "48 V",
+        "capacity": "499.2 Wh",
+        "compatibility": "Fiido C11 · C11 Pro",
+        "connector": "DC or 3-pin charging port, depending on version"
+      },
+      "keywords": {
+        "primary": "fiido c11 battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Fiido C11 battery for sale – Pro 48V 499 Wh"
+    },
+    {
+      "slug": "fiido-m1-pro-akku-48v",
+      "name": "Fiido M1 Pro Battery 48V",
+      "shortDescription": "Fiido M1 Pro battery for sale: 48 V (MY2024 / MY2025) replacement battery for the Fiido M1 Pro. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "There are two battery versions for the Fiido M1 Pro: one for bikes up to model year 2024 and one for the version from 2025. Key specifications: Voltage 48 V; Compatibility Fiido M1 Pro · version up to 2024 or from 2025. Tell us the model year or purchase date of your M1 Pro and we supply the matching 48 V battery with keys. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Fiido M1 Pro Battery 48V from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "48 V",
+        "compatibility": "Fiido M1 Pro · version up to 2024 or from 2025"
+      },
+      "keywords": {
+        "primary": "fiido m1 pro battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Fiido M1 Pro battery for sale – 2024 / 2025"
+    },
+    {
+      "slug": "fiido-titan-akku-48v",
+      "name": "Fiido Titan Battery 48V 14.5Ah",
+      "shortDescription": "Fiido Titan battery for sale: 48 V / 14.5 Ah (696 Wh) replacement battery for the Fiido Titan. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Fiido Titan can carry several batteries at once, and this 48 V, 14.5 Ah, 696 Wh pack is the building block. Key specifications: Voltage 48 V; Capacity 14.5 Ah · 696 Wh; Compatibility Fiido Titan. Use it to replace the main battery or as an extra pack for long loaded tours on the fat bike. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Fiido Titan Battery 48V 14.5Ah from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "48 V",
+        "capacity": "14.5 Ah · 696 Wh",
+        "compatibility": "Fiido Titan"
+      },
+      "keywords": {
+        "primary": "fiido titan battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Fiido Titan battery for sale – 696 Wh"
+    },
+    {
+      "slug": "fiido-c21-air-range-extender-akku",
+      "name": "Fiido C21 / C22 / Air Battery Range Extender 208.8 Wh",
+      "shortDescription": "Fiido C21 battery for sale: Range Extender 208.8 Wh replacement battery for the Fiido C21, C22 & Air. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "Fiido's range extender adds 208.8 Wh to the built-in battery of the C21, C22 and Air. Key specifications: Capacity 208.8 Wh; Compatibility Fiido C21 · C22 · Air; Features Range Extender. It sits at the bottle-cage position and comes with bracket, cable, keys and screws, as shown in the product photo. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Fiido C21 / C22 / Air Battery Range Extender 208.8 Wh from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "capacity": "208.8 Wh",
+        "compatibility": "Fiido C21 · C22 · Air",
+        "features": "Range Extender"
+      },
+      "keywords": {
+        "primary": "fiido c21 battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Fiido C21 battery for sale – Range Extender"
+    },
+    {
+      "slug": "ado-air-akku-36v-9-6ah",
+      "name": "ADO Air Battery 36V 9.6Ah",
+      "shortDescription": "ADO Air battery for sale: 36 V / 9.6 Ah replacement battery for the ADO Air 20, Air 28 & Air Carbon. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "In the ADO Air series the battery sits in the seatpost: 36 V and 9.6 Ah from Blueway cells, available in black or silver. Key specifications: Voltage 36 V; Capacity 9.6 Ah; Cells Blueway · 10S2P · 4800 mAh; Compatibility ADO Air 20s · 20 Lite · 20 Pro · 28 · A28 Lite · 28 Pro · Air Carbon; Material seatpost battery in black or silver. It fits the Air 20s, 20 Lite, 20 Pro, 28, A28 Lite, 28 Pro and Air Carbon (part number 3-1102-A20A-07 black, -08 silver) and is pulled out together with the post for charging. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order ADO Air Battery 36V 9.6Ah from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "36 V",
+        "capacity": "9.6 Ah",
+        "cells": "Blueway · 10S2P · 4800 mAh",
+        "compatibility": "ADO Air 20s · 20 Lite · 20 Pro · 28 · A28 Lite · 28 Pro · Air Carbon",
+        "material": "seatpost battery in black or silver"
+      },
+      "keywords": {
+        "primary": "ado air battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "ADO Air battery for sale – 36V 9.6Ah"
+    },
+    {
+      "slug": "himiway-zebra-d5-akku-48v-20ah",
+      "name": "Himiway Zebra / D5 Battery 48V 20Ah",
+      "shortDescription": "Himiway Zebra battery for sale: 48 V / 20 Ah (960 Wh) replacement battery for the Himiway Zebra & D5. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "With 960 Wh, the Himiway Zebra (D5) battery is one of the largest fat-bike packs in our shop, fitted with Samsung or LG cells. Key specifications: Voltage 48 V; Capacity 20 Ah · 960 Wh; Compatibility Himiway D5 · D5 ST · Zebra · Zebra ST; Cells Samsung / LG; Weight approx. 5.4 kg. It fits the D5, D5 ST, Zebra and Zebra ST, weighs around 5.4 kg and charges in 6 to 7 hours. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Himiway Zebra / D5 Battery 48V 20Ah from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "48 V",
+        "capacity": "20 Ah · 960 Wh",
+        "compatibility": "Himiway D5 · D5 ST · Zebra · Zebra ST",
+        "cells": "Samsung / LG",
+        "weight": "approx. 5.4 kg",
+        "features": "charging time approx. 6–7 h"
+      },
+      "keywords": {
+        "primary": "himiway zebra battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Himiway Zebra battery for sale – D5 / ST"
+    },
+    {
+      "slug": "himiway-cruiser-akku-48v-17-5ah",
+      "name": "Himiway Cruiser / D3 Battery 48V 17.5Ah",
+      "shortDescription": "Himiway Cruiser battery for sale: 48 V / 17.5 Ah (840 Wh) replacement battery for the Himiway Cruiser & D3. Ships to the EU, CH & UK.",
+      "description": "The Himiway Cruiser, also listed as the D3, uses this battery with 48 V, 17.5 Ah and 840 Wh in both frame shapes. Key specifications: Voltage 48 V; Capacity 17.5 Ah · 840 Wh; Compatibility Himiway D3 · D3 ST · Cruiser · Cruiser ST; Weight approx. 5.2 kg. It fits the Cruiser, Cruiser ST, D3 and D3 ST, weighs around 5.2 kg and can be locked and removed; it is not interchangeable with the Zebra battery. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Himiway Cruiser / D3 Battery 48V 17.5Ah from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling.",
+      "specs": {
+        "voltage": "48 V",
+        "capacity": "17.5 Ah · 840 Wh",
+        "compatibility": "Himiway D3 · D3 ST · Cruiser · Cruiser ST",
+        "weight": "approx. 5.2 kg"
+      },
+      "keywords": {
+        "primary": "himiway cruiser battery for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Himiway Cruiser battery for sale – D3 / ST"
+    },
+    {
+      "slug": "e-bike-ladegeraet-58-8v-52v-akku",
+      "name": "E-Bike Charger 58.8V for 52V Batteries (DC 5521)",
+      "shortDescription": "58.8V charger for sale: 58.8 V charger for Li-ion 52 V (14S). Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "This charger with 58.8 V end-of-charge voltage is made for 52 V batteries with 14 cells in series and has a DC 5521 barrel plug. Key specifications: Output 58.8 V; Connector DC 5521; Compatibility Li-ion 52 V (14S). Use it as a spare or second unit, for example for the 52 V battery in our shop; a charger for 48 V batteries does not fill a 52 V pack. Manufacturer figures; values may differ by version and model year. Order E-Bike Charger 58.8V for 52V Batteries (DC 5521) from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Free shipping from €199 order value (small parts & accessories).",
+      "legalNotice": "Mains charger without battery, not dangerous goods. Use only with lithium-ion batteries of the matching nominal voltage and never charge unattended.",
+      "specs": {
+        "output": "58.8 V",
+        "connector": "DC 5521",
+        "compatibility": "Li-ion 52 V (14S)"
+      },
+      "keywords": {
+        "primary": "58.8v charger for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "58.8V charger for sale – DC 5521"
+    },
+    {
+      "slug": "ladegeraet-67-2v-3a-60v-akku",
+      "name": "Charger 67.2V 3A for 60V Batteries (DC 5521)",
+      "shortDescription": "67.2V charger for sale: 67.2 V / 3 A charger for Li-ion 60 V (16S). Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "An end-of-charge voltage of 67.2 V and 3 A charging current make this the right charger for 60 V batteries with 16 cells in series. Key specifications: Output 67.2 V · 3 A; Connector DC 5521; Compatibility Li-ion 60 V (16S). On paper it fills a 28 Ah, 60 V battery in just over 9 hours; compare the voltage and plug with the label of your old unit before you buy. Manufacturer figures; values may differ by version and model year. Order Charger 67.2V 3A for 60V Batteries (DC 5521) from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Free shipping from €199 order value (small parts & accessories).",
+      "legalNotice": "Mains charger without battery, not dangerous goods. Use only with lithium-ion batteries of the matching nominal voltage and never charge unattended.",
+      "specs": {
+        "output": "67.2 V · 3 A",
+        "connector": "DC 5521",
+        "compatibility": "Li-ion 60 V (16S)"
+      },
+      "keywords": {
+        "primary": "67.2v charger for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "67.2V charger for sale – DC 5521 3A"
+    },
+    {
+      "slug": "e-bike-akku-48v-13ah-unterrohr",
+      "name": "E-Bike Battery 48V 13Ah Downtube (624 Wh)",
+      "shortDescription": "eBike battery 48V 13Ah for sale: 624 Wh downtube battery for 48 V drives up to 1000 W. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The affordable way into a DIY conversion: a downtube battery with 48 V, 13 Ah and 624 Wh for drives from 250 to 1000 W. Key specifications: Voltage 48 V (54.6 V full charge, 36.4 V cut-off); Capacity 13 Ah · 624 Wh; Cells 18650 · 13S5P · 2500 mAh; BMS 25 A continuous; Connector Anderson. The BMS supplies 25 A continuous, the case is protected to IP65 and charging runs at up to 3 A; for stronger 1500 W drives our 48 V battery with 20 Ah is the better choice. Manufacturer figures; values may differ by version and model year. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Pedelec classification under EN 15194:2017+A1:2024 (250 W, 25 km/h) depends on the chosen configuration. Order E-Bike Battery 48V 13Ah Downtube (624 Wh) from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling. Pedelec classification under EN 15194:2017+A1:2024 (250 W, 25 km/h) applies only to a matching configuration. More powerful configurations: private land and race tracks only (off-road only); not permitted under StVZO unless an L1e-B CoC is present.",
+      "specs": {
+        "voltage": "48 V (54.6 V full charge, 36.4 V cut-off)",
+        "capacity": "13 Ah · 624 Wh",
+        "cells": "18650 · 13S5P · 2500 mAh",
+        "bms": "25 A continuous",
+        "connector": "Anderson",
+        "dimensions": "458 × 65 × 104 mm",
+        "weight": "4.25 kg",
+        "included": "54.6 V / 2 A charger"
+      },
+      "keywords": {
+        "primary": "ebike battery 48v 13ah for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "eBike battery 48V 13Ah for sale – 624 Wh"
+    },
+    {
+      "slug": "alpinestars-sm5-solid-helmet",
+      "name": "Alpinestars SM5 Solid Helmet",
+      "shortDescription": "Alpinestars SM5 helmet for sale: motocross helmet with ECE 22.06 & 5-D EPS. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Alpinestars SM5 Solid is the way into the brand's motocross helmets: plain matt black with the shape of the bigger models. Key specifications: Certification ECE 22.06; Material Thermo-injected polymer; Features 5-density EPS, sizes XS–2XL. Five EPS densities absorb light and hard impacts differently, and the shell is made of thermo-injected polymer. That suits first laps on the track as well as trail riding. Manufacturer figures; values may differ by version and model year. We confirm sizes and colours with you before dispatch. Protective gear does not replace safe riding. Order Alpinestars SM5 Solid Helmet from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT).",
+      "legalNotice": "Protective gear – check size and suitability before purchase.",
+      "specs": {
+        "certification": "ECE 22.06",
+        "material": "Thermo-injected polymer",
+        "features": "5-density EPS, sizes XS–2XL"
+      },
+      "keywords": {
+        "primary": "alpinestars sm5 helmet for sale",
+        "secondary": [],
+        "tags": [
+          "alpinestars sm5",
+          "motocross helmet"
+        ]
+      },
+      "metaTitle": "Alpinestars SM5 helmet for sale – Solid"
+    },
+    {
+      "slug": "airoh-twist-3-helmet",
+      "name": "Airoh Twist 3 Helmet",
+      "shortDescription": "Airoh Twist 3 helmet for sale: motocross helmet with ECE 22.06, 1380 g & DD. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Airoh Twist 3 weighs only around 1380 g, so it stays easy on the neck even in long stints. Key specifications: Certification ECE 22.06; Material HRT thermoplastic, 2 shell sizes; Weight 1380 g ± 50 g; Features double-D fastener, emergency cheek-pad release (AEFR). Two shell sizes keep it compact, helpers can pull out the cheek pads after a crash, and the interior is prepared for a Bluetooth unit. Manufacturer figures; values may differ by version and model year. We confirm sizes and colours with you before dispatch. Protective gear does not replace safe riding. Order Airoh Twist 3 Helmet from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT).",
+      "legalNotice": "Protective gear – check size and suitability before purchase.",
+      "specs": {
+        "certification": "ECE 22.06",
+        "material": "HRT thermoplastic, 2 shell sizes",
+        "weight": "1380 g ± 50 g",
+        "features": "double-D fastener, emergency cheek-pad release (AEFR)"
+      },
+      "keywords": {
+        "primary": "airoh twist 3 helmet for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Airoh Twist 3 helmet for sale – ECE 22.06"
+    },
+    {
+      "slug": "bell-mx-10-mips-helmet",
+      "name": "Bell MX-10 MIPS Helmet",
+      "shortDescription": "Bell MX-10 helmet for sale: motocross helmet with MIPS, ECE 22.06 & 1300 g. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Bell MX-10 MIPS combines a polycarbonate shell with the MIPS system, which is designed to reduce rotational forces in angled impacts. Key specifications: Certification ECE 22.06; Material Polycarbonate; Weight 1300 g; Features MIPS, Flying Bridge visor, sizes XS–XXL. The Flying Bridge visor and vents move air across the head, and the removable liner keeps the helmet fresh after dusty days. At around 1300 g it is a light helmet for this price range. Manufacturer figures; values may differ by version and model year. We confirm sizes and colours with you before dispatch. Protective gear does not replace safe riding. Order Bell MX-10 MIPS Helmet from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT).",
+      "legalNotice": "Protective gear – check size and suitability before purchase.",
+      "specs": {
+        "certification": "ECE 22.06",
+        "material": "Polycarbonate",
+        "weight": "1300 g",
+        "features": "MIPS, Flying Bridge visor, sizes XS–XXL"
+      },
+      "keywords": {
+        "primary": "bell mx-10 helmet for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Bell MX-10 helmet for sale – MIPS"
+    },
+    {
+      "slug": "oneal-3srs-solid-helmet",
+      "name": "O'Neal 3SRS Solid Helmet",
+      "shortDescription": "O'Neal 3SRS helmet for sale: motocross helmet with ECE 22.06 & 1320 g. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The O'Neal 3SRS Solid is a budget adult helmet with the current ECE 22.06 approval and comes in plain matt black. Key specifications: Certification ECE 22.06; Material ABS, 2 shell and 2 EPS sizes; Weight 1320 g ± 50 g; Features double-D fastener, Airflaps compatible. Two shell and two EPS sizes give a good fit, the double-D fastener is made for racing and O'Neal Airflaps against goggle fogging can be added. Manufacturer figures; values may differ by version and model year. We confirm sizes and colours with you before dispatch. Protective gear does not replace safe riding. Order O'Neal 3SRS Solid Helmet from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT).",
+      "legalNotice": "Protective gear – check size and suitability before purchase.",
+      "specs": {
+        "certification": "ECE 22.06",
+        "material": "ABS, 2 shell and 2 EPS sizes",
+        "weight": "1320 g ± 50 g",
+        "features": "double-D fastener, Airflaps compatible"
+      },
+      "keywords": {
+        "primary": "oneal 3srs helmet for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "O'Neal 3SRS helmet for sale – ECE 22.06"
+    },
+    {
+      "slug": "fox-v1-youth-helmet",
+      "name": "Fox V1 Youth Helmet",
+      "shortDescription": "Fox V1 Youth helmet for sale: kids motocross helmet with MIPS & ECE 22.06. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Fox V1 Youth is the kids version of the V1 and the right helmet for young riders on kids e-motos and small dirt bikes. Key specifications: Certification ECE 22.06 / DOT; Material Polycarbonate; Features MIPS, breakaway visor. MIPS is fitted as standard and the visor releases in a crash to limit rotational forces. Measure the head before you order and do not buy a size to grow into. Manufacturer figures; values may differ by version and model year. We confirm sizes and colours with you before dispatch. Protective gear does not replace safe riding. Order Fox V1 Youth Helmet from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT).",
+      "legalNotice": "Protective gear – check size and suitability before purchase.",
+      "specs": {
+        "certification": "ECE 22.06 / DOT",
+        "material": "Polycarbonate",
+        "features": "MIPS, breakaway visor"
+      },
+      "keywords": {
+        "primary": "fox v1 youth helmet for sale",
+        "secondary": [],
+        "tags": [
+          "kids motocross helmet"
+        ]
+      },
+      "metaTitle": "Fox V1 Youth helmet for sale – MIPS"
+    },
+    {
+      "slug": "leatt-moto-3-5-junior-helmet-kit",
+      "name": "Leatt Moto 3.5 Junior Helmet Kit",
+      "shortDescription": "Leatt Moto 3.5 Junior helmet for sale: kids motocross helmet with Vizion 3.5 & ECE 22.06. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Leatt Moto 3.5 Junior Kit puts helmet and Vizion 3.5 goggles in one box, colour-matched in red. Key specifications: Certification ECE 22.06 / DOT; Features 360° Turbine Technology, sizes S / M / L. Small turbines from Leatt's 360° Turbine Technology sit inside the shell and are designed to reduce impact and rotational forces. For parents that means one purchase, one fit and no guessing which goggles match. Manufacturer figures; values may differ by version and model year. We confirm sizes and colours with you before dispatch. Protective gear does not replace safe riding. Order Leatt Moto 3.5 Junior Helmet Kit from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT).",
+      "legalNotice": "Protective gear – check size and suitability before purchase.",
+      "specs": {
+        "certification": "ECE 22.06 / DOT",
+        "features": "360° Turbine Technology, sizes S / M / L",
+        "included": "helmet and Vizion 3.5 goggles"
+      },
+      "keywords": {
+        "primary": "leatt moto 3.5 junior helmet for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Leatt Moto 3.5 Junior helmet for sale – Kit"
+    },
+    {
+      "slug": "fox-main-core-goggle",
+      "name": "Fox Main Core Goggle",
+      "shortDescription": "Fox Main Core goggles for sale: motocross goggles with Lexan & EN 1938:2010. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Fox Main Core is the no-fuss everyday goggle for training and trail, here in black with a clear lens. Key specifications: Certification EN 1938:2010; Material Lexan; Features VLS lens system, triple-layer face foam. The Lexan lens swaps via the VLS system and the triple-layer foam absorbs sweat. It meets EN 1938:2010 and fits common motocross helmets. Manufacturer figures; values may differ by version and model year. We confirm sizes and colours with you before dispatch. Protective gear does not replace safe riding. Order Fox Main Core Goggle from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT).",
+      "legalNotice": "Protective gear – check size and suitability before purchase.",
+      "specs": {
+        "certification": "EN 1938:2010",
+        "material": "Lexan",
+        "features": "VLS lens system, triple-layer face foam"
+      },
+      "keywords": {
+        "primary": "fox main core goggles for sale",
+        "secondary": [],
+        "tags": [
+          "motocross goggles"
+        ]
+      },
+      "metaTitle": "Fox Main Core goggles for sale – EN 1938"
+    },
+    {
+      "slug": "fox-youth-main-goggle",
+      "name": "Fox Youth Main Goggle",
+      "shortDescription": "Kids motocross goggles for sale: motocross goggles for kids aged 4 to 14, EN 1938:2010. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "Bright yellow and cut smaller: the Fox Youth Main is made for narrower kids' faces and matches the Fox V1 Youth helmet. Key specifications: Certification EN 1938:2010; Use Kids aged 4 to 14. The strap adjusts, and the clear lens can be replaced once it is scratched after many laps. Manufacturer figures; values may differ by version and model year. We confirm sizes and colours with you before dispatch. Protective gear does not replace safe riding. Order Fox Youth Main Goggle from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT).",
+      "legalNotice": "Protective gear – check size and suitability before purchase.",
+      "specs": {
+        "certification": "EN 1938:2010",
+        "usage": "Kids aged 4 to 14"
+      },
+      "keywords": {
+        "primary": "kids motocross goggles for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Kids motocross goggles for sale – Fox"
+    },
+    {
+      "slug": "leatt-velocity-4-5-iriz-goggle",
+      "name": "Leatt Velocity 4.5 Iriz Goggle",
+      "shortDescription": "Leatt Velocity 4.5 goggles for sale: motocross goggles with Iriz, 170° & EN 1938:2010. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Leatt Velocity 4.5 Iriz brings a mirrored dual lens with an anti-fog inner side and a 170° field of view to the track. Key specifications: Certification EN 1938:2010 · ANSI Z87.1; Features dual anti-fog lens, 170° field of view, 40 mm strap. Leatt tests the lens to the ballistic eyewear standard (ANSI Z87.1), on top of EN 1938:2010. The 40 mm strap with silicone grips the helmet. Manufacturer figures; values may differ by version and model year. We confirm sizes and colours with you before dispatch. Protective gear does not replace safe riding. Order Leatt Velocity 4.5 Iriz Goggle from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT).",
+      "legalNotice": "Protective gear – check size and suitability before purchase.",
+      "specs": {
+        "certification": "EN 1938:2010 · ANSI Z87.1",
+        "features": "dual anti-fog lens, 170° field of view, 40 mm strap"
+      },
+      "keywords": {
+        "primary": "leatt velocity 4.5 goggles for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Leatt Velocity 4.5 goggles for sale – Iriz"
+    },
+    {
+      "slug": "leatt-velocity-6-5-iriz-goggle",
+      "name": "Leatt Velocity 6.5 Iriz Goggle",
+      "shortDescription": "Leatt Velocity 6.5 goggles for sale: motocross goggles with Iriz, Roll-Off & EN 1938. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Leatt Velocity 6.5 Iriz is the race goggle of the series: dual lens, triple foam and prepared for a roll-off system. Key specifications: Certification EN 1938 · ANSI Z87.1-2015; Features dual lens, triple foam, roll-off capable. If you ride in mud, add the roll-off kit and simply pull a fresh film across. Compared with the 4.5, it is the version for riders who race. Manufacturer figures; values may differ by version and model year. We confirm sizes and colours with you before dispatch. Protective gear does not replace safe riding. Order Leatt Velocity 6.5 Iriz Goggle from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT).",
+      "legalNotice": "Protective gear – check size and suitability before purchase.",
+      "specs": {
+        "certification": "EN 1938 · ANSI Z87.1-2015",
+        "features": "dual lens, triple foam, roll-off capable"
+      },
+      "keywords": {
+        "primary": "leatt velocity 6.5 goggles for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Leatt Velocity 6.5 goggles for sale – Iriz"
+    },
+    {
+      "slug": "alpinestars-vision-5-goggle",
+      "name": "Alpinestars Vision 5 Goggle",
+      "shortDescription": "Alpinestars Vision 5 goggles for sale: motocross goggles with Anti-Fog & 100 % UVA. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Alpinestars Vision 5 in Hone red/white sits well even in tight helmet openings thanks to its flexible Polyflex frame. Key specifications: Material Polyflex frame; Features anti-fog lens with 100% UVA protection, 17 mm foam, 45 mm strap. 17 mm of foam seals out dust and the 45 mm strap has silicone on the inside. The colours go with red armour and the SM5 helmet. Manufacturer figures; values may differ by version and model year. We confirm sizes and colours with you before dispatch. Protective gear does not replace safe riding. Order Alpinestars Vision 5 Goggle from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT).",
+      "legalNotice": "Protective gear – check size and suitability before purchase.",
+      "specs": {
+        "material": "Polyflex frame",
+        "features": "anti-fog lens with 100% UVA protection, 17 mm foam, 45 mm strap"
+      },
+      "keywords": {
+        "primary": "alpinestars vision 5 goggles for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Alpinestars Vision 5 goggles for sale – Hone"
+    },
+    {
+      "slug": "revvi-16-plus-kids-e-bike",
+      "name": "Revvi 16\" Plus Kids E-Bike",
+      "shortDescription": "Revvi 16 Plus for sale: light 16-inch e-bike for kids up to 50 kg, private land only. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Revvi 16 Plus is a light kids e-bike with twist throttle and three adjustable speed modes for the first laps in the yard, on grass and on a private track. Key specifications: Battery 36 V, removable; Type / frame Aluminium; Brakes Rear disc brake; Wheels 16\"; Use Rider weight up to 50 kg. Parents choose the mode to match the rider's skill, the battery gives up to one hour of riding and comes out for charging. The seat height adjusts. Ride only with helmet, gloves and supervision. Manufacturer figures; values may differ by version and model year. For use on private land and race tracks only (off-road only). Not permitted under German road-traffic law (StVZO) unless an L1e-B CoC is present. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Revvi 16\" Plus Kids E-Bike from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "For use on private land and race tracks only (off-road only). Not permitted under German road-traffic law (StVZO) unless an L1e-B CoC is present.",
+      "specs": {
+        "battery": "36 V, removable",
+        "frame": "Aluminium",
+        "brakes": "Rear disc brake",
+        "rim": "16\"",
+        "usage": "Rider weight up to 50 kg"
+      },
+      "keywords": {
+        "primary": "revvi 16 plus for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Revvi 16 Plus for sale – Kids E-Bike 36V"
+    },
+    {
+      "slug": "revvi-18-kids-e-bike",
+      "name": "Revvi 18\" Kids E-Bike",
+      "shortDescription": "Revvi 18 for sale: full-suspension 18-inch e-bike for kids aged 8 to 12, off-road only. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "For kids aged 8 to 12 who are outgrowing a 16-inch bike, the Revvi 18 brings a 500 W brushless motor and suspension front and rear. Key specifications: Power 500 W; Battery 36 V; Top speed 15 / 21.5 / 32 km/h (3 modes); Brakes Hydraulic disc brakes; Wheels 18\". Depending on the mode it runs for up to 1 hour 20 minutes and recharges in about 1 hour 50 minutes. Folding MX-style foot pegs and adjustable brake levers ease the step up to a bigger bike. Manufacturer figures; values may differ by version and model year. For use on private land and race tracks only (off-road only). Not permitted under German road-traffic law (StVZO) unless an L1e-B CoC is present. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Revvi 18\" Kids E-Bike from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "For use on private land and race tracks only (off-road only). Not permitted under German road-traffic law (StVZO) unless an L1e-B CoC is present.",
+      "specs": {
+        "power": "500 W",
+        "battery": "36 V",
+        "topSpeed": "15 / 21.5 / 32 km/h (3 modes)",
+        "brakes": "Hydraulic disc brakes",
+        "rim": "18\"",
+        "usage": "Kids aged 8 to 12"
+      },
+      "keywords": {
+        "primary": "revvi 18 for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Revvi 18 for sale – Kids E-Bike"
+    },
+    {
+      "slug": "revvi-20-plus-kids-e-bike",
+      "name": "Revvi 20\" Plus Kids E-Bike",
+      "shortDescription": "Revvi 20 Plus for sale: 48 V off-road bike for young riders up to 75 kg, private land only. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "With 48 V, 1500 W peak and 132 Nm, the Revvi 20 Plus is the brand's strongest 20-inch bike for confident young riders. Key specifications: Power 1000 W / 1500 W Peak; Torque 132 Nm; Battery 48 V / 15 Ah; Top speed 22 / 32 / 43 km/h; Weight 28 kg. An adjustable EXHO air fork works at the front and a Fastace shock with compression and rebound adjustment at the rear. The battery sits protected in the frame and swaps in about a minute, or charges on the bike. Manufacturer figures; values may differ by version and model year. For use on private land and race tracks only (off-road only). Not permitted under German road-traffic law (StVZO) unless an L1e-B CoC is present. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Revvi 20\" Plus Kids E-Bike from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "For use on private land and race tracks only (off-road only). Not permitted under German road-traffic law (StVZO) unless an L1e-B CoC is present.",
+      "specs": {
+        "power": "1000 W / 1500 W Peak",
+        "torque": "132 Nm",
+        "battery": "48 V / 15 Ah",
+        "topSpeed": "22 / 32 / 43 km/h",
+        "weight": "28 kg",
+        "brakes": "Hydraulic disc brakes",
+        "rim": "20\"",
+        "usage": "Rider weight up to 75 kg"
+      },
+      "keywords": {
+        "primary": "revvi 20 plus for sale",
+        "secondary": [],
+        "tags": [
+          "electric dirt bike for kids"
+        ]
+      },
+      "metaTitle": "Revvi 20 Plus for sale – Kids E-Bike 1500 W"
+    },
+    {
+      "slug": "strike-shadow-48v-kids-dirt-bike",
+      "name": "Strike Shadow 48V Kids Dirt Bike",
+      "shortDescription": "Strike Shadow 48V for sale: 3000 W dirt bike for teens and smaller riders, off-road only. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Strike Shadow 48V is the entry version of the Shadow range: low seat, small wheels and 3000 W peak for teens and smaller adults. Key specifications: Power 3000 W Peak; Battery 48 V / 23.4 Ah; Top speed 53–56 km/h; Controller 48 V / 70 A; Suspension Hydraulic fork and shock. Top speed can be tuned down for less experienced riders. A sturdy 420 chain transfers the power, and the EM06 display shows speed and battery level. Manufacturer figures; values may differ by version and model year. For use on private land and race tracks only (off-road only). Not permitted under German road-traffic law (StVZO) unless an L1e-B CoC is present. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Strike Shadow 48V Kids Dirt Bike from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "For use on private land and race tracks only (off-road only). Not permitted under German road-traffic law (StVZO) unless an L1e-B CoC is present.",
+      "specs": {
+        "power": "3000 W Peak",
+        "battery": "48 V / 23.4 Ah",
+        "topSpeed": "53–56 km/h",
+        "controller": "48 V / 70 A",
+        "suspension": "Hydraulic fork and shock",
+        "rim": "14\" / 12\"",
+        "included": "48 V / 6 A charger"
+      },
+      "keywords": {
+        "primary": "strike shadow 48v for sale",
+        "secondary": [],
+        "tags": [
+          "kids electric dirt bike"
+        ]
+      },
+      "metaTitle": "Strike Shadow 48V for sale – 3000 W"
+    },
+    {
+      "slug": "strike-shadow-sx-60v-pit-bike",
+      "name": "Strike Shadow SX 60V Pit Bike",
+      "shortDescription": "Electric motocross for sale: 60 V pit bike with 5000 W for track and private land, off-road only. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Strike Shadow SX fills the gap between a kids dirt bike and a full-size e-motocross machine: 60 V, 5000 W peak and larger 17/14-inch wheels. Key specifications: Power 5000 W Peak; Battery 60 V / 27 Ah; Top speed up to 80 km/h; Controller 60 V / 70 A; Suspension Hydraulic fork and shock. If you want more, we also stock the Shadow with 72 V and 7 kW. The SX stays easier to handle and suits pit-bike tracks, training grounds and your own land. Manufacturer figures; values may differ by version and model year. For use on private land and race tracks only (off-road only). Not permitted under German road-traffic law (StVZO) unless an L1e-B CoC is present. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Strike Shadow SX 60V Pit Bike from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "For use on private land and race tracks only (off-road only). Not permitted under German road-traffic law (StVZO) unless an L1e-B CoC is present.",
+      "specs": {
+        "power": "5000 W Peak",
+        "battery": "60 V / 27 Ah",
+        "topSpeed": "up to 80 km/h",
+        "controller": "60 V / 70 A",
+        "suspension": "Hydraulic fork and shock",
+        "rim": "70/100-17 · 90/100-14",
+        "included": "60 V / 6 A charger"
+      },
+      "keywords": {
+        "primary": "electric motocross for sale",
+        "secondary": [],
+        "tags": [
+          "electric pit bike"
+        ]
+      },
+      "metaTitle": "Electric motocross for sale – Shadow SX"
+    },
+    {
+      "slug": "cube-nuroad-hybrid",
+      "name": "Cube Nuroad Hybrid C:62 SLX 400X FE",
+      "shortDescription": "Cube Nuroad Hybrid for sale: carbon gravel e-bike with Bosch SX motor at just 14.9 kg. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Cube Nuroad Hybrid is a gravel e-bike with a C:62 SLX carbon frame that, at 14.9 kg, rides almost like a bike without a motor. Key specifications: Motor Bosch Performance SX; Torque 60 Nm; Battery 400 Wh; Top speed 25 km/h; Weight 14.9 kg. The Bosch Performance SX assists with 60 Nm up to 25 km/h and fades out quietly above that. The FE build adds mudguards and lights for the commute, and shifting is electronic with Shimano GRX Di2. Manufacturer figures; values may differ by version and model year. Classification as a pedelec under EN 15194:2017+A1:2024 (250 W, 25 km/h) applies only to the respective EU version. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Cube Nuroad Hybrid C:62 SLX 400X FE from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT).",
+      "legalNotice": "Pedelec classification under EN 15194:2017+A1:2024 (250 W, 25 km/h) applies only to the matching EU version. More powerful versions: private land and race tracks only (off-road only); not permitted under StVZO unless an L1e-B CoC is present.",
+      "specs": {
+        "motor": "Bosch Performance SX",
+        "torque": "60 Nm",
+        "battery": "400 Wh",
+        "topSpeed": "25 km/h",
+        "weight": "14.9 kg",
+        "frame": "Carbon",
+        "features": "Shimano GRX Di2"
+      },
+      "keywords": {
+        "primary": "cube nuroad hybrid for sale",
+        "secondary": [],
+        "tags": []
+      },
+      "metaTitle": "Cube Nuroad Hybrid for sale – C:62 SLX"
+    },
+    {
+      "slug": "engwe-n1-pro",
+      "name": "ENGWE N1 Pro",
+      "shortDescription": "ENGWE N1 Pro for sale: carbon city bike with 250 W mid-drive, 80 Nm and 19 kg. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The ENGWE N1 Pro combines a carbon frame with a 250 W, 80 Nm Ananda mid-drive in a city bike that weighs just 19 kg. Key specifications: Power 250 W; Torque 80 Nm; Battery 36 V · 10 Ah · 360 Wh; Range up to 100 km; Top speed 25 km/h. The 36 V, 360 Wh battery is full again in 1.5 to 2 hours. The maker states a rider height of 165 to 189 cm and a 120 kg payload, with seven Shimano gears. Manufacturer figures; values may differ by version and model year. Classification as a pedelec under EN 15194:2017+A1:2024 (250 W, 25 km/h) applies only to the respective EU version. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order ENGWE N1 Pro from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT).",
+      "legalNotice": "Pedelec classification under EN 15194:2017+A1:2024 (250 W, 25 km/h) applies only to the matching EU version. More powerful versions: private land and race tracks only (off-road only); not permitted under StVZO unless an L1e-B CoC is present.",
+      "specs": {
+        "power": "250 W",
+        "torque": "80 Nm",
+        "battery": "36 V · 10 Ah · 360 Wh",
+        "range": "up to 100 km",
+        "topSpeed": "25 km/h",
+        "weight": "19 kg",
+        "frame": "Carbon",
+        "brakes": "Hydraulic disc brakes",
+        "rim": "700 × 42C"
+      },
+      "keywords": {
+        "primary": "engwe n1 pro for sale",
+        "secondary": [],
+        "tags": [
+          "engwe n1 pro"
+        ]
+      },
+      "metaTitle": "ENGWE N1 Pro for sale – Carbon E-Bike 19 kg"
+    },
+    {
+      "slug": "fiido-c11-pro",
+      "name": "Fiido C11 Pro",
+      "shortDescription": "Fiido C11 Pro for sale: step-through city bike with 250 W and up to 104 km of range. Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "The Fiido C11 Pro is a step-through city bike whose Mivice torque sensor matches the assistance to how hard you pedal. Key specifications: Power 250 W; Torque 55 Nm; Battery 48 V · 499.2 Wh; Range up to 104 km; Top speed 25 km/h. It has hydraulic disc brakes and a seven-speed drivetrain, is protected to IP54, carries 120 kg and, according to the maker, fits riders from 155 to 195 cm. Manufacturer figures; values may differ by version and model year. Classification as a pedelec under EN 15194:2017+A1:2024 (250 W, 25 km/h) applies only to the respective EU version. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Fiido C11 Pro from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT).",
+      "legalNotice": "Pedelec classification under EN 15194:2017+A1:2024 (250 W, 25 km/h) applies only to the matching EU version. More powerful versions: private land and race tracks only (off-road only); not permitted under StVZO unless an L1e-B CoC is present.",
+      "specs": {
+        "power": "250 W",
+        "torque": "55 Nm",
+        "battery": "48 V · 499.2 Wh",
+        "range": "up to 104 km",
+        "topSpeed": "25 km/h",
+        "weight": "24.5 kg",
+        "frame": "City",
+        "brakes": "Hydraulic disc brakes",
+        "sensor": "Torque sensor"
+      },
+      "keywords": {
+        "primary": "fiido c11 pro for sale",
+        "secondary": [],
+        "tags": [
+          "fiido c11 pro"
+        ]
+      },
+      "metaTitle": "Fiido C11 Pro for sale – City E-Bike 499 Wh"
+    },
+    {
+      "slug": "bafang-bbs01-36v-kit-mit-akku",
+      "name": "Bafang BBS01 Conversion Kit 36V with 20Ah Battery",
+      "shortDescription": "eBike conversion kit 250W: 250 W mid-drive conversion kit with matching 36 V battery (720 Wh). Buy at E-MOTO Europe – shipping EU, Switzerland & UK.",
+      "description": "This bundle has what you need to convert an ordinary bicycle: the Bafang BBS01 mid-drive and our 36 V downtube battery with 20 Ah and LG M50L cells. Key specifications: Power 250 W; Torque 80 Nm; Voltage 36 V; Battery LG M50L · 20 Ah · 720 Wh; Motor Mid-drive. Motor and battery are matched, and the 42 V charger and mounting rail with XT60 lead are included. Check the bottom-bracket width and the space in the frame triangle before you buy; we are happy to help. Manufacturer figures; values may differ by version and model year. Pedelec classification under EN 15194:2017+A1:2024 (250 W, 25 km/h) depends on the chosen configuration. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Bafang BBS01 Conversion Kit 36V with 20Ah Battery from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling. Pedelec classification under EN 15194:2017+A1:2024 (250 W, 25 km/h) applies only to a matching configuration. More powerful configurations: private land and race tracks only (off-road only); not permitted under StVZO unless an L1e-B CoC is present.",
+      "specs": {
+        "power": "250 W",
+        "torque": "80 Nm",
+        "voltage": "36 V",
+        "battery": "LG M50L · 20 Ah · 720 Wh",
+        "motor": "Mid-drive"
+      },
+      "keywords": {
+        "primary": "ebike conversion kit 250w",
+        "secondary": [],
+        "tags": [
+          "bafang conversion kit"
+        ]
+      },
+      "metaTitle": "eBike conversion kit 250W – Bafang BBS01"
+    },
+    {
+      "slug": "bafang-bbs02-48v-kit-mit-akku",
+      "name": "Bafang BBS02 Conversion Kit 48V with 20Ah Battery",
+      "shortDescription": "Bafang BBS02 kit with battery for sale: 750 W mid-drive conversion kit with 48 V battery (960 Wh), off-road only. Ships to the EU, CH & UK.",
+      "description": "For conversions with far more push, this bundle pairs the Bafang BBS02 with 750 W and 120 Nm with our 48 V battery with 20 Ah. Key specifications: Power 750 W; Torque 120 Nm; Voltage 48 V; Battery LG M50L · 20 Ah · 960 Wh; Motor Mid-drive. The battery supplies 50 A continuous, more than the BBS02 draws, and the 54.6 V charger and mounting rail with XT60 lead are included. At 750 W, a bike converted this way is not a pedelec. Manufacturer figures; values may differ by version and model year. For use on private land and race tracks only (off-road only). Not permitted under German road-traffic law (StVZO) unless an L1e-B CoC is present. Hazardous-goods transport under ADR Class 9 (UN 3480 / UN 3481). Order Bafang BBS02 Conversion Kit 48V with 20Ah Battery from E-MOTO Europe with delivery to Germany, all EU-27 countries, Switzerland and the United Kingdom. Pay by SEPA transfer, Klarna, iDEAL, BLIK or crypto (5% off with BTC and USDT). Delivery is by freight carrier with tail lift.",
+      "legalNotice": "ADR Class 9 dangerous goods (UN 3480 / UN 3481) – freight shipping with hazard labelling. For use on private land and race tracks only (off-road only). Not permitted under German road-traffic law (StVZO) unless an L1e-B CoC is present.",
+      "specs": {
+        "power": "750 W",
+        "torque": "120 Nm",
+        "voltage": "48 V",
+        "battery": "LG M50L · 20 Ah · 960 Wh",
+        "motor": "Mid-drive"
+      },
+      "keywords": {
+        "primary": "bafang bbs02 kit with battery for sale",
+        "secondary": [],
+        "tags": [
+          "mid drive conversion kit"
+        ]
+      },
+      "metaTitle": "Bafang BBS02 kit with battery for sale"
     }
   ],
   "posts": [

@@ -71,3 +71,65 @@ own, so their photos show the same kind of hardware. If supplier photos of the a
 24 Dec 2026: 40 photos for the 20 new batteries, chargers and parts (product-149 to product-168) were added. Each was
 cleaned to white where needed, trimmed, centred on a white 1200×900 canvas and saved as WebP under 145 KB. The
 border-whiteness scan found 0 files below 90 % white.
+
+25 Dec 2026: 112 photos for the 56 gap products (product-169 to product-224), two per product (`<slug>.webp`, `<slug>-2.webp`),
+cleaned to white, centred on a white canvas and saved as WebP:
+
+| Product | Photo source |
+|---|---|
+| ewatt-akku-81v-45ah-sur-ron-light-bee | elmox.de |
+| e-ride-pro-ss-akku-72v-50ah | revrides.com |
+| e-ride-pro-ladegeraet-72v | innercityscooters.com |
+| segway-x260-akku-60v-32ah | segway.la |
+| segway-x260-ladegeraet-67v-10a | segway.la |
+| talaria-mx5-ladegeraet-72v-15a | cmpoparts.com |
+| talaria-komodo-akku-97v-45ah | cmpoparts.com |
+| stark-varg-ladegeraet-3-3kw | starkfuture.com |
+| zero-fx-power-pack-3-6kwh | Zero Motorcycles dealer shop |
+| bosch-powertube-625-horizontal | bike-discount.de |
+| bosch-powertube-750-horizontal | bike-discount.de |
+| bosch-powerpack-545-frame | bike-discount.de |
+| bosch-powerpack-800-frame | bike-discount.de |
+| bosch-powerpack-500-frame | bike-discount.de |
+| bosch-powermore-250 | Bosch dealer shop |
+| bosch-4a-charger | bike-discount.de |
+| shimano-bt-e8036-akku-630wh | bike-discount.de |
+| shimano-bt-e8020-akku-504wh | bike-discount.de |
+| shimano-ec-e6002-ladegeraet | bike-discount.de |
+| engwe-akku-48v-16ah-ep-2-pro-engine | engwe-bikes-eu.com |
+| engwe-l20-akku-48v-13ah | engwe-bikes-eu.com |
+| engwe-m20-akku-48v-13ah | engwe-bikes-eu.com |
+| engwe-e26-akku-48v-16ah | engwe-bikes-eu.com |
+| engwe-t14-akku-48v-10ah | engwe-bikes-eu.com |
+| engwe-ladegeraet-48v-2a | engwe-bikes-eu.com |
+| fiido-c11-akku-499wh | innercityscooters.com |
+| fiido-m1-pro-akku-48v | eu.fiido.com |
+| fiido-titan-akku-48v | eu.fiido.com |
+| fiido-c21-air-range-extender-akku | eu.fiido.com |
+| ado-air-akku-36v-9-6ah | ADO spare-parts shop |
+| himiway-zebra-d5-akku-48v-20ah | himiwaybike.com |
+| himiway-cruiser-akku-48v-17-5ah | himiwaybike.com |
+| e-bike-ladegeraet-58-8v-52v-akku | uppbattery.com |
+| ladegeraet-67-2v-3a-60v-akku | uppbattery.com |
+| e-bike-akku-48v-13ah-unterrohr | uppbattery.com |
+| alpinestars-sm5-solid-helmet | motostorm.it, eu.alpinestars.com |
+| airoh-twist-3-helmet | motostorm.it |
+| bell-mx-10-mips-helmet | motostorm.it |
+| oneal-3srs-solid-helmet | motostorm.it |
+| fox-v1-youth-helmet | motostorm.it |
+| leatt-moto-3-5-junior-helmet-kit | motostorm.it |
+| fox-main-core-goggle | bike-discount.de, motostorm.it |
+| fox-youth-main-goggle | bike-discount.de, motostorm.it |
+| leatt-velocity-4-5-iriz-goggle | motostorm.it |
+| leatt-velocity-6-5-iriz-goggle | motostorm.it |
+| alpinestars-vision-5-goggle | motostorm.it |
+| revvi-16-plus-kids-e-bike | innercityscooters.com |
+| revvi-18-kids-e-bike | innercityscooters.com |
+| revvi-20-plus-kids-e-bike | innercityscooters.com |
+| strike-shadow-48v-kids-dirt-bike | revrides.com |
+| strike-shadow-sx-60v-pit-bike | revrides.com |
+| cube-nuroad-hybrid | lucky-bike.de |
+| engwe-n1-pro | engwe-bikes-eu.com |
+| fiido-c11-pro | eu.fiido.com |
+| bafang-bbs01-36v-kit-mit-akku | shop photos of the kit and the battery, combined |
+| bafang-bbs02-48v-kit-mit-akku | shop photos of the kit and the battery, combined |
