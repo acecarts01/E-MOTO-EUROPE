@@ -25,7 +25,8 @@ export const SITE = {
   primaryColor: '#FF3B30',
   darkColor: '#09090c',
   accentColor: '#00F0FF',
-  gscVerification: 'GSC-EMOTO-EU-2026-VERIFIED',
+  gscVerification: 'kvOCgHddsRgMFlGjlgWY5V9VzAH0RoxRLh68aPTM-54',
+  bingVerification: '514C36E83C926BAA61A7279458CA6142',
   indexNowKey: 'emotoeurope2026indexnowkey',
   cartKey: 'emoto-cart',
 }

@@ -24,7 +24,7 @@ Never hand-edit generated files (llms.txt, .well-known/*, vercel.json) — edit 
 ## Live placeholders & Environment
 - Domain: emoto-europe.com
 - Webhooks: ZOHO_CONTACT_WEBHOOK_URL, ZOHO_ORDER_WEBHOOK_URL, ZOHO_WHOLESALE_WEBHOOK_URL
-- GSC verification: GSC-EMOTO-EU-2026-VERIFIED
+- GSC verification: kvOCgHddsRgMFlGjlgWY5V9VzAH0RoxRLh68aPTM-54 (Bing: 514C36E83C926BAA61A7279458CA6142)
 - IndexNow key: emotoeurope2026indexnowkey
 
 ## Brand facts (only these are true — never invent more)

@@ -28,6 +28,7 @@ export const metadata: Metadata = {
   },
   other: {
     'google-site-verification': SITE.gscVerification,
+    'msvalidate.01': SITE.bingVerification,
     'indexnow': SITE.indexNowKey,
   },
 };
