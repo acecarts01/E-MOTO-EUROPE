@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { useCart } from '@/src/lib/cart-context';
 import { SHOP, SITE, CONTACT } from '@/src/config/site-client';
+import { isOffroad } from '@/src/lib/road-status';
 import {
   X,
   Plus,
@@ -158,7 +159,7 @@ export function CartDrawer() {
             <button
               type="button"
               onClick={closeCart}
-              className="p-1.5 text-slate-400 hover:text-white hover:bg-[#202229] rounded-md transition-colors"
+              className="p-2.5 text-slate-400 hover:text-white hover:bg-[#202229] rounded-md transition-colors"
               aria-label={t.a11y?.closeCart || 'Close cart'}
             >
               <X className="w-5 h-5" />
@@ -231,8 +232,10 @@ export function CartDrawer() {
                       <div className="text-[11px] font-mono text-slate-400 mt-0.5">
                         {item.isStVZO ? (
                           <span className="text-emerald-400 font-semibold">EN 15194 Pedelec</span>
-                        ) : (
+                        ) : isOffroad(item) ? (
                           <span className="text-amber-400 font-semibold">{(t as any).ui?.statusOffroad}</span>
+                        ) : (
+                          <span className="text-[#7FA8FF] font-semibold">{item.categoryName}</span>
                         )}
                       </div>
                       <div className="text-xs font-extrabold text-[#7FA8FF] font-mono mt-1">
@@ -245,7 +248,7 @@ export function CartDrawer() {
                           <button
                             type="button"
                             onClick={() => updateQuantity(item.slug, -1)}
-                            className="p-1 hover:text-[#7FA8FF] transition-colors"
+                            className="p-2.5 hover:text-[#7FA8FF] transition-colors"
                             aria-label={((t.cart as any).qtyDec || 'Decrease quantity of {name}').replace('{name}', item.name)}
                           >
                             <Minus className="w-3 h-3" />
@@ -254,7 +257,7 @@ export function CartDrawer() {
                           <button
                             type="button"
                             onClick={() => updateQuantity(item.slug, 1)}
-                            className="p-1 hover:text-[#7FA8FF] transition-colors"
+                            className="p-2.5 hover:text-[#7FA8FF] transition-colors"
                             aria-label={((t.cart as any).qtyInc || 'Increase quantity of {name}').replace('{name}', item.name)}
                           >
                             <Plus className="w-3 h-3" />

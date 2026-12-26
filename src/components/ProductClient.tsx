@@ -4,6 +4,7 @@ import React from 'react';
 import { Link } from '@/src/i18n/routing';
 import { SHOP, PRODUCTS, POSTS } from '@/src/config/site-client';
 import { SmartImage } from '@/src/components/SmartImage';
+import { isOffroad } from '@/src/lib/road-status';
 import { useI18n } from '@/src/lib/cart-context';
 import { ProductAddToCart } from '@/app/[locale]/shop/[category]/[slug]/ProductAddToCart';
 import {
@@ -62,7 +63,7 @@ export function ProductClient({ slug, related }: { slug: string; related: string
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Breadcrumbs */}
-        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-400 flex items-center gap-1.5 mb-8">
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="crumbs text-xs font-mono text-slate-400 flex items-center gap-1.5 mb-8">
           <Link href="/" className="hover:text-white transition-colors">
             {t.nav?.home || 'Home'}
           </Link>
@@ -90,7 +91,7 @@ export function ProductClient({ slug, related }: { slug: string; related: string
                 aspectRatio="4/3"
               />
               <div className="absolute top-4 left-4 bg-[#285FE8] text-white text-xs font-mono font-bold px-3 py-1 rounded shadow-lg">
-                {product.badge}
+                {(t.shopPage as any)?.badges?.[product.badge] || product.badge}
               </div>
             </div>
 
@@ -119,6 +120,11 @@ export function ProductClient({ slug, related }: { slug: string; related: string
                     <ShieldCheck className="w-5 h-5 text-emerald-400" />
                     <span className="text-emerald-400 uppercase tracking-wider">{t.shopPage?.filterStVZOOnly || 'Pedelec-konform nach EN 15194'}</span>
                   </>
+                ) : !isOffroad(product) ? (
+                  <>
+                    <ShieldCheck className="w-5 h-5 shrink-0 text-[#7FA8FF]" />
+                    <span className="text-[#7FA8FF] uppercase tracking-wider">{categoryName}</span>
+                  </>
                 ) : (
                   <>
                     <AlertTriangle className="w-5 h-5 text-amber-400" />
@@ -129,9 +135,9 @@ export function ProductClient({ slug, related }: { slug: string; related: string
               <p className="text-xs text-slate-300 leading-relaxed font-sans relative z-10">
                 {product.legalNotice}
               </p>
-              <div className="text-[10px] text-slate-400 font-mono pt-1 relative z-10 border-t border-white/5 mt-2 flex justify-between items-center">
+              <div className="text-[10px] text-slate-400 font-mono pt-1 relative z-10 border-t border-white/5 mt-2 flex flex-wrap justify-between items-center gap-x-4">
                 <span>{t.product?.legalNotice || 'Rechtlicher Status'}</span>
-                <span>{product.isStVZO ? 'EN 15194 / § 63a StVZO' : 'Track / Off-Road Only'}</span>
+                {product.isStVZO ? <span>EN 15194 / § 63a StVZO</span> : isOffroad(product) ? <span>{(t as any).ui?.statusOffroad || 'Off-Road only'}</span> : null}
               </div>
             </div>
           </div>
@@ -214,7 +220,7 @@ export function ProductClient({ slug, related }: { slug: string; related: string
                   </div>
                 ))}
                 <div className="py-2.5 flex justify-between gap-6">
-                  <span className="text-slate-400 uppercase tracking-tighter">{((t as any).ui?.u20 ?? 'Warranty')}:</span>
+                  <span className="text-slate-400 uppercase tracking-tighter shrink-0">{((t as any).ui?.u20 ?? 'Warranty')}:</span>
                   <span className="text-white text-right font-semibold">{t.product?.warranty || '24 Monate'}</span>
                 </div>
               </div>
@@ -255,11 +261,11 @@ export function ProductClient({ slug, related }: { slug: string; related: string
         {/* Related Products Section */}
         {relatedProducts.length > 0 && (
           <div className="mt-20 space-y-8">
-            <div className="flex items-center justify-between">
+            <div className="flex flex-wrap items-center justify-between gap-x-4">
               <h2 className="text-xl font-bold text-white font-mono uppercase tracking-tight">
                 {t.product?.relatedProducts || 'Passende Komponenten'}
               </h2>
-              <Link href="/shop" className="text-xs font-mono text-[#FFB020] hover:underline uppercase font-bold tracking-wider">
+              <Link href="/shop" className="inline-block shrink-0 py-2 text-xs font-mono text-[#FFB020] hover:underline uppercase font-bold tracking-wider">
                 {t.bestsellersSection?.viewAll || 'Zum Shop →'}
               </Link>
             </div>
@@ -280,7 +286,7 @@ export function ProductClient({ slug, related }: { slug: string; related: string
                   </div>
                   <div className="min-w-0 flex-1 flex flex-col justify-between py-1">
                     <div>
-                      <div className="text-[9px] font-mono text-slate-400 uppercase tracking-widest mb-1">
+                      <div className="text-[11px] font-mono text-slate-400 uppercase tracking-widest mb-1">
                         {rel.categoryName}
                       </div>
                       <h3 className="text-sm font-bold text-white group-hover:text-[#7FA8FF] transition-colors line-clamp-2 leading-snug font-mono">
@@ -289,7 +295,7 @@ export function ProductClient({ slug, related }: { slug: string; related: string
                     </div>
                     <div className="flex items-baseline justify-between mt-2">
                       <span className="text-sm font-bold text-white font-mono">€{rel.price.toFixed(2)}</span>
-                      <span className="text-[9px] font-mono text-[#FFB020] font-bold uppercase tracking-widest">{t.shopPage?.details || 'Details'} →</span>
+                      <span className="text-[11px] font-mono text-[#FFB020] font-bold uppercase tracking-widest">{t.shopPage?.details || 'Details'} →</span>
                     </div>
                   </div>
                 </Link>

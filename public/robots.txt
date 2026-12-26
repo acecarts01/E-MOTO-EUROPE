@@ -129,7 +129,7 @@ User-agent: Scrapy
 Disallow: /
 
 Sitemap: https://emoto-europe.com/sitemap.xml
-Agentmap: https://emoto-europe.com/.well-known/ai-catalog.json
+# Agent map: https://emoto-europe.com/.well-known/ard.json
 
 # Agent-readable resources
 # llms.txt: https://emoto-europe.com/llms.txt

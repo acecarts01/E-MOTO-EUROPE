@@ -75,7 +75,7 @@ ${TRAINING_BOTS.map((b) => `User-agent: ${b}`).join('\n')}
 Disallow: /
 
 Sitemap: ${BASE_URL}/sitemap.xml
-Agentmap: ${BASE_URL}/.well-known/ai-catalog.json
+# Agent map: ${BASE_URL}/.well-known/ard.json
 
 # Agent-readable resources
 # llms.txt: ${BASE_URL}/llms.txt
@@ -563,7 +563,7 @@ const vercelJson = {
         { key: "Permissions-Policy", value: "geolocation=(), microphone=(), camera=()" },
         { key: "Content-Security-Policy", value: "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https:; font-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self';" },
         { key: "X-Robots-Tag", value: "Bingbot: ai-training:disallow" },
-        { key: "Link", value: `</.well-known/api-catalog>; rel="api-catalog", </.well-known/agent-skills/index.json>; rel="describedby", </.well-known/ai-catalog.json>; rel="ai-catalog", </llms.txt>; rel="describedby", </.well-known/mcp/server-card.json>; rel="service-desc", </auth.md>; rel="auth", </.well-known/openid-configuration>; rel="openid-configuration"` }
+        { key: "Link", value: `</.well-known/api-catalog>; rel="api-catalog", </.well-known/agent-skills/index.json>; rel="describedby", </.well-known/ard.json>; rel="ard", </.well-known/ai-catalog.json>; rel="ai-catalog", </llms.txt>; rel="describedby", </.well-known/mcp/server-card.json>; rel="service-desc", </auth.md>; rel="auth", </.well-known/openid-configuration>; rel="openid-configuration"` }
       ]
     },
     { source: "/fonts/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] },
@@ -577,6 +577,7 @@ const vercelJson = {
     { source: "/.well-known/acp.json", headers: [{ key: "Content-Type", value: "application/json" }, { key: "Access-Control-Allow-Origin", value: "*" }] },
     { source: "/.well-known/ucp", headers: [{ key: "Content-Type", value: "application/json" }, { key: "Access-Control-Allow-Origin", value: "*" }] },
     { source: "/.well-known/ai-catalog.json", headers: [{ key: "Content-Type", value: "application/ai-catalog+json" }, { key: "Access-Control-Allow-Origin", value: "*" }] },
+    { source: "/.well-known/ard.json", headers: [{ key: "Content-Type", value: "application/json" }, { key: "Access-Control-Allow-Origin", value: "*" }] },
     { source: "/.well-known/poppy.json", headers: [{ key: "Content-Type", value: "application/json" }, { key: "Access-Control-Allow-Origin", value: "*" }] },
     { source: "/.well-known/security.txt", headers: [{ key: "Content-Type", value: "text/plain; charset=utf-8" }] },
     { source: "/auth.md", headers: [{ key: "Content-Type", value: "text/markdown; charset=utf-8" }, { key: "Access-Control-Allow-Origin", value: "*" }] },
@@ -609,6 +610,7 @@ fs.writeFileSync(path.join(wellKnownDir, 'openid-configuration'), JSON.stringify
 fs.writeFileSync(path.join(wellKnownDir, 'acp.json'), JSON.stringify(acpJson, null, 2), 'utf8');
 fs.writeFileSync(path.join(wellKnownDir, 'ucp'), JSON.stringify(ucpJson, null, 2), 'utf8');
 fs.writeFileSync(path.join(wellKnownDir, 'ai-catalog.json'), JSON.stringify(aiCatalog, null, 2), 'utf8');
+fs.writeFileSync(path.join(wellKnownDir, 'ard.json'), JSON.stringify(aiCatalog, null, 2), 'utf8'); // current ARD location; ai-catalog.json stays for older clients
 fs.writeFileSync(path.join(wellKnownDir, 'poppy.json'), JSON.stringify(poppyJson, null, 2), 'utf8');
 fs.writeFileSync(path.join(wellKnownDir, 'security.txt'), securityTxt, 'utf8');
 for (const d of skillDocs) {

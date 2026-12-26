@@ -198,7 +198,32 @@
     "addToCart": "Do Košíku",
     "addedToCart": "V Košíku",
     "details": "Detaily",
-    "cryptoPrice": "Crypto Cena"
+    "cryptoPrice": "Crypto Cena",
+    "browser": {
+      "filters": "Filtry",
+      "category": "Kategorie",
+      "brand": "Značka",
+      "price": "Cena",
+      "legal": "Homologace",
+      "reset": "Zrušit filtry",
+      "show": "Zobrazit produkty ({n})",
+      "range": "{from}–{to} z {n} produktů",
+      "none": "Nenalezeny žádné produkty. Upravte filtry.",
+      "prev": "Zpět",
+      "next": "Další",
+      "page": "Strana {n}",
+      "pages": "Strany",
+      "close": "Zavřít filtry",
+      "allBrands": "Zobrazit všechny značky",
+      "fewer": "Zobrazit méně",
+      "allPrices": "Všechny ceny"
+    },
+    "badges": {
+      "Modell 2026": "Model 2026",
+      "Sofort lieferbar": "Skladem",
+      "Pedelec-konform EN 15194": "Pedelec EN 15194",
+      "KTM Fahrrad": "KTM Bikes"
+    }
   },
   "product": {
     "specs": "Technické specifikace",
@@ -1568,7 +1593,7 @@
           "engwe ep-2 pro hmotnost"
         ]
       },
-      "metaTitle": "ENGWE EP-2 Pro ep-2 cena"
+      "metaTitle": "ENGWE EP-2 Pro cena – 250 W / 624 Wh"
     },
     {
       "slug": "engwe-ep-2-boost",
@@ -1604,7 +1629,7 @@
           "engwe ep-2 boost hmotnost"
         ]
       },
-      "metaTitle": "ENGWE EP-2 Boost ep-2 cena"
+      "metaTitle": "ENGWE EP-2 Boost cena – 250 W / 624 Wh"
     },
     {
       "slug": "engwe-l20",
@@ -2103,7 +2128,7 @@
           "fiido x hmotnost"
         ]
       },
-      "metaTitle": "Fiido X cena"
+      "metaTitle": "Fiido X cena – 250 W / 370–614 Wh"
     },
     {
       "slug": "fiido-air",
@@ -2244,7 +2269,7 @@
           "ado a20 hmotnost"
         ]
       },
-      "metaTitle": "ADO A20 cena"
+      "metaTitle": "ADO A20 cena – 250 W / 36 V / 10,4 Ah"
     },
     {
       "slug": "eleglide-m1-plus",
@@ -2906,7 +2931,7 @@
           "haibike sduro hmotnost"
         ]
       },
-      "metaTitle": "Haibike Sduro"
+      "metaTitle": "Haibike Sduro – 250 W / 500 Wh"
     },
     {
       "slug": "haibike-hardseven",
@@ -2976,7 +3001,7 @@
           "haibike nduro hmotnost"
         ]
       },
-      "metaTitle": "Haibike Nduro"
+      "metaTitle": "Haibike Nduro – 250 W / 720 Wh"
     },
     {
       "slug": "haibike-alltrack",
@@ -3017,7 +3042,7 @@
       "slug": "bafang-bbs02-mid-drive-kit",
       "name": "Bafang BBS02 Mid-Drive Kit",
       "shortDescription": "Bafang BBS02 Mid-Drive Kit – pohonná komponenta pro elektrokola (Výkon 750 W). Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
-      "description": "Bafang BBS02 Mid-Drive Kit je pohonná komponenta pro přestavbu a vylepšení elektrokol – osvědčená technologie. Hlavní technické údaje: Výkon 750 W; Točivý moment 120 Nm; Napětí 48 V; Typ / rám Středový motor. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) závisí na zvolené konfiguraci. Objednejte Bafang BBS02 Mid-Drive Kit u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
+      "description": "Bafang BBS02 je nejuniverzálnější středový motor značky: 750 W a 120 Nm stačí pro cestovní kola, nákladní kola i dlouhá stoupání. Nahrazuje původní středovou osu a zadní převody zůstávají funkční. Hlavní technické údaje: Výkon 750 W; Točivý moment 120 Nm; Napětí 48 V; Typ / rám Středový motor. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) závisí na zvolené konfiguraci. Objednejte Bafang BBS02 Mid-Drive Kit u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
       "legalNotice": "Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) jen při odpovídající konfiguraci. Výkonnější konfigurace: pouze soukromé pozemky a tratě (off-road); není povoleno v rozsahu StVZO (pokud není CoC L1e-B).",
       "specs": {
         "power": "750 W",
@@ -3050,7 +3075,7 @@
       "slug": "bafang-bbshd-mid-drive-kit",
       "name": "Bafang BBSHD Mid-Drive Kit",
       "shortDescription": "Bafang BBSHD Mid-Drive Kit – pohonná komponenta pro elektrokola (Výkon 1000 W). Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
-      "description": "Bafang BBSHD Mid-Drive Kit je pohonná komponenta pro přestavbu a vylepšení elektrokol – osvědčená technologie. Hlavní technické údaje: Výkon 1000 W; Točivý moment 160 Nm; Napětí 48 V; Typ / rám Středový motor. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) závisí na zvolené konfiguraci. Objednejte Bafang BBSHD Mid-Drive Kit u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
+      "description": "Bafang BBSHD je nejsilnější přestavbový motor řady BBS: 1000 W a 160 Nm pro těžká kola a strmé cesty na soukromém pozemku. Je větší a těžší než BBS02, lépe však zvládá trvalou zátěž. Hlavní technické údaje: Výkon 1000 W; Točivý moment 160 Nm; Napětí 48 V; Typ / rám Středový motor. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) závisí na zvolené konfiguraci. Objednejte Bafang BBSHD Mid-Drive Kit u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
       "legalNotice": "Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) jen při odpovídající konfiguraci. Výkonnější konfigurace: pouze soukromé pozemky a tratě (off-road); není povoleno v rozsahu StVZO (pokud není CoC L1e-B).",
       "specs": {
         "power": "1000 W",
@@ -3083,7 +3108,7 @@
       "slug": "bafang-bbs01-mid-drive-kit",
       "name": "Bafang BBS01 Mid-Drive Kit",
       "shortDescription": "Bafang BBS01 Mid-Drive Kit – pohonná komponenta pro elektrokola (Výkon 250 W). Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
-      "description": "Bafang BBS01 Mid-Drive Kit je pohonná komponenta pro přestavbu a vylepšení elektrokol – osvědčená technologie. Hlavní technické údaje: Výkon 250 W; Točivý moment 80 Nm; Napětí 36 / 48 V; Typ / rám Středový motor. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) závisí na zvolené konfiguraci. Objednejte Bafang BBS01 Mid-Drive Kit u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
+      "description": "Bafang BBS01 je nejmenší středový motor řady BBS, v tomto provedení se jmenovitým výkonem 250 W. Hodí se na městská a treková kola, kde je rovnoměrná podpora důležitější než maximální síla. Hlavní technické údaje: Výkon 250 W; Točivý moment 80 Nm; Napětí 36 / 48 V; Typ / rám Středový motor. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) závisí na zvolené konfiguraci. Objednejte Bafang BBS01 Mid-Drive Kit u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
       "legalNotice": "Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) jen při odpovídající konfiguraci. Výkonnější konfigurace: pouze soukromé pozemky a tratě (off-road); není povoleno v rozsahu StVZO (pokud není CoC L1e-B).",
       "specs": {
         "power": "250 W",
@@ -3116,7 +3141,7 @@
       "slug": "bafang-m620-ultra-mid-drive-motor",
       "name": "Bafang M620 (Ultra) Mid-Drive Motor",
       "shortDescription": "Bafang M620 (Ultra) Mid-Drive Motor – pohonná komponenta pro elektrokola (Výkon 1000 W). Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
-      "description": "Bafang M620 (Ultra) Mid-Drive Motor je pohonná komponenta pro přestavbu a vylepšení elektrokol – osvědčená technologie. Hlavní technické údaje: Výkon 1000 W; Točivý moment 160 Nm; Typ / rám Středový motor. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) závisí na zvolené konfiguraci. Objednejte Bafang M620 (Ultra) Mid-Drive Motor u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
+      "description": "Bafang M620 (Ultra) není sada pro běžnou středovou osu, ale motor pro rámy s odpovídajícím uchycením M620. S výkonem 1000 W a momentem 160 Nm pohání silná e-MTB a nákladní kola. Před objednáním zkontrolujte uchycení motoru na svém rámu. Hlavní technické údaje: Výkon 1000 W; Točivý moment 160 Nm; Typ / rám Středový motor. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) závisí na zvolené konfiguraci. Objednejte Bafang M620 (Ultra) Mid-Drive Motor u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
       "legalNotice": "Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) jen při odpovídající konfiguraci. Výkonnější konfigurace: pouze soukromé pozemky a tratě (off-road); není povoleno v rozsahu StVZO (pokud není CoC L1e-B).",
       "specs": {
         "power": "1000 W",
@@ -3148,33 +3173,19 @@
       "slug": "bafang-hub-motor-kit",
       "name": "Bafang Hub Motor Kit",
       "shortDescription": "Bafang Hub Motor Kit nabenmotor cena – pohonná komponenta pro elektrokola (Výkon 250 W, Typ / rám Nabenmotor). Kupte u E-MOTO Europe – doprava EU, CH, UK.",
-      "description": "Bafang Hub Motor Kit je pohonná komponenta pro přestavbu a vylepšení elektrokol – osvědčená technologie. Hlavní technické údaje: Výkon 250 W; Napětí 36 / 48 V; Typ / rám Nabenmotor. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) závisí na zvolené konfiguraci. Objednejte Bafang Hub Motor Kit u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
+      "description": "Sada Bafang s nábojovým motorem se montuje do kola, ne do středové osy: řetěz a převody nejsou navíc zatěžovány a přestavba je jednodušší než u středového motoru. S 250 W při 36 nebo 48 V se hodí na rovinaté až kopcovité trasy. Hlavní technické údaje: Výkon 250 W; Napětí 36 / 48 V; Typ / rám Nábojový motor. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) závisí na zvolené konfiguraci. Objednejte Bafang Hub Motor Kit u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
       "legalNotice": "Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) jen při odpovídající konfiguraci. Výkonnější konfigurace: pouze soukromé pozemky a tratě (off-road); není povoleno v rozsahu StVZO (pokud není CoC L1e-B).",
       "specs": {
         "power": "250 W",
         "voltage": "36 / 48 V",
-        "frame": "Nabenmotor"
+        "frame": "Nábojový motor"
       },
       "keywords": {
-        "primary": "bafang nabenmotor cena",
-        "secondary": [
-          "bafang nabenmotor",
-          "koupit bafang nabenmotor",
-          "bafang nabenmotor prodej",
-          "bafang nabenmotor akce",
-          "bafang nabenmotor e-shop"
-        ],
-        "tags": [
-          "bafang nabenmotor přestavbová sada",
-          "bafang nabenmotor elektro sada",
-          "bafang nabenmotor technické parametry",
-          "bafang nabenmotor recenze",
-          "bafang nabenmotor montáž",
-          "bafang nabenmotor točivý moment",
-          "bafang nabenmotor výkon"
-        ]
+        "primary": "nábojový motor bafang cena",
+        "secondary": [],
+        "tags": []
       },
-      "metaTitle": "Bafang Hub Motor Kit nabenmotor cena"
+      "metaTitle": "Nábojový motor Bafang cena – 250 W"
     },
     {
       "slug": "bafang-e-bike-display",
@@ -3242,7 +3253,7 @@
       "slug": "sur-ron-controller",
       "name": "Sur-Ron Controller",
       "shortDescription": "Sur-Ron Controller cena – náhradní a tuningový díl. Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
-      "description": "Sur-Ron Controller je náhradní a tuningový díl pro elektrická terénní vozidla Sur-Ron a kompatibilní platformy. Hlavní technické údaje: Kompatibilita Sur-Ron Light Bee. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Kompatibilitu s vaším modelem rádi před odesláním ověříme. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Objednejte Sur-Ron Controller u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
+      "description": "Řídicí jednotka Sur-Ron reguluje proud z baterie do motoru Light Bee a určuje tak reakci na plyn i průběh výkonu. Nahradí vadnou jednotku nebo poslouží jako základ pro vyladěné off-road nastavení. Hlavní technické údaje: Kompatibilita Sur-Ron Light Bee. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Kompatibilitu s vaším modelem rádi před odesláním ověříme. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Objednejte Sur-Ron Controller u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
       "legalNotice": "Terénní a tuningový náhradní díl. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road).",
       "specs": {
         "compatibility": "Sur-Ron Light Bee"
@@ -3272,7 +3283,7 @@
       "slug": "sur-ron-throttle",
       "name": "Sur-Ron Throttle",
       "shortDescription": "Sur-Ron Throttle cena – náhradní a tuningový díl. Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
-      "description": "Sur-Ron Throttle je náhradní a tuningový díl pro elektrická terénní vozidla Sur-Ron a kompatibilní platformy. Hlavní technické údaje: Kompatibilita Sur-Ron Light Bee. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Kompatibilitu s vaším modelem rádi před odesláním ověříme. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Objednejte Sur-Ron Throttle u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
+      "description": "Plynová rukojeť Sur-Ron předává pohyb ruky řídicí jednotce Light Bee jako elektrický signál. Typickými známkami opotřebení jsou opožděná reakce, cukání nebo rukojeť, která se nevrací plynule zpět. Hlavní technické údaje: Kompatibilita Sur-Ron Light Bee. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Kompatibilitu s vaším modelem rádi před odesláním ověříme. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Objednejte Sur-Ron Throttle u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
       "legalNotice": "Terénní a tuningový náhradní díl. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road).",
       "specs": {
         "compatibility": "Sur-Ron Light Bee"
@@ -3488,7 +3499,7 @@
       "slug": "fox-v3-rs-mx-helmet",
       "name": "Fox V3 RS MX Helmet",
       "shortDescription": "Fox V3 RS MX Helmet cena – motokrosová helma (Certifikace ECE 22.06 / DOT, Výbava MIPS). Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
-      "description": "Fox V3 RS MX Helmet je motokrosová helma pro jezdce v terénu, endura a e-dirt-bike. Hlavní technické údaje: Výbava MIPS; Certifikace ECE 22.06 / DOT; Materiál Carbon. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Velikosti a barvy s vámi před odesláním upřesníme. Ochranná výbava nenahrazuje bezpečnou jízdu. Objednejte Fox V3 RS MX Helmet u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
+      "description": "Fox V3 RS je karbonová verze helmy Fox V3 pro motokros a enduro. Karbonová skořepina ji odlišuje od kompozitové V3 a systém MIPS má snižovat rotační síly při šikmém nárazu. Hlavní technické údaje: Výbava MIPS; Certifikace ECE 22.06 / DOT; Materiál Carbon. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Velikosti a barvy s vámi před odesláním upřesníme. Ochranná výbava nenahrazuje bezpečnou jízdu. Objednejte Fox V3 RS MX Helmet u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
       "legalNotice": "Ochranná výbava: před nákupem zkontrolujte velikost a vhodnost.",
       "specs": {
         "features": "MIPS",
@@ -3551,7 +3562,7 @@
       "slug": "fox-comp-mx-boots",
       "name": "Fox Comp MX Boots",
       "shortDescription": "Fox Comp MX Boots cena – motokrosové boty (Výbava Přezkové zapínání). Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
-      "description": "Fox Comp MX Boots jsou motokrosové boty s pevným držením a ochranou kotníku a holeně. Hlavní technické údaje: Výbava Přezkové zapínání; Materiál Mikrovlákno. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Velikosti a barvy s vámi před odesláním upřesníme. Ochranná výbava nenahrazuje bezpečnou jízdu. Objednejte Fox Comp MX Boots u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
+      "description": "Fox Comp MX Boots jsou základní model motokrosových bot Fox: odolné mikrovlákno, rychlé přezky a ochrana kotníku i holeně. Hodí se pro jezdce, kteří pravidelně trénují, ale nepotřebují závodní botu. Hlavní technické údaje: Výbava Přezkové zapínání; Materiál Mikrovlákno. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Velikosti a barvy s vámi před odesláním upřesníme. Ochranná výbava nenahrazuje bezpečnou jízdu. Objednejte Fox Comp MX Boots u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
       "legalNotice": "Ochranná výbava: před nákupem zkontrolujte velikost a vhodnost.",
       "specs": {
         "features": "Přezkové zapínání",
@@ -3582,7 +3593,7 @@
       "slug": "fox-titan-sport-protection",
       "name": "Fox Titan Sport Protection",
       "shortDescription": "Fox Titan Sport Protection cena – ochranná výbava (Certifikace EN 1621-1 / 1621-2 / 1621-3). Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
-      "description": "Fox Titan Sport Protection je ochranná výbava pro terén, enduro a downhill. Hlavní technické údaje: Certifikace EN 1621-1 / 1621-2 / 1621-3. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Velikosti a barvy s vámi před odesláním upřesníme. Ochranná výbava nenahrazuje bezpečnou jízdu. Objednejte Fox Titan Sport Protection u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
+      "description": "Fox Titan Sport chrání hruď, záda, ramena a lokty v jednom kuse a nosí se pod dresem. Chrániče jsou certifikované podle EN 1621-1 (klouby), EN 1621-2 (záda) a EN 1621-3 (hruď). Hlavní technické údaje: Certifikace EN 1621-1 / 1621-2 / 1621-3. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Velikosti a barvy s vámi před odesláním upřesníme. Ochranná výbava nenahrazuje bezpečnou jízdu. Objednejte Fox Titan Sport Protection u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
       "legalNotice": "Ochranná výbava: před nákupem zkontrolujte velikost a vhodnost.",
       "specs": {
         "certification": "EN 1621-1 / 1621-2 / 1621-3"
@@ -3612,29 +3623,15 @@
       "slug": "fox-racing-mx-gloves",
       "name": "Fox Racing MX Gloves",
       "shortDescription": "Fox Racing MX Gloves handschuhe – motokrosové rukavice. Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
-      "description": "Fox Racing MX Gloves jsou motokrosové rukavice pro pevný úchop a ochranu na stezce i trati. Podrobné technické údaje a varianty výbavy zašleme na vyžádání. Velikosti a barvy s vámi před odesláním upřesníme. Ochranná výbava nenahrazuje bezpečnou jízdu. Objednejte Fox Racing MX Gloves u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
+      "description": "Fox Racing MX Gloves jsou motokrosové rukavice pro jistý úchop plynu a páček. Chrání dlaně před puchýři a prsty před blátem a větvemi. Podrobné technické údaje a varianty výbavy zašleme na vyžádání. Velikosti a barvy s vámi před odesláním upřesníme. Ochranná výbava nenahrazuje bezpečnou jízdu. Objednejte Fox Racing MX Gloves u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
       "legalNotice": "Ochranná výbava: před nákupem zkontrolujte velikost a vhodnost.",
       "specs": {},
       "keywords": {
-        "primary": "fox handschuhe",
-        "secondary": [
-          "fox handschuhe cena",
-          "koupit fox handschuhe",
-          "fox handschuhe prodej",
-          "fox handschuhe akce",
-          "fox handschuhe e-shop"
-        ],
-        "tags": [
-          "fox handschuhe tabulka velikostí",
-          "fox handschuhe technické parametry",
-          "fox handschuhe recenze",
-          "fox handschuhe padnutí",
-          "fox handschuhe ochrana",
-          "fox handschuhe enduro",
-          "fox handschuhe originál"
-        ]
+        "primary": "motokrosové rukavice fox cena",
+        "secondary": [],
+        "tags": []
       },
-      "metaTitle": "Fox Racing MX Gloves handschuhe"
+      "metaTitle": "Motokrosové rukavice Fox cena – Racing MX"
     },
     {
       "slug": "leatt-neck-brace",
@@ -3722,7 +3719,7 @@
           "leatt 3.5 originál"
         ]
       },
-      "metaTitle": "Leatt Moto 3.5 Helmet 3.5 cena"
+      "metaTitle": "Leatt 3.5 cena – motokrosová helma"
     },
     {
       "slug": "leatt-moto-7-5-helmet",
@@ -3753,7 +3750,7 @@
           "leatt 7.5 originál"
         ]
       },
-      "metaTitle": "Leatt Moto 7.5 Helmet 7.5 cena"
+      "metaTitle": "Leatt 7.5 cena – motokrosová helma"
     },
     {
       "slug": "troy-lee-designs-se5-helmet",
@@ -3886,7 +3883,7 @@
           "orbea wild hmotnost"
         ]
       },
-      "metaTitle": "Orbea Wild"
+      "metaTitle": "Orbea Wild – 250 W / 625–800 Wh"
     },
     {
       "slug": "orbea-rise",
@@ -4170,7 +4167,7 @@
           "tern gsd hmotnost"
         ]
       },
-      "metaTitle": "Tern GSD"
+      "metaTitle": "Tern GSD – 250 W / 400–800 Wh"
     },
     {
       "slug": "gazelle-paris-c7",
@@ -4242,7 +4239,7 @@
           "trek rail hmotnost"
         ]
       },
-      "metaTitle": "Trek Rail"
+      "metaTitle": "Trek Rail – 250 W / 625–800 Wh"
     },
     {
       "slug": "tenways-ago-x",
@@ -4348,7 +4345,7 @@
           "focus jam2 hmotnost"
         ]
       },
-      "metaTitle": "Focus JAM² jam2"
+      "metaTitle": "Focus JAM2 – 250 W / 600–800 Wh"
     },
     {
       "slug": "trek-powerfly",
@@ -4494,7 +4491,7 @@
       "slug": "talaria-mx4",
       "name": "Talaria MX4",
       "shortDescription": "Talaria MX4 cena – elektrická terénní motorka (Baterie 60 V / 38–45 Ah, Typ / rám Aluminium 6061). Kupte u E-MOTO Europe – doprava EU, CH, UK.",
-      "description": "Talaria MX4 je elektrická terénní motorka na stezky, enduro a motokrosové tratě na soukromých pozemcích – bez spojky, bez benzínu, s okamžitým točivým momentem. Hlavní technické údaje: Baterie 60 V / 38–45 Ah; Typ / rám Aluminium 6061. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B). Přeprava nebezpečného zboží podle ADR třída 9 (UN 3480 / UN 3481). Objednejte Talaria MX4 u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava probíhá spedicí s hydraulickým čelem.",
+      "description": "MX4 je označení, pod kterým Talaria vede model Sting R, nástupce Sting MX3. Motorka na 60 V je lehká a obratná, postavená pro traily, enduro a motokrosové tratě na soukromém pozemku. Hlavní technické údaje: Baterie 60 V / 38–45 Ah; Typ / rám Aluminium 6061. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B). Přeprava nebezpečného zboží podle ADR třída 9 (UN 3480 / UN 3481). Objednejte Talaria MX4 u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava probíhá spedicí s hydraulickým čelem.",
       "legalNotice": "Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B).",
       "specs": {
         "battery": "60 V / 38–45 Ah",
@@ -4732,7 +4729,7 @@
           "giant talon e+ hmotnost"
         ]
       },
-      "metaTitle": "Giant Talon E+ e+ cena"
+      "metaTitle": "Giant Talon E+ cena – 250 W / 430 Wh"
     },
     {
       "slug": "scott-patron",
@@ -4873,7 +4870,7 @@
           "giant explore e+ hmotnost"
         ]
       },
-      "metaTitle": "Giant Explore E+ e+ cena"
+      "metaTitle": "Giant Explore E+ cena – 250 W / 625–800 Wh"
     },
     {
       "slug": "tern-hsd",
@@ -4909,7 +4906,7 @@
           "tern hsd hmotnost"
         ]
       },
-      "metaTitle": "Tern HSD cena"
+      "metaTitle": "Tern HSD cena – 250 W / 545 Wh"
     },
     {
       "slug": "babboe-curve",
@@ -4980,13 +4977,13 @@
           "zero fx maximální rychlost"
         ]
       },
-      "metaTitle": "Zero FX cena"
+      "metaTitle": "Zero FX cena – 33 kW Peak / 7,2 kWh"
     },
     {
       "slug": "super73-rx",
       "name": "Super73-RX",
       "shortDescription": "Super73-RX cena – Elektrokolo ve stylu motorky (Baterie 960 Wh, Typ / rám E-Moto Style). Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
-      "description": "Super73-RX je elektrokolo ve stylu motorky pro styl, komfort a zábavu mimo asfalt. Hlavní technické údaje: Baterie 960 Wh; Typ / rám E-Moto Style. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Tato výkonnostní třída není zařazena jako pedelec. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B). Přeprava nebezpečného zboží podle ADR třída 9 (UN 3480 / UN 3481). Objednejte Super73-RX u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
+      "description": "Super73-RX je celoodpružené elektrokolo značky: odpružení vpředu i vzadu a baterie 960 Wh na dlouhé vyjížďky. K tomu typický motocyklový vzhled s dlouhým sedlem. Hlavní technické údaje: Baterie 960 Wh; Typ / rám E-Moto Style. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Tato výkonnostní třída není zařazena jako pedelec. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B). Přeprava nebezpečného zboží podle ADR třída 9 (UN 3480 / UN 3481). Objednejte Super73-RX u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
       "legalNotice": "Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) jen pro příslušnou verzi pro EU. Výkonnější verze: pouze soukromé pozemky a tratě (off-road); není povoleno v rozsahu StVZO (pokud není CoC L1e-B).",
       "specs": {
         "battery": "960 Wh",
@@ -5298,7 +5295,7 @@
       "slug": "super73-s2",
       "name": "Super73-S2",
       "shortDescription": "Super73-S2 cena – Elektrokolo ve stylu motorky (Baterie 480–720 Wh, Typ / rám E-Moto Style). Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
-      "description": "Super73-S2 je elektrokolo ve stylu motorky pro styl, komfort a zábavu mimo asfalt. Hlavní technické údaje: Baterie 480–720 Wh; Typ / rám E-Moto Style. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Tato výkonnostní třída není zařazena jako pedelec. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B). Přeprava nebezpečného zboží podle ADR třída 9 (UN 3480 / UN 3481). Objednejte Super73-S2 u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
+      "description": "Super73-S2 má jednodušší stavbu než RX a obejde se bez zadního odpružení. Motocyklový vzhled, široké pneumatiky a baterie od 480 do 720 Wh z něj dělají elektrický cruiser na cesty na soukromém pozemku. Hlavní technické údaje: Baterie 480–720 Wh; Typ / rám E-Moto Style. Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Tato výkonnostní třída není zařazena jako pedelec. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B). Přeprava nebezpečného zboží podle ADR třída 9 (UN 3480 / UN 3481). Objednejte Super73-S2 u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT).",
       "legalNotice": "Zařazení jako pedelec podle EN 15194:2017+A1:2024 (250 W, 25 km/h) jen pro příslušnou verzi pro EU. Výkonnější verze: pouze soukromé pozemky a tratě (off-road); není povoleno v rozsahu StVZO (pokud není CoC L1e-B).",
       "specs": {
         "battery": "480–720 Wh",
@@ -5358,7 +5355,7 @@
           "riese muller charger 4 hmotnost"
         ]
       },
-      "metaTitle": "Riese & Müller Charger4 cena"
+      "metaTitle": "Riese & Müller Charger4 cena – 750 Wh"
     },
     {
       "slug": "rose-backroad",
@@ -5394,7 +5391,7 @@
           "rose backroad plus hmotnost"
         ]
       },
-      "metaTitle": "Rose Backroad+ plus cena"
+      "metaTitle": "Rose Backroad Plus cena – 250 W / 360 Wh"
     },
     {
       "slug": "canyon-neuron-on",
@@ -5498,13 +5495,13 @@
           "giant trance e+ hmotnost"
         ]
       },
-      "metaTitle": "Giant Trance E+ e+ cena"
+      "metaTitle": "Giant Trance E+ cena – 250 W"
     },
     {
       "slug": "sur-ron-ultra-bee-road-version",
       "name": "Sur-Ron Ultra Bee (road version)",
       "shortDescription": "Sur-Ron Ultra Bee (road version) – elektrická terénní motorka. Kupte u E-MOTO Europe – doprava EU, Švýcarsko a Spojené království.",
-      "description": "Sur-Ron Ultra Bee (road version) je elektrická terénní motorka na stezky, enduro a motokrosové tratě na soukromých pozemcích – bez spojky, bez benzínu, s okamžitým točivým momentem. Hlavní technické údaje: Výkon 12,5 kW Peak / 6 kW; Baterie 74 V / 4,07 kWh; Dojezd 100 km; Max. rychlost 90 km/h; Hmotnost 85 kg; Typ / rám Kovaný hliník; Odpružení USD vidlice 37 mm, 239 mm zdvih; Brzdy Hydraulická kotoučová brzda 240 mm; Kola 19\" / 19\". Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B). Přeprava nebezpečného zboží podle ADR třída 9 (UN 3480 / UN 3481). Objednejte Sur-Ron Ultra Bee (road version) u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava probíhá spedicí s hydraulickým čelem.",
+      "description": "Sur-Ron Ultra Bee (road version) je silniční varianta Ultra Bee se stejným pohonem, baterií i podvozkem jako off-road model. Na veřejné komunikace smí jen s platným CoC a registrací, proto si u nás před objednáním vyžádejte doklady. Bez nich jde o čistě terénní motocykl. Hlavní technické údaje: Výkon 12,5 kW Peak / 6 kW; Baterie 74 V / 4,07 kWh; Dojezd 100 km; Max. rychlost 90 km/h; Hmotnost 85 kg; Typ / rám Kovaný hliník; Odpružení USD vidlice 37 mm, 239 mm zdvih; Brzdy Hydraulická kotoučová brzda 240 mm; Kola 19\" / 19\". Údaje výrobce; hodnoty se mohou lišit podle verze a modelového roku. Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B). Přeprava nebezpečného zboží podle ADR třída 9 (UN 3480 / UN 3481). Objednejte Sur-Ron Ultra Bee (road version) u E-MOTO Europe s dodáním do Německa, všech 27 zemí EU, Švýcarska a Spojeného království. Platba SEPA převodem, Klarna, iDEAL, BLIK nebo kryptoměnou (5 % sleva s BTC a USDT). Doprava probíhá spedicí s hydraulickým čelem.",
       "legalNotice": "Pouze pro použití na soukromých pozemcích a závodních tratích (pouze off-road). Není povoleno v rozsahu působnosti německého StVZO (pokud není k dispozici CoC L1e-B).",
       "specs": {
         "power": "12,5 kW Peak / 6 kW",
@@ -5536,7 +5533,7 @@
           "surron ultra bee l1e maximální rychlost"
         ]
       },
-      "metaTitle": "Sur-Ron Ultra Bee (road version)"
+      "metaTitle": "Sur-Ron Ultra Bee (road version) – 4,07 kWh"
     },
     {
       "slug": "kuberg-freerider",

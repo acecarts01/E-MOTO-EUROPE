@@ -59,7 +59,7 @@ export function ContactClient() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         
         {/* Breadcrumb */}
-        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-400 flex items-center gap-1.5">
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="crumbs text-xs font-mono text-slate-400 flex items-center gap-1.5">
           <Link href="/" className="hover:text-white transition-colors">{t.nav?.home || 'Home'}</Link>
           <span>/</span>
           <span className="text-slate-300">{t.contactPage?.breadcrumb || 'Kontakt'}</span>
@@ -228,7 +228,7 @@ export function ContactClient() {
                     <div className="font-bold text-white">{t.contactPage?.directWhatsapp || 'WhatsApp Werkstattberatung'}</div>
                     <a
                       href={`https://wa.me/${CONTACT.whatsappClean}`}
-                      className="text-emerald-400 hover:underline font-mono block mt-0.5"
+                      className="text-emerald-400 hover:underline font-mono block w-fit py-1.5"
                     >
                       {CONTACT.whatsapp}
                     </a>
@@ -243,7 +243,7 @@ export function ContactClient() {
                     <div className="font-bold text-white">{t.contactPage?.directPhone || 'Telefonische Fachberatung'}</div>
                     <a
                       href={`tel:${CONTACT.phoneClean}`}
-                      className="text-slate-300 hover:text-white font-mono block mt-0.5"
+                      className="text-slate-300 hover:text-white font-mono block w-fit py-1.5"
                     >
                       {CONTACT.phone}
                     </a>

@@ -55,7 +55,7 @@ export function BlogPostClient({ slug }: { slug: string }) {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Breadcrumb Navigation */}
-        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-400 flex items-center gap-1.5 mb-8">
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="crumbs text-xs font-mono text-slate-400 flex items-center gap-1.5 mb-8">
           <Link href="/" className="hover:text-white transition-colors">
             {t.nav?.home || 'Home'}
           </Link>
@@ -90,7 +90,7 @@ export function BlogPostClient({ slug }: { slug: string }) {
               <time dateTime={updated}>{t.magazine?.updatedOn || 'Aktualisiert am'} {fmt(updated)}</time>
             </span>
             <span>·</span>
-            <Link href={'/about' as any} rel="author" className="text-slate-400 hover:text-white uppercase tracking-tighter underline-offset-2 hover:underline">{post.author}</Link>
+            <Link href={'/about' as any} rel="author" className="inline-flex min-h-7 items-center text-slate-400 hover:text-white uppercase tracking-tighter underline-offset-2 hover:underline">{post.author}</Link>
           </div>
         </header>
 
@@ -164,7 +164,7 @@ export function BlogPostClient({ slug }: { slug: string }) {
                 className="bg-[#11131A] border border-white/5 rounded-2xl p-5 hover:border-[#2F6BFF] transition-all flex flex-col justify-between group shadow-xl"
               >
                 <div className="space-y-3">
-                  <div className="text-[9px] font-mono text-slate-400 uppercase tracking-widest">
+                  <div className="text-[11px] font-mono text-slate-400 uppercase tracking-widest">
                     {p.categoryName}
                   </div>
                   <h3 className="text-sm font-bold text-white group-hover:text-[#7FA8FF] transition-colors line-clamp-2 leading-snug font-mono">
@@ -173,7 +173,7 @@ export function BlogPostClient({ slug }: { slug: string }) {
                 </div>
                 <div className="mt-6 pt-3 border-t border-white/5 flex items-center justify-between text-xs font-mono">
                   <span className="font-bold text-white">€{p.price.toFixed(2)}</span>
-                  <span className="text-[9px] text-[#FFB020] uppercase tracking-widest font-bold">{t.shopPage?.details || 'Details'} →</span>
+                  <span className="text-[11px] text-[#FFB020] uppercase tracking-widest font-bold">{t.shopPage?.details || 'Details'} →</span>
                 </div>
               </Link>
             ))}

@@ -56,7 +56,7 @@ export function AnnouncementBar() {
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         <button
           onClick={() => setCurrentSlide(prev => (prev - 1 + slides.length) % slides.length)}
-          className="p-1 hover:text-white transition-colors"
+          className="p-2.5 -my-1.5 shrink-0 hover:text-white transition-colors"
           aria-label={t.a11y?.prevAnnouncement || 'Previous announcement'}
         >
           <ChevronLeft className="w-3.5 h-3.5" />
@@ -69,7 +69,7 @@ export function AnnouncementBar() {
 
         <button
           onClick={() => setCurrentSlide(prev => (prev + 1) % slides.length)}
-          className="p-1 hover:text-white transition-colors"
+          className="p-2.5 -my-1.5 shrink-0 hover:text-white transition-colors"
           aria-label={t.a11y?.nextAnnouncement || 'Next announcement'}
         >
           <ChevronRight className="w-3.5 h-3.5" />

@@ -198,7 +198,32 @@
     "addToCart": "Do Koszyka",
     "addedToCart": "W Koszyku",
     "details": "Szczegóły",
-    "cryptoPrice": "Cena Crypto"
+    "cryptoPrice": "Cena Crypto",
+    "browser": {
+      "filters": "Filtry",
+      "category": "Kategoria",
+      "brand": "Marka",
+      "price": "Cena",
+      "legal": "Homologacja",
+      "reset": "Wyczyść filtry",
+      "show": "Pokaż produkty ({n})",
+      "range": "{from}–{to} z {n} produktów",
+      "none": "Nie znaleziono produktów. Zmień filtry.",
+      "prev": "Wstecz",
+      "next": "Dalej",
+      "page": "Strona {n}",
+      "pages": "Strony",
+      "close": "Zamknij filtry",
+      "allBrands": "Pokaż wszystkie marki",
+      "fewer": "Pokaż mniej",
+      "allPrices": "Wszystkie ceny"
+    },
+    "badges": {
+      "Modell 2026": "Model 2026",
+      "Sofort lieferbar": "Dostępne od ręki",
+      "Pedelec-konform EN 15194": "Pedelec EN 15194",
+      "KTM Fahrrad": "KTM Bikes"
+    }
   },
   "product": {
     "specs": "Dane techniczne",
@@ -1108,7 +1133,7 @@
           "talaria x3 prędkość maksymalna"
         ]
       },
-      "metaTitle": "Talaria X3"
+      "metaTitle": "Talaria X3 – 60 V / 40 Ah"
     },
     {
       "slug": "talaria-mx5",
@@ -1355,7 +1380,7 @@
           "stark varg ex prędkość maksymalna"
         ]
       },
-      "metaTitle": "Stark Varg EX"
+      "metaTitle": "Stark Varg EX – 60 kW Peak / 6 kWh"
     },
     {
       "slug": "stark-varg-mx",
@@ -1568,7 +1593,7 @@
           "engwe ep-2 pro waga"
         ]
       },
-      "metaTitle": "ENGWE EP-2 Pro ep-2 cena"
+      "metaTitle": "ENGWE EP-2 Pro cena – 250 W / 624 Wh"
     },
     {
       "slug": "engwe-ep-2-boost",
@@ -1604,7 +1629,7 @@
           "engwe ep-2 boost waga"
         ]
       },
-      "metaTitle": "ENGWE EP-2 Boost ep-2 cena"
+      "metaTitle": "ENGWE EP-2 Boost cena – 250 W / 624 Wh"
     },
     {
       "slug": "engwe-l20",
@@ -2103,7 +2128,7 @@
           "fiido x waga"
         ]
       },
-      "metaTitle": "Fiido X cena"
+      "metaTitle": "Fiido X cena – 250 W / 370–614 Wh"
     },
     {
       "slug": "fiido-air",
@@ -2244,7 +2269,7 @@
           "ado a20 waga"
         ]
       },
-      "metaTitle": "ADO A20 cena"
+      "metaTitle": "ADO A20 cena – 250 W / 36 V / 10,4 Ah"
     },
     {
       "slug": "eleglide-m1-plus",
@@ -2906,7 +2931,7 @@
           "haibike sduro waga"
         ]
       },
-      "metaTitle": "Haibike Sduro"
+      "metaTitle": "Haibike Sduro – 250 W / 500 Wh"
     },
     {
       "slug": "haibike-hardseven",
@@ -2976,7 +3001,7 @@
           "haibike nduro waga"
         ]
       },
-      "metaTitle": "Haibike Nduro"
+      "metaTitle": "Haibike Nduro – 250 W / 720 Wh"
     },
     {
       "slug": "haibike-alltrack",
@@ -3017,7 +3042,7 @@
       "slug": "bafang-bbs02-mid-drive-kit",
       "name": "Bafang BBS02 Mid-Drive Kit",
       "shortDescription": "Bafang BBS02 Mid-Drive Kit – komponent napędu do rowerów elektrycznych (Moc 750 W). Kup w E-MOTO Europe – wysyłka UE, Szwajcaria i Wielka Brytania.",
-      "description": "Bafang BBS02 Mid-Drive Kit to komponent napędu do przebudowy i ulepszania rowerów elektrycznych – sprawdzona technologia. Najważniejsze dane techniczne: Moc 750 W; Moment obrotowy 120 Nm; Napięcie 48 V; Typ / rama Silnik centralny. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Klasyfikacja jako pedelec według EN 15194:2017+A1:2024 (250 W, 25 km/h) zależy od wybranej konfiguracji. Zamów Bafang BBS02 Mid-Drive Kit w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
+      "description": "Bafang BBS02 to najbardziej uniwersalny silnik centralny marki: 750 W i 120 Nm wystarczają do rowerów turystycznych, cargo i długich podjazdów. Zastępuje dotychczasowy suport, a tylne przełożenia nadal działają. Najważniejsze dane techniczne: Moc 750 W; Moment obrotowy 120 Nm; Napięcie 48 V; Typ / rama Silnik centralny. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Klasyfikacja jako pedelec według EN 15194:2017+A1:2024 (250 W, 25 km/h) zależy od wybranej konfiguracji. Zamów Bafang BBS02 Mid-Drive Kit w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
       "legalNotice": "Klasyfikacja pedelec wg EN 15194:2017+A1:2024 (250 W, 25 km/h) tylko przy odpowiedniej konfiguracji. Mocniejsze konfiguracje: wyłącznie teren prywatny i tory (off-road); niedopuszczone w zakresie StVZO (o ile nie ma CoC L1e-B).",
       "specs": {
         "power": "750 W",
@@ -3050,7 +3075,7 @@
       "slug": "bafang-bbshd-mid-drive-kit",
       "name": "Bafang BBSHD Mid-Drive Kit",
       "shortDescription": "Bafang BBSHD Mid-Drive Kit – komponent napędu do rowerów elektrycznych (Moc 1000 W). Kup w E-MOTO Europe – wysyłka UE, Szwajcaria i Wielka Brytania.",
-      "description": "Bafang BBSHD Mid-Drive Kit to komponent napędu do przebudowy i ulepszania rowerów elektrycznych – sprawdzona technologia. Najważniejsze dane techniczne: Moc 1000 W; Moment obrotowy 160 Nm; Napięcie 48 V; Typ / rama Silnik centralny. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Klasyfikacja jako pedelec według EN 15194:2017+A1:2024 (250 W, 25 km/h) zależy od wybranej konfiguracji. Zamów Bafang BBSHD Mid-Drive Kit w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
+      "description": "Bafang BBSHD to najmocniejszy silnik do konwersji z serii BBS: 1000 W i 160 Nm do ciężkich rowerów i stromych tras na terenie prywatnym. Jest większy i cięższy od BBS02, ale lepiej znosi ciągłe obciążenie. Najważniejsze dane techniczne: Moc 1000 W; Moment obrotowy 160 Nm; Napięcie 48 V; Typ / rama Silnik centralny. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Klasyfikacja jako pedelec według EN 15194:2017+A1:2024 (250 W, 25 km/h) zależy od wybranej konfiguracji. Zamów Bafang BBSHD Mid-Drive Kit w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
       "legalNotice": "Klasyfikacja pedelec wg EN 15194:2017+A1:2024 (250 W, 25 km/h) tylko przy odpowiedniej konfiguracji. Mocniejsze konfiguracje: wyłącznie teren prywatny i tory (off-road); niedopuszczone w zakresie StVZO (o ile nie ma CoC L1e-B).",
       "specs": {
         "power": "1000 W",
@@ -3083,7 +3108,7 @@
       "slug": "bafang-bbs01-mid-drive-kit",
       "name": "Bafang BBS01 Mid-Drive Kit",
       "shortDescription": "Bafang BBS01 Mid-Drive Kit cena – komponent napędu do rowerów elektrycznych (Moc 250 W). Kup w E-MOTO Europe – wysyłka UE, Szwajcaria i Wielka Brytania.",
-      "description": "Bafang BBS01 Mid-Drive Kit to komponent napędu do przebudowy i ulepszania rowerów elektrycznych – sprawdzona technologia. Najważniejsze dane techniczne: Moc 250 W; Moment obrotowy 80 Nm; Napięcie 36 / 48 V; Typ / rama Silnik centralny. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Klasyfikacja jako pedelec według EN 15194:2017+A1:2024 (250 W, 25 km/h) zależy od wybranej konfiguracji. Zamów Bafang BBS01 Mid-Drive Kit w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
+      "description": "Bafang BBS01 to najmniejszy silnik centralny z serii BBS, w tej wersji o mocy znamionowej 250 W. Pasuje do rowerów miejskich i trekkingowych, w których równomierne wspomaganie liczy się bardziej niż maksymalna siła. Najważniejsze dane techniczne: Moc 250 W; Moment obrotowy 80 Nm; Napięcie 36 / 48 V; Typ / rama Silnik centralny. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Klasyfikacja jako pedelec według EN 15194:2017+A1:2024 (250 W, 25 km/h) zależy od wybranej konfiguracji. Zamów Bafang BBS01 Mid-Drive Kit w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
       "legalNotice": "Klasyfikacja pedelec wg EN 15194:2017+A1:2024 (250 W, 25 km/h) tylko przy odpowiedniej konfiguracji. Mocniejsze konfiguracje: wyłącznie teren prywatny i tory (off-road); niedopuszczone w zakresie StVZO (o ile nie ma CoC L1e-B).",
       "specs": {
         "power": "250 W",
@@ -3116,7 +3141,7 @@
       "slug": "bafang-m620-ultra-mid-drive-motor",
       "name": "Bafang M620 (Ultra) Mid-Drive Motor",
       "shortDescription": "Bafang M620 (Ultra) Mid-Drive Motor – komponent napędu do rowerów elektrycznych (Moc 1000 W). Kup w E-MOTO Europe – wysyłka UE, Szwajcaria i Wielka Brytania.",
-      "description": "Bafang M620 (Ultra) Mid-Drive Motor to komponent napędu do przebudowy i ulepszania rowerów elektrycznych – sprawdzona technologia. Najważniejsze dane techniczne: Moc 1000 W; Moment obrotowy 160 Nm; Typ / rama Silnik centralny. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Klasyfikacja jako pedelec według EN 15194:2017+A1:2024 (250 W, 25 km/h) zależy od wybranej konfiguracji. Zamów Bafang M620 (Ultra) Mid-Drive Motor w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
+      "description": "Bafang M620 (Ultra) nie jest zestawem do zwykłego suportu, lecz silnikiem do ram z mocowaniem M620. Dzięki 1000 W i 160 Nm napędza mocne e-MTB i rowery cargo. Przed zamówieniem sprawdź mocowanie silnika w swojej ramie. Najważniejsze dane techniczne: Moc 1000 W; Moment obrotowy 160 Nm; Typ / rama Silnik centralny. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Klasyfikacja jako pedelec według EN 15194:2017+A1:2024 (250 W, 25 km/h) zależy od wybranej konfiguracji. Zamów Bafang M620 (Ultra) Mid-Drive Motor w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
       "legalNotice": "Klasyfikacja pedelec wg EN 15194:2017+A1:2024 (250 W, 25 km/h) tylko przy odpowiedniej konfiguracji. Mocniejsze konfiguracje: wyłącznie teren prywatny i tory (off-road); niedopuszczone w zakresie StVZO (o ile nie ma CoC L1e-B).",
       "specs": {
         "power": "1000 W",
@@ -3148,33 +3173,19 @@
       "slug": "bafang-hub-motor-kit",
       "name": "Bafang Hub Motor Kit",
       "shortDescription": "Bafang Hub Motor Kit nabenmotor cena – komponent napędu do rowerów elektrycznych (Moc 250 W, Typ / rama Nabenmotor). Kup w E-MOTO Europe – wysyłka UE i…",
-      "description": "Bafang Hub Motor Kit to komponent napędu do przebudowy i ulepszania rowerów elektrycznych – sprawdzona technologia. Najważniejsze dane techniczne: Moc 250 W; Napięcie 36 / 48 V; Typ / rama Nabenmotor. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Klasyfikacja jako pedelec według EN 15194:2017+A1:2024 (250 W, 25 km/h) zależy od wybranej konfiguracji. Zamów Bafang Hub Motor Kit w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
+      "description": "Zestaw Bafang z silnikiem w piaście montuje się w kole, a nie w suporcie: łańcuch i przerzutka nie są dodatkowo obciążone, a montaż jest prostszy niż przy silniku centralnym. Przy 250 W i napięciu 36 lub 48 V sprawdza się na trasach płaskich i pagórkowatych. Najważniejsze dane techniczne: Moc 250 W; Napięcie 36 / 48 V; Typ / rama Silnik w piaście. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Klasyfikacja jako pedelec według EN 15194:2017+A1:2024 (250 W, 25 km/h) zależy od wybranej konfiguracji. Zamów Bafang Hub Motor Kit w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
       "legalNotice": "Klasyfikacja pedelec wg EN 15194:2017+A1:2024 (250 W, 25 km/h) tylko przy odpowiedniej konfiguracji. Mocniejsze konfiguracje: wyłącznie teren prywatny i tory (off-road); niedopuszczone w zakresie StVZO (o ile nie ma CoC L1e-B).",
       "specs": {
         "power": "250 W",
         "voltage": "36 / 48 V",
-        "frame": "Nabenmotor"
+        "frame": "Silnik w piaście"
       },
       "keywords": {
-        "primary": "bafang nabenmotor cena",
-        "secondary": [
-          "bafang nabenmotor",
-          "kup bafang nabenmotor",
-          "bafang nabenmotor sklep",
-          "bafang nabenmotor sprzedaż",
-          "bafang nabenmotor promocja"
-        ],
-        "tags": [
-          "bafang nabenmotor zestaw konwersji",
-          "bafang nabenmotor zestaw do roweru",
-          "bafang nabenmotor specyfikacja",
-          "bafang nabenmotor opinie",
-          "bafang nabenmotor montaż",
-          "bafang nabenmotor moment obrotowy",
-          "bafang nabenmotor moc"
-        ]
+        "primary": "silnik w piaście bafang cena",
+        "secondary": [],
+        "tags": []
       },
-      "metaTitle": "Bafang Hub Motor Kit nabenmotor cena"
+      "metaTitle": "Silnik w piaście Bafang cena – 250 W"
     },
     {
       "slug": "bafang-e-bike-display",
@@ -3242,7 +3253,7 @@
       "slug": "sur-ron-controller",
       "name": "Sur-Ron Controller",
       "shortDescription": "Sur-Ron Controller cena – część zamienna i tuningowa. Kup w E-MOTO Europe – wysyłka UE, Szwajcaria i Wielka Brytania.",
-      "description": "Sur-Ron Controller to część zamienna i tuningowa do elektrycznych pojazdów terenowych Sur-Ron i kompatybilnych platform. Najważniejsze dane techniczne: Kompatybilność Sur-Ron Light Bee. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Chętnie sprawdzimy kompatybilność z Państwa modelem przed wysyłką. Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road). Zamów Sur-Ron Controller w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
+      "description": "Sterownik Sur-Ron reguluje prąd płynący z baterii do silnika Light Bee i decyduje w ten sposób o reakcji na gaz oraz oddawaniu mocy. Zastępuje uszkodzony moduł lub stanowi podstawę dopasowanej konfiguracji off-road. Najważniejsze dane techniczne: Kompatybilność Sur-Ron Light Bee. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Chętnie sprawdzimy kompatybilność z Państwa modelem przed wysyłką. Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road). Zamów Sur-Ron Controller w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
       "legalNotice": "Część zamienna i tuningowa do jazdy terenowej. Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road).",
       "specs": {
         "compatibility": "Sur-Ron Light Bee"
@@ -3272,7 +3283,7 @@
       "slug": "sur-ron-throttle",
       "name": "Sur-Ron Throttle",
       "shortDescription": "Sur-Ron Throttle cena – część zamienna i tuningowa. Kup w E-MOTO Europe – wysyłka UE, Szwajcaria i Wielka Brytania.",
-      "description": "Sur-Ron Throttle to część zamienna i tuningowa do elektrycznych pojazdów terenowych Sur-Ron i kompatybilnych platform. Najważniejsze dane techniczne: Kompatybilność Sur-Ron Light Bee. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Chętnie sprawdzimy kompatybilność z Państwa modelem przed wysyłką. Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road). Zamów Sur-Ron Throttle w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
+      "description": "Manetka gazu Sur-Ron przekazuje ruch dłoni do sterownika Light Bee jako sygnał elektryczny. Typowe objawy zużycia to opóźniona reakcja, szarpanie lub manetka, która nie wraca płynnie do położenia wyjściowego. Najważniejsze dane techniczne: Kompatybilność Sur-Ron Light Bee. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Chętnie sprawdzimy kompatybilność z Państwa modelem przed wysyłką. Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road). Zamów Sur-Ron Throttle w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
       "legalNotice": "Część zamienna i tuningowa do jazdy terenowej. Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road).",
       "specs": {
         "compatibility": "Sur-Ron Light Bee"
@@ -3488,7 +3499,7 @@
       "slug": "fox-v3-rs-mx-helmet",
       "name": "Fox V3 RS MX Helmet",
       "shortDescription": "Fox V3 RS MX Helmet cena – kask motocrossowy (Certyfikat ECE 22.06 / DOT, Wyposażenie MIPS). Kup w E-MOTO Europe – wysyłka UE, Szwajcaria i Wielka Brytania.",
-      "description": "Fox V3 RS MX Helmet to kask motocrossowy dla kierowców terenowych, enduro i e-dirt-bike. Najważniejsze dane techniczne: Wyposażenie MIPS; Certyfikat ECE 22.06 / DOT; Materiał Carbon. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Rozmiary i kolory uzgadniamy z Państwem przed wysyłką. Sprzęt ochronny nie zastępuje bezpiecznej jazdy. Zamów Fox V3 RS MX Helmet w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
+      "description": "Fox V3 RS to karbonowa wersja kasku Fox V3 do motocrossu i enduro. Karbonowa skorupa odróżnia go od modelu V3 z kompozytu, a system MIPS ma ograniczać siły rotacyjne przy uderzeniu pod kątem. Najważniejsze dane techniczne: Wyposażenie MIPS; Certyfikat ECE 22.06 / DOT; Materiał Carbon. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Rozmiary i kolory uzgadniamy z Państwem przed wysyłką. Sprzęt ochronny nie zastępuje bezpiecznej jazdy. Zamów Fox V3 RS MX Helmet w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
       "legalNotice": "Sprzęt ochronny: przed zakupem sprawdź rozmiar i przydatność.",
       "specs": {
         "features": "MIPS",
@@ -3551,7 +3562,7 @@
       "slug": "fox-comp-mx-boots",
       "name": "Fox Comp MX Boots",
       "shortDescription": "Fox Comp MX Boots cena – buty motocrossowe (Wyposażenie Zapięcie na klamry). Kup w E-MOTO Europe – wysyłka UE, Szwajcaria i Wielka Brytania.",
-      "description": "Fox Comp MX Boots to buty motocrossowe z pewnym trzymaniem oraz ochroną kostki i goleni. Najważniejsze dane techniczne: Wyposażenie Zapięcie na klamry; Materiał Mikrofibra. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Rozmiary i kolory uzgadniamy z Państwem przed wysyłką. Sprzęt ochronny nie zastępuje bezpiecznej jazdy. Zamów Fox Comp MX Boots w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
+      "description": "Fox Comp MX Boots to podstawowy model butów motocrossowych Fox: wytrzymała mikrofibra, szybko zapinane klamry oraz ochrona kostki i piszczeli. Pasują do osób, które regularnie trenują, ale nie potrzebują buta wyścigowego. Najważniejsze dane techniczne: Wyposażenie Zapięcie na klamry; Materiał Mikrofibra. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Rozmiary i kolory uzgadniamy z Państwem przed wysyłką. Sprzęt ochronny nie zastępuje bezpiecznej jazdy. Zamów Fox Comp MX Boots w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
       "legalNotice": "Sprzęt ochronny: przed zakupem sprawdź rozmiar i przydatność.",
       "specs": {
         "features": "Zapięcie na klamry",
@@ -3582,7 +3593,7 @@
       "slug": "fox-titan-sport-protection",
       "name": "Fox Titan Sport Protection",
       "shortDescription": "Fox Titan Sport Protection – sprzęt ochronny (Certyfikat EN 1621-1 / 1621-2 / 1621-3). Kup w E-MOTO Europe – wysyłka UE, Szwajcaria i Wielka Brytania.",
-      "description": "Fox Titan Sport Protection to sprzęt ochronny do jazdy terenowej, enduro i downhillu. Najważniejsze dane techniczne: Certyfikat EN 1621-1 / 1621-2 / 1621-3. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Rozmiary i kolory uzgadniamy z Państwem przed wysyłką. Sprzęt ochronny nie zastępuje bezpiecznej jazdy. Zamów Fox Titan Sport Protection w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
+      "description": "Fox Titan Sport chroni klatkę piersiową, plecy, barki i łokcie w jednym elemencie i nosi się go pod koszulką. Ochraniacze mają certyfikaty EN 1621-1 (stawy), EN 1621-2 (plecy) i EN 1621-3 (klatka piersiowa). Najważniejsze dane techniczne: Certyfikat EN 1621-1 / 1621-2 / 1621-3. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Rozmiary i kolory uzgadniamy z Państwem przed wysyłką. Sprzęt ochronny nie zastępuje bezpiecznej jazdy. Zamów Fox Titan Sport Protection w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
       "legalNotice": "Sprzęt ochronny: przed zakupem sprawdź rozmiar i przydatność.",
       "specs": {
         "certification": "EN 1621-1 / 1621-2 / 1621-3"
@@ -3612,29 +3623,17 @@
       "slug": "fox-racing-mx-gloves",
       "name": "Fox Racing MX Gloves",
       "shortDescription": "Fox Racing MX Gloves handschuhe cena – rękawice motocrossowe. Kup w E-MOTO Europe – wysyłka UE, Szwajcaria i Wielka Brytania.",
-      "description": "Fox Racing MX Gloves to rękawice motocrossowe dla pewnego chwytu i ochrony na trasie i torze. Szczegółowe dane techniczne i warianty wyposażenia przesyłamy na zapytanie. Rozmiary i kolory uzgadniamy z Państwem przed wysyłką. Sprzęt ochronny nie zastępuje bezpiecznej jazdy. Zamów Fox Racing MX Gloves w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
+      "description": "Fox Racing MX Gloves to rękawice motocrossowe, które zapewniają pewny chwyt na manetce i dźwigniach. Chronią dłonie przed odciskami, a palce przed błotem i gałęziami. Szczegółowe dane techniczne i warianty wyposażenia przesyłamy na zapytanie. Rozmiary i kolory uzgadniamy z Państwem przed wysyłką. Sprzęt ochronny nie zastępuje bezpiecznej jazdy. Zamów Fox Racing MX Gloves w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
       "legalNotice": "Sprzęt ochronny: przed zakupem sprawdź rozmiar i przydatność.",
       "specs": {},
       "keywords": {
-        "primary": "fox handschuhe cena",
-        "secondary": [
-          "fox handschuhe",
-          "kup fox handschuhe",
-          "fox handschuhe sklep",
-          "fox handschuhe sprzedaż",
-          "fox handschuhe promocja"
-        ],
+        "primary": "rękawice cross fox cena",
+        "secondary": [],
         "tags": [
-          "fox handschuhe tabela rozmiarów",
-          "fox handschuhe specyfikacja",
-          "fox handschuhe opinie",
-          "fox handschuhe dopasowanie",
-          "fox handschuhe ochrona",
-          "fox handschuhe enduro",
-          "fox handschuhe oryginalny"
+          "rekawice crossowe"
         ]
       },
-      "metaTitle": "Fox Racing MX Gloves handschuhe cena"
+      "metaTitle": "Rękawice cross Fox cena – Racing MX"
     },
     {
       "slug": "leatt-neck-brace",
@@ -3722,7 +3721,7 @@
           "leatt 3.5 oryginalny"
         ]
       },
-      "metaTitle": "Leatt Moto 3.5 Helmet 3.5"
+      "metaTitle": "Leatt 3.5 – kask motocrossowy"
     },
     {
       "slug": "leatt-moto-7-5-helmet",
@@ -3753,7 +3752,7 @@
           "leatt 7.5 oryginalny"
         ]
       },
-      "metaTitle": "Leatt Moto 7.5 Helmet 7.5 cena"
+      "metaTitle": "Leatt 7.5 cena – kask motocrossowy"
     },
     {
       "slug": "troy-lee-designs-se5-helmet",
@@ -3886,7 +3885,7 @@
           "orbea wild waga"
         ]
       },
-      "metaTitle": "Orbea Wild"
+      "metaTitle": "Orbea Wild – 250 W / 625–800 Wh"
     },
     {
       "slug": "orbea-rise",
@@ -3957,7 +3956,7 @@
           "ktm macina waga"
         ]
       },
-      "metaTitle": "KTM Macina"
+      "metaTitle": "KTM Macina – 250 W / 500–800 Wh"
     },
     {
       "slug": "tenways-cgo600",
@@ -4170,7 +4169,7 @@
           "tern gsd waga"
         ]
       },
-      "metaTitle": "Tern GSD cena"
+      "metaTitle": "Tern GSD cena – 250 W / 400–800 Wh"
     },
     {
       "slug": "gazelle-paris-c7",
@@ -4242,7 +4241,7 @@
           "trek rail waga"
         ]
       },
-      "metaTitle": "Trek Rail"
+      "metaTitle": "Trek Rail – 250 W / 625–800 Wh"
     },
     {
       "slug": "tenways-ago-x",
@@ -4348,7 +4347,7 @@
           "focus jam2 waga"
         ]
       },
-      "metaTitle": "Focus JAM² jam2"
+      "metaTitle": "Focus JAM2 – 250 W / 600–800 Wh"
     },
     {
       "slug": "trek-powerfly",
@@ -4384,7 +4383,7 @@
           "trek powerfly waga"
         ]
       },
-      "metaTitle": "Trek Powerfly"
+      "metaTitle": "Trek Powerfly – 250 W / 500–800 Wh"
     },
     {
       "slug": "vanmoof-s5",
@@ -4494,7 +4493,7 @@
       "slug": "talaria-mx4",
       "name": "Talaria MX4",
       "shortDescription": "Talaria MX4 – elektryczny motocykl terenowy (Akumulator 60 V / 38–45 Ah, Typ / rama Aluminium 6061). Kup w E-MOTO Europe – wysyłka UE, Szwajcaria i Wielka Brytania.",
-      "description": "Talaria MX4 to elektryczny motocykl terenowy na trasy, enduro i tory motocrossowe na terenie prywatnym – bez sprzęgła, bez benzyny, z natychmiastowym momentem obrotowym. Najważniejsze dane techniczne: Akumulator 60 V / 38–45 Ah; Typ / rama Aluminium 6061. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road). Niedopuszczone w zakresie obowiązywania niemieckiego StVZO (o ile nie ma CoC L1e-B). Transport towarów niebezpiecznych zgodnie z ADR klasa 9 (UN 3480 / UN 3481). Zamów Talaria MX4 w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT). Dostawa realizowana jest spedycją z windą załadowczą.",
+      "description": "MX4 to oznaczenie, pod którym Talaria oferuje model Sting R, następcę Sting MX3. Motocykl 60 V jest lekki i zwinny, zbudowany na szlaki, enduro i tory motocrossowe na terenie prywatnym. Najważniejsze dane techniczne: Akumulator 60 V / 38–45 Ah; Typ / rama Aluminium 6061. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road). Niedopuszczone w zakresie obowiązywania niemieckiego StVZO (o ile nie ma CoC L1e-B). Transport towarów niebezpiecznych zgodnie z ADR klasa 9 (UN 3480 / UN 3481). Zamów Talaria MX4 w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT). Dostawa realizowana jest spedycją z windą załadowczą.",
       "legalNotice": "Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road). Niedopuszczone w zakresie obowiązywania niemieckiego StVZO (o ile nie ma CoC L1e-B).",
       "specs": {
         "battery": "60 V / 38–45 Ah",
@@ -4519,7 +4518,7 @@
           "talaria mx4 prędkość maksymalna"
         ]
       },
-      "metaTitle": "Talaria MX4"
+      "metaTitle": "Talaria MX4 – 60 V / 38–45 Ah"
     },
     {
       "slug": "lapierre-overvolt",
@@ -4732,7 +4731,7 @@
           "giant talon e+ waga"
         ]
       },
-      "metaTitle": "Giant Talon E+ e+ cena"
+      "metaTitle": "Giant Talon E+ cena – 250 W / 430 Wh"
     },
     {
       "slug": "scott-patron",
@@ -4802,7 +4801,7 @@
           "talaria mx3 prędkość maksymalna"
         ]
       },
-      "metaTitle": "Talaria MX3"
+      "metaTitle": "Talaria MX3 – 60 V / 38,4 Ah"
     },
     {
       "slug": "canyon-spectral-on",
@@ -4873,7 +4872,7 @@
           "giant explore e+ waga"
         ]
       },
-      "metaTitle": "Giant Explore E+ e+"
+      "metaTitle": "Giant Explore E+ – 250 W / 625–800 Wh"
     },
     {
       "slug": "tern-hsd",
@@ -4909,7 +4908,7 @@
           "tern hsd waga"
         ]
       },
-      "metaTitle": "Tern HSD cena"
+      "metaTitle": "Tern HSD cena – 250 W / 545 Wh"
     },
     {
       "slug": "babboe-curve",
@@ -4980,13 +4979,13 @@
           "zero fx prędkość maksymalna"
         ]
       },
-      "metaTitle": "Zero FX"
+      "metaTitle": "Zero FX – 33 kW Peak / 7,2 kWh"
     },
     {
       "slug": "super73-rx",
       "name": "Super73-RX",
       "shortDescription": "Super73-RX cena – Rower elektryczny w stylu moto (Akumulator 960 Wh, Typ / rama E-Moto Style). Kup w E-MOTO Europe – wysyłka UE, Szwajcaria i Wielka Brytania.",
-      "description": "Super73-RX to rower elektryczny w stylu moto dla stylu, komfortu i frajdy poza asfaltem. Najważniejsze dane techniczne: Akumulator 960 Wh; Typ / rama E-Moto Style. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Ta klasa mocy nie jest klasyfikowana jako pedelec. Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road). Niedopuszczone w zakresie obowiązywania niemieckiego StVZO (o ile nie ma CoC L1e-B). Transport towarów niebezpiecznych zgodnie z ADR klasa 9 (UN 3480 / UN 3481). Zamów Super73-RX w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
+      "description": "Super73-RX to w pełni amortyzowany e-bike marki: zawieszenie z przodu i z tyłu oraz bateria 960 Wh na długie wycieczki. Do tego typowy motocyklowy wygląd z długą kanapą. Najważniejsze dane techniczne: Akumulator 960 Wh; Typ / rama E-Moto Style. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Ta klasa mocy nie jest klasyfikowana jako pedelec. Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road). Niedopuszczone w zakresie obowiązywania niemieckiego StVZO (o ile nie ma CoC L1e-B). Transport towarów niebezpiecznych zgodnie z ADR klasa 9 (UN 3480 / UN 3481). Zamów Super73-RX w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
       "legalNotice": "Klasyfikacja pedelec wg EN 15194:2017+A1:2024 (250 W, 25 km/h) tylko dla odpowiedniej wersji UE. Mocniejsze wersje: wyłącznie teren prywatny i tory (off-road); niedopuszczone w zakresie StVZO (o ile nie ma CoC L1e-B).",
       "specs": {
         "battery": "960 Wh",
@@ -5298,7 +5297,7 @@
       "slug": "super73-s2",
       "name": "Super73-S2",
       "shortDescription": "Super73-S2 cena – Rower elektryczny w stylu moto (Akumulator 480–720 Wh, Typ / rama E-Moto Style). Kup w E-MOTO Europe – wysyłka UE, Szwajcaria i Wielka Brytania.",
-      "description": "Super73-S2 to rower elektryczny w stylu moto dla stylu, komfortu i frajdy poza asfaltem. Najważniejsze dane techniczne: Akumulator 480–720 Wh; Typ / rama E-Moto Style. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Ta klasa mocy nie jest klasyfikowana jako pedelec. Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road). Niedopuszczone w zakresie obowiązywania niemieckiego StVZO (o ile nie ma CoC L1e-B). Transport towarów niebezpiecznych zgodnie z ADR klasa 9 (UN 3480 / UN 3481). Zamów Super73-S2 w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
+      "description": "Super73-S2 ma prostszą konstrukcję niż RX i nie ma tylnego zawieszenia. Motocyklowy wygląd, szerokie opony i baterie od 480 do 720 Wh czynią z tego e-bike’a cruisera na drogi na terenie prywatnym. Najważniejsze dane techniczne: Akumulator 480–720 Wh; Typ / rama E-Moto Style. Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Ta klasa mocy nie jest klasyfikowana jako pedelec. Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road). Niedopuszczone w zakresie obowiązywania niemieckiego StVZO (o ile nie ma CoC L1e-B). Transport towarów niebezpiecznych zgodnie z ADR klasa 9 (UN 3480 / UN 3481). Zamów Super73-S2 w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT).",
       "legalNotice": "Klasyfikacja pedelec wg EN 15194:2017+A1:2024 (250 W, 25 km/h) tylko dla odpowiedniej wersji UE. Mocniejsze wersje: wyłącznie teren prywatny i tory (off-road); niedopuszczone w zakresie StVZO (o ile nie ma CoC L1e-B).",
       "specs": {
         "battery": "480–720 Wh",
@@ -5358,7 +5357,7 @@
           "riese muller charger 4 waga"
         ]
       },
-      "metaTitle": "Riese & Müller Charger4 cena"
+      "metaTitle": "Riese & Müller Charger4 cena – 750 Wh"
     },
     {
       "slug": "rose-backroad",
@@ -5394,7 +5393,7 @@
           "rose backroad plus waga"
         ]
       },
-      "metaTitle": "Rose Backroad+ plus cena"
+      "metaTitle": "Rose Backroad Plus cena – 250 W / 360 Wh"
     },
     {
       "slug": "canyon-neuron-on",
@@ -5498,13 +5497,13 @@
           "giant trance e+ waga"
         ]
       },
-      "metaTitle": "Giant Trance E+ e+"
+      "metaTitle": "Giant Trance E+ – 250 W"
     },
     {
       "slug": "sur-ron-ultra-bee-road-version",
       "name": "Sur-Ron Ultra Bee (road version)",
       "shortDescription": "Sur-Ron Ultra Bee (road version) – elektryczny motocykl terenowy. Kup w E-MOTO Europe – wysyłka UE, Szwajcaria i Wielka Brytania.",
-      "description": "Sur-Ron Ultra Bee (road version) to elektryczny motocykl terenowy na trasy, enduro i tory motocrossowe na terenie prywatnym – bez sprzęgła, bez benzyny, z natychmiastowym momentem obrotowym. Najważniejsze dane techniczne: Moc 12,5 kW Peak / 6 kW; Akumulator 74 V / 4,07 kWh; Zasięg 100 km; Prędkość maks. 90 km/h; Waga 85 kg; Typ / rama Aluminium kute; Zawieszenie Widelec USD 37 mm, 239 mm skok; Hamulce Hydrauliczny hamulec tarczowy 240 mm; Koła 19\" / 19\". Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road). Niedopuszczone w zakresie obowiązywania niemieckiego StVZO (o ile nie ma CoC L1e-B). Transport towarów niebezpiecznych zgodnie z ADR klasa 9 (UN 3480 / UN 3481). Zamów Sur-Ron Ultra Bee (road version) w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT). Dostawa realizowana jest spedycją z windą załadowczą.",
+      "description": "Sur-Ron Ultra Bee (road version) to drogowa odmiana Ultra Bee z tym samym napędem, baterią i podwoziem co model off-road. Po drogach publicznych może jeździć tylko z ważnym CoC i rejestracją, dlatego przed zamówieniem zapytaj nas o dokumenty. Bez nich jest to motocykl wyłącznie terenowy. Najważniejsze dane techniczne: Moc 12,5 kW Peak / 6 kW; Akumulator 74 V / 4,07 kWh; Zasięg 100 km; Prędkość maks. 90 km/h; Waga 85 kg; Typ / rama Aluminium kute; Zawieszenie Widelec USD 37 mm, 239 mm skok; Hamulce Hydrauliczny hamulec tarczowy 240 mm; Koła 19\" / 19\". Dane producenta; wartości mogą się różnić w zależności od wersji i rocznika. Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road). Niedopuszczone w zakresie obowiązywania niemieckiego StVZO (o ile nie ma CoC L1e-B). Transport towarów niebezpiecznych zgodnie z ADR klasa 9 (UN 3480 / UN 3481). Zamów Sur-Ron Ultra Bee (road version) w E-MOTO Europe z dostawą do Niemiec, wszystkich 27 państw UE, Szwajcarii i Wielkiej Brytanii. Płatność przelewem SEPA, Klarna, iDEAL, BLIK lub kryptowalutami (5 % rabatu przy BTC i USDT). Dostawa realizowana jest spedycją z windą załadowczą.",
       "legalNotice": "Wyłącznie do użytku na terenie prywatnym i torach wyścigowych (tylko off-road). Niedopuszczone w zakresie obowiązywania niemieckiego StVZO (o ile nie ma CoC L1e-B).",
       "specs": {
         "power": "12,5 kW Peak / 6 kW",
@@ -5536,7 +5535,7 @@
           "surron ultra bee l1e prędkość maksymalna"
         ]
       },
-      "metaTitle": "Sur-Ron Ultra Bee (road version)"
+      "metaTitle": "Sur-Ron Ultra Bee (road version) – 4,07 kWh"
     },
     {
       "slug": "kuberg-freerider",

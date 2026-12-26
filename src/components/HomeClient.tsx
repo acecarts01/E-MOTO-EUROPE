@@ -253,7 +253,7 @@ export function HomeClient() {
             <p className="text-xs text-slate-300 leading-relaxed">
               {t.bento?.card2Text || 'Strikte Transparenz: 250W Pedelecs nach EN 15194 sind zu 100% straßenzugelassen. Motoren >250W sind reine Offroad-Sportgeräte.'}
             </p>
-            <Link href={"/magazin/talaria-strassenzulassung" as any} className="text-xs font-mono text-white underline hover:text-[#7FA8FF] inline-block">
+            <Link href={"/magazin/talaria-strassenzulassung" as any} className="text-xs font-mono text-white underline hover:text-[#7FA8FF] inline-block py-2">
               {t.legalBanner?.learnMore || 'Rechtsleitfaden lesen →'}
             </Link>
           </div>
@@ -275,7 +275,7 @@ export function HomeClient() {
               {t.bento?.card4Text || 'Für Zweiradwerkstätten, Händler und Rennteams bieten wir gestaffelte B2B-Margentarife, Palettenbelieferung und technischen Direkt-Support durch unsere Werkstattmeister.'}
             </p>
             <div className="pt-1">
-              <Link href="/wholesale" className="text-xs font-mono font-bold text-[#FFB020] hover:underline">
+              <Link href="/wholesale" className="inline-block py-2 text-xs font-mono font-bold text-[#FFB020] hover:underline">
                 {t.nav?.b2b || 'Zum B2B Händlerportal wechseln →'}
               </Link>
             </div>
@@ -297,7 +297,7 @@ export function HomeClient() {
           </div>
             <Link
               href="/shop"
-            className="text-xs font-mono text-slate-300 hover:text-white flex items-center gap-1 group"
+            className="text-xs font-mono text-slate-300 hover:text-white flex shrink-0 items-center gap-1 py-2 group"
           >
             <span>{t.nav?.allCategories || 'Alle Kategorien anzeigen'}</span>
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -371,7 +371,7 @@ export function HomeClient() {
           </div>
           <Link
             href="/shop"
-            className="text-xs font-mono text-slate-300 hover:text-white flex items-center gap-1 group"
+            className="text-xs font-mono text-slate-300 hover:text-white flex shrink-0 items-center gap-1 py-2 group"
           >
             <span>{(t.bestsellersSection as any)?.viewAll || 'Gesamten Shop ansehen'}</span>
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -393,7 +393,7 @@ export function HomeClient() {
                     aspectRatio="4/3"
                   />
                   <div className="absolute top-3 left-3 bg-[#14161D]/90 backdrop-blur-md text-white text-[10px] font-mono font-bold px-2.5 py-1 rounded border border-white/10">
-                    {p.badge}
+                    {(t.shopPage as any)?.badges?.[p.badge] || p.badge}
                   </div>
                   <div className="absolute bottom-3 left-3 bg-black/80 backdrop-blur-md px-2.5 py-0.5 rounded text-[10px] font-mono border border-white/10">
                     {p.category === 'komplette-e-motos' ? (<span className="text-amber-400 font-bold">{(t.bestsellersSection as any)?.offroadBadge || 'Offroad Sport'}</span>) : p.isStVZO ? (<span className="text-emerald-400 font-bold">{(t.bestsellersSection as any)?.stvzoBadge || 'EN 15194 Pedelec'}</span>) : null}
@@ -506,7 +506,7 @@ export function HomeClient() {
               <div className="pt-2">
                 <Link
                   href="/about"
-                  className="inline-flex items-center gap-2 text-xs font-mono font-bold text-[#FFB020] hover:underline"
+                  className="inline-flex items-center gap-2 py-2 text-xs font-mono font-bold text-[#FFB020] hover:underline"
                 >
                   <span>{t.aboutSection?.learnMoreBtn || 'Mehr zur Werkstatt & Historie erfahren'}</span>
                   <ArrowRight className="w-4 h-4" />

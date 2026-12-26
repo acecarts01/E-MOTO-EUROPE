@@ -1,9 +1,11 @@
 'use client';
 
-import React, { useState, useEffect, Suspense } from 'react';
+import React, { useState, useEffect, useRef, Suspense } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { PRODUCTS, POSTS } from '@/src/config/site-client';
 import { SmartImage } from '@/src/components/SmartImage';
+import { PAGE_SIZE, Pager } from '@/src/components/ProductBrowser';
+import { isOffroad } from '@/src/lib/road-status';
 import { Search, ShieldCheck, AlertTriangle, ChevronRight, FileText, ShoppingBag } from 'lucide-react';
 import { useI18n } from '@/src/lib/cart-context';
 import { Link } from '@/src/i18n/routing';
@@ -20,7 +22,11 @@ export function SearchClient() {
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedStVZO, setSelectedStVZO] = useState<'all' | 'stvzo' | 'offroad'>('all');
 
+  const [page, setPage] = useState(1);
+  const results = useRef<HTMLDivElement>(null);
+
   const q = searchTerm.toLowerCase().trim();
+  useEffect(() => setPage(1), [q, selectedStVZO]);
 
   // Use localized products and posts from the dictionary
   const localizedProducts = t.products || [];
@@ -42,16 +48,20 @@ export function SearchClient() {
       p.shortDescription.toLowerCase().includes(q) ||
       p.categoryName.toLowerCase().includes(q) ||
       (p.isStVZO && q.includes('stvzo')) ||
-      (!p.isStVZO && (q.includes('offroad') || q.includes('72v')));
+      (isOffroad(p) && (q.includes('offroad') || q.includes('72v')));
 
     const matchesStVZO = selectedStVZO === 'all'
       ? true
       : selectedStVZO === 'stvzo'
       ? p.isStVZO
-      : !p.isStVZO;
+      : isOffroad(p);
 
     return matchesQ && matchesStVZO;
   });
+
+  const pages = Math.max(1, Math.ceil(matchingProducts.length / PAGE_SIZE));
+  const current = Math.min(page, pages);
+  const pageProducts = matchingProducts.slice((current - 1) * PAGE_SIZE, current * PAGE_SIZE);
 
   const displayPosts = POSTS.map(p => {
     const loc = localizedPosts.find((lp: any) => lp.slug === p.slug) || ({} as any);
@@ -72,7 +82,7 @@ export function SearchClient() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Breadcrumb */}
-        <div className="text-xs font-mono text-slate-400 flex items-center gap-1.5 mb-6">
+        <div className="crumbs text-xs font-mono text-slate-400 flex items-center gap-1.5 mb-6">
           <Link href="/" className="hover:text-white transition-colors">
             {t.nav?.home || 'Home'}
           </Link>
@@ -147,7 +157,7 @@ export function SearchClient() {
         <div className="space-y-16">
           
           {/* Products Results */}
-          <div>
+          <div ref={results}>
             <div className="text-xs font-bold text-white font-mono uppercase tracking-[0.2em] mb-6 flex items-center gap-3">
               <ShoppingBag className="w-4 h-4 text-[#7FA8FF]" />
               <span>{t.searchPage?.productsFound || 'Produkte'} ({matchingProducts.length})</span>
@@ -158,8 +168,8 @@ export function SearchClient() {
                 {t.searchPage?.noResults || 'Keine Treffer.'}
               </div>
             ) : (
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-                {matchingProducts.map(p => (
+              <div className="grid grid-cols-1 min-[360px]:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-6">
+                {pageProducts.map(p => (
                   <div
                     key={p.slug}
                     className="bg-[#11131A] border border-white/5 rounded-2xl overflow-hidden hover:border-[#2F6BFF] transition-all flex flex-col group shadow-xl"
@@ -170,19 +180,19 @@ export function SearchClient() {
                         alt={p.name}
                         aspectRatio="4/3"
                       />
-                      <div className="absolute top-2.5 left-2.5 bg-[#285FE8] text-white text-[9px] font-mono font-bold px-2 py-0.5 rounded shadow-lg uppercase">
-                        {p.badge}
+                      <div className="absolute top-2.5 left-2.5 bg-[#285FE8] text-white text-[11px] font-mono font-bold px-2 py-0.5 rounded shadow-lg uppercase">
+                        {(t.shopPage as any)?.badges?.[p.badge] || p.badge}
                       </div>
-                      <div className="absolute bottom-2.5 left-2.5 bg-black/80 backdrop-blur-sm px-2 py-0.5 rounded text-[9px] font-mono border border-white/10">
+                      <div className="absolute bottom-2.5 left-2.5 max-w-[calc(100%-1.25rem)] truncate bg-black/80 backdrop-blur-sm px-2 py-0.5 rounded text-[11px] font-mono border border-white/10">
                         {p.isStVZO ? (
                           <span className="text-emerald-400 font-bold">EN 15194 Pedelec</span>
                         ) : (
-                          <span className="text-amber-400 font-bold">OFFROAD</span>
+                          <span className={`${isOffroad(p) ? 'text-amber-400' : 'text-[#7FA8FF]'} font-bold`}>{isOffroad(p) ? 'OFFROAD' : p.categoryName}</span>
                         )}
                       </div>
                     </div>
 
-                    <div className="p-4 flex-1 flex flex-col justify-between space-y-4">
+                    <div className="p-3 sm:p-4 flex-1 flex flex-col justify-between space-y-4">
                       <div>
                         <h2 className="text-xs font-bold text-white group-hover:text-[#7FA8FF] transition-colors line-clamp-2 leading-snug font-mono">
                           <Link prefetch={false} href={`/shop/${p.category}/${p.slug}` as any}>
@@ -194,7 +204,7 @@ export function SearchClient() {
                         </p>
                       </div>
 
-                      <div className="pt-3 border-t border-white/5 flex items-center justify-between">
+                      <div className="pt-3 border-t border-white/5 flex flex-wrap items-center justify-between gap-2">
                         <div className="text-sm font-extrabold text-white font-mono">
                           €{p.price.toFixed(2)}
                         </div>
@@ -211,6 +221,7 @@ export function SearchClient() {
                 ))}
               </div>
             )}
+            <Pager current={current} pages={pages} onGo={(n) => { setPage(n); results.current?.scrollIntoView({ block: 'start' }); }} />
           </div>
 
           {/* Posts & Legal Guides Results */}

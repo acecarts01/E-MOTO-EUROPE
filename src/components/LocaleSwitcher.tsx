@@ -33,7 +33,7 @@ export function LocaleSwitcher() {
       <button
         type="button"
         onClick={() => setIsOpen(!isOpen)}
-        className="flex items-center gap-1.5 px-2.5 py-1.5 text-xs text-slate-200 bg-[#15171E] border border-[#2C2E35] hover:border-slate-500 rounded-md transition-colors"
+        className="flex min-h-9 items-center gap-1 md:gap-1.5 px-1.5 min-[380px]:px-2 md:px-2.5 py-1.5 text-xs text-slate-200 bg-[#15171E] border border-[#2C2E35] hover:border-slate-500 rounded-md transition-colors"
         aria-label={`${currentLangObj.code.toUpperCase()} – ${t.a11y?.selectLanguage || 'Select language'}`}
         aria-expanded={isOpen}
       >
@@ -53,7 +53,7 @@ export function LocaleSwitcher() {
               href={pathname}
               locale={l.code as Locale}
               onClick={() => setIsOpen(false)}
-              className={`w-full text-left px-3 py-2 text-xs flex items-center justify-between transition-colors ${
+              className={`w-full text-left px-3 py-2.5 text-xs flex items-center justify-between transition-colors ${
                 locale === l.code ? 'bg-[#25272E] text-white font-bold' : 'text-slate-300 hover:bg-[#1E2027] hover:text-white'
               }`}
             >

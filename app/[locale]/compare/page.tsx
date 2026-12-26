@@ -50,7 +50,7 @@ export default async function ComparePage({ params }: { params: Promise<{ locale
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
 
         {/* Breadcrumb */}
-        <nav aria-label={dict.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-400 flex items-center gap-1.5">
+        <nav aria-label={dict.a11y?.breadcrumb || 'Breadcrumb'} className="crumbs text-xs font-mono text-slate-400 flex items-center gap-1.5">
           <Link href="/" className="hover:text-white transition-colors">{dict.nav?.home || 'Home'}</Link>
           <span>/</span>
           <span className="text-slate-300">{dict.comparePage?.breadcrumb}</span>
@@ -152,7 +152,7 @@ export default async function ComparePage({ params }: { params: Promise<{ locale
                     <td key={item.slug} className="p-4">
                       <Link
                         href={`/shop/${item.category}/${item.slug}` as any}
-                        className="inline-flex items-center gap-1 text-[#7FA8FF] hover:text-white font-mono font-bold text-xs"
+                        className="inline-flex items-center gap-1 py-2 text-[#7FA8FF] hover:text-white font-mono font-bold text-xs"
                       >
                         <span>{ui.u85}</span>
                         <ArrowRight className="w-3.5 h-3.5" />

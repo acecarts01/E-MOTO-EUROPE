@@ -35,8 +35,16 @@
   --font-mono: "IBM Plex Mono", "IBM Plex Mono Fallback", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
+/* Height of the sticky header; sticky filters sit below it */
+:root { --header-h: 3.5625rem; }
+@media (max-width: 319px) { :root { --header-h: 5.75rem; } }
+@media (min-width: 1120px) { :root { --header-h: 5.0625rem; } }
+html { scroll-padding-top: calc(var(--header-h) + 0.75rem); }
+
+/* "hidden" on body would turn it into its own scroll area and stop every sticky element; "clip" does not */
+html { overflow-x: hidden; }
+body { overflow-x: clip; }
 html, body {
-  overflow-x: hidden;
   max-width: 100vw;
   background-color: #05070E;
   color: #eef2fa;
@@ -63,6 +71,28 @@ img, video, iframe {
   max-width: 100%;
   height: auto;
 }
+
+/* Phones: 16px form text stops iOS from zooming into the page when a field is tapped */
+@media (max-width: 767px) {
+  input:not([type="checkbox"]):not([type="radio"]), select, textarea { font-size: 16px !important; }
+}
+
+/* Breadcrumb: short items keep their width, long ones end in "…"; the links get a finger-sized height */
+.crumbs { max-width: 100%; }
+.crumbs > * { flex-shrink: 0; white-space: nowrap; }
+.crumbs > .truncate, .crumbs > :last-child { flex-shrink: 1; overflow: hidden; text-overflow: ellipsis; }
+.crumbs > a { padding-block: 0.625rem; margin-block: -0.625rem; }
+@media (max-width: 319px) { .crumbs { flex-wrap: wrap; row-gap: 0.75rem; } }
+
+/* Menu row on phones and tablets: swipe sideways when a language needs more room, without a visible scrollbar */
+.nav-row { scrollbar-width: none; }
+.nav-row::-webkit-scrollbar { display: none; }
+
+/* Rows with text left and right (price rows): wrap instead of overlapping when a price or a language runs long */
+.items-baseline.justify-between { flex-wrap: wrap; column-gap: 0.75rem; row-gap: 0.25rem; }
+
+/* Long words in headings break instead of widening the page on narrow phones */
+h1, h2, h3 { overflow-wrap: anywhere; }
 
 /* Display headings: condensed, upright, tight */
 h1, h2, h3 {

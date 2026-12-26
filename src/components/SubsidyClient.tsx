@@ -41,7 +41,7 @@ export function SubsidyClient() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         
         {/* Breadcrumb */}
-        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-400 flex items-center gap-1.5">
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="crumbs text-xs font-mono text-slate-400 flex items-center gap-1.5">
           <Link href="/" className="hover:text-white transition-colors">{t.nav?.home || 'Home'}</Link>
           <span>/</span>
           <span className="text-slate-300">{t.nav.subsidies}</span>
@@ -90,14 +90,14 @@ export function SubsidyClient() {
               </div>
             </div>
 
-            <div className="grid grid-cols-2 gap-3 text-xs font-mono">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs font-mono">
               <div>
                 <label className="block text-slate-400 mb-1">{((t as any).ui?.u28 ?? 'Buyer Type:')}</label>
-                <div className="flex rounded border border-[#2A2C33] bg-[#171920] p-1">
+                <div className="flex-wrap flex rounded border border-[#2A2C33] bg-[#171920] p-1">
                   <button
                     type="button"
                     onClick={() => setEntityType('business')}
-                    className={`flex-1 py-1.5 text-center rounded transition-colors ${
+                    className={`flex-1 min-w-fit max-[319px]:basis-full px-2 py-2 text-center rounded transition-colors ${
                       entityType === 'business' ? 'bg-[#285FE8] text-white font-bold' : 'text-slate-400 hover:text-white'
                     }`}
                   >
@@ -106,7 +106,7 @@ export function SubsidyClient() {
                   <button
                     type="button"
                     onClick={() => setEntityType('private')}
-                    className={`flex-1 py-1.5 text-center rounded transition-colors ${
+                    className={`flex-1 min-w-fit max-[319px]:basis-full px-2 py-2 text-center rounded transition-colors ${
                       entityType === 'private' ? 'bg-[#285FE8] text-white font-bold' : 'text-slate-400 hover:text-white'
                     }`}
                   >

@@ -19,8 +19,8 @@ export default async function ShopIndexPage({ params }: { params: Promise<{ loca
   const { locale } = await params;
   setRequestLocale(locale);
   const t = getTranslation(locale as Locale);
-  const products = productTexts(locale, PRODUCTS.map((p) => p.slug), ['name', 'shortDescription']).map((p) => {
-    const { power, torque } = PRODUCTS.find((x) => x.slug === p.slug)!.specs;
+  const products = productTexts(locale, PRODUCTS.map((p) => p.slug), ['name', 'shortDescription', 'specs']).map(({ specs, ...p }) => {
+    const { power, torque } = specs || {};
     return power || torque ? { ...p, specs: { power, torque } } : p;
   });
 

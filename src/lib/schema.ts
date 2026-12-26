@@ -41,20 +41,4 @@ export function shippingDetails(product: Product) {
   };
 }
 
-// Makers, matched on the start of the slug. Unbranded batteries, chargers and small parts get no brand.
-const BRANDS: [string, string][] = [
-  ['2026-etm', 'ETM'], ['strike-cycles', 'Strike Cycles'], ['sur-ron', 'Sur-Ron'], ['talaria', 'Talaria'], ['e-ride-pro', 'E Ride Pro'],
-  ['stark-varg', 'Stark Future'], ['ktm', 'KTM'], ['segway', 'Segway'], ['zero', 'Zero Motorcycles'], ['79bike', '79Bike'], ['kuberg', 'Kuberg'],
-  ['hyper-drive', 'HYPER-DRIVE'], ['ultra-drive', 'ULTRA-DRIVE'], ['72v-42ah', 'APEX'], ['bafang', 'Bafang'], ['torp', 'Torp'], ['ewatt', 'EWATT'],
-  ['genuine-fx', 'Genuine FX'], ['alpinestars', 'Alpinestars'], ['fox', 'Fox Racing'], ['leatt', 'Leatt'], ['troy-lee-designs', 'Troy Lee Designs'],
-  ['ixs', 'iXS'], ['engwe', 'ENGWE'], ['fiido', 'Fiido'], ['ado', 'ADO'], ['eleglide', 'Eleglide'], ['lankeleisi', 'Lankeleisi'], ['himiway', 'Himiway'],
-  ['cube', 'Cube'], ['haibike', 'Haibike'], ['specialized', 'Specialized'], ['orbea', 'Orbea'], ['tenways', 'Tenways'], ['vanmoof', 'VanMoof'],
-  ['kalkhoff', 'Kalkhoff'], ['cannondale', 'Cannondale'], ['gazelle', 'Gazelle'], ['tern', 'Tern'], ['trek', 'Trek'], ['mondraker', 'Mondraker'],
-  ['focus', 'Focus'], ['brompton', 'Brompton'], ['urban-arrow', 'Urban Arrow'], ['lapierre', 'Lapierre'], ['giant', 'Giant'], ['scott', 'Scott'],
-  ['canyon', 'Canyon'], ['babboe', 'Babboe'], ['super73', 'Super73'], ['cowboy', 'Cowboy'], ['merida', 'Merida'], ['riese-m-ller', 'Riese & Müller'],
-  ['rose', 'Rose'], ['gocycle', 'Gocycle'],
-];
-
-export function brandOf(slug: string): string | undefined {
-  return BRANDS.find(([k]) => slug.startsWith(`${k}-`))?.[1];
-}
+export { brandOf } from '@/src/lib/brands';

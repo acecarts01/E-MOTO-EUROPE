@@ -3,12 +3,11 @@
 import React from 'react';
 import { Link } from '@/src/i18n/routing';
 import { CATEGORIES, PRODUCTS, POSTS } from '@/src/config/site-client';
-import { SmartImage } from '@/src/components/SmartImage';
+import { ProductBrowser } from '@/src/components/ProductBrowser';
 import { useI18n } from '@/src/lib/cart-context';
-import { ChevronRight, ShieldCheck, AlertTriangle } from 'lucide-react';
 
 export function CategoryClient({ catSlug }: { catSlug: string }) {
-  const { t, locale } = useI18n();
+  const { t } = useI18n();
 
   // Find localized category data
   const localizedCategories = t.categories || [];
@@ -32,23 +31,12 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
     return { slug: gp.slug, title: gl.title || gp.title };
   });
 
-  // Localized products for this category
-  const localizedProducts = t.products || [];
-  const categoryProducts = PRODUCTS.filter(p => p.category === category.slug).map(p => {
-    const loc = localizedProducts.find((lp: any) => lp.slug === p.slug) || ({} as any);
-    return {
-      ...p,
-      name: loc.name || p.name,
-      shortDescription: loc.shortDescription || '',
-    };
-  });
-
   return (
-    <div className="py-12 bg-[#070910]">
+    <div className="py-8 sm:py-12 bg-[#070910]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Breadcrumbs */}
-        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-400 flex items-center gap-1.5 mb-6">
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="crumbs text-xs font-mono text-slate-400 flex items-center gap-1.5 mb-6">
           <Link href="/" className="hover:text-white transition-colors">
             {t.nav?.home || 'Home'}
           </Link>
@@ -59,7 +47,7 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
         </nav>
 
         {/* Category Header */}
-        <div className="bg-[#11131A] border border-white/10 rounded-2xl p-6 sm:p-10 mb-12 shadow-2xl relative overflow-hidden">
+        <div className="bg-[#11131A] border border-white/10 rounded-2xl p-5 sm:p-10 mb-8 sm:mb-12 shadow-2xl relative overflow-hidden">
           <div className="absolute top-0 right-0 w-64 h-64 bg-[#2F6BFF]/5 rounded-full blur-3xl pointer-events-none" />
           
           <div className="relative z-10">
@@ -87,66 +75,7 @@ export function CategoryClient({ catSlug }: { catSlug: string }) {
         </div>
 
         {/* Products in this category */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-          {categoryProducts.map(p => (
-            <div
-              key={p.slug}
-              className="bg-[#11131A] border border-white/5 rounded-2xl overflow-hidden hover:border-[#2F6BFF] transition-all flex flex-col group shadow-xl"
-            >
-              <div className="relative aspect-[4/3] bg-black overflow-hidden">
-                <SmartImage
-                  src={p.images[0]}
-                  alt={p.name}
-                  aspectRatio="4/3"
-                />
-                <div className="absolute top-3 left-3 bg-[#285FE8] text-white text-[10px] font-mono font-bold px-2.5 py-0.5 rounded shadow-lg">
-                  {p.badge}
-                </div>
-                <div className="absolute bottom-3 left-3 bg-black/80 backdrop-blur-sm px-2.5 py-0.5 rounded text-[10px] font-mono border border-white/10">
-                  {p.isStVZO ? (
-                    <span className="text-emerald-400 font-bold">{t.shopPage?.filterStVZOOnly || 'EN 15194 Pedelec'}</span>
-                  ) : (
-                    <span className="text-amber-400 font-bold">{t.shopPage?.filterOffroadOnly || 'Offroad Sport'}</span>
-                  )}
-                </div>
-              </div>
-
-              <div className="p-5 flex-1 flex flex-col justify-between space-y-4">
-                <div>
-                  <h2 className="text-sm font-bold text-white group-hover:text-[#7FA8FF] transition-colors line-clamp-2 leading-snug font-mono">
-                    <Link prefetch={false} href={`/shop/${p.category}/${p.slug}/` as any}>
-                      {p.name}
-                    </Link>
-                  </h2>
-                  <p className="text-[11px] text-slate-400 mt-2 line-clamp-2 leading-relaxed">
-                    {p.shortDescription}
-                  </p>
-                </div>
-
-                <div className="pt-3 border-t border-white/5 flex items-center justify-between">
-                  <div>
-                    <div className="text-base font-extrabold text-white font-mono">
-                      €{p.price.toFixed(2)}
-                    </div>
-                    <div className="text-[10px] text-emerald-500 font-mono">
-                      {t.shopPage?.cryptoPrice || 'Krypto'}: €{(p.price * 0.95).toFixed(2)}
-                    </div>
-                  </div>
-
-                  <Link
-                    prefetch={false}
-                    href={`/shop/${p.category}/${p.slug}/` as any}
-                    className="px-3.5 py-2 bg-white/[0.03] hover:bg-[#285FE8] text-slate-300 hover:text-white text-xs font-mono font-bold rounded-lg border border-white/10 transition-all flex items-center gap-1.5"
-                  >
-                    <span>{t.shopPage?.details || 'Details'}</span>
-                    <ChevronRight className="w-3.5 h-3.5" />
-                  </Link>
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-
+        <ProductBrowser category={category.slug} />
 
         {guidePosts.length > 0 && (
           <div className="mt-16 space-y-4">

@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Link, usePathname, useRouter } from '@/src/i18n/routing';
 import { useCart } from '@/src/lib/cart-context';
 import { SITE, CATEGORIES, PRODUCTS, CONTACT } from '@/src/config/site-client';
@@ -27,11 +27,10 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
   
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [shopMenuOpen, setShopMenuOpen] = useState(false);
-  const shopRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     function handleClickOutside(event: MouseEvent) {
-      if (shopRef.current && !shopRef.current.contains(event.target as Node)) {
+      if (!(event.target as Element).closest?.('[data-shop-menu]')) {
         setShopMenuOpen(false);
       }
     }
@@ -39,18 +38,114 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, []);
 
+  const menu = (
+    <>
+    
+    <Link
+      href="/"
+      className="shrink-0 py-3 min-[1120px]:py-2 text-sm font-medium text-slate-200 hover:text-white transition-colors"
+    >
+      {t.nav.home || 'Home'}
+    </Link>
+
+    {/* Shop Mega Dropdown Trigger */}
+    <div data-shop-menu className="shrink-0">
+      <button
+        type="button"
+        onClick={() => setShopMenuOpen(!shopMenuOpen)}
+        className="flex items-center gap-1 md:gap-1.5 text-sm font-medium text-slate-200 hover:text-white transition-colors py-3 min-[1120px]:py-2 focus-visible:ring-1 focus-visible:ring-[#2F6BFF]"
+        aria-expanded={shopMenuOpen}
+        aria-haspopup="true"
+      >
+        <span>{t.nav.shopShort || t.nav.shop}</span>
+        <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${shopMenuOpen ? 'rotate-180 text-[#7FA8FF]' : 'text-slate-400'}`} />
+      </button>
+
+      {shopMenuOpen && (
+        <div className="absolute left-0 right-0 top-full mx-auto mt-1 w-[min(960px,calc(100vw-2rem))] max-h-[80vh] overflow-y-auto bg-[#15171E] border border-[#2D2F36] rounded-xl shadow-2xl p-5 z-50 animate-in fade-in slide-in-from-top-2">
+          <div className="flex items-center justify-between border-b border-[#24262D] pb-3 mb-4">
+            <div className="text-[11px] font-mono text-slate-400 uppercase tracking-wider">{t.nav.allCategories}</div>
+            <Link
+              href="/shop"
+              onClick={() => setShopMenuOpen(false)}
+              className="text-xs font-mono font-bold text-[#7FA8FF] hover:text-white transition-colors"
+            >
+              {(t.nav.viewAll || 'View all {n} products').replace('{n}', String(PRODUCTS.length))} →
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-6">
+            {CATEGORIES.map(cat => {
+              const catProducts = PRODUCTS.filter(p => p.category === cat.slug);
+              const top = [...catProducts].sort((x, y) => Number(!!y.featured) - Number(!!x.featured)).slice(0, 3);
+              return (
+                <div key={cat.slug} className="min-w-0">
+                  <Link
+                    href={`/shop/${cat.slug}` as any}
+                    onClick={() => setShopMenuOpen(false)}
+                    className="group block"
+                  >
+                    <div className="text-sm font-bold text-white group-hover:text-[#7FA8FF] transition-colors">
+                      {t.categories.find((c: any) => c.slug === cat.slug)?.name || cat.name}
+                      <span className="ml-1.5 text-[11px] font-mono font-normal text-slate-400">({catProducts.length})</span>
+                    </div>
+                  </Link>
+                  <ul className="mt-2 space-y-1 border-l border-[#23252C] pl-3">
+                    {top.map(p => (
+                      <li key={p.slug}>
+                        <Link
+                          href={`/shop/${cat.slug}/${p.slug}` as any}
+                          onClick={() => setShopMenuOpen(false)}
+                          className="block truncate py-1.5 md:py-0 text-xs text-slate-300 hover:text-white transition-colors"
+                        >
+                          {(t.products || []).find((lp: any) => lp.slug === p.slug)?.name || p.name}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      )}
+    </div>
+
+    <Link
+      href="/magazin"
+      className="shrink-0 py-3 min-[1120px]:py-2 text-sm font-medium text-slate-200 hover:text-white transition-colors"
+    >
+      {t.nav.blog || 'Blog'}
+    </Link>
+
+    <Link
+      href="/about"
+      className="shrink-0 py-3 min-[1120px]:py-2 text-sm font-medium text-slate-200 hover:text-white transition-colors"
+    >
+      {t.nav.aboutShort || t.nav.about}
+    </Link>
+
+    <Link
+      href="/contact"
+      className="shrink-0 py-3 min-[1120px]:py-2 text-sm font-medium text-slate-200 hover:text-white transition-colors"
+    >
+      {t.nav.contactShort || t.nav.contact}
+    </Link>
+    </>
+  );
+
   return (
+    <>
     <header className="sticky top-0 z-40 bg-[#0E1017]/95 backdrop-blur-md border-b border-[#21232A] text-white">
-      <nav aria-label={t.a11y?.mainNav || 'Main navigation'} className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-wrap items-center justify-between py-3 md:py-0 md:h-20">
+      <nav aria-label={t.a11y?.mainNav || 'Main navigation'} className="relative max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+        <div className="flex h-14 items-center justify-between min-[1120px]:h-20 max-[319px]:h-auto max-[319px]:flex-wrap max-[319px]:py-1.5">
           
           {/* Logo & Brand Wordmark */}
-          <Link href="/" className="flex items-center gap-3 group focus-visible:ring-2 focus-visible:ring-[#2F6BFF] focus:outline-none">
-            <div className="w-10 h-10 rounded-full bg-[#285FE8] flex items-center justify-center text-[#FFB020] ring-2 ring-[#2F6BFF]/40 volt-glow transition-transform group-hover:scale-105">
-              <Zap className="w-5 h-5 fill-current" />
+          <Link href="/" className="flex shrink-0 items-center gap-1.5 min-[380px]:gap-2 md:gap-3 group focus-visible:ring-2 focus-visible:ring-[#2F6BFF] focus:outline-none">
+            <div className="w-8 h-8 md:w-10 md:h-10 shrink-0 rounded-full bg-[#285FE8] flex items-center justify-center text-[#FFB020] ring-2 ring-[#2F6BFF]/40 volt-glow transition-transform group-hover:scale-105">
+              <Zap className="w-4 h-4 md:w-5 md:h-5 fill-current" />
             </div>
             <div className="flex flex-col">
-              <span className="font-extrabold uppercase tracking-wider text-lg md:text-xl lg:text-2xl text-white group-hover:text-[#7FA8FF] transition-colors font-display leading-none">
+              <span className="font-extrabold uppercase tracking-wide md:tracking-wider text-base md:text-xl lg:text-2xl text-white max-[359px]:w-min group-hover:text-[#7FA8FF] transition-colors font-display leading-none">
                 E-MOTO <span className="text-[#7FA8FF]">EUROPE</span>
               </span>
               <span className="hidden lg:block text-[10px] text-slate-400 tracking-widest font-mono uppercase">
@@ -59,102 +154,13 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
             </div>
           </Link>
 
-          {/* Desktop Navigation Links */}
-          <div className="flex items-center gap-3 lg:gap-6 whitespace-nowrap max-md:order-3 max-md:w-full max-md:justify-around max-md:mt-2 max-md:pt-1 max-md:border-t max-md:border-[#21232A]">
-            
-            <Link
-              href="/"
-              className="text-sm font-medium text-slate-200 hover:text-white transition-colors"
-            >
-              {t.nav.home || 'Home'}
-            </Link>
-
-            {/* Shop Mega Dropdown Trigger */}
-            <div ref={shopRef}>
-              <button
-                type="button"
-                onClick={() => setShopMenuOpen(!shopMenuOpen)}
-                className="flex items-center gap-1.5 text-sm font-medium text-slate-200 hover:text-white transition-colors py-2 focus-visible:ring-1 focus-visible:ring-[#2F6BFF]"
-                aria-expanded={shopMenuOpen}
-                aria-haspopup="true"
-              >
-                <span>{t.nav.shopShort || t.nav.shop}</span>
-                <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${shopMenuOpen ? 'rotate-180 text-[#7FA8FF]' : 'text-slate-400'}`} />
-              </button>
-
-              {shopMenuOpen && (
-                <div className="absolute left-0 right-0 top-full mx-auto mt-1 w-[min(960px,calc(100vw-2rem))] max-h-[80vh] overflow-y-auto bg-[#15171E] border border-[#2D2F36] rounded-xl shadow-2xl p-5 z-50 animate-in fade-in slide-in-from-top-2">
-                  <div className="flex items-center justify-between border-b border-[#24262D] pb-3 mb-4">
-                    <div className="text-[11px] font-mono text-slate-400 uppercase tracking-wider">{t.nav.allCategories}</div>
-                    <Link
-                      href="/shop"
-                      onClick={() => setShopMenuOpen(false)}
-                      className="text-xs font-mono font-bold text-[#7FA8FF] hover:text-white transition-colors"
-                    >
-                      {(t.nav.viewAll || 'View all {n} products').replace('{n}', String(PRODUCTS.length))} →
-                    </Link>
-                  </div>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-6">
-                    {CATEGORIES.map(cat => {
-                      const catProducts = PRODUCTS.filter(p => p.category === cat.slug);
-                      const top = [...catProducts].sort((x, y) => Number(!!y.featured) - Number(!!x.featured)).slice(0, 3);
-                      return (
-                        <div key={cat.slug} className="min-w-0">
-                          <Link
-                            href={`/shop/${cat.slug}` as any}
-                            onClick={() => setShopMenuOpen(false)}
-                            className="group block"
-                          >
-                            <div className="text-sm font-bold text-white group-hover:text-[#7FA8FF] transition-colors">
-                              {t.categories.find((c: any) => c.slug === cat.slug)?.name || cat.name}
-                              <span className="ml-1.5 text-[11px] font-mono font-normal text-slate-400">({catProducts.length})</span>
-                            </div>
-                          </Link>
-                          <ul className="mt-2 space-y-1 border-l border-[#23252C] pl-3">
-                            {top.map(p => (
-                              <li key={p.slug}>
-                                <Link
-                                  href={`/shop/${cat.slug}/${p.slug}` as any}
-                                  onClick={() => setShopMenuOpen(false)}
-                                  className="block truncate text-xs text-slate-300 hover:text-white transition-colors"
-                                >
-                                  {(t.products || []).find((lp: any) => lp.slug === p.slug)?.name || p.name}
-                                </Link>
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
-                      );
-                    })}
-                  </div>
-                </div>
-              )}
-            </div>
-
-            <Link
-              href="/magazin"
-              className="text-sm font-medium text-slate-200 hover:text-white transition-colors"
-            >
-              {t.nav.blog || 'Blog'}
-            </Link>
-
-            <Link
-              href="/about"
-              className="text-sm font-medium text-slate-200 hover:text-white transition-colors"
-            >
-              {t.nav.aboutShort || t.nav.about}
-            </Link>
-
-            <Link
-              href="/contact"
-              className="text-sm font-medium text-slate-200 hover:text-white transition-colors"
-            >
-              {t.nav.contactShort || t.nav.contact}
-            </Link>
+          {/* Main menu (large screens; phones and tablets have it below the header) */}
+          <div className="hidden min-[1120px]:flex items-center gap-4 xl:gap-6 whitespace-nowrap">
+            {menu}
           </div>
 
           {/* Action Icons: Search, Language Switcher, Cart Button */}
-          <div className="flex items-center gap-2 sm:gap-3 max-md:order-2">
+          <div className="flex shrink-0 items-center gap-0.5 min-[430px]:gap-1.5 md:gap-3">
             
             {/* Search Trigger */}
             <button
@@ -173,17 +179,17 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
               href={`https://wa.me/${CONTACT.whatsappClean}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex p-2.5 text-[#25D366] bg-[#25D366]/10 border border-[#25D366]/30 hover:text-white hover:bg-[#25D366]/25 rounded-lg transition-colors focus-visible:ring-1 focus-visible:ring-[#2F6BFF]"
+              className="flex p-2 md:p-2.5 text-[#25D366] bg-[#25D366]/10 border border-[#25D366]/30 hover:text-white hover:bg-[#25D366]/25 rounded-lg transition-colors focus-visible:ring-1 focus-visible:ring-[#2F6BFF]"
               aria-label="WhatsApp"
             >
-              <MessageCircle className="w-6 h-6" />
+              <MessageCircle className="w-5 h-5 md:w-6 md:h-6" />
             </a>
 
             {/* Cart Button */}
             <button
               type="button"
               onClick={openCart}
-              className="relative flex items-center gap-2 px-3 py-1.5 bg-[#285FE8] hover:bg-[#2459E0] text-white rounded-md text-xs font-bold transition-all shadow-md focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#2F6BFF]"
+              className="relative flex min-h-9 items-center gap-1 md:gap-2 px-2.5 md:px-3 py-1.5 max-md:mx-0.5 bg-[#285FE8] hover:bg-[#2459E0] text-white rounded-md text-xs font-bold transition-all shadow-md focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#2F6BFF]"
               aria-label={(t.a11y?.openCart || 'Open cart ({n} items)').replace('{n}', String(mounted ? itemCount : 0))}
             >
               <ShoppingBag className="w-4 h-4" />
@@ -199,11 +205,11 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="md:hidden p-2 text-slate-300 hover:text-white hover:bg-[#191B22] rounded-lg transition-colors"
+              className="min-[1120px]:hidden p-2 text-slate-300 hover:text-white hover:bg-[#191B22] rounded-lg transition-colors"
               aria-label={mobileMenuOpen ? (t.a11y?.closeMenu || 'Close menu') : (t.a11y?.openMenu || 'Open menu')}
               aria-expanded={mobileMenuOpen}
             >
-              {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+              {mobileMenuOpen ? <X className="w-5 h-5 min-[380px]:w-6 min-[380px]:h-6" /> : <Menu className="w-5 h-5 min-[380px]:w-6 min-[380px]:h-6" />}
             </button>
 
           </div>
@@ -212,11 +218,11 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
 
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
-        <div className="md:hidden bg-[#0E1017] border-b border-[#21232A] px-4 pt-2 pb-6 space-y-3 animate-in fade-in">
+        <div className="min-[1120px]:hidden bg-[#0E1017] border-b border-[#21232A] px-4 pt-2 pb-6 space-y-1 max-h-[calc(100dvh-var(--header-h)-2.5rem)] overflow-y-auto overscroll-contain animate-in fade-in">
           <Link
             href="/"
             onClick={() => setMobileMenuOpen(false)}
-            className="block py-1.5 text-base font-semibold text-white hover:text-[#7FA8FF]"
+            className="block py-2.5 text-base font-semibold text-white hover:text-[#7FA8FF]"
           >
             {t.nav.home || 'Home'}
           </Link>
@@ -224,17 +230,17 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
             <Link
               href="/shop"
               onClick={() => setMobileMenuOpen(false)}
-              className="block py-2 text-base font-semibold text-white hover:text-[#7FA8FF]"
+              className="block py-2.5 text-base font-semibold text-white hover:text-[#7FA8FF]"
             >
               {t.nav.shop}
             </Link>
-            <div className="pl-3 space-y-1.5 mt-1 border-l border-[#23252C]">
+            <div className="pl-3 mt-1 border-l border-[#23252C]">
               {CATEGORIES.map(c => (
                 <Link
                   key={c.slug}
                   href={`/shop/${c.slug}` as any}
                   onClick={() => setMobileMenuOpen(false)}
-                  className="block py-1 text-xs text-slate-300 hover:text-white"
+                  className="block py-2.5 text-sm text-slate-300 hover:text-white"
                 >
                   {t.categories.find((cat: any) => cat.slug === c.slug)?.name || c.name}
                 </Link>
@@ -245,56 +251,56 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
           <Link
             href={"/shop/e-bike-umbausaetze" as any}
             onClick={() => setMobileMenuOpen(false)}
-            className="block py-1.5 text-sm font-medium text-slate-300 hover:text-white"
+            className="block py-2.5 text-sm font-medium text-slate-300 hover:text-white"
           >
             {t.nav.kits}
           </Link>
           <Link
             href="/magazin"
             onClick={() => setMobileMenuOpen(false)}
-            className="block py-1.5 text-sm font-medium text-slate-300 hover:text-white"
+            className="block py-2.5 text-sm font-medium text-slate-300 hover:text-white"
           >
             {t.nav.blog || 'Blog'}
           </Link>
           <Link
             href="/about"
             onClick={() => setMobileMenuOpen(false)}
-            className="block py-1.5 text-sm font-medium text-slate-300 hover:text-white"
+            className="block py-2.5 text-sm font-medium text-slate-300 hover:text-white"
           >
             {t.nav.about}
           </Link>
           <Link
             href="/compare"
             onClick={() => setMobileMenuOpen(false)}
-            className="block py-1.5 text-sm font-medium text-slate-300 hover:text-white"
+            className="block py-2.5 text-sm font-medium text-slate-300 hover:text-white"
           >
             {t.nav.compare}
           </Link>
           <Link
             href="/subsidies"
             onClick={() => setMobileMenuOpen(false)}
-            className="block py-1.5 text-sm font-medium text-slate-300 hover:text-white"
+            className="block py-2.5 text-sm font-medium text-slate-300 hover:text-white"
           >
             {t.nav.subsidies}
           </Link>
           <Link
             href="/wholesale"
             onClick={() => setMobileMenuOpen(false)}
-            className="block py-1.5 text-sm font-medium text-slate-300 hover:text-white"
+            className="block py-2.5 text-sm font-medium text-slate-300 hover:text-white"
           >
             {t.nav.b2b}
           </Link>
           <Link
             href="/faq"
             onClick={() => setMobileMenuOpen(false)}
-            className="block py-1.5 text-sm font-medium text-slate-300 hover:text-white"
+            className="block py-2.5 text-sm font-medium text-slate-300 hover:text-white"
           >
             {t.nav.faq}
           </Link>
           <Link
             href="/contact"
             onClick={() => setMobileMenuOpen(false)}
-            className="block py-1.5 text-sm font-medium text-slate-300 hover:text-white"
+            className="block py-2.5 text-sm font-medium text-slate-300 hover:text-white"
           >
             {t.nav.contact}
           </Link>
@@ -315,5 +321,13 @@ export function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
         </div>
       )}
     </header>
+
+    {/* Main menu (phones and tablets): below the sticky logo row, can be swiped sideways */}
+    <nav aria-label={t.a11y?.mainNav || 'Main navigation'} className="relative z-[35] min-[1120px]:hidden bg-[#0E1017] border-b border-[#21232A] text-white px-4">
+      <div className="nav-row mx-auto flex max-w-2xl items-center justify-between gap-4 overflow-x-auto whitespace-nowrap">
+        {menu}
+      </div>
+    </nav>
+    </>
   );
 }

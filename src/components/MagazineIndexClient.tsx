@@ -31,7 +31,7 @@ export function MagazineIndexClient() {
         
         {/* Header */}
         <div className="space-y-3 mb-12">
-          <div className="text-xs font-mono text-slate-400 flex items-center gap-1.5">
+          <div className="crumbs text-xs font-mono text-slate-400 flex items-center gap-1.5">
             <Link href="/" className="hover:text-white transition-colors">
               {t.nav?.home || 'Home'}
             </Link>

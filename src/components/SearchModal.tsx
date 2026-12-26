@@ -5,6 +5,7 @@ import { useI18n } from '@/src/lib/cart-context';
 import React, { useState, useEffect } from 'react';
 import { Link, useRouter } from '@/src/i18n/routing';
 import { PRODUCTS, CATEGORIES, POSTS } from '@/src/config/site-client';
+import { isOffroad } from '@/src/lib/road-status';
 import { Search, X, Zap, ArrowRight, ShieldCheck, AlertTriangle } from 'lucide-react';
 
 interface SearchModalProps {
@@ -53,7 +54,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
       ? true
       : filterStVZO === 'stvzo'
       ? p.isStVZO
-      : !p.isStVZO;
+      : isOffroad(p);
 
     const matchesCat = selectedCategory === 'all' || p.category === selectedCategory;
 
@@ -183,7 +184,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
                           {p.name}
                         </div>
                         <div className="text-[11px] text-slate-400 truncate mt-0.5">
-                          {p.categoryName} · {p.isStVZO ? (t as any).ui?.statusPedelec : (t as any).ui?.statusOffroad}
+                          {p.categoryName}{p.isStVZO ? ` · ${(t as any).ui?.statusPedelec}` : isOffroad(p) ? ` · ${(t as any).ui?.statusOffroad}` : ''}
                         </div>
                       </div>
                       <div className="text-right shrink-0">

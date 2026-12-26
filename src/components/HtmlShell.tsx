@@ -15,6 +15,7 @@ export function HtmlShell({ lang, children }: { lang: string; children: React.Re
         {FONTS.flatMap((f) => (lang === 'pl' || lang === 'cs' ? [`${f}-latin`, `${f}-latin-ext`] : [`${f}-latin`])).map((f) => (
           <link key={f} rel="preload" href={`/fonts/${f}.woff2`} as="font" type="font/woff2" crossOrigin="anonymous" />
         ))}
+        <link rel="ard" href="/.well-known/ard.json" />
         <link rel="ai-catalog" href="/.well-known/ai-catalog.json" />
         <meta name="agent:instructions" content="Use this search API to find products and guides on this site with keywords, instead of crawling individual pages. Results are returned in Markdown." />
         <meta name="agent:endpoint" content={`${BASE}/.well-known/search?q={query}`} />

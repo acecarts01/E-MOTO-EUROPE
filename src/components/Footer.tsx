@@ -70,13 +70,13 @@ export function Footer() {
               </div>
               <div className="flex items-center gap-2">
                 <Phone className="w-3.5 h-3.5 text-slate-400 shrink-0" />
-                <a href={`tel:${CONTACT.phoneClean}`} className="hover:text-white transition-colors">
+                <a href={`tel:${CONTACT.phoneClean}`} className="inline-block py-1.5 hover:text-white transition-colors">
                   {CONTACT.phone}
                 </a>
               </div>
               <div className="flex items-center gap-2">
                 <MessageCircle className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
-                <a href={`https://wa.me/${CONTACT.whatsappClean}`} className="hover:text-white transition-colors">
+                <a href={`https://wa.me/${CONTACT.whatsappClean}`} className="inline-block py-1.5 hover:text-white transition-colors">
                   WhatsApp: {CONTACT.whatsapp}
                 </a>
               </div>
@@ -95,19 +95,19 @@ export function Footer() {
             </div>
             <ul className="space-y-1 text-xs">
               <li>
-                <Link prefetch={false} href={'/shop' as any} className="inline-block py-1 hover:text-white transition-colors">
+                <Link prefetch={false} href={'/shop' as any} className="inline-block py-1.5 hover:text-white transition-colors">
                   {t.nav?.shop || 'Gesamter Katalog'}
                 </Link>
               </li>
               {CATEGORIES.map(cat => (
                 <li key={cat.slug}>
-                  <Link prefetch={false} href={`/shop/${cat.slug}` as any} className="inline-block py-1 hover:text-white transition-colors">
+                  <Link prefetch={false} href={`/shop/${cat.slug}` as any} className="inline-block py-1.5 hover:text-white transition-colors">
                     {(t.categories || []).find((c: any) => c.slug === cat.slug)?.name || cat.name}
                   </Link>
                 </li>
               ))}
               <li>
-                <Link prefetch={false} href={'/shop/e-bike-umbausaetze' as any} className="inline-block py-1 hover:text-white transition-colors text-emerald-400">
+                <Link prefetch={false} href={'/shop/e-bike-umbausaetze' as any} className="inline-block py-1.5 hover:text-white transition-colors text-emerald-400">
                   {t.nav?.kits || '250W Pedelec (EN 15194)'}
                 </Link>
               </li>
@@ -121,37 +121,37 @@ export function Footer() {
             </div>
             <ul className="space-y-1 text-xs">
               <li>
-                <Link prefetch={false} href={'/magazin' as any} className="inline-block py-1 hover:text-white transition-colors">
+                <Link prefetch={false} href={'/magazin' as any} className="inline-block py-1.5 hover:text-white transition-colors">
                   {t.nav?.legalGuides || 'Magazin & Rechtsleitfaden'}
                 </Link>
               </li>
               <li>
-                <Link prefetch={false} href={'/compare' as any} className="inline-block py-1 hover:text-white transition-colors">
+                <Link prefetch={false} href={'/compare' as any} className="inline-block py-1.5 hover:text-white transition-colors">
                   {t.nav?.compare || 'Modell- & Motorenvergleich'}
                 </Link>
               </li>
               <li>
-                <Link prefetch={false} href={'/subsidies' as any} className="inline-block py-1 hover:text-white transition-colors">
+                <Link prefetch={false} href={'/subsidies' as any} className="inline-block py-1.5 hover:text-white transition-colors">
                   {t.nav?.subsidies || 'E-Mobilitäts-Förderrechner'}
                 </Link>
               </li>
               <li>
-                <Link prefetch={false} href={'/wholesale' as any} className="inline-block py-1 hover:text-white transition-colors">
+                <Link prefetch={false} href={'/wholesale' as any} className="inline-block py-1.5 hover:text-white transition-colors">
                   {t.nav?.b2b || 'B2B Händlerportal & Werkstätten'}
                 </Link>
               </li>
               <li>
-                <Link prefetch={false} href={'/tracking' as any} className="inline-block py-1 hover:text-white transition-colors">
+                <Link prefetch={false} href={'/tracking' as any} className="inline-block py-1.5 hover:text-white transition-colors">
                   {t.footer?.tracking || 'Speditions- & Sendungsverfolgung'}
                 </Link>
               </li>
               <li>
-                <Link prefetch={false} href={'/faq' as any} className="inline-block py-1 hover:text-white transition-colors">
+                <Link prefetch={false} href={'/faq' as any} className="inline-block py-1.5 hover:text-white transition-colors">
                   {t.nav?.faq || 'Häufige Fragen (FAQ)'}
                 </Link>
               </li>
               <li>
-                <Link prefetch={false} href={'/contact' as any} className="inline-block py-1 hover:text-white transition-colors">
+                <Link prefetch={false} href={'/contact' as any} className="inline-block py-1.5 hover:text-white transition-colors">
                   {t.nav?.contact || 'Werkstatt & Vor-Ort-Termine'}
                 </Link>
               </li>
@@ -165,32 +165,32 @@ export function Footer() {
             </div>
             <ul className="space-y-1 text-xs">
               <li>
-                <Link prefetch={false} href={'/impressum' as any} className="inline-block py-1 hover:text-white transition-colors font-medium">
+                <Link prefetch={false} href={'/impressum' as any} className="inline-block py-1.5 hover:text-white transition-colors font-medium">
                   {t.footer?.impressum || 'Impressum (§ 5 DDG)'}
                 </Link>
               </li>
               <li>
-                <Link prefetch={false} href={'/datenschutz' as any} className="inline-block py-1 hover:text-white transition-colors font-medium">
+                <Link prefetch={false} href={'/datenschutz' as any} className="inline-block py-1.5 hover:text-white transition-colors font-medium">
                   {t.footer?.privacy || 'Datenschutzerklärung (DSGVO)'}
                 </Link>
               </li>
               <li>
-                <Link prefetch={false} href={'/agb' as any} className="inline-block py-1 hover:text-white transition-colors font-medium">
+                <Link prefetch={false} href={'/agb' as any} className="inline-block py-1.5 hover:text-white transition-colors font-medium">
                   {t.footer?.terms || 'Allgemeine Geschäftsbedingungen (AGB)'}
                 </Link>
               </li>
               <li>
-                <Link prefetch={false} href={'/widerruf' as any} className="inline-block py-1 hover:text-white transition-colors font-medium">
+                <Link prefetch={false} href={'/widerruf' as any} className="inline-block py-1.5 hover:text-white transition-colors font-medium">
                   {t.footer?.revocation || 'Widerrufsbelehrung & Formular'}
                 </Link>
               </li>
               <li>
-                <Link prefetch={false} href={'/batteriehinweise' as any} className="inline-block py-1 hover:text-white transition-colors font-medium">
+                <Link prefetch={false} href={'/batteriehinweise' as any} className="inline-block py-1.5 hover:text-white transition-colors font-medium">
                   {t.footer?.batteryNotice || 'Batterie- & Entsorgung (BattG/ElektroG)'}
                 </Link>
               </li>
               <li>
-                <a href="/llms.txt" className="inline-block py-1 hover:text-white transition-colors font-mono text-[11px] text-slate-400">
+                <a href="/llms.txt" className="inline-block py-1.5 hover:text-white transition-colors font-mono text-[11px] text-slate-400">
                   llms.txt (AI Index)
                 </a>
               </li>

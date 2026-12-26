@@ -20,7 +20,7 @@ export function AboutClient() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         
         {/* Breadcrumb */}
-        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="text-xs font-mono text-slate-400 flex items-center gap-1.5">
+        <nav aria-label={t.a11y?.breadcrumb || 'Breadcrumb'} className="crumbs text-xs font-mono text-slate-400 flex items-center gap-1.5">
           <Link href="/" className="hover:text-white transition-colors">{t.nav?.home || 'Home'}</Link>
           <span>/</span>
           <span className="text-slate-300">{t.aboutPage?.breadcrumb || 'Über uns'}</span>
@@ -120,7 +120,7 @@ export function AboutClient() {
           </div>
           <Link
             href={'/contact' as any}
-            className="px-6 py-3 bg-[#285FE8] hover:bg-[#2459E0] text-white font-mono font-bold text-xs uppercase tracking-wider rounded transition-colors whitespace-nowrap"
+            className="px-6 py-3 bg-[#285FE8] hover:bg-[#2459E0] text-white font-mono font-bold text-xs uppercase tracking-wider rounded transition-colors sm:shrink-0 sm:whitespace-nowrap"
           >
             {t.contactPage?.submitBtn || 'Werkstatttermin anfragen'}
           </Link>
