@@ -10,23 +10,17 @@ interface LegalClientProps {
   content: {
     de: string;
     en: string;
-    // other languages could be added here or fetched from a dedicated legal dictionary
+    [locale: string]: string;
   };
 }
 
 export function LegalClient({ type, content }: LegalClientProps) {
   const { locale, t } = useI18n();
 
-  // For legal pages, we often have long blocks of text.
-  // We'll use the localized title from t.legalContent and fallback to English for the body if local not available,
-  // or ideally we provide full translations.
-  
   const title = t.legalContent[`${type}Title` as keyof typeof t.legalContent] || type.toUpperCase();
   
-  // Logic to get the right content based on locale
-  // For now, if it's de/de-CH use de, else en. 
-  // In a real app, we'd have all 10 translations for the legal text itself.
-  const body = locale.startsWith('de') ? content.de : content.en;
+  // Swiss German uses the German text; every other language has its own (src/config/legal-translations.ts).
+  const body = locale.startsWith('de') ? content.de : content[locale] || content.en;
 
   return (
     <div className="container mx-auto px-4 py-10 sm:py-24 max-w-4xl">

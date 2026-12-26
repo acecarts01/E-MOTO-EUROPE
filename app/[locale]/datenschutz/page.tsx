@@ -1,5 +1,6 @@
 import React from 'react';
 import { Metadata } from 'next';
+import { LEGAL_TRANSLATIONS } from '@/src/config/legal-translations';
 import { LegalClient } from '@/src/components/LegalClient';
 import { SITE } from '@/src/config/site';
 import { setRequestLocale } from 'next-intl/server';
@@ -34,7 +35,8 @@ export default async function DatenschutzPage({ params }: { params: Promise<{ lo
       <p>For security reasons and to protect the transmission of confidential content, this site uses SSL or TLS encryption.</p>
       <h2>4. Cookies</h2>
       <p>We only use strictly necessary technical cookies required for the operation of the shopping cart and language selection.</p>
-    `
+    `,
+    ...LEGAL_TRANSLATIONS.datenschutz,
   };
 
   return <LegalClient type="datenschutz" content={content} />;

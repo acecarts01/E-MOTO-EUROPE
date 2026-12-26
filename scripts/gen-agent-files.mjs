@@ -591,24 +591,27 @@ const vercelJson = {
 const publicDir = path.join(rootDir, 'public');
 const wellKnownDir = path.join(publicDir, '.well-known');
 const jsDir = path.join(publicDir, 'js');
+// Files whose address has no extension: app/.well-known/[file]/route.ts serves them with the right media type
+const agentDir = path.join(rootDir, 'src', 'generated', 'well-known');
 
 ensureDir(publicDir);
 ensureDir(wellKnownDir);
 ensureDir(path.join(wellKnownDir, 'agent-skills'));
 ensureDir(path.join(wellKnownDir, 'mcp'));
 ensureDir(jsDir);
+ensureDir(agentDir);
 
 fs.writeFileSync(path.join(publicDir, 'robots.txt'), robotsTxt, 'utf8');
 fs.writeFileSync(path.join(publicDir, 'llms.txt'), llmsTxt, 'utf8');
 fs.writeFileSync(path.join(publicDir, 'auth.md'), authMd, 'utf8');
-fs.writeFileSync(path.join(wellKnownDir, 'api-catalog'), JSON.stringify(apiCatalog, null, 2), 'utf8');
+fs.writeFileSync(path.join(agentDir, 'api-catalog.json'), JSON.stringify(apiCatalog, null, 2), 'utf8');
 fs.writeFileSync(path.join(wellKnownDir, 'agent-skills', 'index.json'), JSON.stringify(agentSkills, null, 2), 'utf8');
 fs.writeFileSync(path.join(wellKnownDir, 'mcp', 'server-card.json'), JSON.stringify(mcpServerCard, null, 2), 'utf8');
-fs.writeFileSync(path.join(wellKnownDir, 'oauth-protected-resource'), JSON.stringify(oauthProtectedResource, null, 2), 'utf8');
-fs.writeFileSync(path.join(wellKnownDir, 'oauth-authorization-server'), JSON.stringify(oauthAuthServer, null, 2), 'utf8');
-fs.writeFileSync(path.join(wellKnownDir, 'openid-configuration'), JSON.stringify(openidConfig, null, 2), 'utf8');
+fs.writeFileSync(path.join(agentDir, 'oauth-protected-resource.json'), JSON.stringify(oauthProtectedResource, null, 2), 'utf8');
+fs.writeFileSync(path.join(agentDir, 'oauth-authorization-server.json'), JSON.stringify(oauthAuthServer, null, 2), 'utf8');
+fs.writeFileSync(path.join(agentDir, 'openid-configuration.json'), JSON.stringify(openidConfig, null, 2), 'utf8');
 fs.writeFileSync(path.join(wellKnownDir, 'acp.json'), JSON.stringify(acpJson, null, 2), 'utf8');
-fs.writeFileSync(path.join(wellKnownDir, 'ucp'), JSON.stringify(ucpJson, null, 2), 'utf8');
+fs.writeFileSync(path.join(agentDir, 'ucp.json'), JSON.stringify(ucpJson, null, 2), 'utf8');
 fs.writeFileSync(path.join(wellKnownDir, 'ai-catalog.json'), JSON.stringify(aiCatalog, null, 2), 'utf8');
 fs.writeFileSync(path.join(wellKnownDir, 'ard.json'), JSON.stringify(aiCatalog, null, 2), 'utf8'); // current ARD location; ai-catalog.json stays for older clients
 fs.writeFileSync(path.join(wellKnownDir, 'poppy.json'), JSON.stringify(poppyJson, null, 2), 'utf8');

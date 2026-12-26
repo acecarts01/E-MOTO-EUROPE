@@ -38,14 +38,14 @@ const requiredAgentFiles = [
   'public/robots.txt',
   'public/llms.txt',
   'public/auth.md',
-  'public/.well-known/api-catalog',
+  'src/generated/well-known/api-catalog.json',
   'public/.well-known/agent-skills/index.json',
   'public/.well-known/mcp/server-card.json',
-  'public/.well-known/oauth-protected-resource',
-  'public/.well-known/oauth-authorization-server',
-  'public/.well-known/openid-configuration',
+  'src/generated/well-known/oauth-protected-resource.json',
+  'src/generated/well-known/oauth-authorization-server.json',
+  'src/generated/well-known/openid-configuration.json',
   'public/.well-known/acp.json',
-  'public/.well-known/ucp',
+  'src/generated/well-known/ucp.json',
   'public/js/webmcp.js',
   'public/.well-known/ai-catalog.json',
   'public/.well-known/poppy.json',
@@ -78,7 +78,7 @@ if (fs.existsSync(authMdPath)) {
 }
 
 // Check ucp contains "ucp": "1.0"
-const ucpPath = path.join(rootDir, 'public/.well-known/ucp');
+const ucpPath = path.join(rootDir, 'src/generated/well-known/ucp.json');
 if (fs.existsSync(ucpPath)) {
   const ucpContent = JSON.parse(fs.readFileSync(ucpPath, 'utf8'));
   if (ucpContent.ucp !== '1.0') {

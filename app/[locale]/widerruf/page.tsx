@@ -1,5 +1,6 @@
 import React from 'react';
 import { Metadata } from 'next';
+import { LEGAL_TRANSLATIONS } from '@/src/config/legal-translations';
 import { LegalClient } from '@/src/components/LegalClient';
 import { SITE } from '@/src/config/site';
 import { setRequestLocale } from 'next-intl/server';
@@ -28,7 +29,8 @@ export default async function WiderrufPage({ params }: { params: Promise<{ local
       <p>The withdrawal period is fourteen days from the day on which you or a third party named by you, who is not the carrier, took possession of the goods.</p>
       <h2>Exclusion of the Right of Withdrawal</h2>
       <p>The right of withdrawal does not exist for contracts for the delivery of goods that are not prefabricated and for the manufacture of which an individual selection or determination by the consumer is decisive or which are clearly tailored to the personal needs of the consumer (e.g., custom conversion kits).</p>
-    `
+    `,
+    ...LEGAL_TRANSLATIONS.widerruf,
   };
 
   return <LegalClient type="widerruf" content={content} />;

@@ -1,5 +1,6 @@
 import React from 'react';
 import { Metadata } from 'next';
+import { LEGAL_TRANSLATIONS } from '@/src/config/legal-translations';
 import { LegalClient } from '@/src/components/LegalClient';
 import { SITE, CONTACT } from '@/src/config/site';
 import { setRequestLocale } from 'next-intl/server';
@@ -30,7 +31,8 @@ export default async function BatteriehinweisePage({ params }: { params: Promise
       <h2>Waste Electrical and Electronic Equipment (ElektroG)</h2>
       <p>Waste electrical and electronic equipment must not be disposed of with household waste. The symbol of the crossed-out waste bin means that the device must be collected separately from unsorted municipal waste.</p>
       <p>Our WEEE Reg. No.: ${CONTACT.weeeReg}</p>
-    `
+    `,
+    ...LEGAL_TRANSLATIONS.batteriehinweise,
   };
 
   return <LegalClient type="batteriehinweise" content={content} />;

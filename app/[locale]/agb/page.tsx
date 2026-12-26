@@ -1,5 +1,6 @@
 import React from 'react';
 import { Metadata } from 'next';
+import { LEGAL_TRANSLATIONS } from '@/src/config/legal-translations';
 import { LegalClient } from '@/src/components/LegalClient';
 import { SITE } from '@/src/config/site';
 import { setRequestLocale } from 'next-intl/server';
@@ -34,7 +35,8 @@ export default async function AgbPage({ params }: { params: Promise<{ locale: st
       <p>We only offer the secure payment methods mentioned during checkout: SEPA prepayment, Klarna, iDEAL, BLIK, and Cryptocurrencies. PayPal is not offered due to regulatory restrictions on high-voltage traction batteries.</p>
       <h2>4. Safety Warning & Road Legality</h2>
       <p>The customer is explicitly advised that conversion kits >250W and e-motos without CoC papers are dedicated off-road sporting equipment and must not be operated on public roads.</p>
-    `
+    `,
+    ...LEGAL_TRANSLATIONS.agb,
   };
 
   return <LegalClient type="agb" content={content} />;
