@@ -3,6 +3,7 @@
 import { CATEGORIES, POSTS, PRODUCTS, SITE } from '@/src/config/site';
 import { getTranslation, localizedUrl, type Locale } from '@/src/lib/i18n';
 import { routing } from '@/src/i18n/routing';
+import { productIntro } from '@/src/lib/product-text';
 
 export interface SearchHit {
   type: 'product' | 'category' | 'guide';
@@ -53,7 +54,7 @@ function docsFor(locale: string): Doc[] {
       type: 'product', slug: p.slug, name, text, price: p.price, category: p.category, categoryName, isStVZO: p.isStVZO,
       legalNotice: l.legalNotice || p.legalNotice,
       url: localizedUrl(`/shop/${p.category}/${p.slug}`, locale),
-      fields: [[words(`${name} ${p.slug}`), 5], [words(kw), 3], [words(`${text} ${categoryName}`), 2], [words(`${l.description || p.description} ${Object.values(p.specs || {}).join(' ')}`), 1]],
+      fields: [[words(`${name} ${p.slug}`), 5], [words(kw), 3], [words(`${text} ${categoryName}`), 2], [words(`${productIntro(l.description || p.description)} ${Object.values(p.specs || {}).join(' ')}`), 1]],
     });
   }
   for (const g of POSTS) {

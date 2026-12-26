@@ -4,6 +4,7 @@ import React from 'react';
 import { Link } from '@/src/i18n/routing';
 import { SHOP, PRODUCTS, POSTS } from '@/src/config/site-client';
 import { SmartImage } from '@/src/components/SmartImage';
+import { ProductDescription } from '@/src/components/ProductDescription';
 import { isOffroad } from '@/src/lib/road-status';
 import { useI18n } from '@/src/lib/cart-context';
 import { ProductAddToCart } from '@/app/[locale]/shop/[category]/[slug]/ProductAddToCart';
@@ -149,7 +150,7 @@ export function ProductClient({ slug, related }: { slug: string; related: string
               
               {/* Product Title (Exactly one H1) */}
               <div>
-                <div className="text-[11px] font-mono text-slate-400 uppercase tracking-widest mb-2">
+                <div className="[overflow-wrap:anywhere] text-[11px] font-mono text-slate-400 uppercase tracking-widest mb-2">
                   {categoryName}
                 </div>
                 <h1 className="text-2xl sm:text-3xl font-black text-white leading-tight font-mono tracking-tight">
@@ -234,10 +235,10 @@ export function ProductClient({ slug, related }: { slug: string; related: string
         <div className="mt-12 bg-[#11131A] border border-white/10 rounded-2xl p-6 sm:p-12 space-y-6 relative overflow-hidden">
           <div className="absolute bottom-0 right-0 w-96 h-96 bg-[#FFB020]/5 rounded-full blur-3xl pointer-events-none" />
           <h2 className="text-xl font-bold text-white font-mono uppercase tracking-tight relative z-10">
-            {t.magazine?.summary || 'Ausführliche Produktbeschreibung'}
+            {t.product?.descriptionTitle || 'Produktbeschreibung'}
           </h2>
           <div className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-4xl space-y-5 font-sans relative z-10">
-            <div className="whitespace-pre-line">{product.description}</div>
+            <ProductDescription text={product.description} />
             <p className="text-xs text-slate-400 italic pt-4 border-t border-white/5">
               {t.footer?.adrNotice || 'Unsere Werkstatt prüft jede Komponente vor dem Warenausgang auf Maßhaltigkeit und technische Integrität.'}
             </p>
@@ -286,7 +287,7 @@ export function ProductClient({ slug, related }: { slug: string; related: string
                   </div>
                   <div className="min-w-0 flex-1 flex flex-col justify-between py-1">
                     <div>
-                      <div className="text-[11px] font-mono text-slate-400 uppercase tracking-widest mb-1">
+                      <div className="[overflow-wrap:anywhere] text-[11px] font-mono text-slate-400 uppercase tracking-widest mb-1">
                         {rel.categoryName}
                       </div>
                       <h3 className="text-sm font-bold text-white group-hover:text-[#7FA8FF] transition-colors line-clamp-2 leading-snug font-mono">

@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { PRODUCTS, CATEGORIES, SHOP, SITE, BRAND, CONTACT } from '@/src/config/site';
 import { search } from '@/src/lib/search';
+import { plainDescription } from '@/src/lib/product-text';
 
 // MCP server (Streamable HTTP, stateless, JSON answers). Read-only tools plus an order draft that a person completes.
 const VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
@@ -55,7 +56,7 @@ function callTool(name: string, args: any) {
   }
   if (name === 'get_product') {
     const product = PRODUCTS.find((p) => p.slug === args.slug);
-    return product ? text({ ...product, currency: SITE.currency, url: productUrl(product) }) : text(`No product with the slug "${String(args.slug).slice(0, 100)}". Use search_products to find slugs.`, true);
+    return product ? text({ ...product, description: plainDescription(product.description), currency: SITE.currency, url: productUrl(product) }) : text(`No product with the slug "${String(args.slug).slice(0, 100)}". Use search_products to find slugs.`, true);
   }
   if (name === 'list_categories') {
     return text(CATEGORIES.map((c) => ({ slug: c.slug, name: c.name, description: c.description, legalStatus: c.legalStatus, productCount: PRODUCTS.filter((p) => p.category === c.slug).length, url: `https://${SITE.domain}/shop/${c.slug}/` })));

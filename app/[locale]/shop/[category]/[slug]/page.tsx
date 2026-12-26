@@ -10,6 +10,7 @@ import { JsonLd } from '@/src/components/JsonLd';
 import { ProductClient } from '@/src/components/ProductClient';
 import { I18nPatch } from '@/src/lib/cart-context';
 import { fullProduct, postTexts, productTexts } from '@/src/lib/client-messages';
+import { plainDescription } from '@/src/lib/product-text';
 
 import { setRequestLocale } from 'next-intl/server';
 import { routing } from '@/src/i18n/routing';
@@ -74,7 +75,7 @@ export default async function ProductDetailPage({
     '@type': 'Product',
     '@id': `${localizedUrl(path, locale)}#product`,
     name: full.name,
-    description: full.description,
+    description: plainDescription(full.description),
     image: product.images.map(img => `https://${SITE.domain}${img}`),
     sku: `EMO-${product.slug.toUpperCase()}`,
     category: categoryName,

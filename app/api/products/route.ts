@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { PRODUCTS, SITE } from '@/src/config/site';
+import { plainDescription, productIntro } from '@/src/lib/product-text';
 
 export async function GET(req: NextRequest) {
   const { searchParams } = new URL(req.url);
@@ -21,7 +22,7 @@ export async function GET(req: NextRequest) {
     results = results.filter(p => 
       p.name.toLowerCase().includes(q) ||
       p.shortDescription.toLowerCase().includes(q) ||
-      p.description.toLowerCase().includes(q)
+      productIntro(p.description).toLowerCase().includes(q)
     );
   }
 
@@ -32,7 +33,7 @@ export async function GET(req: NextRequest) {
   return NextResponse.json({
     total: results.length,
     currency: SITE.currency,
-    products: results
+    products: results.map(p => ({ ...p, description: plainDescription(p.description) }))
   }, {
     headers: {
       'Content-Type': 'application/json',
