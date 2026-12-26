@@ -1,0 +1,22 @@
+# Semrush Keyword Overview bulk, db=nl, 2026-12-26, Bafang hub motor kit (product-69) and Fox Racing MX gloves (product-84), refreshed (keyword|intent|volume|kd)
+bafang naafmotor|IT|170|10
+bafang naafmotor kopen|T|n/a|14
+bafang naafmotor prijs|T|n/a|11
+bafang voorwielmotor|I|170|5
+bafang achterwielmotor|I|70|8
+naafmotor ombouwset|I|n/a|11
+achterwielmotor ebike|I|0|6
+voorwielmotor fiets|IT|20|11
+naafmotor fiets|IT|20|9
+bafang naafmotor ombouwset|I|n/a|8
+fox handschoenen|N|170|11
+fox crosshandschoenen|IT|20|2
+fox crosshandschoenen kopen|T|n/a|16
+fox motocross handschoenen|TN|0|6
+crosshandschoenen fox|IT|20|4
+fox racing handschoenen|IT|20|11
+fox handschoenen kopen|T|n/a|19
+fox handschoenen prijs|T|n/a|15
+fox mx handschoenen|IT|n/a|19
+motocross handschoenen|T|40|12
+crosshandschoenen|I|260|7

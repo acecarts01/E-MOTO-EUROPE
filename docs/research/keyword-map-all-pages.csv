@@ -14924,19 +14924,88 @@ product-224,"Product: Bafang BBS02 Umbausatz 48V mit Akku 20Ah",NL,nl,secondary,
 product-224,"Product: Bafang BBS02 Umbausatz 48V mit Akku 20Ah",PL,pl,primary,"kup silnik centralny do roweru z baterią",,16,refreshed,"I,T",semrush,"no T/C keyword with volume at KD 1–28 – best measured no-volume T/C"
 product-224,"Product: Bafang BBS02 Umbausatz 48V mit Akku 20Ah",CZ,cs,primary,"stredovy motor bafang",20,3,refreshed,"I,T",semrush,"mixed intent – no pure T with volume fits"
 product-224,"Product: Bafang BBS02 Umbausatz 48V mit Akku 20Ah",CZ,cs,secondary,"středový motor sada s baterií",,7,refreshed,"I,T",semrush,"⭐ rescue: T/C, KD ≤10, no volume yet"
-product-69,"Product: Bafang Hub Motor Kit",UK,en,primary,"bafang hub motor kit for sale",,,,,generated,"[generated] local wording, replaces a German keyword; not measured yet"
-product-69,"Product: Bafang Hub Motor Kit",FR,fr,primary,"kit moteur moyeu bafang prix",,,,,generated,"[generated] local wording, replaces a German keyword; not measured yet"
-product-69,"Product: Bafang Hub Motor Kit",IT,it,primary,"kit motore mozzo bafang prezzo",,,,,generated,"[generated] local wording, replaces a German keyword; not measured yet"
-product-69,"Product: Bafang Hub Motor Kit",ES,es,primary,"kit motor buje bafang precio",,,,,generated,"[generated] local wording, replaces a German keyword; not measured yet"
-product-69,"Product: Bafang Hub Motor Kit",PT,pt,primary,"kit motor cubo bafang preço",,,,,generated,"[generated] local wording, replaces a German keyword; not measured yet"
-product-69,"Product: Bafang Hub Motor Kit",NL,nl,primary,"bafang naafmotor kopen",,,,,generated,"[generated] local wording, replaces a German keyword; not measured yet"
-product-69,"Product: Bafang Hub Motor Kit",PL,pl,primary,"silnik w piaście bafang cena",,,,,generated,"[generated] local wording, replaces a German keyword; not measured yet"
-product-69,"Product: Bafang Hub Motor Kit",CZ,cs,primary,"nábojový motor bafang cena",,,,,generated,"[generated] local wording, replaces a German keyword; not measured yet"
-product-84,"Product: Fox Racing MX Gloves",UK,en,primary,"fox motocross gloves for sale",,,,,generated,"[generated] local wording, replaces a German keyword; not measured yet"
-product-84,"Product: Fox Racing MX Gloves",FR,fr,primary,"gants cross fox prix",,,,,generated,"[generated] local wording, replaces a German keyword; not measured yet"
-product-84,"Product: Fox Racing MX Gloves",IT,it,primary,"guanti cross fox prezzo",,,,,generated,"[generated] local wording, replaces a German keyword; not measured yet"
-product-84,"Product: Fox Racing MX Gloves",ES,es,primary,"guantes motocross fox precio",,,,,generated,"[generated] local wording, replaces a German keyword; not measured yet"
-product-84,"Product: Fox Racing MX Gloves",PT,pt,primary,"luvas motocross fox preço",,,,,generated,"[generated] local wording, replaces a German keyword; not measured yet"
-product-84,"Product: Fox Racing MX Gloves",NL,nl,primary,"fox crosshandschoenen kopen",,,,,generated,"[generated] local wording, replaces a German keyword; not measured yet"
-product-84,"Product: Fox Racing MX Gloves",PL,pl,primary,"rękawice cross fox cena",,,,,generated,"[generated] local wording, replaces a German keyword; not measured yet"
-product-84,"Product: Fox Racing MX Gloves",CZ,cs,primary,"motokrosové rukavice fox cena",,,,,generated,"[generated] local wording, replaces a German keyword; not measured yet"
+product-69,"Product: Bafang Hub Motor Kit",UK,en,primary,"bafang hub motor",70,9,refreshed,IT,semrush,"measured 26 Dec 2026"
+product-69,"Product: Bafang Hub Motor Kit",UK,en,secondary,"bafang 250w hub motor",30,8,refreshed,IT,semrush,
+product-69,"Product: Bafang Hub Motor Kit",UK,en,secondary,"bafang hub motor kit",20,8,refreshed,IT,semrush,
+product-69,"Product: Bafang Hub Motor Kit",UK,en,secondary,"ebike hub motor kit",20,14,refreshed,IT,semrush,
+product-69,"Product: Bafang Hub Motor Kit",UK,en,secondary,"buy bafang hub motor kit",,8,refreshed,T,semrush,
+product-69,"Product: Bafang Hub Motor Kit",UK,en,secondary,"bafang hub motor kit for sale",,9,refreshed,T,semrush,
+product-69,"Product: Bafang Hub Motor Kit",FR,fr,primary,"acheter kit moteur moyeu bafang",,14,refreshed,T,semrush,"measured 26 Dec 2026; no buying phrase with volume"
+product-69,"Product: Bafang Hub Motor Kit",FR,fr,secondary,"kit moteur moyeu bafang prix",,18,refreshed,T,semrush,
+product-69,"Product: Bafang Hub Motor Kit",FR,fr,secondary,"kit moteur moyeu bafang",,12,refreshed,IT,semrush,
+product-69,"Product: Bafang Hub Motor Kit",IT,it,primary,"motore ruota bici elettrica",20,9,refreshed,IT,semrush,"measured 26 Dec 2026"
+product-69,"Product: Bafang Hub Motor Kit",IT,it,secondary,"kit motore mozzo bafang prezzo",,13,refreshed,T,semrush,
+product-69,"Product: Bafang Hub Motor Kit",IT,it,secondary,"acquista motore mozzo bafang",,14,refreshed,T,semrush,
+product-69,"Product: Bafang Hub Motor Kit",ES,es,primary,"motor rueda bicicleta electrica",20,8,refreshed,IT,semrush,"measured 26 Dec 2026"
+product-69,"Product: Bafang Hub Motor Kit",ES,es,secondary,"comprar motor buje bafang",,12,refreshed,T,semrush,
+product-69,"Product: Bafang Hub Motor Kit",ES,es,secondary,"kit motor buje bafang precio",,19,refreshed,T,semrush,
+product-69,"Product: Bafang Hub Motor Kit",ES,es,secondary,"motor buje bafang",,15,refreshed,IT,semrush,
+product-69,"Product: Bafang Hub Motor Kit",ES,es,secondary,"kit motor buje bafang",,19,refreshed,IT,semrush,
+product-69,"Product: Bafang Hub Motor Kit",ES,es,secondary,"motor rueda bafang",,21,refreshed,IT,semrush,
+product-69,"Product: Bafang Hub Motor Kit",PT,pt,primary,"kit motor cubo bafang preço",,17,refreshed,T,semrush,"measured 26 Dec 2026; no buying phrase with volume"
+product-69,"Product: Bafang Hub Motor Kit",PT,pt,secondary,"comprar motor cubo bafang",,20,refreshed,T,semrush,
+product-69,"Product: Bafang Hub Motor Kit",PT,pt,secondary,"motor de cubo bicicleta",,15,refreshed,IT,semrush,
+product-69,"Product: Bafang Hub Motor Kit",PT,pt,secondary,"kit motor cubo bafang",,17,refreshed,IT,semrush,
+product-69,"Product: Bafang Hub Motor Kit",PT,pt,secondary,"motor roda bafang",,18,refreshed,IT,semrush,
+product-69,"Product: Bafang Hub Motor Kit",PT,pt,secondary,"kit roda elétrica bicicleta",,23,refreshed,IT,semrush,
+product-69,"Product: Bafang Hub Motor Kit",NL,nl,primary,"bafang naafmotor",170,10,refreshed,IT,semrush,"measured 26 Dec 2026"
+product-69,"Product: Bafang Hub Motor Kit",NL,nl,secondary,"naafmotor fiets",20,9,refreshed,IT,semrush,
+product-69,"Product: Bafang Hub Motor Kit",NL,nl,secondary,"bafang naafmotor prijs",,11,refreshed,T,semrush,
+product-69,"Product: Bafang Hub Motor Kit",NL,nl,secondary,"bafang naafmotor kopen",,14,refreshed,T,semrush,
+product-69,"Product: Bafang Hub Motor Kit",PL,pl,primary,"silnik w kole do roweru",20,6,refreshed,IT,semrush,"measured 26 Dec 2026"
+product-69,"Product: Bafang Hub Motor Kit",PL,pl,secondary,"silnik w piaście bafang",,8,refreshed,IT,semrush,
+product-69,"Product: Bafang Hub Motor Kit",PL,pl,secondary,"silnik bafang w kole",,11,refreshed,IT,semrush,
+product-69,"Product: Bafang Hub Motor Kit",PL,pl,secondary,"silnik piasta rower elektryczny",,11,refreshed,IT,semrush,
+product-69,"Product: Bafang Hub Motor Kit",PL,pl,secondary,"kup silnik bafang w piaście",,14,refreshed,IT,semrush,
+product-69,"Product: Bafang Hub Motor Kit",PL,pl,secondary,"silnik w piaście bafang cena",,17,refreshed,IT,semrush,
+product-69,"Product: Bafang Hub Motor Kit",CZ,cs,primary,"nábojový motor bafang",20,8,refreshed,IT,semrush,"measured 26 Dec 2026"
+product-69,"Product: Bafang Hub Motor Kit",CZ,cs,secondary,"nábojový motor bafang cena",,12,refreshed,T,semrush,
+product-69,"Product: Bafang Hub Motor Kit",CZ,cs,secondary,"nábojový motor sada",,11,refreshed,IT,semrush,
+product-69,"Product: Bafang Hub Motor Kit",CZ,cs,secondary,"koupit nábojový motor bafang",,12,refreshed,IT,semrush,
+product-69,"Product: Bafang Hub Motor Kit",CZ,cs,secondary,"nábojový motor elektrokolo",,12,refreshed,IT,semrush,
+product-84,"Product: Fox Racing MX Gloves",UK,en,primary,"motocross gloves fox",20,7,refreshed,T,semrush,"measured 26 Dec 2026"
+product-84,"Product: Fox Racing MX Gloves",UK,en,secondary,"fox racing gloves",210,9,refreshed,TN,semrush,
+product-84,"Product: Fox Racing MX Gloves",UK,en,secondary,"fox motocross gloves for sale",,9,refreshed,T,semrush,
+product-84,"Product: Fox Racing MX Gloves",UK,en,secondary,"fox mx gloves for sale",,13,refreshed,T,semrush,
+product-84,"Product: Fox Racing MX Gloves",UK,en,secondary,"buy fox mx gloves",,16,refreshed,T,semrush,
+product-84,"Product: Fox Racing MX Gloves",FR,fr,primary,"gants fox",720,15,refreshed,IT,semrush,"measured 26 Dec 2026"
+product-84,"Product: Fox Racing MX Gloves",FR,fr,secondary,"gants fox motocross",30,11,refreshed,IT,semrush,
+product-84,"Product: Fox Racing MX Gloves",FR,fr,secondary,"gants fox cross",20,8,refreshed,IT,semrush,
+product-84,"Product: Fox Racing MX Gloves",FR,fr,secondary,"gants cross fox prix",,16,refreshed,T,semrush,
+product-84,"Product: Fox Racing MX Gloves",FR,fr,secondary,"acheter gants fox",,16,refreshed,T,semrush,
+product-84,"Product: Fox Racing MX Gloves",FR,fr,secondary,"gants fox prix",,19,refreshed,T,semrush,
+product-84,"Product: Fox Racing MX Gloves",IT,it,primary,"guanti motocross fox",30,8,refreshed,C,semrush,"measured 26 Dec 2026"
+product-84,"Product: Fox Racing MX Gloves",IT,it,secondary,"guanti fox cross",20,8,refreshed,IT,semrush,
+product-84,"Product: Fox Racing MX Gloves",IT,it,secondary,"guanti cross fox prezzo",,15,refreshed,T,semrush,
+product-84,"Product: Fox Racing MX Gloves",IT,it,secondary,"guanti fox prezzo",,16,refreshed,T,semrush,
+product-84,"Product: Fox Racing MX Gloves",IT,it,secondary,"acquista guanti fox",,16,refreshed,T,semrush,
+product-84,"Product: Fox Racing MX Gloves",IT,it,secondary,"guanti fox racing",,7,refreshed,IT,semrush,
+product-84,"Product: Fox Racing MX Gloves",ES,es,primary,"comprar guantes fox",20,13,refreshed,T,semrush,"measured 26 Dec 2026"
+product-84,"Product: Fox Racing MX Gloves",ES,es,secondary,"guantes fox precio",10,10,refreshed,T,semrush,
+product-84,"Product: Fox Racing MX Gloves",ES,es,secondary,"guantes fox",720,16,refreshed,IT,semrush,
+product-84,"Product: Fox Racing MX Gloves",ES,es,secondary,"guantes enduro fox",70,10,refreshed,IT,semrush,
+product-84,"Product: Fox Racing MX Gloves",ES,es,secondary,"guantes fox racing",20,11,refreshed,IT,semrush,
+product-84,"Product: Fox Racing MX Gloves",ES,es,secondary,"guantes motocross fox precio",,20,refreshed,T,semrush,
+product-84,"Product: Fox Racing MX Gloves",PT,pt,primary,"luvas fox",390,9,refreshed,T,semrush,"measured 26 Dec 2026"
+product-84,"Product: Fox Racing MX Gloves",PT,pt,secondary,"luvas fox motocross",20,9,refreshed,IT,semrush,
+product-84,"Product: Fox Racing MX Gloves",PT,pt,secondary,"luvas motocross fox",10,7,refreshed,IT,semrush,
+product-84,"Product: Fox Racing MX Gloves",PT,pt,secondary,"comprar luvas fox",,7,refreshed,T,semrush,
+product-84,"Product: Fox Racing MX Gloves",PT,pt,secondary,"luvas motocross fox preço",,10,refreshed,T,semrush,
+product-84,"Product: Fox Racing MX Gloves",PT,pt,secondary,"luvas fox preço",,15,refreshed,T,semrush,
+product-84,"Product: Fox Racing MX Gloves",NL,nl,primary,"motocross handschoenen",40,12,refreshed,T,semrush,"measured 26 Dec 2026"
+product-84,"Product: Fox Racing MX Gloves",NL,nl,secondary,"fox crosshandschoenen",20,2,refreshed,IT,semrush,
+product-84,"Product: Fox Racing MX Gloves",NL,nl,secondary,"fox racing handschoenen",20,11,refreshed,IT,semrush,
+product-84,"Product: Fox Racing MX Gloves",NL,nl,secondary,"crosshandschoenen fox",20,4,refreshed,IT,semrush,
+product-84,"Product: Fox Racing MX Gloves",NL,nl,secondary,"fox handschoenen prijs",,15,refreshed,T,semrush,
+product-84,"Product: Fox Racing MX Gloves",NL,nl,secondary,"fox crosshandschoenen kopen",,16,refreshed,T,semrush,
+product-84,"Product: Fox Racing MX Gloves",PL,pl,primary,"rękawice fox",590,5,refreshed,IT,semrush,"measured 26 Dec 2026"
+product-84,"Product: Fox Racing MX Gloves",PL,pl,secondary,"rękawice fox racing",,7,refreshed,IT,semrush,
+product-84,"Product: Fox Racing MX Gloves",PL,pl,secondary,"rękawice cross fox cena",,11,refreshed,IT,semrush,
+product-84,"Product: Fox Racing MX Gloves",PL,pl,secondary,"rękawice fox sklep",,3,refreshed,C,semrush,
+product-84,"Product: Fox Racing MX Gloves",PL,pl,secondary,"kup rękawice fox",,14,refreshed,C,semrush,
+product-84,"Product: Fox Racing MX Gloves",CZ,cs,primary,"rukavice fox racing",30,4,refreshed,T,semrush,"measured 26 Dec 2026"
+product-84,"Product: Fox Racing MX Gloves",CZ,cs,secondary,"fox rukavice",320,8,refreshed,IT,semrush,
+product-84,"Product: Fox Racing MX Gloves",CZ,cs,secondary,"rukavice na motokros",30,5,refreshed,IT,semrush,
+product-84,"Product: Fox Racing MX Gloves",CZ,cs,secondary,"rukavice fox",210,8,refreshed,IT,semrush,
+product-84,"Product: Fox Racing MX Gloves",CZ,cs,secondary,"motokrosové rukavice fox cena",,11,refreshed,IT,semrush,
+product-84,"Product: Fox Racing MX Gloves",CZ,cs,secondary,"rukavice fox motokros",,11,refreshed,IT,semrush,

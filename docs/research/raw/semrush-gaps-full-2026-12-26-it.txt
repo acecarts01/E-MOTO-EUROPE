@@ -1,0 +1,21 @@
+# Semrush Keyword Overview bulk, db=it, 2026-12-26, Bafang hub motor kit (product-69) and Fox Racing MX gloves (product-84), refreshed (keyword|intent|volume|kd)
+motore mozzo bafang|I|n/a|13
+kit motore mozzo bafang|I|n/a|18
+kit motore mozzo bafang prezzo|T|n/a|13
+acquista motore mozzo bafang|T|n/a|14
+motore bafang posteriore|IT|20|4
+motore bafang anteriore|IT|20|9
+kit ruota elettrica bici|I|20|7
+motore ruota bici elettrica|IT|20|9
+kit motore mozzo bici|I|n/a|11
+motore mozzo posteriore|I|20|8
+guanti fox|I|390|13
+guanti cross fox|N|20|9
+guanti cross fox prezzo|T|n/a|15
+guanti fox cross|IT|20|8
+guanti motocross fox|C|30|8
+guanti fox racing|IT|0|7
+guanti fox prezzo|T|n/a|16
+acquista guanti fox|T|n/a|16
+guanti moto cross fox|N|0|7
+guanti enduro fox|I|20|8

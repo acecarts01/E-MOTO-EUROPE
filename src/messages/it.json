@@ -1559,7 +1559,7 @@
     {
       "slug": "engwe-ep-2-pro",
       "name": "ENGWE EP-2 Pro",
-      "shortDescription": "ENGWE EP-2 Pro ep-2 prezzo – Fat bike elettrica (Potenza 250 W, Batteria 624 Wh, Autonomia fino a 120 km). Acquista da E-MOTO Europe – spedizione UE, CH, UK.",
+      "shortDescription": "ENGWE EP-2 Pro prezzo – Fat bike elettrica (Potenza 250 W, Batteria 624 Wh, Autonomia fino a 120 km). Acquista da E-MOTO Europe – spedizione UE, CH, UK.",
       "description": "ENGWE EP-2 Pro è una fat bike elettrica per fuoristrada, sabbia, neve e uso quotidiano. Dati tecnici principali: Potenza 250 W; Coppia 55 Nm; Batteria 624 Wh; Autonomia fino a 120 km; Velocità max. 25 km/h; Peso 29,5 kg; Tipo / telaio Fatbike Pieghevole. Dati del costruttore; i valori possono variare in base a versione e anno modello. La classificazione come pedelec secondo EN 15194:2017+A1:2024 (250 W, 25 km/h) vale solo per la rispettiva versione UE. Trasporto di merci pericolose secondo ADR classe 9 (UN 3480 / UN 3481). Ordina ENGWE EP-2 Pro da E-MOTO Europe con spedizione in Germania, in tutti i 27 paesi UE, in Svizzera e nel Regno Unito. Pagamento con bonifico SEPA, Klarna, iDEAL, BLIK o criptovalute (5 % di sconto con BTC e USDT).",
       "legalNotice": "Classificazione pedelec secondo EN 15194:2017+A1:2024 (250 W, 25 km/h) solo per la rispettiva versione UE. Versioni più potenti: solo terreno privato e piste (off-road); non ammesse nell'ambito della StVZO (salvo CoC L1e-B).",
       "specs": {
@@ -1595,7 +1595,7 @@
     {
       "slug": "engwe-ep-2-boost",
       "name": "ENGWE EP-2 Boost",
-      "shortDescription": "ENGWE EP-2 Boost ep-2 – Fat bike elettrica (Potenza 250 W, Batteria 624 Wh). Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
+      "shortDescription": "ENGWE EP-2 Boost – Fat bike elettrica (Potenza 250 W, Batteria 624 Wh). Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
       "description": "ENGWE EP-2 Boost è una fat bike elettrica per fuoristrada, sabbia, neve e uso quotidiano. Dati tecnici principali: Potenza 250 W; Coppia 55 Nm; Batteria 624 Wh; Autonomia fino a 120 km; Velocità max. 25 km/h; Peso 30 kg; Tipo / telaio Fatbike Pieghevole. Dati del costruttore; i valori possono variare in base a versione e anno modello. La classificazione come pedelec secondo EN 15194:2017+A1:2024 (250 W, 25 km/h) vale solo per la rispettiva versione UE. Trasporto di merci pericolose secondo ADR classe 9 (UN 3480 / UN 3481). Ordina ENGWE EP-2 Boost da E-MOTO Europe con spedizione in Germania, in tutti i 27 paesi UE, in Svizzera e nel Regno Unito. Pagamento con bonifico SEPA, Klarna, iDEAL, BLIK o criptovalute (5 % di sconto con BTC e USDT). La spedizione avviene tramite corriere con sponda idraulica.",
       "legalNotice": "Classificazione pedelec secondo EN 15194:2017+A1:2024 (250 W, 25 km/h) solo per la rispettiva versione UE. Versioni più potenti: solo terreno privato e piste (off-road); non ammesse nell'ambito della StVZO (salvo CoC L1e-B).",
       "specs": {
@@ -3169,7 +3169,7 @@
     {
       "slug": "bafang-hub-motor-kit",
       "name": "Bafang Hub Motor Kit",
-      "shortDescription": "Bafang Hub Motor Kit nabenmotor – componente di trazione per bici elettriche (Potenza 250 W). Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
+      "shortDescription": "Motore ruota bici elettrica Bafang: kit motore mozzo da 250 W a 36 o 48 V. Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
       "description": "Il kit motore mozzo Bafang si monta nella ruota e non al movimento centrale: catena e cambio non sopportano carichi aggiuntivi e il montaggio è più semplice rispetto a un motore centrale. Con 250 W a 36 o 48 V è adatto a percorsi da pianeggianti a collinari. Dati tecnici principali: Potenza 250 W; Tensione 36 / 48 V; Tipo / telaio Motore al mozzo. Dati del costruttore; i valori possono variare in base a versione e anno modello. La classificazione come pedelec secondo EN 15194:2017+A1:2024 (250 W, 25 km/h) dipende dalla configurazione scelta. Ordina Bafang Hub Motor Kit da E-MOTO Europe con spedizione in Germania, in tutti i 27 paesi UE, in Svizzera e nel Regno Unito. Pagamento con bonifico SEPA, Klarna, iDEAL, BLIK o criptovalute (5 % di sconto con BTC e USDT).",
       "legalNotice": "Classificazione pedelec secondo EN 15194:2017+A1:2024 (250 W, 25 km/h) solo con configurazione adeguata. Configurazioni più potenti: solo terreno privato e piste (off-road); non ammesse nell'ambito della StVZO (salvo CoC L1e-B).",
       "specs": {
@@ -3178,11 +3178,19 @@
         "frame": "Motore al mozzo"
       },
       "keywords": {
-        "primary": "kit motore mozzo bafang prezzo",
-        "secondary": [],
-        "tags": []
+        "primary": "motore ruota bici elettrica",
+        "secondary": [
+          "kit motore mozzo bafang prezzo",
+          "acquista motore mozzo bafang"
+        ],
+        "tags": [
+          "kit ruota elettrica bici",
+          "kit motore mozzo bici",
+          "motore mozzo bafang",
+          "kit motore mozzo bafang"
+        ]
       },
-      "metaTitle": "Kit motore mozzo Bafang prezzo – 250 W"
+      "metaTitle": "Motore ruota bici elettrica – Bafang 250 W"
     },
     {
       "slug": "bafang-e-bike-display",
@@ -3619,16 +3627,27 @@
     {
       "slug": "fox-racing-mx-gloves",
       "name": "Fox Racing MX Gloves",
-      "shortDescription": "Fox Racing MX Gloves handschuhe – guanti da motocross. Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
+      "shortDescription": "Guanti motocross Fox Racing MX: presa sicura su acceleratore e leve. Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
       "description": "I Fox Racing MX Gloves sono guanti da motocross per una presa sicura su acceleratore e leve. Proteggono i palmi dalle vesciche e le dita da fango e rami. Inviamo dati tecnici dettagliati e varianti di allestimento su richiesta. Confermiamo taglie e colori con voi prima della spedizione. L'equipaggiamento di protezione non sostituisce una guida sicura. Ordina Fox Racing MX Gloves da E-MOTO Europe con spedizione in Germania, in tutti i 27 paesi UE, in Svizzera e nel Regno Unito. Pagamento con bonifico SEPA, Klarna, iDEAL, BLIK o criptovalute (5 % di sconto con BTC e USDT).",
       "legalNotice": "Equipaggiamento di protezione: verificare taglia e idoneità prima dell'acquisto.",
       "specs": {},
       "keywords": {
-        "primary": "guanti cross fox prezzo",
-        "secondary": [],
-        "tags": []
+        "primary": "guanti motocross fox",
+        "secondary": [
+          "guanti fox cross",
+          "guanti cross fox prezzo",
+          "guanti fox prezzo",
+          "acquista guanti fox",
+          "guanti fox racing"
+        ],
+        "tags": [
+          "guanti fox",
+          "guanti enduro fox",
+          "guanti cross fox",
+          "guanti moto cross fox"
+        ]
       },
-      "metaTitle": "Guanti cross Fox prezzo – Racing MX"
+      "metaTitle": "Guanti motocross Fox Racing MX"
     },
     {
       "slug": "leatt-neck-brace",
@@ -3691,7 +3710,7 @@
     {
       "slug": "leatt-moto-3-5-helmet",
       "name": "Leatt Moto 3.5 Helmet",
-      "shortDescription": "Leatt Moto 3.5 Helmet 3.5 – casco da motocross (Certificazione ECE 22.06 / DOT). Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
+      "shortDescription": "Leatt 3.5 – casco da motocross (Certificazione ECE 22.06 / DOT). Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
       "description": "Leatt Moto 3.5 Helmet è un casco da motocross per piloti off-road, enduro ed e-dirt-bike. Dati tecnici principali: Certificazione ECE 22.06 / DOT. Dati del costruttore; i valori possono variare in base a versione e anno modello. Confermiamo taglie e colori con voi prima della spedizione. L'equipaggiamento di protezione non sostituisce una guida sicura. Ordina Leatt Moto 3.5 Helmet da E-MOTO Europe con spedizione in Germania, in tutti i 27 paesi UE, in Svizzera e nel Regno Unito. Pagamento con bonifico SEPA, Klarna, iDEAL, BLIK o criptovalute (5 % di sconto con BTC e USDT).",
       "legalNotice": "Equipaggiamento di protezione: verificare taglia e idoneità prima dell'acquisto.",
       "specs": {
@@ -3721,7 +3740,7 @@
     {
       "slug": "leatt-moto-7-5-helmet",
       "name": "Leatt Moto 7.5 Helmet",
-      "shortDescription": "Leatt Moto 7.5 Helmet 7.5 – casco da motocross (Certificazione ECE 22.06 / DOT). Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
+      "shortDescription": "Leatt 7.5 – casco da motocross (Certificazione ECE 22.06 / DOT). Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
       "description": "Leatt Moto 7.5 Helmet è un casco da motocross per piloti off-road, enduro ed e-dirt-bike. Dati tecnici principali: Certificazione ECE 22.06 / DOT; Materiale Carbon-Composite. Dati del costruttore; i valori possono variare in base a versione e anno modello. Confermiamo taglie e colori con voi prima della spedizione. L'equipaggiamento di protezione non sostituisce una guida sicura. Ordina Leatt Moto 7.5 Helmet da E-MOTO Europe con spedizione in Germania, in tutti i 27 paesi UE, in Svizzera e nel Regno Unito. Pagamento con bonifico SEPA, Klarna, iDEAL, BLIK o criptovalute (5 % di sconto con BTC e USDT).",
       "legalNotice": "Equipaggiamento di protezione: verificare taglia e idoneità prima dell'acquisto.",
       "specs": {
@@ -4311,7 +4330,7 @@
     {
       "slug": "focus-jam",
       "name": "Focus JAM²",
-      "shortDescription": "Focus JAM² jam2 – Mountain bike elettrica (Potenza 250 W, Batteria 600–800 Wh). Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
+      "shortDescription": "Focus JAM2 – Mountain bike elettrica (Potenza 250 W, Batteria 600–800 Wh). Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
       "description": "Focus JAM² è una mountain bike elettrica per sentieri, salite e bike park. Dati tecnici principali: Potenza 250 W; Motore Bosch Performance Line CX; Coppia 85 Nm; Batteria 600–800 Wh; Velocità max. 25 km/h; Peso 24,4 kg; Tipo / telaio E-MTB Fully. Dati del costruttore; i valori possono variare in base a versione e anno modello. La classificazione come pedelec secondo EN 15194:2017+A1:2024 (250 W, 25 km/h) vale solo per la rispettiva versione UE. Trasporto di merci pericolose secondo ADR classe 9 (UN 3480 / UN 3481). Ordina Focus JAM² da E-MOTO Europe con spedizione in Germania, in tutti i 27 paesi UE, in Svizzera e nel Regno Unito. Pagamento con bonifico SEPA, Klarna, iDEAL, BLIK o criptovalute (5 % di sconto con BTC e USDT).",
       "legalNotice": "Classificazione pedelec secondo EN 15194:2017+A1:2024 (250 W, 25 km/h) solo per la rispettiva versione UE. Versioni più potenti: solo terreno privato e piste (off-road); non ammesse nell'ambito della StVZO (salvo CoC L1e-B).",
       "specs": {
@@ -4697,7 +4716,7 @@
     {
       "slug": "giant-talon-e",
       "name": "Giant Talon E+",
-      "shortDescription": "Giant Talon E+ e+ – Mountain bike elettrica (Potenza 250 W, Batteria 430 Wh). Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
+      "shortDescription": "Giant Talon E+ – Mountain bike elettrica (Potenza 250 W, Batteria 430 Wh). Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
       "description": "Giant Talon E+ è una mountain bike elettrica per sentieri, salite e bike park. Dati tecnici principali: Potenza 250 W; Coppia 75 Nm; Batteria 430 Wh; Velocità max. 25 km/h; Tipo / telaio E-MTB Hardtail. Dati del costruttore; i valori possono variare in base a versione e anno modello. La classificazione come pedelec secondo EN 15194:2017+A1:2024 (250 W, 25 km/h) vale solo per la rispettiva versione UE. Trasporto di merci pericolose secondo ADR classe 9 (UN 3480 / UN 3481). Ordina Giant Talon E+ da E-MOTO Europe con spedizione in Germania, in tutti i 27 paesi UE, in Svizzera e nel Regno Unito. Pagamento con bonifico SEPA, Klarna, iDEAL, BLIK o criptovalute (5 % di sconto con BTC e USDT).",
       "legalNotice": "Classificazione pedelec secondo EN 15194:2017+A1:2024 (250 W, 25 km/h) solo per la rispettiva versione UE. Versioni più potenti: solo terreno privato e piste (off-road); non ammesse nell'ambito della StVZO (salvo CoC L1e-B).",
       "specs": {
@@ -4836,7 +4855,7 @@
     {
       "slug": "giant-explore-e",
       "name": "Giant Explore E+",
-      "shortDescription": "Giant Explore E+ e+ – Bici elettrica da trekking (Potenza 250 W, Batteria 625–800 Wh). Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
+      "shortDescription": "Giant Explore E+ – Bici elettrica da trekking (Potenza 250 W, Batteria 625–800 Wh). Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
       "description": "Giant Explore E+ è una bici elettrica da trekking per ogni giorno, viaggi in bici e lunghe escursioni. Dati tecnici principali: Potenza 250 W; Coppia 85 Nm; Batteria 625–800 Wh; Autonomia fino a 200 km; Velocità max. 25 km/h; Peso 29,1 kg; Tipo / telaio Trekking. Dati del costruttore; i valori possono variare in base a versione e anno modello. La classificazione come pedelec secondo EN 15194:2017+A1:2024 (250 W, 25 km/h) vale solo per la rispettiva versione UE. Trasporto di merci pericolose secondo ADR classe 9 (UN 3480 / UN 3481). Ordina Giant Explore E+ da E-MOTO Europe con spedizione in Germania, in tutti i 27 paesi UE, in Svizzera e nel Regno Unito. Pagamento con bonifico SEPA, Klarna, iDEAL, BLIK o criptovalute (5 % di sconto con BTC e USDT).",
       "legalNotice": "Classificazione pedelec secondo EN 15194:2017+A1:2024 (250 W, 25 km/h) solo per la rispettiva versione UE. Versioni più potenti: solo terreno privato e piste (off-road); non ammesse nell'ambito della StVZO (salvo CoC L1e-B).",
       "specs": {
@@ -5357,7 +5376,7 @@
     {
       "slug": "rose-backroad",
       "name": "Rose Backroad+",
-      "shortDescription": "Rose Backroad+ plus – Gravel elettrica (Potenza 250 W, Batteria 360 Wh, Velocità max. 25 km/h). Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
+      "shortDescription": "Rose Backroad Plus – Gravel elettrica (Potenza 250 W, Batteria 360 Wh, Velocità max. 25 km/h). Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
       "description": "Rose Backroad+ è una gravel elettrica per sterrato, asfalto e bikepacking. Dati tecnici principali: Potenza 250 W; Motore Shimano EP8; Coppia 85 Nm; Batteria 360 Wh; Velocità max. 25 km/h; Peso 15,7 kg; Tipo / telaio Gravel. Dati del costruttore; i valori possono variare in base a versione e anno modello. La classificazione come pedelec secondo EN 15194:2017+A1:2024 (250 W, 25 km/h) vale solo per la rispettiva versione UE. Trasporto di merci pericolose secondo ADR classe 9 (UN 3480 / UN 3481). Ordina Rose Backroad+ da E-MOTO Europe con spedizione in Germania, in tutti i 27 paesi UE, in Svizzera e nel Regno Unito. Pagamento con bonifico SEPA, Klarna, iDEAL, BLIK o criptovalute (5 % di sconto con BTC e USDT).",
       "legalNotice": "Classificazione pedelec secondo EN 15194:2017+A1:2024 (250 W, 25 km/h) solo per la rispettiva versione UE. Versioni più potenti: solo terreno privato e piste (off-road); non ammesse nell'ambito della StVZO (salvo CoC L1e-B).",
       "specs": {
@@ -5463,7 +5482,7 @@
     {
       "slug": "giant-trance-e",
       "name": "Giant Trance E+",
-      "shortDescription": "Giant Trance E+ e+ – Mountain bike elettrica. Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
+      "shortDescription": "Giant Trance E+ – Mountain bike elettrica. Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
       "description": "Giant Trance E+ è una mountain bike elettrica per sentieri, salite e bike park. Dati tecnici principali: Potenza 250 W; Motore Yamaha SyncDrive Pro; Coppia 85 Nm; Velocità max. 25 km/h; Tipo / telaio E-MTB Fully. Dati del costruttore; i valori possono variare in base a versione e anno modello. La classificazione come pedelec secondo EN 15194:2017+A1:2024 (250 W, 25 km/h) vale solo per la rispettiva versione UE. Trasporto di merci pericolose secondo ADR classe 9 (UN 3480 / UN 3481). Ordina Giant Trance E+ da E-MOTO Europe con spedizione in Germania, in tutti i 27 paesi UE, in Svizzera e nel Regno Unito. Pagamento con bonifico SEPA, Klarna, iDEAL, BLIK o criptovalute (5 % di sconto con BTC e USDT).",
       "legalNotice": "Classificazione pedelec secondo EN 15194:2017+A1:2024 (250 W, 25 km/h) solo per la rispettiva versione UE. Versioni più potenti: solo terreno privato e piste (off-road); non ammesse nell'ambito della StVZO (salvo CoC L1e-B).",
       "specs": {
@@ -5497,7 +5516,7 @@
     {
       "slug": "sur-ron-ultra-bee-road-version",
       "name": "Sur-Ron Ultra Bee (road version)",
-      "shortDescription": "Sur-Ron Ultra Bee (road version) surron l1e – moto elettrica off-road. Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
+      "shortDescription": "Sur-Ron Ultra Bee (road version) – moto elettrica off-road. Acquista da E-MOTO Europe – spedizione UE, Svizzera e Regno Unito.",
       "description": "La Sur-Ron Ultra Bee (road version) è la variante stradale della Ultra Bee, con lo stesso motore, la stessa batteria e la stessa ciclistica del modello off-road. Può circolare su strada pubblica solo con un CoC valido e l’immatricolazione: chiedeteci i documenti prima dell’ordine. Senza di essi è una moto esclusivamente off-road. Dati tecnici principali: Potenza 12,5 kW Peak / 6 kW; Batteria 74 V / 4,07 kWh; Autonomia 100 km; Velocità max. 90 km/h; Peso 85 kg; Tipo / telaio Alluminio forgiato; Sospensioni Forcella rovesciata 37 mm, 239 mm escursione; Freni Freno a disco idraulico 240 mm; Ruote 19\" / 19\". Dati del costruttore; i valori possono variare in base a versione e anno modello. Solo per uso su terreno privato e piste (solo off-road). Non ammesso nell'ambito della StVZO tedesca (salvo CoC L1e-B). Trasporto di merci pericolose secondo ADR classe 9 (UN 3480 / UN 3481). Ordina Sur-Ron Ultra Bee (road version) da E-MOTO Europe con spedizione in Germania, in tutti i 27 paesi UE, in Svizzera e nel Regno Unito. Pagamento con bonifico SEPA, Klarna, iDEAL, BLIK o criptovalute (5 % di sconto con BTC e USDT). La spedizione avviene tramite corriere con sponda idraulica.",
       "legalNotice": "Solo per uso su terreno privato e piste (solo off-road). Non ammesso nell'ambito della StVZO tedesca (salvo CoC L1e-B).",
       "specs": {

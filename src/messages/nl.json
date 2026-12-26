@@ -1562,7 +1562,7 @@
     {
       "slug": "engwe-ep-2-pro",
       "name": "ENGWE EP-2 Pro",
-      "shortDescription": "ENGWE EP-2 Pro ep-2 – Elektrische fatbike (Vermogen 250 W, Accu 624 Wh, Actieradius tot 120 km). Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
+      "shortDescription": "ENGWE EP-2 Pro – Elektrische fatbike (Vermogen 250 W, Accu 624 Wh, Actieradius tot 120 km). Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
       "description": "ENGWE EP-2 Pro is een elektrische fatbike voor onverhard terrein, zand, sneeuw en dagelijks gebruik. Belangrijkste specificaties: Vermogen 250 W; Koppel 55 Nm; Accu 624 Wh; Actieradius tot 120 km; Topsnelheid 25 km/h; Gewicht 29,5 kg; Type / frame Fatbike Vouwfiets. Fabrieksgegevens; waarden kunnen per uitvoering en modeljaar verschillen. De indeling als pedelec volgens EN 15194:2017+A1:2024 (250 W, 25 km/h) geldt alleen voor de betreffende EU-uitvoering. Gevaarlijke-stoffentransport volgens ADR klasse 9 (UN 3480 / UN 3481). Bestel ENGWE EP-2 Pro bij E-MOTO Europe met levering in Duitsland, alle 27 EU-landen, Zwitserland en het Verenigd Koninkrijk. Betaal via SEPA-overschrijving, Klarna, iDEAL, BLIK of crypto (5 % korting met BTC en USDT).",
       "legalNotice": "Pedelec-indeling volgens EN 15194:2017+A1:2024 (250 W, 25 km/h) alleen voor de betreffende EU-uitvoering. Krachtigere uitvoeringen: uitsluitend privéterrein en racecircuits (offroad); niet toegestaan onder de StVZO (tenzij L1e-B CoC aanwezig).",
       "specs": {
@@ -1598,7 +1598,7 @@
     {
       "slug": "engwe-ep-2-boost",
       "name": "ENGWE EP-2 Boost",
-      "shortDescription": "ENGWE EP-2 Boost ep-2 – Elektrische fatbike (Vermogen 250 W, Accu 624 Wh, Actieradius tot 120 km). Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
+      "shortDescription": "ENGWE EP-2 Boost – Elektrische fatbike (Vermogen 250 W, Accu 624 Wh, Actieradius tot 120 km). Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
       "description": "ENGWE EP-2 Boost is een elektrische fatbike voor onverhard terrein, zand, sneeuw en dagelijks gebruik. Belangrijkste specificaties: Vermogen 250 W; Koppel 55 Nm; Accu 624 Wh; Actieradius tot 120 km; Topsnelheid 25 km/h; Gewicht 30 kg; Type / frame Fatbike Vouwfiets. Fabrieksgegevens; waarden kunnen per uitvoering en modeljaar verschillen. De indeling als pedelec volgens EN 15194:2017+A1:2024 (250 W, 25 km/h) geldt alleen voor de betreffende EU-uitvoering. Gevaarlijke-stoffentransport volgens ADR klasse 9 (UN 3480 / UN 3481). Bestel ENGWE EP-2 Boost bij E-MOTO Europe met levering in Duitsland, alle 27 EU-landen, Zwitserland en het Verenigd Koninkrijk. Betaal via SEPA-overschrijving, Klarna, iDEAL, BLIK of crypto (5 % korting met BTC en USDT). Levering gebeurt per vrachtwagen met laadklep.",
       "legalNotice": "Pedelec-indeling volgens EN 15194:2017+A1:2024 (250 W, 25 km/h) alleen voor de betreffende EU-uitvoering. Krachtigere uitvoeringen: uitsluitend privéterrein en racecircuits (offroad); niet toegestaan onder de StVZO (tenzij L1e-B CoC aanwezig).",
       "specs": {
@@ -3172,7 +3172,7 @@
     {
       "slug": "bafang-hub-motor-kit",
       "name": "Bafang Hub Motor Kit",
-      "shortDescription": "Bafang Hub Motor Kit nabenmotor – aandrijfcomponent voor elektrische fietsen (Vermogen 250 W). Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
+      "shortDescription": "Bafang naafmotor van 250 W voor 36 of 48 V: ombouwset voor uw fiets. Koop bij E-MOTO Europe – verzending naar de EU, Zwitserland en het VK.",
       "description": "De Bafang naafmotorset zit in het wiel in plaats van bij de trapas: ketting en versnelling worden niet extra belast en de ombouw is eenvoudiger dan met een middenmotor. Met 250 W op 36 of 48 V past hij bij vlakke tot heuvelachtige routes. Belangrijkste specificaties: Vermogen 250 W; Spanning 36 / 48 V; Type / frame Naafmotor. Fabrieksgegevens; waarden kunnen per uitvoering en modeljaar verschillen. De indeling als pedelec volgens EN 15194:2017+A1:2024 (250 W, 25 km/h) hangt af van de gekozen configuratie. Bestel Bafang Hub Motor Kit bij E-MOTO Europe met levering in Duitsland, alle 27 EU-landen, Zwitserland en het Verenigd Koninkrijk. Betaal via SEPA-overschrijving, Klarna, iDEAL, BLIK of crypto (5 % korting met BTC en USDT).",
       "legalNotice": "Pedelec-indeling volgens EN 15194:2017+A1:2024 (250 W, 25 km/h) alleen bij passende configuratie. Krachtigere configuraties: uitsluitend privéterrein en racecircuits (offroad); niet toegestaan onder de StVZO (tenzij L1e-B CoC aanwezig).",
       "specs": {
@@ -3181,13 +3181,19 @@
         "frame": "Naafmotor"
       },
       "keywords": {
-        "primary": "bafang naafmotor kopen",
-        "secondary": [],
+        "primary": "bafang naafmotor",
+        "secondary": [
+          "naafmotor fiets",
+          "bafang naafmotor prijs",
+          "bafang naafmotor kopen"
+        ],
         "tags": [
+          "bafang naafmotor ombouwset",
+          "naafmotor ombouwset",
           "naafmotor"
         ]
       },
-      "metaTitle": "Bafang naafmotor kopen – 250 W"
+      "metaTitle": "Bafang naafmotor – ombouwset 250 W"
     },
     {
       "slug": "bafang-e-bike-display",
@@ -3624,16 +3630,27 @@
     {
       "slug": "fox-racing-mx-gloves",
       "name": "Fox Racing MX Gloves",
-      "shortDescription": "Fox Racing MX Gloves handschuhe – motocrosshandschoenen. Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
+      "shortDescription": "Motocross handschoenen Fox Racing MX: zekere grip op gas en hendels. Koop bij E-MOTO Europe – verzending naar de EU, Zwitserland en het VK.",
       "description": "De Fox Racing MX Gloves zijn crosshandschoenen voor een zekere grip op gas en hendels. Ze beschermen je handpalmen tegen blaren en je vingers tegen modder en takken. Gedetailleerde technische gegevens en uitvoeringen sturen wij op aanvraag. Maat en kleur stemmen we vóór verzending met u af. Beschermende uitrusting vervangt geen veilig rijgedrag. Bestel Fox Racing MX Gloves bij E-MOTO Europe met levering in Duitsland, alle 27 EU-landen, Zwitserland en het Verenigd Koninkrijk. Betaal via SEPA-overschrijving, Klarna, iDEAL, BLIK of crypto (5 % korting met BTC en USDT).",
       "legalNotice": "Beschermende uitrusting: controleer maat en geschiktheid vóór aankoop.",
       "specs": {},
       "keywords": {
-        "primary": "fox crosshandschoenen kopen",
-        "secondary": [],
-        "tags": []
+        "primary": "motocross handschoenen",
+        "secondary": [
+          "fox crosshandschoenen",
+          "fox racing handschoenen",
+          "crosshandschoenen fox",
+          "fox handschoenen prijs",
+          "fox crosshandschoenen kopen"
+        ],
+        "tags": [
+          "fox handschoenen",
+          "fox motocross handschoenen",
+          "fox handschoenen kopen",
+          "fox mx handschoenen"
+        ]
       },
-      "metaTitle": "Fox crosshandschoenen kopen – Racing MX"
+      "metaTitle": "Motocross handschoenen – Fox Racing MX"
     },
     {
       "slug": "leatt-neck-brace",
@@ -3696,7 +3713,7 @@
     {
       "slug": "leatt-moto-3-5-helmet",
       "name": "Leatt Moto 3.5 Helmet",
-      "shortDescription": "Leatt Moto 3.5 Helmet 3.5 – motocrosshelm (Certificering ECE 22.06 / DOT). Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
+      "shortDescription": "Leatt 3.5 – motocrosshelm (Certificering ECE 22.06 / DOT). Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
       "description": "Leatt Moto 3.5 Helmet is een motocrosshelm voor offroad-, enduro- en e-dirtbike-rijders. Belangrijkste specificaties: Certificering ECE 22.06 / DOT. Fabrieksgegevens; waarden kunnen per uitvoering en modeljaar verschillen. Maat en kleur stemmen we vóór verzending met u af. Beschermende uitrusting vervangt geen veilig rijgedrag. Bestel Leatt Moto 3.5 Helmet bij E-MOTO Europe met levering in Duitsland, alle 27 EU-landen, Zwitserland en het Verenigd Koninkrijk. Betaal via SEPA-overschrijving, Klarna, iDEAL, BLIK of crypto (5 % korting met BTC en USDT).",
       "legalNotice": "Beschermende uitrusting: controleer maat en geschiktheid vóór aankoop.",
       "specs": {
@@ -3726,7 +3743,7 @@
     {
       "slug": "leatt-moto-7-5-helmet",
       "name": "Leatt Moto 7.5 Helmet",
-      "shortDescription": "Leatt Moto 7.5 Helmet 7.5 kopen – motocrosshelm (Certificering ECE 22.06 / DOT). Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
+      "shortDescription": "Leatt 7.5 kopen – motocrosshelm (Certificering ECE 22.06 / DOT). Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
       "description": "Leatt Moto 7.5 Helmet is een motocrosshelm voor offroad-, enduro- en e-dirtbike-rijders. Belangrijkste specificaties: Certificering ECE 22.06 / DOT; Materiaal Carbon-Composite. Fabrieksgegevens; waarden kunnen per uitvoering en modeljaar verschillen. Maat en kleur stemmen we vóór verzending met u af. Beschermende uitrusting vervangt geen veilig rijgedrag. Bestel Leatt Moto 7.5 Helmet bij E-MOTO Europe met levering in Duitsland, alle 27 EU-landen, Zwitserland en het Verenigd Koninkrijk. Betaal via SEPA-overschrijving, Klarna, iDEAL, BLIK of crypto (5 % korting met BTC en USDT).",
       "legalNotice": "Beschermende uitrusting: controleer maat en geschiktheid vóór aankoop.",
       "specs": {
@@ -4316,7 +4333,7 @@
     {
       "slug": "focus-jam",
       "name": "Focus JAM²",
-      "shortDescription": "Focus JAM² jam2 kopen – Elektrische mountainbike (Vermogen 250 W, Accu 600–800 Wh). Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
+      "shortDescription": "Focus JAM2 kopen – Elektrische mountainbike (Vermogen 250 W, Accu 600–800 Wh). Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
       "description": "Focus JAM² is een elektrische mountainbike voor trails, klimmen en bikeparks. Belangrijkste specificaties: Vermogen 250 W; Motor Bosch Performance Line CX; Koppel 85 Nm; Accu 600–800 Wh; Topsnelheid 25 km/h; Gewicht 24,4 kg; Type / frame E-MTB Fully. Fabrieksgegevens; waarden kunnen per uitvoering en modeljaar verschillen. De indeling als pedelec volgens EN 15194:2017+A1:2024 (250 W, 25 km/h) geldt alleen voor de betreffende EU-uitvoering. Gevaarlijke-stoffentransport volgens ADR klasse 9 (UN 3480 / UN 3481). Bestel Focus JAM² bij E-MOTO Europe met levering in Duitsland, alle 27 EU-landen, Zwitserland en het Verenigd Koninkrijk. Betaal via SEPA-overschrijving, Klarna, iDEAL, BLIK of crypto (5 % korting met BTC en USDT).",
       "legalNotice": "Pedelec-indeling volgens EN 15194:2017+A1:2024 (250 W, 25 km/h) alleen voor de betreffende EU-uitvoering. Krachtigere uitvoeringen: uitsluitend privéterrein en racecircuits (offroad); niet toegestaan onder de StVZO (tenzij L1e-B CoC aanwezig).",
       "specs": {
@@ -4702,7 +4719,7 @@
     {
       "slug": "giant-talon-e",
       "name": "Giant Talon E+",
-      "shortDescription": "Giant Talon E+ e+ – Elektrische mountainbike (Vermogen 250 W, Accu 430 Wh). Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
+      "shortDescription": "Giant Talon E+ – Elektrische mountainbike (Vermogen 250 W, Accu 430 Wh). Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
       "description": "Giant Talon E+ is een elektrische mountainbike voor trails, klimmen en bikeparks. Belangrijkste specificaties: Vermogen 250 W; Koppel 75 Nm; Accu 430 Wh; Topsnelheid 25 km/h; Type / frame E-MTB Hardtail. Fabrieksgegevens; waarden kunnen per uitvoering en modeljaar verschillen. De indeling als pedelec volgens EN 15194:2017+A1:2024 (250 W, 25 km/h) geldt alleen voor de betreffende EU-uitvoering. Gevaarlijke-stoffentransport volgens ADR klasse 9 (UN 3480 / UN 3481). Bestel Giant Talon E+ bij E-MOTO Europe met levering in Duitsland, alle 27 EU-landen, Zwitserland en het Verenigd Koninkrijk. Betaal via SEPA-overschrijving, Klarna, iDEAL, BLIK of crypto (5 % korting met BTC en USDT).",
       "legalNotice": "Pedelec-indeling volgens EN 15194:2017+A1:2024 (250 W, 25 km/h) alleen voor de betreffende EU-uitvoering. Krachtigere uitvoeringen: uitsluitend privéterrein en racecircuits (offroad); niet toegestaan onder de StVZO (tenzij L1e-B CoC aanwezig).",
       "specs": {
@@ -4841,7 +4858,7 @@
     {
       "slug": "giant-explore-e",
       "name": "Giant Explore E+",
-      "shortDescription": "Giant Explore E+ e+ – Elektrische trekkingfiets (Vermogen 250 W, Accu 625–800 Wh). Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
+      "shortDescription": "Giant Explore E+ – Elektrische trekkingfiets (Vermogen 250 W, Accu 625–800 Wh). Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
       "description": "Giant Explore E+ is een elektrische trekkingfiets voor dagelijks gebruik, fietsvakanties en lange tochten. Belangrijkste specificaties: Vermogen 250 W; Koppel 85 Nm; Accu 625–800 Wh; Actieradius tot 200 km; Topsnelheid 25 km/h; Gewicht 29,1 kg; Type / frame Trekking. Fabrieksgegevens; waarden kunnen per uitvoering en modeljaar verschillen. De indeling als pedelec volgens EN 15194:2017+A1:2024 (250 W, 25 km/h) geldt alleen voor de betreffende EU-uitvoering. Gevaarlijke-stoffentransport volgens ADR klasse 9 (UN 3480 / UN 3481). Bestel Giant Explore E+ bij E-MOTO Europe met levering in Duitsland, alle 27 EU-landen, Zwitserland en het Verenigd Koninkrijk. Betaal via SEPA-overschrijving, Klarna, iDEAL, BLIK of crypto (5 % korting met BTC en USDT).",
       "legalNotice": "Pedelec-indeling volgens EN 15194:2017+A1:2024 (250 W, 25 km/h) alleen voor de betreffende EU-uitvoering. Krachtigere uitvoeringen: uitsluitend privéterrein en racecircuits (offroad); niet toegestaan onder de StVZO (tenzij L1e-B CoC aanwezig).",
       "specs": {
@@ -5327,7 +5344,7 @@
     {
       "slug": "riese-m-ller-charger4",
       "name": "Riese & Müller Charger4",
-      "shortDescription": "Riese & Müller Charger4 muller charger 4 – Elektrische trekkingfiets (Vermogen 250 W, Accu 750 Wh). Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
+      "shortDescription": "Riese & Müller Charger4 – Elektrische trekkingfiets (Vermogen 250 W, Accu 750 Wh). Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
       "description": "Riese & Müller Charger4 is een elektrische trekkingfiets voor dagelijks gebruik, fietsvakanties en lange tochten. Belangrijkste specificaties: Vermogen 250 W; Motor Bosch Performance Line CX; Koppel 85 Nm; Accu 750 Wh; Topsnelheid 25 km/h; Gewicht 30,1 kg. Fabrieksgegevens; waarden kunnen per uitvoering en modeljaar verschillen. De indeling als pedelec volgens EN 15194:2017+A1:2024 (250 W, 25 km/h) geldt alleen voor de betreffende EU-uitvoering. Gevaarlijke-stoffentransport volgens ADR klasse 9 (UN 3480 / UN 3481). Bestel Riese & Müller Charger4 bij E-MOTO Europe met levering in Duitsland, alle 27 EU-landen, Zwitserland en het Verenigd Koninkrijk. Betaal via SEPA-overschrijving, Klarna, iDEAL, BLIK of crypto (5 % korting met BTC en USDT). Levering gebeurt per vrachtwagen met laadklep.",
       "legalNotice": "Pedelec-indeling volgens EN 15194:2017+A1:2024 (250 W, 25 km/h) alleen voor de betreffende EU-uitvoering. Krachtigere uitvoeringen: uitsluitend privéterrein en racecircuits (offroad); niet toegestaan onder de StVZO (tenzij L1e-B CoC aanwezig).",
       "specs": {
@@ -5362,7 +5379,7 @@
     {
       "slug": "rose-backroad",
       "name": "Rose Backroad+",
-      "shortDescription": "Rose Backroad+ plus kopen – Elektrische gravelbike (Vermogen 250 W, Accu 360 Wh, Topsnelheid 25 km/h). Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
+      "shortDescription": "Rose Backroad Plus kopen – Elektrische gravelbike (Vermogen 250 W, Accu 360 Wh, Topsnelheid 25 km/h). Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
       "description": "Rose Backroad+ is een elektrische gravelbike voor gravel, asfalt en bikepacking. Belangrijkste specificaties: Vermogen 250 W; Motor Shimano EP8; Koppel 85 Nm; Accu 360 Wh; Topsnelheid 25 km/h; Gewicht 15,7 kg; Type / frame Gravel. Fabrieksgegevens; waarden kunnen per uitvoering en modeljaar verschillen. De indeling als pedelec volgens EN 15194:2017+A1:2024 (250 W, 25 km/h) geldt alleen voor de betreffende EU-uitvoering. Gevaarlijke-stoffentransport volgens ADR klasse 9 (UN 3480 / UN 3481). Bestel Rose Backroad+ bij E-MOTO Europe met levering in Duitsland, alle 27 EU-landen, Zwitserland en het Verenigd Koninkrijk. Betaal via SEPA-overschrijving, Klarna, iDEAL, BLIK of crypto (5 % korting met BTC en USDT).",
       "legalNotice": "Pedelec-indeling volgens EN 15194:2017+A1:2024 (250 W, 25 km/h) alleen voor de betreffende EU-uitvoering. Krachtigere uitvoeringen: uitsluitend privéterrein en racecircuits (offroad); niet toegestaan onder de StVZO (tenzij L1e-B CoC aanwezig).",
       "specs": {
@@ -5468,7 +5485,7 @@
     {
       "slug": "giant-trance-e",
       "name": "Giant Trance E+",
-      "shortDescription": "Giant Trance E+ e+ kopen – Elektrische mountainbike. Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
+      "shortDescription": "Giant Trance E+ kopen – Elektrische mountainbike. Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
       "description": "Giant Trance E+ is een elektrische mountainbike voor trails, klimmen en bikeparks. Belangrijkste specificaties: Vermogen 250 W; Motor Yamaha SyncDrive Pro; Koppel 85 Nm; Topsnelheid 25 km/h; Type / frame E-MTB Fully. Fabrieksgegevens; waarden kunnen per uitvoering en modeljaar verschillen. De indeling als pedelec volgens EN 15194:2017+A1:2024 (250 W, 25 km/h) geldt alleen voor de betreffende EU-uitvoering. Gevaarlijke-stoffentransport volgens ADR klasse 9 (UN 3480 / UN 3481). Bestel Giant Trance E+ bij E-MOTO Europe met levering in Duitsland, alle 27 EU-landen, Zwitserland en het Verenigd Koninkrijk. Betaal via SEPA-overschrijving, Klarna, iDEAL, BLIK of crypto (5 % korting met BTC en USDT).",
       "legalNotice": "Pedelec-indeling volgens EN 15194:2017+A1:2024 (250 W, 25 km/h) alleen voor de betreffende EU-uitvoering. Krachtigere uitvoeringen: uitsluitend privéterrein en racecircuits (offroad); niet toegestaan onder de StVZO (tenzij L1e-B CoC aanwezig).",
       "specs": {
@@ -5502,7 +5519,7 @@
     {
       "slug": "sur-ron-ultra-bee-road-version",
       "name": "Sur-Ron Ultra Bee (road version)",
-      "shortDescription": "Sur-Ron Ultra Bee (road version) surron l1e – elektrische offroad-motor. Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
+      "shortDescription": "Sur-Ron Ultra Bee (road version) – elektrische offroad-motor. Koop bij E-MOTO Europe – verzending EU, Zwitserland & VK.",
       "description": "De Sur-Ron Ultra Bee (road version) is de straatuitvoering van de Ultra Bee, met dezelfde aandrijving, accu en hetzelfde rijwielgedeelte als het offroad-model. Op de openbare weg mag hij alleen met een geldig CoC en kenteken; vraag de papieren vóór uw bestelling bij ons op. Zonder die papieren is het een pure offroad-motor. Belangrijkste specificaties: Vermogen 12,5 kW Peak / 6 kW; Accu 74 V / 4,07 kWh; Actieradius 100 km; Topsnelheid 90 km/h; Gewicht 85 kg; Type / frame Gesmeed aluminium; Vering USD-vork 37 mm, 239 mm veerweg; Remmen Hydraulische schijfrem 240 mm; Wielen 19\" / 19\". Fabrieksgegevens; waarden kunnen per uitvoering en modeljaar verschillen. Uitsluitend voor gebruik op privéterrein en racecircuits (alleen offroad). Niet toegestaan binnen het toepassingsgebied van de Duitse StVZO (tenzij een L1e-B CoC aanwezig is). Gevaarlijke-stoffentransport volgens ADR klasse 9 (UN 3480 / UN 3481). Bestel Sur-Ron Ultra Bee (road version) bij E-MOTO Europe met levering in Duitsland, alle 27 EU-landen, Zwitserland en het Verenigd Koninkrijk. Betaal via SEPA-overschrijving, Klarna, iDEAL, BLIK of crypto (5 % korting met BTC en USDT). Levering gebeurt per vrachtwagen met laadklep.",
       "legalNotice": "Uitsluitend voor gebruik op privéterrein en racecircuits (alleen offroad). Niet toegestaan binnen het toepassingsgebied van de Duitse StVZO (tenzij een L1e-B CoC aanwezig is).",
       "specs": {

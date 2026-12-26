@@ -14407,19 +14407,88 @@ NL,nl,"bafang bbs02 ombouwset prijs",secondary,product-224,,7,"T",semrush
 PL,pl,"kup silnik centralny do roweru z baterią",primary,product-224,,16,"I,T",semrush
 CZ,cs,"stredovy motor bafang",primary,product-224,20,3,"I,T",semrush
 CZ,cs,"středový motor sada s baterií",secondary,product-224,,7,"I,T",semrush
-UK,en,"bafang hub motor kit for sale",primary,product-69,,,,generated
-FR,fr,"kit moteur moyeu bafang prix",primary,product-69,,,,generated
-IT,it,"kit motore mozzo bafang prezzo",primary,product-69,,,,generated
-ES,es,"kit motor buje bafang precio",primary,product-69,,,,generated
-PT,pt,"kit motor cubo bafang preço",primary,product-69,,,,generated
-NL,nl,"bafang naafmotor kopen",primary,product-69,,,,generated
-PL,pl,"silnik w piaście bafang cena",primary,product-69,,,,generated
-CZ,cs,"nábojový motor bafang cena",primary,product-69,,,,generated
-UK,en,"fox motocross gloves for sale",primary,product-84,,,,generated
-FR,fr,"gants cross fox prix",primary,product-84,,,,generated
-IT,it,"guanti cross fox prezzo",primary,product-84,,,,generated
-ES,es,"guantes motocross fox precio",primary,product-84,,,,generated
-PT,pt,"luvas motocross fox preço",primary,product-84,,,,generated
-NL,nl,"fox crosshandschoenen kopen",primary,product-84,,,,generated
-PL,pl,"rękawice cross fox cena",primary,product-84,,,,generated
-CZ,cs,"motokrosové rukavice fox cena",primary,product-84,,,,generated
+UK,en,"bafang hub motor",primary,product-69,70,9,IT,semrush
+UK,en,"bafang 250w hub motor",secondary,product-69,30,8,IT,semrush
+UK,en,"bafang hub motor kit",secondary,product-69,20,8,IT,semrush
+UK,en,"ebike hub motor kit",secondary,product-69,20,14,IT,semrush
+UK,en,"buy bafang hub motor kit",secondary,product-69,,8,T,semrush
+UK,en,"bafang hub motor kit for sale",secondary,product-69,,9,T,semrush
+FR,fr,"acheter kit moteur moyeu bafang",primary,product-69,,14,T,semrush
+FR,fr,"kit moteur moyeu bafang prix",secondary,product-69,,18,T,semrush
+FR,fr,"kit moteur moyeu bafang",secondary,product-69,,12,IT,semrush
+IT,it,"motore ruota bici elettrica",primary,product-69,20,9,IT,semrush
+IT,it,"kit motore mozzo bafang prezzo",secondary,product-69,,13,T,semrush
+IT,it,"acquista motore mozzo bafang",secondary,product-69,,14,T,semrush
+ES,es,"motor rueda bicicleta electrica",primary,product-69,20,8,IT,semrush
+ES,es,"comprar motor buje bafang",secondary,product-69,,12,T,semrush
+ES,es,"kit motor buje bafang precio",secondary,product-69,,19,T,semrush
+ES,es,"motor buje bafang",secondary,product-69,,15,IT,semrush
+ES,es,"kit motor buje bafang",secondary,product-69,,19,IT,semrush
+ES,es,"motor rueda bafang",secondary,product-69,,21,IT,semrush
+PT,pt,"kit motor cubo bafang preço",primary,product-69,,17,T,semrush
+PT,pt,"comprar motor cubo bafang",secondary,product-69,,20,T,semrush
+PT,pt,"motor de cubo bicicleta",secondary,product-69,,15,IT,semrush
+PT,pt,"kit motor cubo bafang",secondary,product-69,,17,IT,semrush
+PT,pt,"motor roda bafang",secondary,product-69,,18,IT,semrush
+PT,pt,"kit roda elétrica bicicleta",secondary,product-69,,23,IT,semrush
+NL,nl,"bafang naafmotor",primary,product-69,170,10,IT,semrush
+NL,nl,"naafmotor fiets",secondary,product-69,20,9,IT,semrush
+NL,nl,"bafang naafmotor prijs",secondary,product-69,,11,T,semrush
+NL,nl,"bafang naafmotor kopen",secondary,product-69,,14,T,semrush
+PL,pl,"silnik w kole do roweru",primary,product-69,20,6,IT,semrush
+PL,pl,"silnik w piaście bafang",secondary,product-69,,8,IT,semrush
+PL,pl,"silnik bafang w kole",secondary,product-69,,11,IT,semrush
+PL,pl,"silnik piasta rower elektryczny",secondary,product-69,,11,IT,semrush
+PL,pl,"kup silnik bafang w piaście",secondary,product-69,,14,IT,semrush
+PL,pl,"silnik w piaście bafang cena",secondary,product-69,,17,IT,semrush
+CZ,cs,"nábojový motor bafang",primary,product-69,20,8,IT,semrush
+CZ,cs,"nábojový motor bafang cena",secondary,product-69,,12,T,semrush
+CZ,cs,"nábojový motor sada",secondary,product-69,,11,IT,semrush
+CZ,cs,"koupit nábojový motor bafang",secondary,product-69,,12,IT,semrush
+CZ,cs,"nábojový motor elektrokolo",secondary,product-69,,12,IT,semrush
+UK,en,"motocross gloves fox",primary,product-84,20,7,T,semrush
+UK,en,"fox racing gloves",secondary,product-84,210,9,TN,semrush
+UK,en,"fox motocross gloves for sale",secondary,product-84,,9,T,semrush
+UK,en,"fox mx gloves for sale",secondary,product-84,,13,T,semrush
+UK,en,"buy fox mx gloves",secondary,product-84,,16,T,semrush
+FR,fr,"gants fox",primary,product-84,720,15,IT,semrush
+FR,fr,"gants fox motocross",secondary,product-84,30,11,IT,semrush
+FR,fr,"gants fox cross",secondary,product-84,20,8,IT,semrush
+FR,fr,"gants cross fox prix",secondary,product-84,,16,T,semrush
+FR,fr,"acheter gants fox",secondary,product-84,,16,T,semrush
+FR,fr,"gants fox prix",secondary,product-84,,19,T,semrush
+IT,it,"guanti motocross fox",primary,product-84,30,8,C,semrush
+IT,it,"guanti fox cross",secondary,product-84,20,8,IT,semrush
+IT,it,"guanti cross fox prezzo",secondary,product-84,,15,T,semrush
+IT,it,"guanti fox prezzo",secondary,product-84,,16,T,semrush
+IT,it,"acquista guanti fox",secondary,product-84,,16,T,semrush
+IT,it,"guanti fox racing",secondary,product-84,,7,IT,semrush
+ES,es,"comprar guantes fox",primary,product-84,20,13,T,semrush
+ES,es,"guantes fox precio",secondary,product-84,10,10,T,semrush
+ES,es,"guantes fox",secondary,product-84,720,16,IT,semrush
+ES,es,"guantes enduro fox",secondary,product-84,70,10,IT,semrush
+ES,es,"guantes fox racing",secondary,product-84,20,11,IT,semrush
+ES,es,"guantes motocross fox precio",secondary,product-84,,20,T,semrush
+PT,pt,"luvas fox",primary,product-84,390,9,T,semrush
+PT,pt,"luvas fox motocross",secondary,product-84,20,9,IT,semrush
+PT,pt,"luvas motocross fox",secondary,product-84,10,7,IT,semrush
+PT,pt,"comprar luvas fox",secondary,product-84,,7,T,semrush
+PT,pt,"luvas motocross fox preço",secondary,product-84,,10,T,semrush
+PT,pt,"luvas fox preço",secondary,product-84,,15,T,semrush
+NL,nl,"motocross handschoenen",primary,product-84,40,12,T,semrush
+NL,nl,"fox crosshandschoenen",secondary,product-84,20,2,IT,semrush
+NL,nl,"fox racing handschoenen",secondary,product-84,20,11,IT,semrush
+NL,nl,"crosshandschoenen fox",secondary,product-84,20,4,IT,semrush
+NL,nl,"fox handschoenen prijs",secondary,product-84,,15,T,semrush
+NL,nl,"fox crosshandschoenen kopen",secondary,product-84,,16,T,semrush
+PL,pl,"rękawice fox",primary,product-84,590,5,IT,semrush
+PL,pl,"rękawice fox racing",secondary,product-84,,7,IT,semrush
+PL,pl,"rękawice cross fox cena",secondary,product-84,,11,IT,semrush
+PL,pl,"rękawice fox sklep",secondary,product-84,,3,C,semrush
+PL,pl,"kup rękawice fox",secondary,product-84,,14,C,semrush
+CZ,cs,"rukavice fox racing",primary,product-84,30,4,T,semrush
+CZ,cs,"fox rukavice",secondary,product-84,320,8,IT,semrush
+CZ,cs,"rukavice na motokros",secondary,product-84,30,5,IT,semrush
+CZ,cs,"rukavice fox",secondary,product-84,210,8,IT,semrush
+CZ,cs,"motokrosové rukavice fox cena",secondary,product-84,,11,IT,semrush
+CZ,cs,"rukavice fox motokros",secondary,product-84,,11,IT,semrush
