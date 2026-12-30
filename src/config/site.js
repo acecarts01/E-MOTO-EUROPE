@@ -6983,6 +6983,150 @@ export const PRODUCTS = [
     "images": [
       "/images/products/duotts-c29.webp"
     ]
+  },
+  {
+    "slug": "eleglide-m2",
+    "name": "Eleglide M2 E-Mountainbike",
+    "price": 769,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "E-Mountainbike mit 250 W, 55 Nm, 648-Wh-Wechselakku, hydraulischen Scheibenbremsen und 21 Gängen. Nur Off-Road.",
+    "description": "Das Eleglide M2 ist ein E-Mountainbike mit Rahmen aus AL6061-Aluminium für Touren auf Privatgelände und Rennstrecken. Der Motor leistet 250 W Nennleistung und maximal 570 W, das Drehmoment liegt bei 55 Nm, und die Abschaltung erfolgt bei 25 km/h. Geben Sie bei der Bestellung bitte an, ob Sie 27,5 oder 29 Zoll wünschen.\n\n## Die wichtigsten Fakten\n- Motor: 250 W Nennleistung, 570 W maximal\n- Drehmoment: 55 Nm\n- Akku: 648 Wh (36 V 18 Ah), entnehmbar\n- Reichweite: bis zu 150 km (Herstellerangabe)\n- Unterstützung bis: 25 km/h\n- Gewicht: 24,5 kg (27,5 Zoll) / 25 kg (29 Zoll)\n- Rahmen und Laufräder: Aluminium AL6061\n- Hydraulische Scheibenbremsen\n- Shimano 21-Gang-Schaltung\n- Maximale Zuladung: 120 kg\n- Drehgriff im Lieferumfang: Motorantrieb ohne Treten möglich\n\n## Im Alltag\n\nDer beiliegende Drehgriff kann den Motor antreiben, ohne dass Sie treten; bitte beachten Sie deshalb unbedingt den Off-Road-Hinweis unten. Der entnehmbare Akku fasst 648 Wh bei 36 V und 18 Ah, angegeben sind bis zu 150 km Reichweite. Hydraulische Scheibenbremsen verzögern fein dosierbar, und die 21 Gänge von Shimano geben Ihnen für Anstiege und flache Stücke eine passende Übersetzung. Je nach Laufradgröße wiegt das Rad 24,5 oder 25 kg, die maximale Zuladung beträgt 120 kg.\n\n## Sitzposition und Fahrtechnik\n\nWählen Sie eine Sattelhöhe, bei der das Knie beim Treten leicht gebeugt bleibt und Sie beim Halten sicher den Boden erreichen. Auf losem oder unebenem Untergrund bleiben Sie mittig über dem Rad, schauen weit voraus und schalten vor dem Anstieg in einen leichten Gang. Dosieren Sie die Unterstützung sanft und bremsen Sie vor der Kurve. Tragen Sie Helm und Handschuhe und fahren Sie bei schlechter Sicht oder wenig Grip langsamer. Nach ruppigen Fahrten sollten Laufräder, Schrauben und Bremsbeläge genauer geprüft werden.\n\n## Akku und Gefahrguttransport\n\nDer Akku wird als Gefahrgut versendet: „Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481)“. Die Sendung trägt den Gefahrzettel und unterliegt besonderen Frachtbedingungen. Laden Sie den Akku nur mit dem dafür vorgesehenen Ladegerät, trocken, auf nicht brennbarer Unterlage und während jemand zu Hause ist. Halten Sie ihn von Hitze, Frost und Feuchtigkeit fern. Nach einem Sturz oder bei Rissen, Verformungen oder ungewöhnlichem Geruch nutzen Sie ihn nicht weiter und holen Rat ein. Öffnen Sie das Gehäuse niemals. Jede Reichweitenangabe hängt von Gewicht, Gelände, Wind, Temperatur, Reifendruck und Unterstützungsstufe ab, planen Sie deshalb eine Reserve ein.\n\n## Kontrolle und Pflege\n\nPrüfen Sie vor jeder Fahrt kurz beide Bremsen und den Reifendruck, suchen Sie die Reifen nach Schnitten ab und kontrollieren Sie, ob Laufräder, Lenker, Sattel und Pedale fest sitzen. Nach den ersten Wochen sollte eine Werkstatt die Schrauben nachziehen und die Einstellungen prüfen. Reinigen Sie das Rad mit weicher Bürste, feuchtem Tuch und mildem Reiniger. Verzichten Sie auf den Hochdruckreiniger, denn er drückt Wasser in Lager und Kontakte. Halten Sie den Antrieb sauber und geschmiert und die Bremsflächen frei von Öl.\n\n## Rechtlicher Hinweis\n\nAusschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).\n\n## Lieferung und Zahlung\n\nE-MOTO Europe liefert nach Deutschland, in alle 27 EU-Staaten, in die Schweiz und ins Vereinigte Königreich. Fahrräder kommen per Spedition, geben Sie daher eine Adresse und Telefonnummer zur Terminabsprache an und prüfen Sie bei der Ankunft die Verpackung. Bezahlen können Sie per SEPA-Überweisung, Klarna, iDEAL oder BLIK oder mit Bitcoin bzw. USDT mit 5 % Rabatt.",
+    "badge": "Eleglide",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Der Akku wird als Gefahrgut versendet: „Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481)“. Die Sendung trägt den Gefahrzettel und unterliegt besonderen Frachtbedingungen.",
+    "specs": {
+      "power": "250 W Nennleistung, 570 W maximal",
+      "torque": "55 Nm",
+      "battery": "648 Wh (36 V 18 Ah), entnehmbar",
+      "range": "bis zu 150 km (Herstellerangabe)",
+      "topSpeed": "25 km/h",
+      "weight": "24,5 kg (27,5 Zoll) / 25 kg (29 Zoll)",
+      "frame": "Aluminium AL6061"
+    },
+    "images": [
+      "/images/products/eleglide-m2.webp"
+    ]
+  },
+  {
+    "slug": "cube-longtail-hybrid-800",
+    "name": "CUBE Longtail Hybrid 800 Lasten-E-Bike",
+    "price": 3799,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Longtail-Lasten-E-Bike mit Bosch Cargo Line, bis 120 Nm, Bosch PowerPack 800 und 200 kg zulässigem Systemgewicht.",
+    "description": "Das CUBE Longtail Hybrid 800 ist ein Lasten-E-Bike mit verlängertem Heck für alle, die regelmäßig mehr zu transportieren haben. Ein Bosch-Cargo-Line-Motor mit 250 W liefert laut Hersteller bis zu 120 Nm, und der Bosch PowerPack 800 mit 800 Wh gehört zum Lieferumfang.\n\n## Die wichtigsten Fakten\n- Motor: Bosch Cargo Line, 250 W\n- Drehmoment: bis zu 120 Nm (Herstellerangabe)\n- Akku: Bosch PowerPack 800, 800 Wh, im Lieferumfang\n- Rahmen und Laufräder: Longtail-Lastenrahmen, 26 Zoll\n- Magura Gustav Pro, hydraulische Scheibenbremsen 203 mm\n- Shimano Cues 11-Gang-Schaltung\n- Systemgewicht max. 200 kg (Fahrer 100 kg, Heckträger 60 kg)\n\n## Im Alltag\n\nDas zulässige Systemgewicht beträgt 200 kg. Davon entfallen bis zu 100 kg auf die fahrende Person, der hintere Träger ist für bis zu 60 kg ausgelegt. Rechnen Sie Rad, Zubehör und Gepäck vor der ersten beladenen Fahrt zusammen. Gebremst wird mit hydraulischen Scheibenbremsen Magura Gustav Pro mit 203-mm-Scheiben, geschaltet mit einer Shimano Cues 11-Gang-Schaltung. Die 26-Zoll-Laufräder halten den Schwerpunkt der Ladung niedrig. Planen Sie vorab, wo das lange Rad abgestellt und geladen werden kann.\n\n## Beladen und Fahrverhalten\n\nEin beladenes Transportrad fährt sich anders als ein leeres. Sichern Sie alles so, dass nichts verrutschen oder in die Räder geraten kann, verstauen Sie Schweres möglichst tief und überschreiten Sie nie die zulässige Zuladung. Üben Sie zuerst mit kleiner Last auf ebenem Privatgelände. Rechnen Sie mit längerem Bremsweg, nehmen Sie Kurven langsam und stellen Sie das Rad nur auf festem, ebenem Boden ab. Kinder oder Tiere gehören nur in Sitze oder Sicherungen, die der Hersteller für dieses Modell freigibt, und bleiben nie unbeaufsichtigt im abgestellten Rad.\n\n## Akku und Gefahrguttransport\n\nDer Akku wird als Gefahrgut versendet: „Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481)“. Die Sendung trägt den Gefahrzettel und unterliegt besonderen Frachtbedingungen. Laden Sie den Akku nur mit dem dafür vorgesehenen Ladegerät, trocken, auf nicht brennbarer Unterlage und während jemand zu Hause ist. Halten Sie ihn von Hitze, Frost und Feuchtigkeit fern. Nach einem Sturz oder bei Rissen, Verformungen oder ungewöhnlichem Geruch nutzen Sie ihn nicht weiter und holen Rat ein. Öffnen Sie das Gehäuse niemals. Jede Reichweitenangabe hängt von Gewicht, Gelände, Wind, Temperatur, Reifendruck und Unterstützungsstufe ab, planen Sie deshalb eine Reserve ein.\n\n## Kontrolle und Pflege\n\nPrüfen Sie vor jeder Fahrt kurz beide Bremsen und den Reifendruck, suchen Sie die Reifen nach Schnitten ab und kontrollieren Sie, ob Laufräder, Lenker, Sattel und Pedale fest sitzen. Nach den ersten Wochen sollte eine Werkstatt die Schrauben nachziehen und die Einstellungen prüfen. Reinigen Sie das Rad mit weicher Bürste, feuchtem Tuch und mildem Reiniger. Verzichten Sie auf den Hochdruckreiniger, denn er drückt Wasser in Lager und Kontakte. Halten Sie den Antrieb sauber und geschmiert und die Bremsflächen frei von Öl.\n\n## Rechtlicher Hinweis\n\n250-W-Motor laut Hersteller bzw. Händler. Die Konformität mit EN 15194 wird von uns nicht bestätigt; prüfen Sie vor Fahrten auf öffentlichen Straßen die Konformitätserklärung.\n\n## Lieferung und Zahlung\n\nE-MOTO Europe liefert nach Deutschland, in alle 27 EU-Staaten, in die Schweiz und ins Vereinigte Königreich. Fahrräder kommen per Spedition, geben Sie daher eine Adresse und Telefonnummer zur Terminabsprache an und prüfen Sie bei der Ankunft die Verpackung. Bezahlen können Sie per SEPA-Überweisung, Klarna, iDEAL oder BLIK oder mit Bitcoin bzw. USDT mit 5 % Rabatt.",
+    "badge": "CUBE",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "250-W-Motor laut Hersteller bzw. Händler. Die Konformität mit EN 15194 wird von uns nicht bestätigt; prüfen Sie vor Fahrten auf öffentlichen Straßen die Konformitätserklärung. Der Akku wird als Gefahrgut versendet: „Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481)“. Die Sendung trägt den Gefahrzettel und unterliegt besonderen Frachtbedingungen.",
+    "specs": {
+      "power": "Bosch Cargo Line, 250 W",
+      "torque": "bis zu 120 Nm (Herstellerangabe)",
+      "battery": "Bosch PowerPack 800, 800 Wh, im Lieferumfang",
+      "frame": "Longtail-Lastenrahmen, 26 Zoll"
+    },
+    "images": [
+      "/images/products/cube-longtail-hybrid-800.webp"
+    ]
+  },
+  {
+    "slug": "engwe-p20",
+    "name": "ENGWE P20 Falt-E-Bike",
+    "price": 999,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Falt-E-Bike aus Aluminium mit 250 W, 42 Nm, Drehmomentsensor, Riemenantrieb und Wechselakku. 18,5 kg. Nur Off-Road.",
+    "description": "Das ENGWE P20 ist ein faltbares E-Bike mit Rahmen aus 6061-Aluminium für den Einsatz auf Privatgelände. Der 250-W-Motor liefert 42 Nm, ein Drehmomentsensor richtet die Unterstützung nach Ihrem Pedaldruck, und die Unterstützung reicht bis 25 km/h.\n\n## Die wichtigsten Fakten\n- Motor: 250 W Nennleistung\n- Drehmoment: 42 Nm\n- Akku: 36 V 9,6 Ah, entnehmbar\n- Reichweite: bis zu 100 km (Herstellerangabe)\n- Unterstützung bis: 25 km/h\n- Gewicht: 18,5 kg\n- Rahmen und Laufräder: Aluminium 6061, faltbar; 20 x 1,95\n- Drehmomentsensor\n- Hydraulische Scheibenbremsen und Riemenantrieb\n- Zuladung: 120 kg\n- Daumengas im Lieferumfang\n\n## Im Alltag\n\nIm Karton liegt ein Daumengas, mit dem der Motor auch ohne Treten arbeiten kann; bitte lesen Sie vor der Bestellung den Off-Road-Hinweis. Ein entnehmbarer Akku mit 36 V und 9,6 Ah ist enthalten, die Reichweite wird mit bis zu 100 km angegeben. Der Riemenantrieb kommt ohne ölige Kette aus, hydraulische Scheibenbremsen sorgen für kontrolliertes Anhalten. Mit 18,5 kg lässt sich das Rad vergleichsweise gut verstauen. Die Reifen messen 20 x 1,95, die Zuladung beträgt bis zu 120 kg.\n\n## Falten, verstauen und fahren\n\nFalten Sie das Rad ohne Eile und halten Sie die Finger von den Gelenken fern. Vergewissern Sie sich vor jeder Fahrt, dass alle Klemmen geschlossen und verriegelt sind, denn ein lockeres Gelenk ist gefährlich. Das Rad ist kompakt, aber nicht leicht: Prüfen Sie das Gewicht, bevor Sie es tragen oder ins Auto heben, und holen Sie bei Bedarf Hilfe. Kleine Laufräder reagieren direkt auf Lenkbewegungen, fahren Sie daher anfangs behutsam und meiden Sie scharfe Schlaglöcher.\n\n## Akku und Gefahrguttransport\n\nDer Akku wird als Gefahrgut versendet: „Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481)“. Die Sendung trägt den Gefahrzettel und unterliegt besonderen Frachtbedingungen. Laden Sie den Akku nur mit dem dafür vorgesehenen Ladegerät, trocken, auf nicht brennbarer Unterlage und während jemand zu Hause ist. Halten Sie ihn von Hitze, Frost und Feuchtigkeit fern. Nach einem Sturz oder bei Rissen, Verformungen oder ungewöhnlichem Geruch nutzen Sie ihn nicht weiter und holen Rat ein. Öffnen Sie das Gehäuse niemals. Jede Reichweitenangabe hängt von Gewicht, Gelände, Wind, Temperatur, Reifendruck und Unterstützungsstufe ab, planen Sie deshalb eine Reserve ein.\n\n## Kontrolle und Pflege\n\nPrüfen Sie vor jeder Fahrt kurz beide Bremsen und den Reifendruck, suchen Sie die Reifen nach Schnitten ab und kontrollieren Sie, ob Laufräder, Lenker, Sattel und Pedale fest sitzen. Nach den ersten Wochen sollte eine Werkstatt die Schrauben nachziehen und die Einstellungen prüfen. Reinigen Sie das Rad mit weicher Bürste, feuchtem Tuch und mildem Reiniger. Verzichten Sie auf den Hochdruckreiniger, denn er drückt Wasser in Lager und Kontakte. Halten Sie den Antrieb sauber und geschmiert und die Bremsflächen frei von Öl.\n\n## Rechtlicher Hinweis\n\nAusschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt).\n\n## Lieferung und Zahlung\n\nE-MOTO Europe liefert nach Deutschland, in alle 27 EU-Staaten, in die Schweiz und ins Vereinigte Königreich. Fahrräder kommen per Spedition, geben Sie daher eine Adresse und Telefonnummer zur Terminabsprache an und prüfen Sie bei der Ankunft die Verpackung. Bezahlen können Sie per SEPA-Überweisung, Klarna, iDEAL oder BLIK oder mit Bitcoin bzw. USDT mit 5 % Rabatt.",
+    "badge": "ENGWE",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only). Nicht zulässig im Geltungsbereich der StVZO (sofern kein L1e-B CoC vorliegt). Der Akku wird als Gefahrgut versendet: „Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481)“. Die Sendung trägt den Gefahrzettel und unterliegt besonderen Frachtbedingungen.",
+    "specs": {
+      "power": "250 W Nennleistung",
+      "torque": "42 Nm",
+      "battery": "36 V 9,6 Ah, entnehmbar",
+      "range": "bis zu 100 km (Herstellerangabe)",
+      "topSpeed": "25 km/h",
+      "weight": "18,5 kg",
+      "frame": "Aluminium 6061, faltbar; 20 x 1,95"
+    },
+    "images": [
+      "/images/products/engwe-p20.webp"
+    ]
+  },
+  {
+    "slug": "zuendapp-green-7-7",
+    "name": "Zündapp Green 7.7 Trekking-E-Bike",
+    "price": 879.99,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Trekking-E-Bike mit 250-W-Heckmotor, 374-Wh-Gepäckträgerakku, Schiebehilfe und 21 Gängen. 28 Zoll.",
+    "description": "Das Zündapp Green 7.7 ist ein Trekking-E-Bike mit Aluminiumrahmen und 28-Zoll-Laufrädern für Alltagswege und Ausflüge. Ein Ananda-Nabenmotor im Hinterrad mit 250 W unterstützt bis 25 km/h, eine Schiebehilfe ist vorhanden. Bitte nennen Sie bei der Bestellung die Rahmenversion: Damen oder Herren.\n\n## Die wichtigsten Fakten\n- Motor: Ananda 250 W, Hinterradnabenmotor\n- Akku: 374 Wh (10,4 Ah / 36 V), Gepäckträgerakku\n- Reichweite: ca. 30–115 km (Herstellerangabe)\n- Unterstützung bis: 25 km/h\n- Gewicht: ca. 28 kg\n- Rahmen und Laufräder: Aluminium, 28 Zoll\n- Schiebehilfe\n- Mechanische V-Bremsen von Promax\n- Shimano 21-Gang-Schaltung\n- Fahrergewicht max. 92 kg, Gesamtgewicht max. 120 kg\n\n## Im Alltag\n\nDer Akku sitzt am Gepäckträger und hat 374 Wh bei 36 V und 10,4 Ah. Die Reichweite wird mit etwa 30 bis 115 km angegeben; die große Spanne zeigt, wie stark Stufe, Strecke und Gewicht wirken. Die 21 Gänge von Shimano bieten viel Auswahl für Steigungen und Gegenwind, gebremst wird mit mechanischen V-Bremsen von Promax. Das Rad wiegt etwa 28 kg. Die fahrende Person darf höchstens 92 kg wiegen, das zulässige Gesamtgewicht beträgt 120 kg.\n\n## Richtig sitzen und losfahren\n\nStellen Sie den Sattel so ein, dass das Bein mit der Ferse auf dem tiefsten Pedal fast gestreckt ist, und richten Sie den Lenker so aus, dass Schultern und Handgelenke locker bleiben. Beginnen Sie mit niedriger Unterstützung, bis Sie das Ansprechen des Motors kennen. Bremsen Sie früh und gleichmäßig mit beiden Hebeln, besonders bei Nässe. Ein E-Bike ist schwerer als ein normales Rad, üben Sie deshalb zuerst langsames Wenden und Anhalten.\n\n## Akku und Gefahrguttransport\n\nDer Akku wird als Gefahrgut versendet: „Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481)“. Die Sendung trägt den Gefahrzettel und unterliegt besonderen Frachtbedingungen. Laden Sie den Akku nur mit dem dafür vorgesehenen Ladegerät, trocken, auf nicht brennbarer Unterlage und während jemand zu Hause ist. Halten Sie ihn von Hitze, Frost und Feuchtigkeit fern. Nach einem Sturz oder bei Rissen, Verformungen oder ungewöhnlichem Geruch nutzen Sie ihn nicht weiter und holen Rat ein. Öffnen Sie das Gehäuse niemals. Jede Reichweitenangabe hängt von Gewicht, Gelände, Wind, Temperatur, Reifendruck und Unterstützungsstufe ab, planen Sie deshalb eine Reserve ein.\n\n## Kontrolle und Pflege\n\nPrüfen Sie vor jeder Fahrt kurz beide Bremsen und den Reifendruck, suchen Sie die Reifen nach Schnitten ab und kontrollieren Sie, ob Laufräder, Lenker, Sattel und Pedale fest sitzen. Nach den ersten Wochen sollte eine Werkstatt die Schrauben nachziehen und die Einstellungen prüfen. Reinigen Sie das Rad mit weicher Bürste, feuchtem Tuch und mildem Reiniger. Verzichten Sie auf den Hochdruckreiniger, denn er drückt Wasser in Lager und Kontakte. Halten Sie den Antrieb sauber und geschmiert und die Bremsflächen frei von Öl.\n\n## Rechtlicher Hinweis\n\n250-W-Motor laut Hersteller bzw. Händler. Die Konformität mit EN 15194 wird von uns nicht bestätigt; prüfen Sie vor Fahrten auf öffentlichen Straßen die Konformitätserklärung.\n\n## Lieferung und Zahlung\n\nE-MOTO Europe liefert nach Deutschland, in alle 27 EU-Staaten, in die Schweiz und ins Vereinigte Königreich. Fahrräder kommen per Spedition, geben Sie daher eine Adresse und Telefonnummer zur Terminabsprache an und prüfen Sie bei der Ankunft die Verpackung. Bezahlen können Sie per SEPA-Überweisung, Klarna, iDEAL oder BLIK oder mit Bitcoin bzw. USDT mit 5 % Rabatt.",
+    "badge": "Zündapp",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "250-W-Motor laut Hersteller bzw. Händler. Die Konformität mit EN 15194 wird von uns nicht bestätigt; prüfen Sie vor Fahrten auf öffentlichen Straßen die Konformitätserklärung. Der Akku wird als Gefahrgut versendet: „Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481)“. Die Sendung trägt den Gefahrzettel und unterliegt besonderen Frachtbedingungen.",
+    "specs": {
+      "power": "Ananda 250 W, Hinterradnabenmotor",
+      "battery": "374 Wh (10,4 Ah / 36 V), Gepäckträgerakku",
+      "range": "ca. 30–115 km (Herstellerangabe)",
+      "topSpeed": "25 km/h",
+      "weight": "ca. 28 kg",
+      "frame": "Aluminium, 28 Zoll"
+    },
+    "images": [
+      "/images/products/zuendapp-green-7-7.webp"
+    ]
+  },
+  {
+    "slug": "veloretti-ivy-two-lite",
+    "name": "Veloretti Ivy Two Lite City-E-Bike",
+    "price": 2599,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "City-E-Bike mit Bafang-Mittelmotor 250 W, 540-Wh-Wechselakku, Singlespeed und Shimano-Scheibenbremsen. 27 kg.",
+    "description": "Das Veloretti Ivy Two Lite ist ein City-E-Bike für alle, die ihre Wege in der Stadt unkompliziert erledigen möchten. Ein Bafang-Mittelmotor mit 36 V und 250 W sitzt am Tretlager und damit mittig und tief im Rad. Ausgelegt ist es für Körpergrößen von 164 bis 184 cm.\n\n## Die wichtigsten Fakten\n- Motor: Bafang 36 V 250 W, Mittelmotor\n- Akku: 36 V 540 Wh, entnehmbar\n- Reichweite: 60–120 km (Herstellerangabe)\n- Gewicht: 27 kg\n- Rahmen und Laufräder: für Körpergrößen 164–184 cm\n- Bafang-Mittelmotor\n- Hydraulische Scheibenbremsen von Shimano\n- Singlespeed: ein Gang\n\n## Im Alltag\n\nDer entnehmbare Akku mit 36 V hat 540 Wh, sodass Sie ihn zum Laden mit in die Wohnung nehmen können. Angegeben sind 60 bis 120 km Reichweite, je nach Fahrweise und Bedingungen. Das Rad hat nur einen Gang: Es gibt nichts zu schalten und wenig einzustellen, doch prüfen Sie vorab, wie hügelig Ihre Strecke ist. Hydraulische Scheibenbremsen von Shimano lassen sich mit wenig Handkraft dosieren. Mit 27 kg sollten Sie überlegen, ob Sie das Rad häufig tragen müssen.\n\n## Richtig sitzen und losfahren\n\nStellen Sie den Sattel so ein, dass das Bein mit der Ferse auf dem tiefsten Pedal fast gestreckt ist, und richten Sie den Lenker so aus, dass Schultern und Handgelenke locker bleiben. Beginnen Sie mit niedriger Unterstützung, bis Sie das Ansprechen des Motors kennen. Bremsen Sie früh und gleichmäßig mit beiden Hebeln, besonders bei Nässe. Ein E-Bike ist schwerer als ein normales Rad, üben Sie deshalb zuerst langsames Wenden und Anhalten.\n\n## Akku und Gefahrguttransport\n\nDer Akku wird als Gefahrgut versendet: „Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481)“. Die Sendung trägt den Gefahrzettel und unterliegt besonderen Frachtbedingungen. Laden Sie den Akku nur mit dem dafür vorgesehenen Ladegerät, trocken, auf nicht brennbarer Unterlage und während jemand zu Hause ist. Halten Sie ihn von Hitze, Frost und Feuchtigkeit fern. Nach einem Sturz oder bei Rissen, Verformungen oder ungewöhnlichem Geruch nutzen Sie ihn nicht weiter und holen Rat ein. Öffnen Sie das Gehäuse niemals. Jede Reichweitenangabe hängt von Gewicht, Gelände, Wind, Temperatur, Reifendruck und Unterstützungsstufe ab, planen Sie deshalb eine Reserve ein.\n\n## Kontrolle und Pflege\n\nPrüfen Sie vor jeder Fahrt kurz beide Bremsen und den Reifendruck, suchen Sie die Reifen nach Schnitten ab und kontrollieren Sie, ob Laufräder, Lenker, Sattel und Pedale fest sitzen. Nach den ersten Wochen sollte eine Werkstatt die Schrauben nachziehen und die Einstellungen prüfen. Reinigen Sie das Rad mit weicher Bürste, feuchtem Tuch und mildem Reiniger. Verzichten Sie auf den Hochdruckreiniger, denn er drückt Wasser in Lager und Kontakte. Halten Sie den Antrieb sauber und geschmiert und die Bremsflächen frei von Öl.\n\n## Rechtlicher Hinweis\n\n250-W-Motor laut Hersteller bzw. Händler. Die Konformität mit EN 15194 wird von uns nicht bestätigt; prüfen Sie vor Fahrten auf öffentlichen Straßen die Konformitätserklärung.\n\n## Lieferung und Zahlung\n\nE-MOTO Europe liefert nach Deutschland, in alle 27 EU-Staaten, in die Schweiz und ins Vereinigte Königreich. Fahrräder kommen per Spedition, geben Sie daher eine Adresse und Telefonnummer zur Terminabsprache an und prüfen Sie bei der Ankunft die Verpackung. Bezahlen können Sie per SEPA-Überweisung, Klarna, iDEAL oder BLIK oder mit Bitcoin bzw. USDT mit 5 % Rabatt.",
+    "badge": "Veloretti",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "250-W-Motor laut Hersteller bzw. Händler. Die Konformität mit EN 15194 wird von uns nicht bestätigt; prüfen Sie vor Fahrten auf öffentlichen Straßen die Konformitätserklärung. Der Akku wird als Gefahrgut versendet: „Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481)“. Die Sendung trägt den Gefahrzettel und unterliegt besonderen Frachtbedingungen.",
+    "specs": {
+      "power": "Bafang 36 V 250 W, Mittelmotor",
+      "battery": "36 V 540 Wh, entnehmbar",
+      "range": "60–120 km (Herstellerangabe)",
+      "weight": "27 kg",
+      "frame": "für Körpergrößen 164–184 cm"
+    },
+    "images": [
+      "/images/products/veloretti-ivy-two-lite.webp"
+    ]
+  },
+  {
+    "slug": "fischer-viator-6-8i",
+    "name": "FISCHER Viator 6.8i Ultimate, Diamant 55 cm",
+    "price": 1599,
+    "category": "e-bikes-pedelecs",
+    "categoryName": "E-Bikes & Pedelecs",
+    "shortDescription": "Trekking-E-Bike mit Brose-Motor, 90 Nm, 711-Wh-Akku, Shimano Cues 9-Gang und hydraulischen Scheibenbremsen.",
+    "description": "Das FISCHER Viator 6.8i Ultimate ist ein Trekking-E-Bike mit Diamantrahmen aus Aluminium in 55 cm und 28-Zoll-Laufrädern. Der Brose Drive S Mag mit 250 W Nennleistung liefert 90 Nm und unterstützt bis 25 km/h. Eine Schiebehilfe erleichtert das Rangieren.\n\n## Die wichtigsten Fakten\n- Motor: Brose Drive S Mag, 250 W Nennleistung\n- Drehmoment: 90 Nm\n- Akku: 711 Wh, im Lieferumfang\n- Reichweite: ca. 170 km (unter optimalen Bedingungen)\n- Unterstützung bis: 25 km/h\n- Gewicht: 28 kg\n- Rahmen und Laufräder: Aluminium, Diamantrahmen, 55 cm, 28 Zoll\n- Schiebehilfe\n- Shimano MT200, hydraulische Scheibenbremsen 180/160 mm\n- Shimano Cues 9-Gang-Schaltung\n- Zulässiges Gesamtgewicht: 150 kg\n\n## Im Alltag\n\nDer 711-Wh-Akku gehört zum Lieferumfang. Die Reichweite wird mit etwa 170 km unter optimalen Bedingungen angegeben; im Alltag mit Steigungen, Kälte oder hoher Stufe müssen Sie mit weniger rechnen. Die Shimano Cues 9-Gang-Schaltung deckt Anstiege und Flachstücke ab, die hydraulischen Scheibenbremsen Shimano MT200 arbeiten mit Scheiben von 180 und 160 mm. Das Rad wiegt 28 kg, das zulässige Gesamtgewicht liegt bei 150 kg. Prüfen Sie vor der Bestellung, ob die Rahmenhöhe zu Ihnen passt.\n\n## Sitzposition und Fahrtechnik\n\nWählen Sie eine Sattelhöhe, bei der das Knie beim Treten leicht gebeugt bleibt und Sie beim Halten sicher den Boden erreichen. Auf losem oder unebenem Untergrund bleiben Sie mittig über dem Rad, schauen weit voraus und schalten vor dem Anstieg in einen leichten Gang. Dosieren Sie die Unterstützung sanft und bremsen Sie vor der Kurve. Tragen Sie Helm und Handschuhe und fahren Sie bei schlechter Sicht oder wenig Grip langsamer. Nach ruppigen Fahrten sollten Laufräder, Schrauben und Bremsbeläge genauer geprüft werden.\n\n## Akku und Gefahrguttransport\n\nDer Akku wird als Gefahrgut versendet: „Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481)“. Die Sendung trägt den Gefahrzettel und unterliegt besonderen Frachtbedingungen. Laden Sie den Akku nur mit dem dafür vorgesehenen Ladegerät, trocken, auf nicht brennbarer Unterlage und während jemand zu Hause ist. Halten Sie ihn von Hitze, Frost und Feuchtigkeit fern. Nach einem Sturz oder bei Rissen, Verformungen oder ungewöhnlichem Geruch nutzen Sie ihn nicht weiter und holen Rat ein. Öffnen Sie das Gehäuse niemals. Jede Reichweitenangabe hängt von Gewicht, Gelände, Wind, Temperatur, Reifendruck und Unterstützungsstufe ab, planen Sie deshalb eine Reserve ein.\n\n## Kontrolle und Pflege\n\nPrüfen Sie vor jeder Fahrt kurz beide Bremsen und den Reifendruck, suchen Sie die Reifen nach Schnitten ab und kontrollieren Sie, ob Laufräder, Lenker, Sattel und Pedale fest sitzen. Nach den ersten Wochen sollte eine Werkstatt die Schrauben nachziehen und die Einstellungen prüfen. Reinigen Sie das Rad mit weicher Bürste, feuchtem Tuch und mildem Reiniger. Verzichten Sie auf den Hochdruckreiniger, denn er drückt Wasser in Lager und Kontakte. Halten Sie den Antrieb sauber und geschmiert und die Bremsflächen frei von Öl.\n\n## Rechtlicher Hinweis\n\n250-W-Motor laut Hersteller bzw. Händler. Die Konformität mit EN 15194 wird von uns nicht bestätigt; prüfen Sie vor Fahrten auf öffentlichen Straßen die Konformitätserklärung.\n\n## Lieferung und Zahlung\n\nE-MOTO Europe liefert nach Deutschland, in alle 27 EU-Staaten, in die Schweiz und ins Vereinigte Königreich. Fahrräder kommen per Spedition, geben Sie daher eine Adresse und Telefonnummer zur Terminabsprache an und prüfen Sie bei der Ankunft die Verpackung. Bezahlen können Sie per SEPA-Überweisung, Klarna, iDEAL oder BLIK oder mit Bitcoin bzw. USDT mit 5 % Rabatt.",
+    "badge": "FISCHER",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "250-W-Motor laut Hersteller bzw. Händler. Die Konformität mit EN 15194 wird von uns nicht bestätigt; prüfen Sie vor Fahrten auf öffentlichen Straßen die Konformitätserklärung. Der Akku wird als Gefahrgut versendet: „Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481)“. Die Sendung trägt den Gefahrzettel und unterliegt besonderen Frachtbedingungen.",
+    "specs": {
+      "power": "Brose Drive S Mag, 250 W Nennleistung",
+      "torque": "90 Nm",
+      "battery": "711 Wh, im Lieferumfang",
+      "range": "ca. 170 km (unter optimalen Bedingungen)",
+      "topSpeed": "25 km/h",
+      "weight": "28 kg",
+      "frame": "Aluminium, Diamantrahmen, 55 cm, 28 Zoll"
+    },
+    "images": [
+      "/images/products/fischer-viator-6-8i.webp"
+    ]
   }
 ]
 

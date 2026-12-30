@@ -1,6 +1,6 @@
 {
   "/": {"h":"e98eb7504fdb","d":"2026-12-25"},
-  "/shop": {"h":"1c3afaaf944c","d":"2026-12-30"},
+  "/shop": {"h":"bfc4f0827db5","d":"2026-12-30"},
   "/about": {"h":"6b44d130cec1","d":"2026-12-25"},
   "/contact": {"h":"ac358e12149d","d":"2026-12-25"},
   "/faq": {"h":"6db984d0f69d","d":"2026-12-25"},
@@ -20,7 +20,7 @@
   "category:akkus-ladetechnik": {"h":"6d120d7b1a3f","d":"2026-12-30"},
   "category:komponenten-drivetrain": {"h":"3130889a83cf","d":"2026-12-25"},
   "category:sicherheitsausruestung": {"h":"cf1b7738056e","d":"2026-12-30"},
-  "category:e-bikes-pedelecs": {"h":"8aa3231073c4","d":"2026-12-30"},
+  "category:e-bikes-pedelecs": {"h":"244cedf63bc2","d":"2026-12-30"},
   "product:hyper-drive-2000w-motor-52v-akku-bundle": {"h":"402da84c5365","d":"2026-12-26"},
   "product:2026-etm-rtr-sport-elektro-dirt-bike": {"h":"12e37719ce8a","d":"2026-12-26"},
   "product:strike-cycles-shadow-72v-7kw-dirt-bike": {"h":"c5ee74436679","d":"2026-12-26"},
@@ -307,5 +307,11 @@
   "product:tenways-ago-t": {"h":"78a5eeeec54f","d":"2026-12-30"},
   "product:hitway-bk6s": {"h":"5cd64abdcf2a","d":"2026-12-30"},
   "product:cube-cargo-hybrid-800": {"h":"16c1085e7cbe","d":"2026-12-30"},
-  "product:duotts-c29": {"h":"90c863750b50","d":"2026-12-30"}
+  "product:duotts-c29": {"h":"90c863750b50","d":"2026-12-30"},
+  "product:eleglide-m2": {"h":"c628707411a4","d":"2026-12-30"},
+  "product:cube-longtail-hybrid-800": {"h":"1230e5e3bd61","d":"2026-12-30"},
+  "product:engwe-p20": {"h":"f8be21842a9f","d":"2026-12-30"},
+  "product:zuendapp-green-7-7": {"h":"8f414741ecef","d":"2026-12-30"},
+  "product:veloretti-ivy-two-lite": {"h":"ccce9c9c93a4","d":"2026-12-30"},
+  "product:fischer-viator-6-8i": {"h":"e6fa451586b6","d":"2026-12-30"}
 }
