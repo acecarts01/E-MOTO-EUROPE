@@ -6008,6 +6008,226 @@ export const PRODUCTS = [
     "images": [
       "/images/products/thule-yepp-nexxt-2-maxi.webp"
     ]
+  },
+  {
+    "slug": "uebler-i21",
+    "name": "Uebler i21 S (18100) Kupplungsträger für 2 Räder",
+    "price": 799,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Leichter Kupplungsträger für 2 Räder, ca. 13,5 kg, 60° abklappbar, bis 60 kg Zuladung, abschließbar.",
+    "description": "Ein Heckträger muss nicht sperrig sein. Der Uebler i21 S (18100) nimmt zwei Fahrräder auf der Anhängerkupplung auf, auch E-Bikes, und wiegt selbst nur rund 13,5 kg. Gefaltet ist er nur 20 cm breit, was ihn für kleine Keller und volle Garagen interessant macht. Er besteht aus Aluminium und Kunststoff in Silber und Schwarz. Bei E-MOTO Europe kostet er 799 €.\n\n## Technische Angaben\n- Plätze: 2 Fahrräder\n- Gewicht: ca. 13,5 kg\n- Maximale Zuladung: 60 kg\n- Abklappwinkel: 60 Grad\n- Betriebsbereit: 119 x 72 x 58 cm (Höhe x Breite x Tiefe laut Angabe)\n- Gefaltet: 61 x 20 x 65 cm\n- Abstand zwischen den Rädern: 22 cm\n- Radstand: maximal 130 cm\n- Rahmenrohre: bis 75 mm rund oder 75 x 45 mm oval\n- Material und Farbe: Aluminium und Kunststoff, silber-schwarz\n- Sicherung: abschließbar, Diebstahlschutz für Räder und Träger\n\n## Was er unterwegs bietet\nDas geringe Eigengewicht merken Sie vor allem beim Aufsetzen und Abnehmen: Rund 13,5 kg lassen sich leichter handhaben als ein schweres Gestell. Ist der Träger beladen, hilft die Abklappfunktion um 60 Grad, wenn Sie noch an den Kofferraum möchten. Die abschließbare Ausführung mit Diebstahlschutz sichert Räder und Träger, etwa während einer Pause an der Raststätte. Trotzdem bleibt gesunde Vorsicht sinnvoll, besonders bei hochwertigen Rädern.\n\nNach der Fahrt falten Sie den i21 S zusammen. Mit 61 x 20 x 65 cm passt er in Nischen, für die viele Träger zu ausladend sind.\n\n## Vor der Bestellung prüfen\nZuerst die Anhängerkupplung Ihres Autos: Schlagen Sie die zulässige Stützlast in den Fahrzeugpapieren, in der Betriebsanleitung oder auf dem Typenschild der Kupplung nach. Das Trägergewicht und beide Räder zählen zusammen. Die 60 kg des Trägers gelten nur, wenn auch Ihr Fahrzeug so viel tragen darf.\n\nDann die Räder: Messen Sie den Radstand von Achse zu Achse; er darf 130 cm nicht überschreiten. Lange Lastenräder oder manche E-Bikes mit langem Hinterbau sollten Sie deshalb genau nachmessen. Prüfen Sie den Querschnitt des Rohrs, an dem gehalten wird, gegen die Angaben 75 mm rund oder 75 x 45 mm oval. Integrierte Akkus ergeben oft sehr kräftige Unterrohre. Der Abstand von 22 cm zwischen den Rädern ist kompakt; bei breiten Lenkern oder Körben kann ein leichtes Versetzen nötig sein.\n\n## Montage und Pflege\nBefestigen Sie den Träger exakt nach Anleitung und kontrollieren Sie den Sitz vor jeder Abfahrt. Laden Sie das schwerere Rad möglichst nahe zum Fahrzeug. Nehmen Sie abnehmbare Akkus vor der Fahrt heraus und transportieren Sie sie im Innenraum; das spart Gewicht am Heck. Testen Sie anschließend die Beleuchtung. Nach Fahrten über gesalzene Straßen spülen Sie den Träger mit Wasser ab und lagern ihn trocken. Verwahren Sie die Schlüssel an einem festen Ort.\n\n## Lieferung und Zahlung\nWir versenden als Paket nach Deutschland, in alle 27 EU-Staaten, in die Schweiz und in das Vereinigte Königreich. Die kostenlose Lieferung ab 199 € gilt für Kleinteile und Zubehör. Bezahlen Sie per SEPA-Überweisung, Klarna, iDEAL oder BLIK. Bei Bitcoin oder USDT erhalten Sie 5 % Rabatt, was beim Preis dieses Trägers gut spürbar ist.",
+    "badge": "Uebler",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Die Herstellerangaben können je nach Version und Modelljahr abweichen.",
+    "specs": {
+      "weight": "ca. 13,5 kg",
+      "compatibility": "Rahmen bis 75 mm rund oder 75 x 45 mm oval",
+      "features": "60° abklappbar, abschließbar, Diebstahlschutz",
+      "material": "Aluminium und Kunststoff",
+      "capacity": "2 Räder, 60 kg"
+    },
+    "images": [
+      "/images/products/uebler-i21.webp"
+    ]
+  },
+  {
+    "slug": "atera-strada-evo-2",
+    "name": "Atera Strada EVO 2 (022 700) Kupplungsträger für 2 Räder",
+    "price": 399,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Kupplungsträger für 2 Räder, separat auf 3 erweiterbar, 60 kg Zuladung, Schienenabstand 190 mm.",
+    "description": "Erst zwei Räder, später vielleicht drei: Der Atera Strada EVO 2 (022 700) ist als Kupplungsträger für zwei Fahrräder ausgelegt und lässt sich mit einer separat erhältlichen Erweiterung um einen dritten Platz ergänzen. E-Bikes sind vorgesehen. Mit einem Preis von 399 € bei E-MOTO Europe bietet er diese Flexibilität zu überschaubaren Kosten.\n\n## Daten auf einen Blick\n- Grundausstattung: 2 Räder\n- Erweiterung: auf 3 Räder, Zubehör separat zu kaufen\n- Eigengewicht: 16,8 kg\n- Maximale Zuladung: 60 kg\n- Je Schiene: 30 kg\n- Auf der Erweiterungsschiene: 17,5 kg\n- Rahmenrohre: 25 bis 80 mm\n- Schienenabstand: 190 mm\n- Reifenbreite: bis 3 Zoll\n- Ausstattung: Rahmenschutz, abnehmbare Haltearme, klappbarer Stützbügel\n\n## Praktisch beim Beladen\nDie Haltearme lassen sich abnehmen. So stellen Sie zuerst das Rad in die Schiene und setzen die Halterung anschließend passend an den Rahmen. Der klappbare Stützbügel macht den leeren Träger kompakter. Der Rahmenschutz soll den Lack an der Kontaktstelle schonen. Zwischen den Schienen liegen 190 mm, weshalb Sie Lenker und Sattel beim Beladen gegebenenfalls leicht versetzt anordnen.\n\nWichtig für die Planung mit drei Rädern: Die Erweiterungsschiene ist mit 17,5 kg deutlich geringer belastbar. Ein schweres E-Bike gehört daher auf eine der Grundschienen, ein leichtes Kinder- oder Rennrad eher auf den dritten Platz. Die gesamte Obergrenze von 60 kg bleibt auch mit Erweiterung zu beachten.\n\n## Kompatibilität prüfen\nSchauen Sie zunächst nach der zulässigen Stützlast Ihrer Kupplung. Der Träger bringt 16,8 kg mit; dazu addieren Sie das Gewicht aller Räder und gegebenenfalls der Erweiterung. Liegt die Summe über dem Fahrzeugwert, müssen Sie weniger laden. Messen Sie außerdem die Rohre Ihrer Räder: Zwischen 25 und 80 mm liegt der vorgesehene Bereich. Sehr dicke Unterrohre mit integriertem Akku oder außergewöhnlich dünne Rohre fallen möglicherweise heraus. Reifen dürfen höchstens 3 Zoll breit sein, ein Fatbike ist damit nicht ohne Weiteres geeignet. Wiegen Sie jedes Rad, statt sich auf Schätzungen zu verlassen.\n\n## Aufbau und Pflege\nFolgen Sie beim Anbringen der Anleitung und prüfen Sie, ob der Träger verdrehsicher sitzt. Ziehen Sie nach dem Beladen alle Gurte fest, kontrollieren Sie die Haltearme und überprüfen Sie Licht und Kennzeichen. Halten Sie nach einigen Kilometern kurz an, um den Sitz erneut zu kontrollieren. Reinigen Sie Schienen und Gelenke von Sand und Salz. Die abnehmbaren Arme lagern Sie am besten zusammen mit dem Träger, damit nichts verloren geht.\n\n## Versand und Bezahlung\nIhre Bestellung geht als Paket an Adressen in Deutschland, in der EU der 27, in der Schweiz und im Vereinigten Königreich. Ab 199 € entfallen die Versandkosten für Kleinteile und Zubehör. Zahlen können Sie per SEPA-Überweisung, Klarna, iDEAL, BLIK oder mit Bitcoin beziehungsweise USDT, dann mit 5 % Nachlass.",
+    "badge": "Atera",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Angaben des Herstellers können sich je nach Ausführung und Modelljahr unterscheiden.",
+    "specs": {
+      "weight": "16,8 kg",
+      "compatibility": "Rahmenrohre 25–80 mm, Reifen bis 3 Zoll",
+      "features": "Abnehmbare Haltearme, klappbarer Stützbügel, Rahmenschutz",
+      "capacity": "60 kg, 30 kg je Schiene"
+    },
+    "images": [
+      "/images/products/atera-strada-evo-2.webp"
+    ]
+  },
+  {
+    "slug": "hamax-caress",
+    "name": "Hamax Caress Kindersitz mit Rahmenbefestigung, weiß/grauschwarz",
+    "price": 139,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Kindersitz für die Rahmenmontage ab 9 Monaten bis 22 kg, mit 20° Ruheposition und 3-Punkt-Gurt.",
+    "description": "Der Hamax Caress wird am Fahrradrahmen befestigt und begleitet Ihr Kind ab 9 Monaten. Ein Merkmal, das auf längeren Wegen zählt: Die Rückenlehne lässt sich in eine um 20 Grad geneigte Position bringen. Der Sitz in Weiß und Grauschwarz ist für Kinder bis 22 kg und 110 cm ausgelegt. Bei E-MOTO Europe erhalten Sie ihn für 139 €.\n\n## Eigenschaften\n- Alter: ab 9 Monaten\n- Belastung: maximal 22 kg, Körpergröße maximal 110 cm\n- Ruheposition: 20 Grad Neigung\n- Gurt: 3-Punkt-Gurt mit höhenverstellbarer Führung\n- Fußstützen: mit einer Hand verstellbar\n- Maße: 28 x 94 x 36,5 cm\n- Gewicht: 4,4 kg\n- Rahmenrohr: rund, 28 bis 40 mm\n- Weiteres: abschließbare Halterung, Reflektoren, gepolsterte Schultern, Aussparung für den Helm\n\n## Komfort für kleine Mitfahrende\nKinder wachsen schnell. Deshalb lassen sich die Gurte in der Höhe anpassen und die Fußstützen mit einer Hand verstellen. Die gepolsterten Schulterauflagen machen den Gurt angenehmer, und die Aussparung im Rückenteil gibt dem Helm Platz, sodass der Kopf nicht nach vorn gedrückt wird. Setzen Sie Ihrem Kind immer einen passenden Helm auf. Die Reflektoren erhöhen die Erkennbarkeit, ersetzen aber keine Beleuchtung am Rad.\n\nGerade bei Kleinkindern gilt: Das Kind sollte selbstständig sitzen und den Kopf mit Helm halten können. Besprechen Sie Zweifel mit der Kinderarztpraxis.\n\n## Diese Punkte schließen die Montage aus\nBitte lesen Sie diesen Abschnitt vor dem Kauf besonders aufmerksam. Der Caress darf nicht an Fahrrädern mit Hinterradfederung montiert werden und nicht an Carbonrahmen. Befestigt wird er am Rahmen, niemals an der Sattelstütze. Benötigt wird ein rundes Rohr mit 28 bis 40 mm Durchmesser. Ovale oder eckige Profile und dicke Akkurohre erfüllen diese Vorgabe nicht. Messen Sie mit einem Messschieber oder wickeln Sie ein Maßband um das Rohr und teilen Sie den Umfang durch 3,14. Sehen Sie auch nach, ob Züge und Leitungen an der Klemmstelle verlaufen und ob die Bedienungsanleitung Ihres Rades einen Kindersitz erlaubt.\n\n## Montage, Fahrt und Reinigung\nBringen Sie die Halterung nach Anleitung an, verriegeln Sie sie und prüfen Sie vor jeder Fahrt den festen Sitz sowie alle Gurte. Stellen Sie das Rad stabil ab, bevor Ihr Kind einsteigt, und lassen Sie es nie unbeaufsichtigt darin. Die ersten Meter mit zusätzlicher Last fühlen sich ungewohnt an; üben Sie ohne Kind mit einem Ersatzgewicht. Den Sitz reinigen Sie mit mildem Seifenwasser. Untersuchen Sie ihn regelmäßig auf Risse und verwenden Sie ihn nach einem Unfall nicht ungeprüft weiter.\n\n## Lieferung und Zahlungsmöglichkeiten\nDer Versand erfolgt per Paket nach Deutschland, in die EU-27, in die Schweiz und in das Vereinigte Königreich. Versandkostenfrei sind Kleinteile und Zubehör ab 199 € Warenwert. Zur Wahl stehen SEPA-Überweisung, Klarna, iDEAL und BLIK; mit Bitcoin oder USDT sparen Sie 5 %.",
+    "badge": "Hamax",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Je nach Version und Modelljahr sind Abweichungen von den Herstellerwerten möglich.",
+    "specs": {
+      "weight": "4,4 kg",
+      "compatibility": "Runde Rahmenrohre 28–40 mm, kein Carbon, keine Hinterradfederung",
+      "features": "20° Neigung, 3-Punkt-Gurt, abschließbare Halterung",
+      "capacity": "Kind bis 22 kg und 110 cm"
+    },
+    "images": [
+      "/images/products/hamax-caress.webp"
+    ]
+  },
+  {
+    "slug": "axa-defender",
+    "name": "AXA Defender Rahmenschloss, silber-schwarz",
+    "price": 41.95,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Rahmenschloss mit ART 2, Sold Secure Silver, Varefakta und AXA Level 12, 2 Schlüssel, 720 g.",
+    "description": "Kurz anhalten, den Hebel betätigen, Schlüssel abziehen: Ein Rahmenschloss ist die schnelle Sicherung für den Alltag. Das AXA Defender in Silber und Schwarz sitzt dauerhaft am Rad und blockiert das Hinterrad. Es kostet bei E-MOTO Europe 41,95 €.\n\n## Prüfzeichen und Daten\n- ART 2 (Niederlande)\n- Sold Secure Silver (Großbritannien)\n- Varefakta (Dänemark)\n- AXA-Sicherheitslevel: 12\n- Maße: 160 x 140 x 40 mm\n- Gewicht: 720 g\n- Schlüssel: 2 Stück mit Schlüsselservice\n- Funktionen: Anbohrschutz, Kindersicherung, Einsteckoption\n\n## So funktioniert es im Alltag\nDer Schlüssel lässt sich bei geöffnetem Schloss nicht abziehen. Er bleibt also während der Fahrt im Zylinder und geht nicht verloren, weil er irgendwo in einer Tasche steckt. Erst beim Abschließen nehmen Sie ihn mit. Die Kindersicherung ist für Haushalte gedacht, in denen kleine Hände neugierig sind. Die Einsteckoption eröffnet die Möglichkeit, das Schloss durch ein passendes Steckelement zu ergänzen; achten Sie beim Zubehör darauf, dass es ausdrücklich dafür vorgesehen ist.\n\nEin Rahmenschloss allein verhindert nicht, dass jemand das ganze Rad wegträgt. Für längeres Abstellen oder an belebten Orten sollten Sie das Rad zusätzlich an einem festen Gegenstand anschließen.\n\nDie Prüfzeichen sind Einstufungen verschiedener Stellen. Ob eine Versicherung ein bestimmtes Schloss anerkennt, legt allein der jeweilige Vertrag fest; hierzu machen wir keine Aussage.\n\n## Passt das Schloss an Ihr Rad?\nBefestigungsmaterial ist nicht im Lieferumfang. Klären Sie vor der Bestellung, ob Ihr Rahmen Aufnahmen für ein Rahmenschloss besitzt oder ob Sie Schellen oder Adapter benötigen. Halten Sie außerdem eine Schablone in den Maßen 160 x 140 mm an die Sitzstreben und prüfen Sie, ob der Bügel frei um das Rad greifen kann. Breite Reifen, Schutzbleche, Scheibenbremsen und Gepäckträger können im Weg sein. Bei Rahmen aus Carbon oder mit sehr ungewöhnlicher Form fragen Sie eine Werkstatt.\n\n## Montage und Pflege\nRichten Sie das Schloss so aus, dass der Bügel zwischen zwei Speichen hindurchläuft, ohne Reifen oder Felge zu berühren. Drehen Sie das Rad und prüfen Sie den Freilauf, bevor Sie die Schrauben endgültig anziehen. Halten Sie Zylinder und Bügel sauber und verwenden Sie bei Bedarf ein für Schlösser geeignetes Pflegemittel. Nach Winterfahrten trocknen Sie das Schloss ab. Notieren Sie die Angaben zum Schlüsselservice und bewahren Sie den Ersatzschlüssel zu Hause auf.\n\nGewöhnen Sie sich an einen festen Ablauf: Rad abstellen, Ventil und Speichen kurz im Blick behalten, abschließen, Schlüssel einstecken und vor dem Losfahren prüfen, ob der Bügel vollständig zurückgefahren ist. Fahren Sie nie an, solange der Bügel noch in die Speichen ragt, sonst drohen Schäden am Laufrad und ein Sturz.\n\n## Versand und Zahlung\nWir liefern per Paket in Deutschland, allen Ländern der EU, der Schweiz und dem Vereinigten Königreich. Ab 199 € Bestellwert ist der Versand für Zubehör und Kleinteile kostenlos. Das Schloss können Sie per SEPA-Überweisung, Klarna, iDEAL oder BLIK bezahlen; Bitcoin und USDT bringen 5 % Rabatt.",
+    "badge": "AXA",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Produktangaben des Herstellers können nach Version und Modelljahr variieren.",
+    "specs": {
+      "weight": "720 g",
+      "features": "Anbohrschutz, Kindersicherung, Einsteckoption",
+      "usage": "Befestigung am Hinterbau, Montagematerial nicht enthalten"
+    },
+    "images": [
+      "/images/products/axa-defender.webp"
+    ]
+  },
+  {
+    "slug": "uvex-finale-visor",
+    "name": "uvex finale visor Fahrradhelm, schwarz matt / silber",
+    "price": 199.95,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Helm mit integriertem Visier, EN 1078, 330 g, IAS-Größenanpassung und Steck-LED, für City bis Trekking.",
+    "description": "Brille vergessen, Wind in den Augen? Der uvex finale visor in Schwarz matt und Silber bringt sein Visier gleich mit. Er richtet sich an Fahrerinnen und Fahrer in der Stadt, auf dem Arbeitsweg, mit dem E-Bike sowie auf Touring- und Trekkingstrecken. Bei E-MOTO Europe liegt der Preis bei 199,95 €.\n\n## Ausstattung\n- Gewicht: 330 g\n- Norm: EN 1078:2012+A1:2012\n- Visier: integriert, Filterkategorie 1 nach EN ISO 12312-1\n- Größenanpassung: IAS\n- Kinnband: mit einer Hand bedienbar\n- Konstruktion: zweite PC-Schale im unteren Bereich\n- Polster: herausnehmbar und waschbar\n- Licht: Steck-LED im Lieferumfang\n\n## Im Einsatz\nEin Visier der Filterkategorie 1 tönt nur leicht und ist damit auch bei wechselhaftem Licht gedacht; für grelle Sonne im Hochgebirge ist eine andere Tönung üblich. Die IAS-Anpassung dient dazu, den Helm an Ihre Kopfform anzulegen, und den Kinnriemen schließen Sie mit einer Hand. Die zweite PC-Schale im unteren Bereich deckt eine Zone ab, die beim Abstellen und Tragen oft anstößt. Die Steck-LED macht Sie in der Dämmerung zusätzlich sichtbar; die vorgeschriebene Beleuchtung am Fahrrad ersetzt sie nicht.\n\n## Die richtige Größe finden\nWir nennen hier bewusst keine Kopfmaße. Bitte messen Sie Ihren Kopfumfang: Legen Sie ein weiches Maßband knapp über den Augenbrauen und Ohren waagerecht um den Kopf und notieren Sie den Wert. Schicken Sie uns diese Zahl vor der Bestellung, dann sagen wir Ihnen, was passt. Ein Helm sollte gerade sitzen, die Stirn bedecken und auch bei geschlossenem Band nicht nach hinten rutschen. Wenn Sie eine Brille tragen, erwähnen Sie das in Ihrer Anfrage, damit Sie nach der Anprobe besonders auf den Abstand zum Visier achten.\n\n## Anpassen und pflegen\nStellen Sie zuerst das System am Kopf ein, dann die Riemen: Sie sollten unter den Ohren zusammenlaufen. Unter das Kinnband sollten etwa ein bis zwei Finger passen. Waschen Sie die Polster gelegentlich nach Pflegehinweis und lassen Sie sie an der Luft trocknen. Außenschale und Visier reinigen Sie mit lauwarmem Wasser und einem weichen Tuch, ohne Lösungsmittel. Lagern Sie den Helm nicht in praller Sonne hinter der Autoscheibe. Nach einem Sturz oder harten Aufprall ersetzen Sie ihn, auch wenn äußerlich kein Schaden erkennbar ist. Prüfen Sie den Ladezustand oder die Funktion der LED vor Fahrten in der Dunkelheit.\n\nProbieren Sie den Helm nach der Lieferung zuerst in der Wohnung an und tragen Sie ihn einige Minuten. Bewegen Sie den Kopf, schauen Sie über die Schulter und achten Sie auf Druckstellen. Prüfen Sie, ob Jacke, Kragen oder Zopf den Sitz verändern, und stellen Sie die Riemen je nach Jahreszeit und Mütze neu ein, bevor Sie losfahren.\n\n## Lieferung und Bezahlung\nIhr Helm kommt per Paket nach Deutschland, in die 27 EU-Staaten, in die Schweiz oder ins Vereinigte Königreich. Zubehör und Kleinteile liefern wir ab 199 € kostenfrei, der Helm liegt knapp darüber. Zahlen Sie per SEPA-Überweisung, Klarna, iDEAL, BLIK oder in Bitcoin beziehungsweise USDT mit 5 % Preisvorteil.",
+    "badge": "uvex",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Die vom Hersteller genannten Werte können je nach Version und Modelljahr abweichen.",
+    "specs": {
+      "weight": "330 g",
+      "features": "Integriertes Visier Kategorie 1, IAS, Steck-LED",
+      "material": "Zweite PC-Schale im unteren Bereich",
+      "usage": "City, Pendeln, E-Bike, Touring, Trekking"
+    },
+    "images": [
+      "/images/products/uvex-finale-visor.webp"
+    ]
+  },
+  {
+    "slug": "bosch-kiox-500",
+    "name": "Bosch Kiox 500 (BHU3700) Display, schwarz",
+    "price": 109.9,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Abnehmbares 2,8-Zoll-Farbdisplay für das Bosch smart system mit Navigation, Höhenprofil und eShift-Anzeige.",
+    "description": "Mit dem Bosch Kiox 500 (BHU3700) holen Sie ein 2,8 Zoll großes Farbdisplay auf den Lenker, das Sie beim Abstellen mitnehmen können. Es gehört zum Bosch smart system, erhält Aktualisierungen per Bluetooth aus der App eBike Flow und bietet Funktionen von der Navigation bis zur Aktivitätsaufzeichnung. Sie bekommen es bei E-MOTO Europe für 109,90 €.\n\n## Funktionsumfang\n- Bildschirm: 2,8 Zoll, farbig\n- Montage: am Lenker, abnehmbar\n- Schutz: gegen Spritzwasser und Staub\n- Updates: per Bluetooth aus eBike Flow\n- Navigation mit Hinweistönen\n- Aktivitätsaufzeichnung und Höhenprofil\n- Anzeige des Gangs bei eShift\n- ABS-Statistiken\n- Schiebehilfe\n- Nutzung als eBike-Schlüssel\n- Summer integriert\n- Lieferumfang: das Display\n\n## Was Sie davon haben\nBei der Navigation machen Hinweistöne auf Abzweigungen aufmerksam, sodass der Blick länger auf der Straße bleiben kann. Das Höhenprofil zeigt, was vor Ihnen liegt. Wer mit eShift fährt, liest den eingelegten Gang ab. Die ABS-Statistiken sind für Räder mit entsprechender Ausstattung interessant. Weil das Gerät als eBike-Schlüssel dienen kann, lohnt es sich, es beim Parken abzunehmen und einzustecken. Die Schiebehilfe unterstützt, wenn Sie das Rad schieben, etwa an einer Rampe.\n\nWelche Funktionen an Ihrem Rad tatsächlich zur Verfügung stehen, hängt auch von dessen Ausstattung ab. Ohne ABS oder eShift gibt es dazu nichts anzuzeigen.\n\n## Kompatibilität klären\nVoraussetzung ist das Bosch smart system. Der Halter entspricht dem des Kiox 300: Ist dieser bereits an Ihrem Lenker montiert, passt die Aufnahme. Im Lieferumfang ist ausschließlich das Display, also weder Halter noch Bedienteil. Fehlt die Halterung, fragen Sie vor der Bestellung beim Fachhandel nach den benötigten Teilen und danach, ob eine Einrichtung in der Werkstatt erforderlich ist. Aktualisieren Sie außerdem die App auf Ihrem Smartphone.\n\n## Einrichtung und Pflege\nSetzen Sie das Display in den Halter, verbinden Sie es mit eBike Flow und führen Sie angebotene Updates zu Hause aus, idealerweise mit geladenem Akku. Stellen Sie die Route vor Fahrtbeginn ein. Zur Reinigung genügt ein weiches, leicht feuchtes Tuch. Der Schutz gegen Spritzwasser bedeutet nicht, dass das Gerät untergetaucht werden darf. Trocknen Sie die Kontakte, bevor Sie es wieder aufstecken, und lagern Sie es frostfrei, wenn Sie länger nicht fahren.\n\nMachen Sie sich vor der ersten längeren Tour mit den Ansichten vertraut und legen Sie fest, welche Werte Sie am häufigsten brauchen. So lenkt unterwegs nichts ab. Bedienen Sie das Smartphone nicht während der Fahrt, sondern halten Sie an, wenn Sie in der App etwas ändern möchten. Bewahren Sie das abgenommene Display geschützt auf, damit der Bildschirm in der Tasche nicht an Schlüsseln reibt.\n\n## Versand und Zahlung\nDie Zustellung erfolgt als Paket in Deutschland, in der gesamten EU der 27, in der Schweiz und im Vereinigten Königreich. Kleinteile und Zubehör versenden wir ab 199 € ohne Aufpreis. Begleichen Sie den Betrag per SEPA-Überweisung, Klarna, iDEAL oder BLIK oder wählen Sie Bitcoin oder USDT und erhalten Sie 5 % Rabatt.",
+    "badge": "Bosch Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Die Angaben des Herstellers können je nach Version und Modelljahr unterschiedlich sein.",
+    "specs": {
+      "compatibility": "Bosch smart system, gleiche Halterung wie Kiox 300",
+      "features": "2,8-Zoll-Farbdisplay, Navigation, Summer, eBike-Schlüssel",
+      "usage": "Abnehmbar, Montage am Lenker"
+    },
+    "images": [
+      "/images/products/bosch-kiox-500.webp"
+    ]
+  },
+  {
+    "slug": "ergon-gp3-evo",
+    "name": "Ergon GP3 Evo Griffe mit Bar End, schwarz, Größe S oder L",
+    "price": 49.99,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Griffe mit integriertem Bar End in 3 Fingerpositionen, 260 g pro Paar, in Größe S oder L, schwarz.",
+    "description": "Taube Finger nach längeren Touren führen viele Radfahrende auf den Griff zurück. Die Ergon GP3 Evo verbinden eine Handauflage mit einem integrierten Bar End, das drei Fingerpositionen anbietet. So können Sie unterwegs umgreifen. Ein Paar in Schwarz kostet bei E-MOTO Europe 49,99 €.\n\n## Maße und Aufbau\n- Verkaufseinheit: ein Paar\n- Gewicht: 260 g pro Paar\n- Bar End: 3 Fingerpositionen\n- Winkel des Bar Ends: unabhängig vom Griff einstellbar\n- Material des Bar Ends: Glasfaserverbund mit gummierter Oberfläche\n- Größe S: Umfang 92 mm, für Handgröße 6,5 bis 8,5\n- Größe L: Umfang 102 mm, für Handgröße 8,5 bis 10,5\n- Einsatz: Touring, E-Touring, MTB, E-MTB, Fitness\n\n## Vorteile auf der Strecke\nWeil sich der Winkel des Bar Ends getrennt vom Griff justieren lässt, stimmen Sie zuerst die Auflage für die Hand ab und danach die Hörnchen für die Finger. Beim Anstieg oder bei Gegenwind wechseln Sie in eine der drei Positionen und entlasten Handgelenke und Schultern durch eine andere Haltung. Die gummierte Oberfläche sorgt für griffigen Kontakt am Bar End. Die Griffe arbeiten mit Trigger- beziehungsweise Rapidfire-Schalthebeln zusammen.\n\nEine Besserung bei bestimmten Beschwerden können wir nicht versprechen; bei anhaltenden Schmerzen lassen Sie Ihre Sitzposition und gegebenenfalls Ihre Hände fachlich untersuchen.\n\n## Größe S oder L wählen\nBitte geben Sie bei der Bestellung die gewünschte Größe S oder L an. Ihre Handgröße entspricht in etwa Ihrer Handschuhgröße: Messen Sie den Handumfang an der breitesten Stelle ohne Daumen oder schauen Sie in einen gut passenden Handschuh. Bei 8,5 überschneiden sich beide Bereiche; wer schlanke Finger hat, greift eher zu S, wer kräftige hat, zu L.\n\nPrüfen Sie auch Ihren Lenker: Drehgriffschalter sind nicht angegeben, daher sollten Sie mit solchen Hebeln vorher nachfragen. Zwischen Schalthebel, Bremse und Griff muss genug Platz sein.\n\n## Montage und Pflege\nEntfernen Sie die alten Griffe, reinigen Sie die Lenkerenden und schieben Sie die neuen auf. Richten Sie die Auflage so aus, dass das Handgelenk gerade bleibt, und klemmen Sie nach den Vorgaben der Anleitung fest. Verwenden Sie bei Carbonlenkern das angegebene Drehmoment und fragen Sie im Zweifel die Werkstatt. Kontrollieren Sie nach den ersten Fahrten den Sitz. Reinigen Sie die Griffe mit Wasser und etwas milder Seife.\n\nPlanen Sie nach der Montage eine kurze Probefahrt ein. Kleine Änderungen am Winkel der Auflage oder der Hörnchen können das Gefühl deutlich verändern. Lösen Sie die Klemmung, verstellen Sie in kleinen Schritten und ziehen Sie wieder fest an. Führen Sie dazu passendes Werkzeug mit, damit Sie unterwegs nachjustieren können, und prüfen Sie anschließend, ob sich Bremse und Schalthebel weiterhin bequem erreichen lassen.\n\n## Lieferung und Zahlung\nWir schicken die Griffe im Paket nach Deutschland, in die EU-27, in die Schweiz und ins Vereinigte Königreich. Kostenlos ist der Versand von Zubehör und Kleinteilen ab 199 €. Sie zahlen mit SEPA-Überweisung, Klarna, iDEAL, BLIK oder mit Bitcoin und USDT; bei den Kryptowährungen ziehen wir 5 % ab.",
+    "badge": "Ergon",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Herstellerwerte können je nach Version und Modelljahr voneinander abweichen.",
+    "specs": {
+      "weight": "260 g pro Paar",
+      "compatibility": "Trigger- und Rapidfire-Schalthebel",
+      "features": "3 Fingerpositionen, Winkel unabhängig einstellbar",
+      "material": "Bar End aus Glasfaserverbund, gummiert"
+    },
+    "images": [
+      "/images/products/ergon-gp3-evo.webp"
+    ]
+  },
+  {
+    "slug": "schwalbe-marathon-e-plus",
+    "name": "Schwalbe Marathon E-Plus Reifen 47-622 (28 x 1.75), 1 Stück",
+    "price": 34.99,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Drahtreifen 47-622 mit Smart-DualGuard-Pannenschutz, ADDIX E, Reflexstreifen, E-50, ein Stück.",
+    "description": "Platte Reifen sind am E-Bike besonders lästig, denn Ausbauen und Schieben kosten Kraft. Der Schwalbe Marathon E-Plus in der Dimension 47-622, also 28 x 1,75, ist auf Pannenschutz ausgerichtet. Sie erwerben einen einzelnen Reifen für 34,99 €; für beide Räder bestellen Sie zwei.\n\n## Reifendaten\n- Größe: 47-622 (28 x 1,75)\n- Menge: 1 Reifen\n- Pannenschutz: Smart DualGuard\n- Gummimischung: ADDIX E\n- Wulst: Draht\n- Farbe: Schwarz mit Reflexstreifen\n- Gewicht: 1150 g\n- Karkasse: 67 EPI\n- Maximale Last: 121 kg\n- Luftdruck: 3 bis 5 bar (45 bis 70 psi)\n- Einstufung: E-50\n- Bauart: für die Verwendung mit Schlauch\n- Profil: HS498\n\n## Verhalten im Alltag\nDer Reflexstreifen an der Flanke macht die Räder von der Seite besser erkennbar, etwa an Einmündungen in der Dunkelheit. Mit 1150 g ist der Reifen kein Leichtgewicht; der Schwerpunkt liegt auf der Robustheit im täglichen Fahrbetrieb. Den Luftdruck wählen Sie zwischen 3 und 5 bar: höher bei viel Gepäck oder schwerem Fahrer, niedriger für etwas mehr Komfort. Kein Pannenschutz schließt Schäden durch scharfe oder lange Gegenstände vollständig aus. Führen Sie auf längeren Strecken deshalb weiterhin Flickzeug oder Ersatzschlauch mit.\n\n## Passt er auf Ihre Felge?\nLesen Sie die Größe auf der Flanke Ihres jetzigen Reifens ab. Die Zahl 622 bezeichnet den Felgensitzdurchmesser und muss übereinstimmen; 47 steht für die Breite in Millimetern. Prüfen Sie, ob zwischen Reifen, Rahmen, Gabel und Schutzblech genug Luft bleibt. Addieren Sie Fahrer, Rad, Akku und Gepäck und vergleichen Sie das Ergebnis mit der Tragfähigkeit der Reifen. Ein passender Schlauch mit dem richtigen Ventil ist nötig und nicht als Teil dieses Angebots aufgeführt. Die Einstufung E-50 bezieht sich auf den Reifen selbst und sagt nichts darüber, wo ein Fahrzeug gefahren werden darf.\n\n## Montage und Wartung\nLegen Sie das Felgenband korrekt ein, ziehen Sie den Reifen in der angegebenen Laufrichtung auf und prüfen Sie, dass der Schlauch nicht eingeklemmt ist. Pumpen Sie zunächst wenig auf, kontrollieren Sie den gleichmäßigen Sitz und gehen Sie dann auf den Zieldruck. Messen Sie den Druck regelmäßig, etwa einmal pro Woche. Suchen Sie die Lauffläche nach Splittern ab und ersetzen Sie den Reifen bei Rissen oder abgefahrenem Profil.\n\nVor dem Aufziehen lohnt ein Blick auf den alten Reifen und das Felgenband. Ein scharfkantiger Rest in der Karkasse oder ein verrutschtes Band verursacht sonst schnell den nächsten Platten. Wenn Sie ein E-Bike mit Nabenmotor fahren und unsicher sind, wie das Hinterrad samt Kabel ausgebaut wird, überlassen Sie den Wechsel der Werkstatt. Notieren Sie das Montagedatum, um den Verschleiß besser einzuschätzen.\n\n## Versand und Bezahlung\nDer Reifen wird als Paket in Deutschland, der EU, der Schweiz und dem Vereinigten Königreich zugestellt. Ab 199 € Bestellwert entfällt das Porto für Kleinteile und Zubehör. Bezahlen lässt sich per SEPA-Überweisung, Klarna, iDEAL, BLIK sowie Bitcoin oder USDT mit 5 % Rabatt.",
+    "badge": "Schwalbe",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Die Herstellerdaten können je nach Version und Modelljahr abweichen.",
+    "specs": {
+      "weight": "1150 g",
+      "compatibility": "47-622 (28 x 1,75), Schlauchreifen",
+      "features": "Smart DualGuard, ADDIX E, Reflexstreifen, E-50",
+      "capacity": "Tragfähigkeit bis 121 kg"
+    },
+    "images": [
+      "/images/products/schwalbe-marathon-e-plus.webp"
+    ]
+  },
+  {
+    "slug": "sks-airchecker",
+    "name": "SKS Airchecker digitaler Luftdruckprüfer",
+    "price": 19.99,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Digitaler Reifendruckprüfer bis 10 bar mit beleuchtetem Display, für Schrader, Presta und Clik Valve.",
+    "description": "Der Daumendruck am Reifen täuscht leicht. Der SKS Airchecker zeigt den Luftdruck digital an, wahlweise in bar oder psi, und passt in jede Werkzeugtasche. Bei E-MOTO Europe kostet er 19,99 €.\n\n## Daten\n- Messbereich: 0 bis 10 bar beziehungsweise 0 bis 145 psi\n- Einheiten: bar oder psi\n- Ventile: Schrader, Presta und Schwalbe Clik Valve\n- Ventilkopf: drehbar\n- Anzeige: hinterleuchtet\n- Funktion: Ablasstaste mit Live-Anzeige\n- Abschaltung: automatisch\n- Batterie: CR2032, im Lieferumfang\n- Maße: ca. 122 x 37 x 20 mm\n- Gewicht: ca. 54 g\n\n## Nutzen in der Praxis\nBesonders praktisch ist die Ablasstaste: Wenn zu viel Luft im Reifen ist, lassen Sie sie kontrolliert entweichen und sehen dabei, wie der Wert sinkt. So treffen Sie den Zieldruck ohne ständiges Abnehmen und Neuansetzen. Der drehbare Ventilkopf hilft, wenn Speichen oder Bremsscheibe wenig Platz lassen. Die Beleuchtung macht die Zahl auch in der Garage oder am Abend lesbar. Nach der Benutzung schaltet sich das Gerät selbst ab.\n\nRegelmäßiges Prüfen lohnt sich bei jedem Rad, gerade bei schwer beladenen E-Bikes, weil zu niedriger Druck Verschleiß und Pannen begünstigt. Der Airchecker ist ein Messgerät; zum Aufpumpen benötigen Sie zusätzlich eine Pumpe.\n\n## Vor der Bestellung beachten\nPrüfen Sie, welches Ventil Ihre Schläuche haben. Schrader entspricht dem bekannten Autoventil, Presta ist das schmale Sportventil mit Rändelschraube, das vor dem Messen geöffnet werden muss. Auch das Schwalbe Clik Valve wird unterstützt. Ein klassisches Blitzventil ist nicht aufgeführt. Vergleichen Sie außerdem den benötigten Druck mit dem Messbereich; bis 10 bar ist dabei abgedeckt. Die richtigen Werte stehen auf der Reifenflanke.\n\n## Bedienung und Pflege\nSetzen Sie den Kopf gerade und fest auf das Ventil, damit keine Luft seitlich entweicht, und lesen Sie den Wert ab. Messen Sie möglichst am kalten Reifen vor der Fahrt, denn Wärme verändert den Druck. Halten Sie das Gehäuse trocken und sauber; ein Tuch genügt. Wird die Anzeige schwach, tauschen Sie die Knopfzelle CR2032 und achten auf die Polung. Alte Batterien gehören in die Sammelstelle und die Knopfzellen nicht in Kinderhände.\n\nWer mehrere Räder im Haushalt hat, kann mit einem kleinen Zettel am Werkzeugbrett die Zielwerte für jedes davon festhalten. So geht die Kontrolle vor der Ausfahrt schnell. Notieren Sie Vorder- und Hinterrad getrennt, denn hinten lastet meist mehr Gewicht. Halten Sie sich immer an den auf dem Reifen angegebenen Bereich und, falls abweichend niedriger, an die Vorgabe der Felge. Unterwegs findet das kleine Gerät auch in einer Satteltasche oder Jackentasche Platz, am besten geschützt vor Nässe und Stößen.\n\n## Lieferung und Zahlung\nWir versenden den Prüfer als Paket nach Deutschland, in alle EU-Staaten, in die Schweiz und in das Vereinigte Königreich. Die versandkostenfreie Lieferung für Kleinteile und Zubehör beginnt bei 199 €. Zahlen Sie per SEPA-Überweisung, Klarna, iDEAL, BLIK oder mit Bitcoin beziehungsweise USDT inklusive 5 % Nachlass.",
+    "badge": "SKS",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Abweichungen zu den Herstellerangaben sind je nach Version und Modelljahr möglich.",
+    "specs": {
+      "weight": "ca. 54 g",
+      "compatibility": "Schrader, Presta, Schwalbe Clik Valve",
+      "features": "Drehbarer Kopf, beleuchtetes Display, Abschaltautomatik",
+      "capacity": "0–10 bar / 0–145 psi"
+    },
+    "images": [
+      "/images/products/sks-airchecker.webp"
+    ]
+  },
+  {
+    "slug": "lupine-sl-x",
+    "name": "Lupine SL X E-Bike-Scheinwerfer (Lampenkopf)",
+    "price": 439,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "E-Bike-Lampenkopf bis 2800 Lumen, laut Hersteller StVZO-zugelassen, mit Kabelfernbedienung, ohne Halter.",
+    "description": "Die Lupine SL X ist ein Frontscheinwerfer, der direkt vom E-Bike-Akku versorgt wird. Laut Hersteller ist er nach StVZO zugelassen. Er leistet bis zu 2800 Lumen bei 30 W, ab Werk sind 18 W eingestellt. Angeboten wird der Lampenkopf bei E-MOTO Europe für 439 €.\n\n## Leistungsdaten\n- Lichtstrom: bis 2800 Lumen bei 30 W\n- Werkseinstellung: 18 W\n- Beleuchtungsstärke: 340 Lux\n- Reichweite: 370 m\n- Gewicht Lampenkopf: 160 g\n- Schutz: IPX6 und IK09\n- Gehäuse: CNC-gefrästes Aluminium 6061-T6, schwarz eloxiert\n- Bedienung: Kabelfernbedienung mit Fernlicht\n- Lieferumfang: Lampenkopf, Fernbedienung mit 31 cm Kabel, E-Bike-Lichtkabel, Innensechskantschlüssel 1,5 mm, Schnellstartanleitung\n\n## Licht im Fahrbetrieb\nDie Kabelfernbedienung bringt das Fernlicht an den Daumen, sodass Sie rasch zurückschalten können, wenn jemand entgegenkommt. Das Aluminiumgehäuse ist kompakt, die Schutzangaben IPX6 und IK09 beziehen sich auf starkes Strahlwasser und Stoßfestigkeit. Die tatsächliche Lichtausbeute hängt von der Leistung ab, die Ihr Antrieb an den Lichtausgang liefert. Geben manche Systeme weniger ab, erreicht die Lampe nicht die maximalen Werte.\n\n## Bestellung: Motorsystem angeben\nEs gibt Varianten für Bosch, Bosch BES3, Brose, Avinox, Fazua, Giant, Giant Syncdrive Pro 3, Pinion, TQ, Yamaha sowie eine Ausführung mit offenen Kabelenden für Shimano. Bitte teilen Sie uns bei der Bestellung Ihr Motorsystem mit, idealerweise mit Hersteller, Modell und Baujahr des Rades. Ohne diese Angabe lässt sich die richtige Variante nicht wählen.\n\nWichtig: Ein Halter liegt nicht bei. Planen Sie die Befestigung an Lenker oder Vorbau gesondert ein. Klären Sie auch, ob der Lichtausgang an Ihrem Rad aktiviert ist; dafür kann ein Händler nötig sein.\n\n## Rechtlicher Hinweis und Einbau\nDie Angabe zur StVZO stammt vom Hersteller und betrifft die Leuchte. Sie sagt nichts darüber aus, ob ein Fahrrad oder E-Bike selbst im Straßenverkehr genutzt werden darf, und gilt nicht automatisch außerhalb Deutschlands. Richten Sie den Scheinwerfer so aus, dass niemand geblendet wird, und beachten Sie die örtlichen Vorschriften zum Fernlicht. Den elektrischen Anschluss sollte eine Fachwerkstatt vornehmen, insbesondere bei offenen Kabelenden. Reinigen Sie die Linse mit Wasser und weichem Tuch und kontrollieren Sie regelmäßig Kabel und Schrauben.\n\nMessen Sie vor der Bestellung auch den Platz im Cockpit. Display, Bowdenzüge und Korbhalter dürfen den Lichtkegel nicht verdecken, und die Fernbedienung sollte mit ihrem 31 cm langen Kabel eine Stelle erreichen, an der Sie sie ohne Umgreifen bedienen. Führen Sie die Leitungen so, dass sie beim vollen Lenkeinschlag nicht unter Zug geraten. Prüfen Sie nach dem Einbau in sicherer Umgebung bei Dunkelheit die Ausrichtung.\n\n## Versand und Zahlung\nDie Lieferung erfolgt per Paket nach Deutschland, in die 27 EU-Staaten, in die Schweiz und ins Vereinigte Königreich. Der Gratisversand ab 199 € gilt für Kleinteile und Zubehör. Zahlbar per SEPA-Überweisung, Klarna, iDEAL, BLIK oder mit Bitcoin und USDT, jeweils mit 5 % Rabatt bei Kryptozahlung.",
+    "badge": "Lupine",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Die Angaben des Herstellers, auch zur Zulassung, können je nach Version und Modelljahr abweichen.",
+    "specs": {
+      "weight": "160 g Lampenkopf",
+      "compatibility": "Variante passend zum Motorsystem wählen",
+      "features": "IPX6, IK09, Fernbedienung mit Fernlicht",
+      "material": "CNC-Aluminium 6061-T6, schwarz eloxiert",
+      "capacity": "bis 2800 Lumen, 340 Lux"
+    },
+    "images": [
+      "/images/products/lupine-sl-x.webp"
+    ]
   }
 ]
 

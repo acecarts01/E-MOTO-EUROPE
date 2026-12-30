@@ -1,6 +1,6 @@
 {
   "/": {"h":"e98eb7504fdb","d":"2026-12-25"},
-  "/shop": {"h":"8683f3ac4a53","d":"2026-12-30"},
+  "/shop": {"h":"5779165dd729","d":"2026-12-30"},
   "/about": {"h":"6b44d130cec1","d":"2026-12-25"},
   "/contact": {"h":"ac358e12149d","d":"2026-12-25"},
   "/faq": {"h":"6db984d0f69d","d":"2026-12-25"},
@@ -19,7 +19,7 @@
   "category:e-bike-umbausaetze": {"h":"f371109ec5a4","d":"2026-12-25"},
   "category:akkus-ladetechnik": {"h":"6d120d7b1a3f","d":"2026-12-30"},
   "category:komponenten-drivetrain": {"h":"3130889a83cf","d":"2026-12-25"},
-  "category:sicherheitsausruestung": {"h":"ba08a88c93bf","d":"2026-12-30"},
+  "category:sicherheitsausruestung": {"h":"3a22dc35c2e5","d":"2026-12-30"},
   "category:e-bikes-pedelecs": {"h":"a93a263a370b","d":"2026-12-25"},
   "product:hyper-drive-2000w-motor-52v-akku-bundle": {"h":"402da84c5365","d":"2026-12-26"},
   "product:2026-etm-rtr-sport-elektro-dirt-bike": {"h":"12e37719ce8a","d":"2026-12-26"},
@@ -264,5 +264,15 @@
   "product:thule-epos-2": {"h":"f9e21a594377","d":"2026-12-30"},
   "product:ortlieb-quick-rack": {"h":"be49b7b7d4ac","d":"2026-12-30"},
   "product:ortlieb-back-roller": {"h":"c1e0c5cac9e1","d":"2026-12-30"},
-  "product:thule-yepp-nexxt-2-maxi": {"h":"88ca2bfe6f90","d":"2026-12-30"}
+  "product:thule-yepp-nexxt-2-maxi": {"h":"88ca2bfe6f90","d":"2026-12-30"},
+  "product:uebler-i21": {"h":"76c1ace34ffb","d":"2026-12-30"},
+  "product:atera-strada-evo-2": {"h":"9f9c5b19c78a","d":"2026-12-30"},
+  "product:hamax-caress": {"h":"76076b93d9d5","d":"2026-12-30"},
+  "product:axa-defender": {"h":"a2c72c12f24b","d":"2026-12-30"},
+  "product:uvex-finale-visor": {"h":"4b2dc6c9c100","d":"2026-12-30"},
+  "product:bosch-kiox-500": {"h":"957e790287d4","d":"2026-12-30"},
+  "product:ergon-gp3-evo": {"h":"9f3f0204c573","d":"2026-12-30"},
+  "product:schwalbe-marathon-e-plus": {"h":"156d4c3f5c9b","d":"2026-12-30"},
+  "product:sks-airchecker": {"h":"39fe56e1fd2d","d":"2026-12-30"},
+  "product:lupine-sl-x": {"h":"241835c6dd62","d":"2026-12-30"}
 }
