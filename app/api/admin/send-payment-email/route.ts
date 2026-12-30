@@ -9,7 +9,7 @@ import { rt } from '@/src/lib/reply/text';
 export const dynamic = 'force-dynamic';
 
 export async function POST(req: NextRequest) {
-  const denied = requireAdmin(req);
+  const denied = await requireAdmin(req);
   if (denied) return denied;
   const { id, paymentDetail, send } = await req.json();
   const order = await getOrder(String(id || ''));

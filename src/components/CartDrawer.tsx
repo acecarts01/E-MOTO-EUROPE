@@ -515,7 +515,7 @@ export function CartDrawer() {
                     <span>{(t.cart as any).total || (t.cart as any).regularTotal}</span>
                     <span className="shrink-0 font-mono">€{(selectedPayment.startsWith('crypto') ? cryptoTotal : total).toFixed(2)}</span>
                   </div>
-                  <div className="text-[10px] text-slate-400">{t.product?.vatNotice || SHOP.taxNotice}</div>
+                  <div className="text-[10px] text-slate-400">{String(t.product?.vatNotice || SHOP.taxNotice).split(/[,;]/)[0]}</div>
                 </div>
 
                 <button

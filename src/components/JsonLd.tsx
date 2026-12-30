@@ -8,7 +8,8 @@ export function JsonLd({ data }: JsonLdProps) {
   // Validate that data can serialize cleanly to JSON
   let jsonString = '';
   try {
-    jsonString = JSON.stringify(data);
+    // Escaping '<' means no text value can ever close the script tag
+    jsonString = JSON.stringify(data).replace(/</g, '\\u003c');
   } catch (err) {
     console.error('Invalid JSON-LD payload', err);
     return null;

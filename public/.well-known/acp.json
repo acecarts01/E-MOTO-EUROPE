@@ -29,7 +29,7 @@
     ],
     "currency": "EUR",
     "minimum_order": 0,
-    "free_shipping_threshold": 199
+    "free_shipping_threshold": 2000
   },
   "contact": {
     "whatsapp": "https://wa.me/4917689234510",

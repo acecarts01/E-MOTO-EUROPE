@@ -31,7 +31,7 @@ const de = {
   },
   announcements: {
     cryptoDiscount: "5% Sofortrabatt bei Zahlung mit Krypto (Bitcoin & USDT)",
-    freeShipping: "Versandkostenfrei ab 199 € für Zubehör & Komponenten innerhalb DE",
+    freeShipping: "Versandkostenfrei ab 2.000 € für Zubehör & Komponenten innerhalb DE",
     adrSafety: "Gefahrgut-Zertifiziert: Gesetzeskonformer ADR Klasse 9 Versand für Traktionsakkus",
     whatsappAdvice: "Technische Werkstattberatung per WhatsApp: +49 176 8923 4510"
   },
@@ -301,7 +301,7 @@ const de = {
     subtotal: "Zwischensumme",
     cryptoDiscount: "5% Krypto-Rabatt (BTC / USDT)",
     shipping: "Versand",
-    freeShippingNotice: "Versandkostenfrei ab 199 € (ausgenommen Speditionsversand für Komplettbikes/Gefahrgut)",
+    freeShippingNotice: "Versandkostenfrei ab 2.000 € (ausgenommen Speditionsversand für Komplettbikes/Gefahrgut)",
     total: "Gesamtsumme",
     checkoutBtn: "Zur Kasse / Bestellung vorbereiten",
     vatNotice: "Alle Preise inkl. 19% MwSt., zzgl. Versand",
@@ -571,7 +571,7 @@ const en = {
   },
   announcements: {
     cryptoDiscount: "5% Instant Discount with Crypto Payments (Bitcoin & USDT)",
-    freeShipping: "Free Parcel Shipping over €199 on accessories & parts within DE/EU",
+    freeShipping: "Free Parcel Shipping over €2,000 on accessories & parts within DE/EU",
     adrSafety: "ADR Class 9 Certified: Fully compliant hazmat transport for traction batteries",
     whatsappAdvice: "Live Technical Workshop Advisory via WhatsApp: +49 176 8923 4510"
   },
@@ -841,7 +841,7 @@ const en = {
     subtotal: "Subtotal",
     cryptoDiscount: "5% Crypto Discount (BTC / USDT)",
     shipping: "Shipping",
-    freeShippingNotice: "Free parcel shipping over €199 (freight applies to complete bikes/hazmat)",
+    freeShippingNotice: "Free parcel shipping over €2,000 (freight applies to complete bikes/hazmat)",
     total: "Total",
     checkoutBtn: "Proceed to Checkout / Prepare Draft",
     vatNotice: "All prices include 19% VAT, shipping calculated at checkout",
@@ -1095,7 +1095,7 @@ deCH.hero.badge = "DEUTSCHES INGENIEURSWERK & SCHWEIZER DIREKTVERSAND";
 deCH.hero.subtitle = "Europas führende Plattform für extreme Drehmomente, 72V Traktionsbatterien nach ADR Klasse 9 und 100% StVZO-konforme Pedelec-Systeme mit direkter Verzollung in die Schweiz.";
 deCH.hero.entityStatement = "E-MOTO EUROPE: Werkstatt- und Entwicklungsstandort Freising bei München mit täglicher Schweizer Zollabfertigung und Speditionsversand in alle Kantone.";
 deCH.trust.adrLogisticsSub = "Zertifizierter Speditionsversand mit Schweizer Zollabfertigung für 52V & 72V Akkus";
-deCH.cart.freeShippingNotice = "Versandkostenfrei ab 199 € für Zubehör (Spedition für Komplettbikes/Akkus inkl. Schweizer Verzollung)";
+deCH.cart.freeShippingNotice = "Versandkostenfrei ab 2.000 € für Zubehör (Spedition für Komplettbikes/Akkus inkl. Schweizer Verzollung)";
 deCH.cart.vatNotice = "Preise inkl. MwSt., Netto-Ausfuhr und Verzollung für die Schweiz verfügbar";
 
 // Helper function to create language dictionaries with full fallback to EN and localized titles
@@ -1133,7 +1133,7 @@ const fr = createDictionary({
   },
   announcements: {
     cryptoDiscount: "Remise immédiate de 5% en Cryptomonnaie (Bitcoin & USDT)",
-    freeShipping: "Livraison offerte dès 199 € pour accessoires & pièces détachées",
+    freeShipping: "Livraison offerte dès 2 000 € pour accessoires & pièces détachées",
     adrSafety: "Certifié ADR Classe 9: Transport de matières dangereuses sécurisé pour batteries",
     whatsappAdvice: "Conseil technique en direct via WhatsApp: +49 176 8923 4510"
   },
@@ -1210,7 +1210,7 @@ const fr = createDictionary({
     subtotal: "Sous-total",
     cryptoDiscount: "Remise Crypto 5% (BTC / USDT)",
     shipping: "Frais de Port",
-    freeShippingNotice: "Livraison offerte dès 199 € pour accessoires (hors fret lourd / matières dangereuses)",
+    freeShippingNotice: "Livraison offerte dès 2 000 € pour accessoires (hors fret lourd / matières dangereuses)",
     total: "Total TTC",
     checkoutBtn: "Passer Commande / Préparer le Devis",
     vatNotice: "Tous les prix incluent la TVA de 19%, livraison calculée à l'étape suivante",
@@ -1426,7 +1426,7 @@ const it = createDictionary({
   },
   announcements: {
     cryptoDiscount: "Sconto immediato del 5% in Criptovaluta (Bitcoin & USDT)",
-    freeShipping: "Consegna gratuita da 199 € per accessori e ricambi",
+    freeShipping: "Consegna gratuita da 2.000 € per accessori e ricambi",
     adrSafety: "Certificato ADR Classe 9: Trasporto sicuro di merci pericolose per batterie",
     whatsappAdvice: "Consulenza tecnica diretta via WhatsApp: +49 176 8923 4510"
   },
@@ -1503,7 +1503,7 @@ const it = createDictionary({
     subtotal: "Subtotale",
     cryptoDiscount: "Sconto Crypto 5% (BTC / USDT)",
     shipping: "Spedizione",
-    freeShippingNotice: "Spedizione gratuita da 199 € per accessori (esclusi carichi pesanti pallet ADR)",
+    freeShippingNotice: "Spedizione gratuita da 2.000 € per accessori (esclusi carichi pesanti pallet ADR)",
     total: "Totale",
     checkoutBtn: "Procedi al Checkout / Prepara Ordine",
     vatNotice: "Tutti i prezzi includono IVA 19%, spedizione calcolata al passaggio successivo",
@@ -1719,7 +1719,7 @@ const es = createDictionary({
   },
   announcements: {
     cryptoDiscount: "Descuento inmediato del 5% en Criptomoneda (Bitcoin & USDT)",
-    freeShipping: "Envío gratuito a partir de 199 € en accesorios y recambios",
+    freeShipping: "Envío gratuito a partir de 2000 € en accesorios y recambios",
     adrSafety: "Certificado ADR Clase 9: Transporte seguro de mercancías peligrosas para baterías",
     whatsappAdvice: "Asesoramiento técnico directo vía WhatsApp: +49 176 8923 4510"
   },
@@ -1796,7 +1796,7 @@ const es = createDictionary({
     subtotal: "Subtotal",
     cryptoDiscount: "Descuento Cripto 5% (BTC / USDT)",
     shipping: "Envío",
-    freeShippingNotice: "Envío gratis a partir de 199 € en piezas y accesorios",
+    freeShippingNotice: "Envío gratis a partir de 2000 € en piezas y accesorios",
     total: "Total",
     checkoutBtn: "Tramitar Pedido / Preparar Factura",
     vatNotice: "Precios con 19% IVA incluido, envío calculado en el siguiente paso",
@@ -2012,7 +2012,7 @@ const pt = createDictionary({
   },
   announcements: {
     cryptoDiscount: "Desconto imediato de 5% em Criptomoeda (Bitcoin & USDT)",
-    freeShipping: "Envio gratuito a partir de 199 € em acessórios e peças",
+    freeShipping: "Envio gratuito a partir de 2000 € em acessórios e peças",
     adrSafety: "Certificado ADR Classe 9: Transporte seguro de mercadorias perigosas para baterias",
     whatsappAdvice: "Aconselhamento técnico direto via WhatsApp: +49 176 8923 4510"
   },
@@ -2089,7 +2089,7 @@ const pt = createDictionary({
     subtotal: "Subtotal",
     cryptoDiscount: "Desconto Cripto 5% (BTC / USDT)",
     shipping: "Portes de Envio",
-    freeShippingNotice: "Envio gratuito a partir de 199 € em acessórios e peças",
+    freeShippingNotice: "Envio gratuito a partir de 2000 € em acessórios e peças",
     total: "Total",
     checkoutBtn: "Finalizar Pedido / Obter Fatura Proforma",
     vatNotice: "Todos os preços incluem IVA de 19%, portes calculados no passo seguinte",
@@ -2305,7 +2305,7 @@ const nl = createDictionary({
   },
   announcements: {
     cryptoDiscount: "5% Directe korting bij betaling met Crypto (Bitcoin & USDT)",
-    freeShipping: "Gratis verzending vanaf 199 € voor accessoires & onderdelen binnen DE",
+    freeShipping: "Gratis verzending vanaf 2.000 € voor accessoires & onderdelen binnen DE",
     adrSafety: "Gecertificeerd ADR Klasse 9: Veilig transport van gevaarlijke goederen voor accu's",
     whatsappAdvice: "Technisch advies via WhatsApp: +49 176 8923 4510"
   },
@@ -2382,7 +2382,7 @@ const nl = createDictionary({
     subtotal: "Subtotaal",
     cryptoDiscount: "5% Crypto Korting (BTC / USDT)",
     shipping: "Verzendkosten",
-    freeShippingNotice: "Gratis verzending vanaf 199 € voor accessoires & onderdelen",
+    freeShippingNotice: "Gratis verzending vanaf 2.000 € voor accessoires & onderdelen",
     total: "Totaal",
     checkoutBtn: "Afrekenen / Bestelling Voorbereiden",
     vatNotice: "Prijzen inclusief 19% btw, verzending berekend in de volgende stap",
@@ -2598,7 +2598,7 @@ const pl = createDictionary({
   },
   announcements: {
     cryptoDiscount: "5% Natychmiastowego rabatu przy płatności kryptowalutami (Bitcoin & USDT)",
-    freeShipping: "Darmowa wysyłka akcesoriów od 199 € na terenie Niemiec",
+    freeShipping: "Darmowa wysyłka akcesoriów od 2000 € na terenie Niemiec",
     adrSafety: "Certyfikat ADR Klasa 9: Bezpieczny transport towarów niebezpiecznych dla baterii",
     whatsappAdvice: "Doradztwo techniczne przez WhatsApp: +49 176 8923 4510"
   },
@@ -2675,7 +2675,7 @@ const pl = createDictionary({
     subtotal: "Wartość Koszyka",
     cryptoDiscount: "Rabat Krypto 5% (BTC / USDT)",
     shipping: "Dostawa",
-    freeShippingNotice: "Darmowa wysyłka akcesoriów od 199 €",
+    freeShippingNotice: "Darmowa wysyłka akcesoriów od 2000 €",
     total: "Łącznie do Zapłaty",
     checkoutBtn: "Przejdź do Kasy / Przygotuj Zamówienie",
     vatNotice: "Wszystkie ceny zawierają 19% VAT, koszt dostawy obliczany w kolejnym kroku",
@@ -2891,7 +2891,7 @@ const cs = createDictionary({
   },
   announcements: {
     cryptoDiscount: "Okamžitá sleva 5 % při platbě kryptoměnami (Bitcoin & USDT)",
-    freeShipping: "Doprava zdarma od 199 € pro příslušenství a díly v rámci Německa",
+    freeShipping: "Doprava zdarma od 2 000 € pro příslušenství a díly v rámci Německa",
     adrSafety: "Certifikace ADR Třída 9: Bezpečná přeprava nebezpečného zboží pro baterie",
     whatsappAdvice: "Technické poradenství přes WhatsApp: +49 176 8923 4510"
   },
@@ -2968,7 +2968,7 @@ const cs = createDictionary({
     subtotal: "Mezisoučet",
     cryptoDiscount: "Krypto Sleva 5% (BTC / USDT)",
     shipping: "Doprava",
-    freeShippingNotice: "Doprava zdarma od 199 € pro příslušenství a díly",
+    freeShippingNotice: "Doprava zdarma od 2 000 € pro příslušenství a díly",
     total: "Celkem",
     checkoutBtn: "Přejít k Pokladně / Připravit Objednávku",
     vatNotice: "Ceny jsou uvedeny včetně 19% DPH, doprava se počítá v dalším kroku",

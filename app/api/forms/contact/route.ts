@@ -1,10 +1,11 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { notifyOrder, notifyEnquiry } from '@/src/lib/reply/notify';
 import { localeFromRequest } from '@/src/lib/reply/text';
+import { rateLimit } from '@/src/lib/rate-limit';
 
 function sanitize(str: unknown): string {
   if (typeof str !== 'string') return '';
-  return str.trim().replace(/[<>]/g, '');
+  return str.trim().replace(/[<>]/g, '').slice(0, 5000);
 }
 
 function isValidEmail(email: string): boolean {
@@ -12,6 +13,8 @@ function isValidEmail(email: string): boolean {
 }
 
 export async function POST(req: NextRequest) {
+  const limited = await rateLimit(req, 'contact', 5);
+  if (limited) return limited;
   try {
     let data: Record<string, unknown> = {};
     const contentType = req.headers.get('content-type') || '';
@@ -83,7 +86,7 @@ export async function POST(req: NextRequest) {
     });
 
   } catch (error: unknown) {
-    const message = error instanceof Error ? error.message : 'Interner Verarbeitungsfehler';
-    return NextResponse.json({ success: false, error: message }, { status: 500 });
+    console.error('contact form failed', error);
+    return NextResponse.json({ success: false, error: 'Interner Verarbeitungsfehler' }, { status: 500 });
   }
 }

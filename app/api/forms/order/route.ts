@@ -1,12 +1,13 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { notifyOrder, notifyEnquiry } from '@/src/lib/reply/notify';
 import { localeFromRequest } from '@/src/lib/reply/text';
+import { rateLimit } from '@/src/lib/rate-limit';
 import { priceOrder, newOrderNumber } from '@/src/lib/order-pricing';
 import { SHOP } from '@/src/config/site';
 
 function sanitize(str: unknown): string {
   if (typeof str !== 'string') return '';
-  return str.trim().replace(/[<>]/g, '');
+  return str.trim().replace(/[<>]/g, '').slice(0, 5000);
 }
 
 function isValidEmail(email: string): boolean {
@@ -14,6 +15,8 @@ function isValidEmail(email: string): boolean {
 }
 
 export async function POST(req: NextRequest) {
+  const limited = await rateLimit(req, 'order', 10);
+  if (limited) return limited;
   try {
     const data = await req.json();
 
@@ -109,7 +112,7 @@ export async function POST(req: NextRequest) {
     });
 
   } catch (error: unknown) {
-    const message = error instanceof Error ? error.message : 'Fehler bei der Auftragsübermittlung';
-    return NextResponse.json({ success: false, error: message }, { status: 500 });
+    console.error('order form failed', error);
+    return NextResponse.json({ success: false, error: 'Fehler bei der Auftragsübermittlung' }, { status: 500 });
   }
 }
