@@ -1,5 +1,5 @@
 // src/lib/brands.ts - maker of each product (used by the structured data and the shop filter).
-// Makers, matched on the start of the slug. Unbranded batteries, chargers and small parts get no brand.
+// Makers, matched on the start of the slug. Parts with no known maker get no brand.
 const BRANDS: [string, string][] = [
   ['2026-etm', 'ETM'], ['strike-cycles', 'Strike Cycles'], ['sur-ron', 'Sur-Ron'], ['talaria', 'Talaria'], ['e-ride-pro', 'E Ride Pro'],
   ['stark-varg', 'Stark Future'], ['ktm', 'KTM'], ['segway', 'Segway'], ['zero', 'Zero Motorcycles'], ['79bike', '79Bike'], ['kuberg', 'Kuberg'],
@@ -17,9 +17,24 @@ const BRANDS: [string, string][] = [
   ['powunity', 'PowUnity'], ['supernova', 'Supernova'], ['eufab', 'Eufab'], ['kryptonite', 'Kryptonite'], ['sigma', 'Sigma'], ['burley', 'Burley'],
   ['uebler', 'Uebler'], ['atera', 'Atera'], ['tongsheng', 'Tongsheng'], ['yose', 'Yose Power'], ['fafrees', 'Fafrees'], ['flyer', 'FLYER'], ['cortina', 'Cortina'],
   ['hitway', 'Hitway'], ['duotts', 'DUOTTS'], ['zuendapp', 'Zündapp'], ['veloretti', 'Veloretti'], ['fischer', 'FISCHER'], ['touroll', 'Touroll'],
-  ['samebike', 'Samebike'], ['legend', 'Legend'], ['kayo', 'Kayo'],
+  ['samebike', 'Samebike'], ['legend', 'Legend'], ['kayo', 'Kayo'], ['250w-pedelec-umbausatz', 'Varstrom'],
 ];
 
+// Batteries and chargers from UPP (Unit Pack Power), matched on the whole slug.
+const UPP = new Set([
+  'e-bike-akku-36v-20ah-lg-m50l',
+  'e-bike-akku-48v-20ah-lg-m50l',
+  'e-bike-akku-52v-17-5ah',
+  'akku-60v-28ah-lg-mj1',
+  'e-bike-akku-48v-13ah-unterrohr',
+  'e-bike-ladegeraet-42v-36v',
+  'e-bike-ladegeraet-54-6v-48v',
+  'ladegeraet-84v-72v-xlr',
+  'e-bike-ladegeraet-58-8v-52v-akku',
+  'ladegeraet-67-2v-3a-60v-akku',
+]);
+
 export function brandOf(slug: string): string | undefined {
+  if (UPP.has(slug)) return 'UPP';
   return BRANDS.find(([k]) => slug.startsWith(`${k}-`))?.[1];
 }
