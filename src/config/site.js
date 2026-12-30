@@ -36,10 +36,10 @@ export const CONTACT = {
   emailEncoded: 'support&#64;emoto-europe.com',
   phone: '+49 (0) 89 2154 7890',
   phoneClean: '+498921547890',
-  whatsapp: '+49 176 8923 4510',
-  whatsappClean: '4917689234510',
+  whatsapp: '+31 97 010268415',
+  whatsappClean: '3197010268415',
   telegram: '@EMotoEuropeSupport',
-  signal: '+49 176 8923 4510',
+  signal: '+31 97 010268415',
   address: 'Industriepark Süd 14, 85356 Freising / München, Deutschland',
   hq: 'Freising / München, Bayern, Deutschland',
   country: 'Deutschland',
@@ -85,7 +85,7 @@ export const FORMS = {
 
 export const CHAT = {
   channels: [
-    { type: 'whatsapp', label: 'WhatsApp Fachberatung', value: '+49 176 8923 4510', href: 'https://wa.me/4917689234510?text=Hallo%20E-MOTO%20Europe%2C%20ich%20habe%20eine%20technische%20Frage' },
+    { type: 'whatsapp', label: 'WhatsApp Fachberatung', value: '+31 97 010268415', href: 'https://wa.me/3197010268415?text=Hallo%20E-MOTO%20Europe%2C%20ich%20habe%20eine%20technische%20Frage' },
     { type: 'telegram', label: 'Telegram Support', value: '@EMotoEuropeSupport', href: 'https://t.me/EMotoEuropeSupport' },
     { type: 'phone', label: 'Zentrale München', value: '+49 (0) 89 2154 7890', href: 'tel:+498921547890' },
     { type: 'email', label: 'E-Mail Ticketsystem', value: 'support@emoto-europe.com', href: 'mailto:support@emoto-europe.com' }

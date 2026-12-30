@@ -63,7 +63,7 @@ export function SiteShell({ children, locale, messages }: { children: React.Reac
         {/* Strict TTDSG / DSGVO Cookie Banner */}
         <CookieBanner />
 
-        {/* Real-Time Trustpilot Review Pop-up (Every 60s) */}
+        {/* Real-Time Trustpilot Review Pop-up (every 2 minutes) */}
         <ReviewPopupToast />
 
         {/* Client-side Instant Search Modal */}

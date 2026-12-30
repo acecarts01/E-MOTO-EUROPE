@@ -6,7 +6,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { TRUSTPILOT_REVIEWS, TrustpilotReview } from '@/src/data/reviews';
 import { Star, CheckCircle2, X, ExternalLink, ShieldCheck, Sparkles } from 'lucide-react';
 
-const POPUP_INTERVAL_MS = 60000; // Exactly 60 seconds
+const POPUP_INTERVAL_MS = 120000; // first after 2 minutes, then every 2 minutes
 const DISPLAY_DURATION_MS = 8500; // Visible for 8.5 seconds
 
 export function ReviewPopupToast() {
@@ -47,7 +47,7 @@ export function ReviewPopupToast() {
     displayTimerRef.current = setTimeout(() => {
       if (!isPaused) {
         setIsVisible(false);
-        // Advance to next review for the next 60s trigger
+        // Advance to next review for the next trigger
         setCurrentReviewIndex(prev => (prev + 1) % TRUSTPILOT_REVIEWS.length);
       }
     }, DISPLAY_DURATION_MS);
@@ -58,18 +58,12 @@ export function ReviewPopupToast() {
   }, [showReview]);
 
   useEffect(() => {
-    // Initial entrance after 4 seconds so the user immediately sees social proof
-    const initialDelay = setTimeout(() => {
-      showReviewRef.current();
-    }, 4000);
-
-    // Then recurrent every 60 seconds
+    // The interval gives the first pop-up after 2 minutes too
     intervalTimerRef.current = setInterval(() => {
       showReviewRef.current();
     }, POPUP_INTERVAL_MS);
 
     return () => {
-      clearTimeout(initialDelay);
       if (intervalTimerRef.current) clearInterval(intervalTimerRef.current);
       if (displayTimerRef.current) clearTimeout(displayTimerRef.current);
       if (progressIntervalRef.current) clearInterval(progressIntervalRef.current);

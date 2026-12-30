@@ -33,7 +33,7 @@ const de = {
     cryptoDiscount: "5% Sofortrabatt bei Zahlung mit Krypto (Bitcoin & USDT)",
     freeShipping: "Versandkostenfrei ab 2.000 € für Zubehör & Komponenten innerhalb DE",
     adrSafety: "Gefahrgut-Zertifiziert: Gesetzeskonformer ADR Klasse 9 Versand für Traktionsakkus",
-    whatsappAdvice: "Technische Werkstattberatung per WhatsApp: +49 176 8923 4510"
+    whatsappAdvice: "Technische Werkstattberatung per WhatsApp: +31 97 010268415"
   },
   chat: {
     title: "E-MOTO EUROPE Werkstatt-Concierge",
@@ -573,7 +573,7 @@ const en = {
     cryptoDiscount: "5% Instant Discount with Crypto Payments (Bitcoin & USDT)",
     freeShipping: "Free Parcel Shipping over €2,000 on accessories & parts within DE/EU",
     adrSafety: "ADR Class 9 Certified: Fully compliant hazmat transport for traction batteries",
-    whatsappAdvice: "Live Technical Workshop Advisory via WhatsApp: +49 176 8923 4510"
+    whatsappAdvice: "Live Technical Workshop Advisory via WhatsApp: +31 97 010268415"
   },
   chat: {
     title: "E-MOTO EUROPE Workshop Concierge",
@@ -1135,7 +1135,7 @@ const fr = createDictionary({
     cryptoDiscount: "Remise immédiate de 5% en Cryptomonnaie (Bitcoin & USDT)",
     freeShipping: "Livraison offerte dès 2 000 € pour accessoires & pièces détachées",
     adrSafety: "Certifié ADR Classe 9: Transport de matières dangereuses sécurisé pour batteries",
-    whatsappAdvice: "Conseil technique en direct via WhatsApp: +49 176 8923 4510"
+    whatsappAdvice: "Conseil technique en direct via WhatsApp: +31 97 010268415"
   },
   chat: {
     title: "E-MOTO EUROPE Concierge Atelier",
@@ -1428,7 +1428,7 @@ const it = createDictionary({
     cryptoDiscount: "Sconto immediato del 5% in Criptovaluta (Bitcoin & USDT)",
     freeShipping: "Consegna gratuita da 2.000 € per accessori e ricambi",
     adrSafety: "Certificato ADR Classe 9: Trasporto sicuro di merci pericolose per batterie",
-    whatsappAdvice: "Consulenza tecnica diretta via WhatsApp: +49 176 8923 4510"
+    whatsappAdvice: "Consulenza tecnica diretta via WhatsApp: +31 97 010268415"
   },
   chat: {
     title: "E-MOTO EUROPE Concierge Officina",
@@ -1721,7 +1721,7 @@ const es = createDictionary({
     cryptoDiscount: "Descuento inmediato del 5% en Criptomoneda (Bitcoin & USDT)",
     freeShipping: "Envío gratuito a partir de 2000 € en accesorios y recambios",
     adrSafety: "Certificado ADR Clase 9: Transporte seguro de mercancías peligrosas para baterías",
-    whatsappAdvice: "Asesoramiento técnico directo vía WhatsApp: +49 176 8923 4510"
+    whatsappAdvice: "Asesoramiento técnico directo vía WhatsApp: +31 97 010268415"
   },
   chat: {
     title: "E-MOTO EUROPE Conserje de Taller",
@@ -2014,7 +2014,7 @@ const pt = createDictionary({
     cryptoDiscount: "Desconto imediato de 5% em Criptomoeda (Bitcoin & USDT)",
     freeShipping: "Envio gratuito a partir de 2000 € em acessórios e peças",
     adrSafety: "Certificado ADR Classe 9: Transporte seguro de mercadorias perigosas para baterias",
-    whatsappAdvice: "Aconselhamento técnico direto via WhatsApp: +49 176 8923 4510"
+    whatsappAdvice: "Aconselhamento técnico direto via WhatsApp: +31 97 010268415"
   },
   chat: {
     title: "E-MOTO EUROPE Concierge de Oficina",
@@ -2307,7 +2307,7 @@ const nl = createDictionary({
     cryptoDiscount: "5% Directe korting bij betaling met Crypto (Bitcoin & USDT)",
     freeShipping: "Gratis verzending vanaf 2.000 € voor accessoires & onderdelen binnen DE",
     adrSafety: "Gecertificeerd ADR Klasse 9: Veilig transport van gevaarlijke goederen voor accu's",
-    whatsappAdvice: "Technisch advies via WhatsApp: +49 176 8923 4510"
+    whatsappAdvice: "Technisch advies via WhatsApp: +31 97 010268415"
   },
   chat: {
     title: "E-MOTO EUROPE Werkplaats-Concierge",
@@ -2600,7 +2600,7 @@ const pl = createDictionary({
     cryptoDiscount: "5% Natychmiastowego rabatu przy płatności kryptowalutami (Bitcoin & USDT)",
     freeShipping: "Darmowa wysyłka akcesoriów od 2000 € na terenie Niemiec",
     adrSafety: "Certyfikat ADR Klasa 9: Bezpieczny transport towarów niebezpiecznych dla baterii",
-    whatsappAdvice: "Doradztwo techniczne przez WhatsApp: +49 176 8923 4510"
+    whatsappAdvice: "Doradztwo techniczne przez WhatsApp: +31 97 010268415"
   },
   chat: {
     title: "E-MOTO EUROPE Concierge Warsztatowy",
@@ -2893,7 +2893,7 @@ const cs = createDictionary({
     cryptoDiscount: "Okamžitá sleva 5 % při platbě kryptoměnami (Bitcoin & USDT)",
     freeShipping: "Doprava zdarma od 2 000 € pro příslušenství a díly v rámci Německa",
     adrSafety: "Certifikace ADR Třída 9: Bezpečná přeprava nebezpečného zboží pro baterie",
-    whatsappAdvice: "Technické poradenství přes WhatsApp: +49 176 8923 4510"
+    whatsappAdvice: "Technické poradenství přes WhatsApp: +31 97 010268415"
   },
   chat: {
     title: "E-MOTO EUROPE Servisní Concierge",

@@ -41,7 +41,7 @@
       "type": "skill-md",
       "description": "Reach the E-MOTO EUROPE team with a technical, order or shipping question.",
       "url": "/.well-known/agent-skills/contact/SKILL.md",
-      "digest": "sha256:90a6c98b86803b37c62756d061bf9a76afca54955c59a10831215106072bd2ec"
+      "digest": "sha256:1a359acf0eca6b32d1e21ea07a05e8d998f01326fbae97ea7979427bb8b6b27a"
     }
   ]
 }

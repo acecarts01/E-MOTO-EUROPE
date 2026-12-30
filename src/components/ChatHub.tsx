@@ -1,157 +1,27 @@
 'use client';
 
-import React, { useState } from 'react';
+import React from 'react';
 import { CONTACT, SITE } from '@/src/config/site-client';
 import { useCart } from '@/src/lib/cart-context';
-import {
-  MessageCircle,
-  X,
-  Send,
-  Phone,
-  Mail,
-  Zap,
-  ShieldCheck,
-  Clock
-} from 'lucide-react';
 
+/** Live chat: one floating WhatsApp button, bottom right. A plain link, so no third-party script loads. */
 export function ChatHub() {
-  const [isOpen, setIsOpen] = useState(false);
   const { t } = useCart();
+  const label = t.chat?.whatsappFastLane || 'WhatsApp Werkstatt-Chat';
 
   return (
-    <>
-      {/* Floating Trigger Button */}
-      <div className="fixed bottom-6 right-6 z-40">
-        <button
-          type="button"
-          onClick={() => setIsOpen(!isOpen)}
-          className="flex items-center gap-2.5 px-4 py-3 bg-[#285FE8] hover:bg-[#2459E0] text-white rounded-full shadow-2xl transition-all transform hover:scale-105 font-mono text-xs font-bold border border-white/20 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#2F6BFF]"
-          aria-label={isOpen ? (t.chat?.close || 'Chat-Hub schließen') : (t.chat?.open || 'Werkstatt-Chat öffnen')}
-          aria-expanded={isOpen}
-        >
-          {isOpen ? (
-            <X className="w-5 h-5" />
-          ) : (
-            <>
-              <MessageCircle className="w-5 h-5 fill-current" />
-              <span className="hidden sm:inline">{t.chat?.open || 'Werkstatt-Chat'}</span>
-            </>
-          )}
-        </button>
-      </div>
-
-      {/* Chat Concierge Window */}
-      {isOpen && (
-        <div
-          role="dialog"
-          aria-label={`${SITE.name} Technischer Kundendienst`}
-          className="fixed bottom-20 right-4 sm:right-6 w-80 sm:w-96 bg-[#11131A] border border-white/10 rounded-2xl shadow-2xl z-40 overflow-hidden text-white animate-in fade-in slide-in-from-bottom-4 backdrop-blur-xl"
-        >
-          {/* Header */}
-          <div className="bg-[#171920] p-4 border-b border-white/10 flex items-center justify-between">
-            <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-full bg-[#2F6BFF]/20 border border-[#2F6BFF] flex items-center justify-center text-[#7FA8FF]">
-                <Zap className="w-4 h-4 fill-current" />
-              </div>
-              <div>
-                <h3 className="text-xs font-bold font-mono text-white">{t.chat?.title || `${SITE.name} Werkstatt-Concierge`}</h3>
-                <div className="text-[10px] text-emerald-400 flex items-center gap-1 font-mono">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                  <span>{t.chat?.status || 'Online · München / Freising'}</span>
-                </div>
-              </div>
-            </div>
-            <button
-              type="button"
-              onClick={() => setIsOpen(false)}
-              className="p-1 text-slate-400 hover:text-white rounded"
-              aria-label={t.a11y?.close || 'Close'}
-            >
-              <X className="w-4 h-4" />
-            </button>
-          </div>
-
-          {/* Intro Box */}
-          <div className="p-4 bg-[#0C0E15] border-b border-white/5 text-xs text-slate-300 space-y-2">
-            <p className="leading-snug">
-              {t.chat?.subtitle || `Willkommen bei ${SITE.name}. Haben Sie Fragen zu E-Motos, Hochvolt-Umbausätzen oder StVZO-Zulassungen?`}
-            </p>
-            <div className="flex items-center gap-1.5 text-[11px] text-slate-400 font-mono">
-              <Clock className="w-3.5 h-3.5 text-slate-400" />
-              <span>{t.chat?.availabilityNotice || CONTACT.openingHours}</span>
-            </div>
-          </div>
-
-          {/* Channels List */}
-          <div className="p-4 space-y-2">
-            {/* WhatsApp */}
-            <a
-              href={`https://wa.me/${CONTACT.whatsappClean}?text=${encodeURIComponent((((t as any).ui?.waChat) || 'Hello {shop} workshop, I need advice.').replace('{shop}', SITE.name))}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center justify-between p-3 bg-[#171920] hover:bg-[#202229] border border-white/5 rounded-xl transition-colors group"
-            >
-              <div className="flex items-center gap-3">
-                <div className="w-7 h-7 rounded-full bg-emerald-600/20 text-emerald-400 flex items-center justify-center">
-                  <MessageCircle className="w-4 h-4" />
-                </div>
-                <div>
-                  <div className="text-xs font-bold text-white group-hover:text-emerald-400 transition-colors">
-                    {t.chat?.whatsappFastLane || 'WhatsApp Werkstatt-Chat'}
-                  </div>
-                  <div className="text-[11px] text-slate-400 font-mono">{CONTACT.whatsapp}</div>
-                </div>
-              </div>
-              <Send className="w-3.5 h-3.5 text-slate-400 group-hover:text-white transition-colors" />
-            </a>
-
-            {/* Phone */}
-            <a
-              href={`tel:${CONTACT.phoneClean}`}
-              className="flex items-center justify-between p-3 bg-[#171920] hover:bg-[#202229] border border-white/5 rounded-xl transition-colors group"
-            >
-              <div className="flex items-center gap-3">
-                <div className="w-7 h-7 rounded-full bg-[#2F6BFF]/20 text-[#7FA8FF] flex items-center justify-center">
-                  <Phone className="w-4 h-4" />
-                </div>
-                <div>
-                  <div className="text-xs font-bold text-white group-hover:text-[#7FA8FF] transition-colors">
-                    {t.chat?.phoneDirect || 'Telefonische Fachberatung'}
-                  </div>
-                  <div className="text-[11px] text-slate-400 font-mono">{CONTACT.phone}</div>
-                </div>
-              </div>
-              <Send className="w-3.5 h-3.5 text-slate-400 group-hover:text-white transition-colors" />
-            </a>
-
-            {/* Email */}
-            <a
-              href={`mailto:${CONTACT.email}`}
-              className="flex items-center justify-between p-3 bg-[#171920] hover:bg-[#202229] border border-white/5 rounded-xl transition-colors group"
-            >
-              <div className="flex items-center gap-3">
-                <div className="w-7 h-7 rounded-full bg-slate-600/20 text-slate-300 flex items-center justify-center">
-                  <Mail className="w-4 h-4" />
-                </div>
-                <div>
-                  <div className="text-xs font-bold text-white group-hover:text-slate-200 transition-colors">
-                    {t.chat?.emailTickets || 'Ticketsystem & E-Mail'}
-                  </div>
-                  <div className="text-[11px] text-slate-400 font-mono">{CONTACT.email}</div>
-                </div>
-              </div>
-              <Send className="w-3.5 h-3.5 text-slate-400 group-hover:text-white transition-colors" />
-            </a>
-          </div>
-
-          {/* Privacy Footnote */}
-          <div className="p-3 bg-[#0C0E15] border-t border-white/5 text-[10px] text-slate-400 text-center font-mono flex items-center justify-center gap-1">
-            <ShieldCheck className="w-3.5 h-3.5 text-emerald-500" />
-            <span>100% DSGVO-konform ohne Third-Party Tracking</span>
-          </div>
-
-        </div>
-      )}
-    </>
+    <a
+      href={`https://wa.me/${CONTACT.whatsappClean}?text=${encodeURIComponent((((t as any).ui?.waChat) || 'Hello {shop} workshop, I need advice.').replace('{shop}', SITE.name))}`}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={label}
+      title={label}
+      className="fixed bottom-6 right-4 sm:right-6 z-40 flex items-center justify-center w-14 h-14 rounded-full bg-[#25D366] text-[#08210F] shadow-2xl transition-transform hover:scale-105 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#25D366]"
+    >
+      <svg viewBox="0 0 24 24" className="w-7 h-7" fill="currentColor" aria-hidden="true">
+        <path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.98L2 22l5.16-1.5A9.94 9.94 0 1 0 12.04 2Zm0 1.8a8.13 8.13 0 1 1-4.15 15.12l-.3-.18-3.06.9.92-2.98-.2-.31A8.13 8.13 0 0 1 12.04 3.8Zm-3.1 3.9c-.17 0-.45.06-.68.32-.24.26-.9.88-.9 2.14s.92 2.49 1.05 2.66c.13.17 1.78 2.85 4.4 3.88 2.18.86 2.62.69 3.1.65.47-.05 1.52-.62 1.74-1.22.21-.6.21-1.11.15-1.22-.07-.11-.24-.17-.5-.3l-1.73-.85c-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.08-1.28a7.8 7.8 0 0 1-1.44-1.79c-.15-.26-.02-.4.11-.53l.39-.45c.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45l-.79-1.9c-.2-.5-.42-.43-.58-.44h-.52Z" />
+      </svg>
+      <span className="sr-only">{label} {SITE.name}</span>
+    </a>
   );
 }
