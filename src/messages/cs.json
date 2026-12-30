@@ -7838,6 +7838,287 @@
         ]
       },
       "metaTitle": "Koupit Kayo eC2i-TXE s homologací L3e-A1"
+    },
+    {
+      "slug": "bosch-purion-200",
+      "name": "Displej s ovládací jednotkou Bosch Purion 200 (BRC3800)",
+      "shortDescription": "Kompaktní displej a ovladač na levou stranu řídítek, barevný TFT 1,6 palce, pro Bosch smart system.",
+      "description": "Bosch Purion 200 (BRC3800) spojuje displej a ovládání elektrokola do jedné malé jednotky na levé straně řídítek. Místo obrazovky uprostřed a zvláštního ovladače u gripu máte jediné tělo ve tvaru písmene L, které sedí tam, kde vám stejně leží palec. Je určen jezdcům, kteří mají rádi čisté řídítka a chtějí vidět to podstatné bez velkého displeje před sebou.\n\n## Hlavní technické údaje\n- Obrazovka: barevný TFT 1,6 palce, 320 x 160 px\n- Tvar: tělo ve tvaru L\n- Montáž: levá strana řídítek, objímka 22,2 mm\n- Vyrovnávací baterie: 75 mAh, dobíjená z akumulátoru kola\n- Port: USB-C pro diagnostiku\n- Stupeň krytí: IP55\n- Nastavení: v aplikaci eBike Flow\n- Systém: výhradně Bosch smart system\n\n## Jak poslouží v běžném provozu\nBěhem jízdy je jednotka vaším spojením s pohonem. Barevnou obrazovku čtete a tlačítka ovládáte na jednom místě, takže ruce mohou zůstat u gripů. Displej je záměrně malý, a na řídítkách tak zbývá prostor pro zvonek, světlo nebo držák telefonu.\n\nVestavěná vyrovnávací baterie 75 mAh se dobíjí z akumulátoru elektrokola, takže k ní nepotřebujete žádnou zvláštní nabíječku. Je dobré vědět, k čemu slouží zdířka USB-C: jde o diagnostický port. Telefon z něj nenabijete, na delší výlety proto počítejte s jiným zdrojem energie.\n\nOsobní nastavení upravíte v aplikaci eBike Flow. Tam si chování systému přizpůsobíte svým zvyklostem.\n\n## Co ověřit před objednávkou\nTo nejdůležitější hned na začátku: Purion 200 funguje pouze s Bosch smart system. Není to univerzální displej pro elektrokola a ke kolům s jiným systémem se nehodí. Pokud si nejste jistí, jakou generaci vaše kolo má, podívejte se do dokumentace nebo se zeptejte prodejce ještě před objednáním.\n\nPotom zkontrolujte řídítka. Objímka je určena pro průměr 22,2 mm v místě na levé straně, kde bude jednotka sedět. Ověřte, že vedle gripu je dost volného místa a že brzdová páka a řazení nechávají prostor pro tělo jednotky.\n\nPři dodatečné montáži, tedy pokud neměníte stejný model za stejný, musí jednotku nakonfigurovat prodejce pomocí nástroje Bosch DiagnosticTool. Samotné přišroubování objímky nestačí, naplánujte si proto rovnou návštěvu servisu.\n\n## Montáž a péče\nV balení najdete jednotku, pryžovou podložku objímky, šroub objímky a návod. Před montáží si návod přečtěte, vložte pryž pod objímku, jednotku nastavte tak, abyste na ni pohodlně dosáhli, a šroub utáhněte podle pokynů. U dodatečné montáže dokončí nastavení prodejce.\n\nKrytí IP55 vyjadřuje odolnost proti prachu a tryskající vodě v rozsahu této třídy. Obrazovku otírejte měkkým, mírně vlhkým hadříkem, nepoužívejte agresivní čisticí prostředky a nemiřte na jednotku silným proudem vody. Diagnostický port nechávejte zavřený, když ho nepoužíváte.\n\n## Doprava a platba\nE-MOTO Europe posílá Purion 200 balíkovou přepravou do Německa, všech 27 států EU, Švýcarska a Velké Británie. Doprava zdarma platí od 199 € u drobných dílů a příslušenství. Zaplatit můžete převodem SEPA, přes Klarna, iDEAL nebo BLIK, případně v Bitcoinu či USDT se slevou 5 %. Před potvrzením objednávky si ještě jednou ověřte, že vaše kolo má Bosch smart system a že prodejce může v případě dodatečné montáže provést konfiguraci.",
+      "legalNotice": "Údaje výrobce se mohou lišit podle verze a modelového roku.",
+      "specs": {
+        "compatibility": "pouze Bosch smart system; objímka 22,2 mm",
+        "features": "barevný TFT 1,6 palce, 320 x 160 px; IP55; diagnostický port USB-C; nastavení v aplikaci eBike Flow",
+        "usage": "montáž na levou stranu řídítek, displej a ovládání v jednom",
+        "capacity": "vyrovnávací baterie 75 mAh, dobíjená z akumulátoru elektrokola"
+      },
+      "keywords": {
+        "primary": "bosch purion 200",
+        "secondary": [],
+        "tags": [
+          "koupit bosch purion 200",
+          "bosch purion 200 cena",
+          "bosch purion 200 e-shop",
+          "bosch purion 200 akce",
+          "objednat bosch purion 200",
+          "bosch purion 200 originál",
+          "bosch purion 200 online"
+        ]
+      },
+      "metaTitle": "Koupit Bosch Purion 200 (BRC3800) | E-MOTO Europe"
+    },
+    {
+      "slug": "bosch-kiox-300",
+      "name": "Displej Bosch Kiox 300 (BHU3600)",
+      "shortDescription": "Lehký barevný displej 2 palce pro Bosch smart system, cca 32 g, ovládání přes LED Remote či System Controller.",
+      "description": "Bosch Kiox 300 (BHU3600) je malý a lehký barevný displej pro elektrokola s Bosch smart system. Váží přibližně 32 g a měří 48 x 66 x 15 mm, takže řídítka téměř nezatíží, a přitom nabízí plnohodnotnou barevnou obrazovku, na kterou stačí krátce pohlédnout. Černé provedení působí na kole nenápadně.\n\n## Hlavní technické údaje\n- Obrazovka: barevný TFT LCD 2,0 palce, 240 x 320 px\n- Jas: nastavitelný\n- Rozměry: 48 x 66 x 15 mm\n- Hmotnost: přibližně 32 g\n- Barva: černá\n- Stupeň krytí: IP54\n- Provozní teplota: -5 až +40 °C\n- Skladovací teplota: +10 až +40 °C\n- Připojení: po kabelu\n- Ovládání: LED Remote nebo System Controller\n- Systém: výhradně Bosch smart system\n\n## Jak poslouží v běžném provozu\nKiox 300 je na čtení, ne na mačkání. Ovládáte ho pomocí LED Remote nebo System Controller, který patří k vaší sestavě smart system, a výsledek vidíte na displeji. Ruce tak zůstávají na řídítkách a informace zkontrolujete pouhým pohledem.\n\nObrazovka na výšku, s více pixely svisle než vodorovně, umožňuje řadit hodnoty pohodlně pod sebe. Jas lze upravit podle ostrého poledního slunce i šera při cestě z práce. Protože je displej připojen kabelem a využívá soustavu kola, nemusíte doma hlídat další drobnost.\n\nKomu se zdá obrazovka integrovaná v ovladači příliš malá, ale velký panel nechce, pro toho je velikost 2,0 palce rozumná střední cesta.\n\n## Co ověřit před objednávkou\nZačněte pohonem. Kiox 300 je určen jen pro Bosch smart system. Elektrokolo s jinou generací Bosch nebo s motorem jiné značky se k němu nehodí.\n\nDále zkontrolujte ovládání. K obsluze potřebujete LED Remote nebo System Controller, ujistěte se tedy, že jeden z nich na kole máte.\n\nNakonec držák. Před objednávkou zjistěte, jaký držák displeje vaše kolo má, protože držák není uveden jako součást balení. Máte-li pochybnosti, ukažte prodejci fotku svých řídítek. Ověřte také, že k držáku vede potřebný kabel, protože spojení je drátové.\n\n## Montáž a péče\nDisplej nasaďte do odpovídajícího držáku a kabelové připojení proveďte podle návodu výrobce. Pokud kolo potřebuje nový držák nebo kabel, svěřte práci servisu, aby bylo vedení i nastavení v pořádku.\n\nDbejte na teplotní rozsahy. Displej má pracovat od -5 do +40 °C a skladovat se od +10 do +40 °C. Myslete na to, když v zimě parkujete venku nebo necháváte kolo v rozpáleném autě. Krytí IP54 znamená ochranu proti prachu a stříkající vodě v rozsahu této třídy, nikoli proti ponoření, proto ho nemyjte tlakovou myčkou. Obrazovku čistěte měkkým hadříkem.\n\n## Doprava a platba\nKiox 300 posíláme balíkovou přepravou po Německu, do všech zemí EU-27, do Švýcarska a Velké Británie. Dopravu máte zdarma od 199 € u drobných dílů a příslušenství, takže sloučení více položek do jedné objednávky může k této částce pomoci. Platit lze převodem SEPA, přes Klarna, iDEAL nebo BLIK a také v Bitcoinu či USDT se slevou 5 %. Nejprve zkontrolujte držák a ovladač, pak můžete objednat s klidem.",
+      "legalNotice": "Údaje výrobce se mohou lišit podle verze a modelového roku.",
+      "specs": {
+        "weight": "cca 32 g",
+        "compatibility": "pouze Bosch smart system; ovládání přes LED Remote nebo System Controller",
+        "features": "barevný TFT LCD 2,0 palce, 240 x 320 px; nastavitelný jas; IP54",
+        "usage": "drátový displej na řídítka; provoz od -5 do +40 °C"
+      },
+      "keywords": {
+        "primary": "bosch kiox 300",
+        "secondary": [],
+        "tags": [
+          "koupit bosch kiox 300",
+          "bosch kiox 300 cena",
+          "bosch kiox 300 e-shop",
+          "bosch kiox 300 akce",
+          "objednat bosch kiox 300",
+          "bosch kiox 300 originál",
+          "bosch kiox 300 online"
+        ]
+      },
+      "metaTitle": "Koupit displej Bosch Kiox 300 | E-MOTO Europe"
+    },
+    {
+      "slug": "bosch-intuvia-100",
+      "name": "Displej Bosch Intuvia 100 (BHU3200)",
+      "shortDescription": "Přehledný černobílý displej 2,5 palce pro Bosch smart system, baterie CR2450 a Bluetooth LE.",
+      "description": "Bosch Intuvia 100 (BHU3200) je jednoduchý černobílý displej pro Bosch smart system. Osloví ty, kdo dávají přednost klidnému a srozumitelnému zobrazení před barevnou obrazovkou. S úhlopříčkou 2,5 palce a hmotností 63 g se dobře čte a řídítka nezahltí.\n\n## Hlavní technické údaje\n- Obrazovka: černobílá 2,5 palce, 100 x 25 px\n- Rozměry: 64 x 74 x 18 mm\n- Hmotnost: 63 g\n- Napájení: knoflíková baterie CR2450\n- Bezdrátové spojení: Bluetooth 5.0 LE\n- Ovládání: LED Remote nebo System Controller, Mini Remote volitelně\n- Podpora aplikace: Android 7.1 a novější, iOS 14.0 a novější\n- Systém: výhradně Bosch smart system\n- Obsah balení: displej\n\n## Jak poslouží v běžném provozu\nIntuvia 100 sází na prostotu. Jednobarevná obrazovka ukazuje údaje bez barev a ozdob, které by odváděly pozornost, což ocení dojíždějící i cykloturisté. Systém obsluhujete pomocí LED Remote nebo System Controller a podle chuti můžete doplnit Mini Remote, není to však nutné.\n\nDisplej napájí baterie CR2450. Jde o běžný formát knoflíkového článku a znamená to, že zařízení má vlastní malý zdroj energie. Mít doma náhradní kus je praktický zvyk, díky němuž vás před delším výletem nic nezaskočí.\n\nBezdrátové spojení zajišťuje Bluetooth 5.0 LE. Pro práci s aplikací potřebujete telefon s Androidem 7.1 nebo novějším, případně s iOS 14.0 nebo novějším, vyplatí se proto zkontrolovat verzi systému ve svém telefonu.\n\n## Co ověřit před objednávkou\nTento displej patří pouze k Bosch smart system. Není určen pro jiné generace Bosch ani pro pohony jiných značek. Systém svého elektrokola si potvrďte v dokladech nebo u prodejce.\n\nZkontrolujte, že máte vhodný ovladač: LED Remote nebo System Controller. Mini Remote je jen doplněk navíc.\n\nVšimněte si obsahu balení. Dodává se samotný displej. Pokud na řídítkách ještě nemáte odpovídající držák nebo potřebujete další montážní díly, zajistěte je před objednávkou zvlášť. Nakonec ověřte, že váš telefon splňuje uvedené minimální verze operačního systému.\n\n## Montáž a péče\nDisplej namontujte podle pokynů výrobce, a pokud má smart system rozpoznat novou součást nebo si nejste jistí držákem, požádejte o pomoc servis. Baterii CR2450 vkládejte a vyměňujte podle návodu a hlídejte polaritu.\n\nKryt i obrazovku otírejte měkkým, lehce navlhčeným hadříkem. Nepoužívejte rozpouštědla a nestříkejte na displej silným proudem vody. Při dlouhém odstavení kola je nejlepší suché místo uvnitř. Vybité knoflíkové baterie odevzdejte na sběrné místo, nepatří do komunálního odpadu, a uchovávejte je mimo dosah dětí.\n\n## Doprava a platba\nE-MOTO Europe doručuje balíky do Německa, všech států EU-27, Švýcarska a Velké Británie. Doprava zdarma začíná na 199 € u drobných dílů a příslušenství. K úhradě zvolte převod SEPA, Klarna, iDEAL, BLIK, nebo Bitcoin a USDT se slevou 5 %. Intuvia 100 je rozumná volba, když chcete čitelný a nekomplikovaný displej, vaše kolo má Bosch smart system a odpovídající ovládání.",
+      "legalNotice": "Údaje výrobce se mohou lišit podle verze a modelového roku.",
+      "specs": {
+        "weight": "63 g",
+        "compatibility": "pouze Bosch smart system; LED Remote nebo System Controller; Mini Remote volitelně",
+        "features": "černobílý displej 2,5 palce; Bluetooth 5.0 LE; podpora aplikace: Android 7.1+ a iOS 14.0+",
+        "usage": "displej na řídítka pro každodenní ježdění",
+        "capacity": "napájení knoflíkovou baterií CR2450"
+      },
+      "keywords": {
+        "primary": "displej bosch intuvia",
+        "secondary": [],
+        "tags": [
+          "bosch intuvia 100",
+          "koupit bosch intuvia 100",
+          "bosch intuvia 100 cena",
+          "bosch intuvia 100 e-shop",
+          "bosch intuvia 100 akce",
+          "objednat bosch intuvia 100",
+          "bosch intuvia 100 originál"
+        ]
+      },
+      "metaTitle": "Koupit Bosch Intuvia 100 (BHU3200) | E-MOTO Europe"
+    },
+    {
+      "slug": "garmin-edge-explore-2",
+      "name": "GPS cyklocomputer Garmin Edge Explore 2",
+      "shortDescription": "GPS cyklocomputer s 3palcovým dotykovým displejem, IPX7, až 16 h výdrže, 16 GB, Bluetooth, ANT+ a Wi-Fi.",
+      "description": "Garmin Edge Explore 2 je cyklistický GPS počítač s 3palcovým dotykovým displejem pro jezdce, kteří chtějí vědět, kde jsou a co mají za sebou. Jde o samostatné zařízení s vlastní baterií a satelitním přijímačem, takže ho můžete používat na elektrokole i na běžném kole bez vazby na konkrétní pohon.\n\n## Hlavní technické údaje\n- Obrazovka: dotyková 3 palce, 240 x 400 px\n- Rozměry: 106,1 x 55,7 x 20,6 mm\n- Hmotnost: přibližně 104 g\n- Výdrž baterie: až 16 h, v úsporném režimu až 24 h\n- Stupeň krytí: IPX7\n- Úložiště: 16 GB\n- Satelitní systémy: GPS, GLONASS, Galileo\n- Senzor: barometrický výškoměr\n- Konektivita: Bluetooth, ANT+, Wi-Fi\n\n## Jak poslouží v běžném provozu\nVelký dotykový displej je hlavním důvodem, proč dát tomuto přístroji přednost před drobným tachometrem s tlačítky. Tři palce dávají údajům z jízdy víc prostoru a to, co potřebujete, vybíráte přímo prstem.\n\nPolohu určují tři satelitní systémy: GPS, GLONASS a Galileo. Barometrický výškoměr sleduje změny nadmořské výšky podle tlaku vzduchu, což se hodí na kopcovitých trasách. Úložiště 16 GB poskytuje dostatek místa pro data.\n\nUdávaná výdrž je až 16 hodin, v úsporném režimu až 24 hodin. Berte obě čísla jako horní hodnoty: jas displeje, teplota i používané funkce ovlivňují, jak dlouho nabití vydrží. Na vícedenní výpravě počítejte s dobíjením mezi etapami.\n\nBluetooth, ANT+ a Wi-Fi nabízejí tři cesty bezdrátového propojení s dalším vybavením. Co která z nich umí, popisuje dokumentace Garmin.\n\n## Co ověřit před objednávkou\nPromyslete si místo na řídítkách. Přístroj měří 106,1 x 55,7 x 20,6 mm, potřebuje tedy volný prostor u představce nebo před řídítky, kde nebude kolidovat s displejem elektrokola, světlem ani kabely.\n\nChcete-li připojovat senzory, telefon nebo jiná zařízení, ověřte předem, že používají standard, který Edge Explore 2 nabízí, a že je Garmin uvádí jako podporované. Samotný společný rádiový standard ještě nezaručuje všechny funkce.\n\nZvažte také způsob uchycení a to, jaké montážní díly budou vaše řídítka nebo představec vyžadovat.\n\n## Montáž a péče\nPřed první jízdou přístroj plně nabijte a projděte nastavení podle pokynů Garmin. Držák pevně upevněte a zkontrolujte, že na displej z jezdecké pozice dobře vidíte a že se řídítka volně otáčejí, aniž by za něco tahala.\n\nKrytí IPX7 se týká ochrany proti krátkodobému ponoření za stanovených zkušebních podmínek, přeháňka tedy do tohoto rozsahu spadá. Přesto bláto smývejte šetrně, před připojením kabelu osušte nabíjecí port a dotykovou plochu otírejte měkkým hadříkem. Zařízení uchovávejte v suchu a nevystavujte ho dlouho silnému žáru.\n\n## Doprava a platba\nEdge Explore 2 zasíláme balíkovou přepravou do Německa, zemí EU-27, Švýcarska a Velké Británie. Od 199 € posíláme drobné díly a příslušenství zdarma. Objednávku uhradíte převodem SEPA, přes Klarna, iDEAL nebo BLIK. Za platbu v Bitcoinu či USDT získáte slevu 5 %. Po tomto modelu sáhněte, pokud vašemu stylu jízdy vyhovuje velký displej, tři satelitní systémy a měření výšky.",
+      "legalNotice": "Údaje výrobce se mohou lišit podle verze a modelového roku.",
+      "specs": {
+        "weight": "cca 104 g",
+        "compatibility": "Bluetooth, ANT+, Wi-Fi",
+        "features": "dotykový displej 3 palce, 240 x 400 px; GPS, GLONASS, Galileo; barometrický výškoměr; IPX7",
+        "usage": "cykloturistika a každodenní jízda",
+        "capacity": "úložiště 16 GB; výdrž až 16 h, v úsporném režimu 24 h"
+      },
+      "keywords": {
+        "primary": "garmin edge explore 2",
+        "secondary": [],
+        "tags": [
+          "koupit garmin edge explore 2",
+          "garmin edge explore 2 cena",
+          "garmin edge explore 2 e-shop",
+          "garmin edge explore 2 akce",
+          "objednat garmin edge explore 2",
+          "garmin edge explore 2 originál",
+          "garmin edge explore 2 online"
+        ]
+      },
+      "metaTitle": "Koupit Garmin Edge Explore 2 GPS | E-MOTO Europe"
+    },
+    {
+      "slug": "abus-bordo-6000k-90",
+      "name": "Skládací zámek Abus Bordo 6000K/90 s držákem SH",
+      "shortDescription": "Skládací zámek 90 cm, vložka XPlus, ocelové segmenty 5 mm, držák SH a 2 klíče. Stupeň 10 z 15.",
+      "description": "Abus Bordo 6000K/90 je skládací zámek, který spojuje užitečnou délku s tvarem snadným k uložení. Po rozložení obejme 90 cm spojených segmentů rám i pevný předmět. Po složení zámek zasunete do držáku SH na rámu a je připraven na další zastávku.\n\n## Hlavní technické údaje\n- Typ: skládací zámek na klíč\n- Délka: 90 cm\n- Vložka: ABUS XPlus\n- Segmenty: ocel 5 mm se silikonovým potahem\n- Stupeň bezpečnosti ABUS: 10 z 15\n- Hmotnost: přibližně 1,3 kg\n- Barva: černá\n- V balení: rámový držák SH a 2 klíče\n\n## Jak poslouží v běžném provozu\nSkládací zámek stojí někde mezi lankem a pevným třmenem. Díky kloubům se ocelové díly přizpůsobí i nepravidelným tvarům, takže rám často připnete ke stojanu nebo sloupku, kolem něhož by malý třmen neprošel. Silikonový potah chrání lak v místech, kde se zámek kola dotýká.\n\nZamykání obstarává vložka ABUS XPlus. Dostanete dva klíče: jeden noste s sebou a druhý uložte doma na bezpečném místě, odděleně od kola.\n\nABUS tento model hodnotí stupněm 10 na své patnáctistupňové stupnici. Jde o vnitřní klasifikaci výrobce, která pomáhá porovnat zámky této značky mezi sebou. Žádný zámek krádež nevyloučí, takže záleží stejně na tom, kde a jak kolo zamknete.\n\nHmotnost kolem 1,3 kg pocítíte, ale díky držáku na rámu ji nemusíte nosit na zádech.\n\n## Co ověřit před objednávkou\nMěřte dřív, než koupíte. Vzpomeňte si na místa, kde obvykle parkujete, a zvažte, zda 90 cm stačí na protažení rámem a kolem stojanu, ideálně i se zachycením kola.\n\nPotom na rámu najděte místo, kde držák SH se složeným zámkem nebude překážet kolenům, klikám, košíku na lahev, akumulátoru ani dílům odpružení. Rámy se širokými nebo neobvyklými trubkami a malé velikosti si zaslouží pozornou kontrolu.\n\nVyžaduje-li vaše pojišťovna zámek určité úrovně, porovnejte tento požadavek s dokumentací výrobku ještě před objednáním.\n\n## Montáž a péče\nDržák SH upevněte podle přiloženého návodu, rovnoměrně ho dotáhněte a projeďte krátké zkušební kolečko, abyste zjistili, že nic nedrnčí ani nepřekáží. Upevnění občas zkontrolujte.\n\nPři zamykání provlékněte segmenty rámem a kolem pevného předmětu ukotveného v zemi. Pokud to jde, nenechávejte zámek ležet na chodníku. Z kloubů i klíčové dírky odstraňujte nečistoty a mazivo na vložky používejte střídmě. Údaje o klíči si poznamenejte podle doporučení výrobce, abyste věděli, jak objednat náhradní.\n\n## Doprava a platba\nZámek posíláme balíkovou přepravou do Německa, všech států EU-27, Švýcarska a Velké Británie. Drobné díly a příslušenství od 199 € doručujeme zdarma, takže se může vyplatit přidat do košíku další věci. Přijímáme převod SEPA, Klarna, iDEAL, BLIK a se slevou 5 % také Bitcoin a USDT. Objednejte, pokud chcete zámek o délce 90 cm, který jezdí s vámi na rámu.",
+      "legalNotice": "Údaje výrobce se mohou lišit podle verze a modelového roku.",
+      "specs": {
+        "weight": "cca 1,3 kg",
+        "compatibility": "rámový držák SH v balení",
+        "features": "vložka na klíč ABUS XPlus; stupeň bezpečnosti ABUS 10 z 15; 2 klíče",
+        "material": "ocelové segmenty 5 mm se silikonovým potahem",
+        "usage": "zamykání kol a elektrokol k pevnému předmětu",
+        "capacity": "délka 90 cm"
+      },
+      "keywords": {
+        "primary": "abus bordo 6000k",
+        "secondary": [],
+        "tags": [
+          "koupit abus bordo 6000k",
+          "abus bordo 6000k cena",
+          "abus bordo 6000k e-shop",
+          "abus bordo 6000k akce",
+          "objednat abus bordo 6000k",
+          "abus bordo 6000k originál",
+          "abus bordo 6000k online"
+        ]
+      },
+      "metaTitle": "Koupit zámek Abus Bordo 6000K/90 | E-MOTO Europe"
+    },
+    {
+      "slug": "thule-easyfold-3",
+      "name": "Nosič kol na tažné zařízení Thule EasyFold 3 pro 2 kola (944100)",
+      "shortDescription": "Skládací nosič na tažné zařízení pro 2 kola do 30 kg, zástrčka 13 pin, integrovaná světla, rameno na jednu ruku.",
+      "description": "Thule EasyFold 3 (944100) je nosič na tažné zařízení pro dvě kola, který po použití složíte do kompaktního celku. Nosnost 30 kg na kolo a 60 kg celkem umožňuje převážet i dvě elektrokola, pokud se do těchto limitů vejdou. Vyrábí se v Polsku.\n\n## Hlavní technické údaje\n- Počet kol: 2\n- Zatížení: max. 30 kg na kolo, celkem 60 kg\n- Rozvor: max. 1350 mm\n- Průměr rámových trubek: 20-90 mm\n- Velikost kol: 16-32 palců\n- Šířka pláště: do 3 palců, do 5 palců s prodlouženými popruhy (nejsou v balení)\n- Rozestup kol: 25 cm\n- Zástrčka: 13pinová\n- Hmotnost: 18,2 kg\n- Složený: 31 x 70 x 81 cm\n- Rozložený: 126 x 70 x 81 cm\n\n## Jak poslouží v běžném provozu\nKola jedou za vozem, ne na střeše, kam by se těžké elektrokolo zvedalo jen s námahou. Rameno ovládané jednou rukou pomáhá kolo uchytit a zajistit, zatímco druhou držíte rám. Integrovaná světla se připojují 13pinovou zástrčkou, takže zadní část auta zůstává osvětlená.\n\nRozestup 25 cm nechává prostor pro řídítka a pedály. Po cestě nosič složíte na 31 x 70 x 81 cm, a proto se do garáže nebo kufru ukládá mnohem snáze než pevná konstrukce.\n\n## Co ověřit před objednávkou\nNejdřív auto. Tažné zařízení má vlastní povolené svislé zatížení, které musí pokrýt nosič i s koly. Při hmotnosti 18,2 kg a plných 60 kg kol to dělá 78,2 kg. Hodnotu hledejte na štítku tažného zařízení nebo v dokladech k vozidlu.\n\nVůz také potřebuje 13pinovou zásuvku, případně řešení, které dílna potvrdí jako vhodné.\n\nPak změřte kola. Každé zvažte v podobě, v jaké pojede, ideálně bez akumulátoru a doplňků, pokud je lze sejmout. Rozvor porovnejte s limitem 1350 mm, ověřte, že uchopovaná trubka má 20 až 90 mm, a potvrďte rozměry kol i plášťů. Fatbike s plášti nad 3 palce vyžaduje prodloužené popruhy, které je třeba pořídit zvlášť.\n\n## Montáž a péče\nPřed prvním použitím si přečtěte návod. Nosič upevněte na kouli, zapojte zástrčku a vyzkoušejte všechna světla. Těžší kolo dejte blíž k autu, zajistěte ramena i popruhy kol a každým kolem zatřeste. Po několika kilometrech zastavte a upevnění znovu zkontrolujte. Dodržujte pokyny k rychlosti uvedené v návodu.\n\nPo jízdě v dešti nebo po solených silnicích nosič opláchněte a osušte, kontakty zástrčky udržujte čisté a popruhy před další cestou prohlédněte. Zvedejte ho opatrně, 18,2 kg není málo.\n\n## Doprava a platba\nE-MOTO Europe posílá balíky do Německa, celé EU-27, Švýcarska a Velké Británie. Hranice 199 € pro dopravu zdarma se vztahuje na drobné díly a příslušenství. Zaplatit lze převodem SEPA, přes Klarna, iDEAL nebo BLIK, případně v Bitcoinu či USDT se slevou 5 %. Před objednáním si potvrďte nosnost tažného zařízení a rozměry kol.",
+      "legalNotice": "Údaje výrobce se mohou lišit podle verze a modelového roku.",
+      "specs": {
+        "weight": "18,2 kg",
+        "compatibility": "tažné zařízení; 13 pin; kola 16-32 palců; trubky 20-90 mm; rozvor do 1350 mm",
+        "features": "skládací konstrukce; rameno ovládané jednou rukou; integrovaná světla; 25 cm mezi koly",
+        "usage": "převoz dvou kol či elektrokol na tažném zařízení",
+        "capacity": "2 kola, max. 30 kg na kolo, celkem 60 kg"
+      },
+      "keywords": {
+        "primary": "thule easyfold 3",
+        "secondary": [],
+        "tags": [
+          "koupit thule easyfold 3",
+          "thule easyfold 3 cena",
+          "thule easyfold 3 e-shop",
+          "thule easyfold 3 akce",
+          "objednat thule easyfold 3",
+          "thule easyfold 3 originál",
+          "thule easyfold 3 online"
+        ]
+      },
+      "metaTitle": "Koupit nosič Thule EasyFold 3 944100 | E-MOTO Europe"
+    },
+    {
+      "slug": "thule-epos-2",
+      "name": "Nosič kol na tažné zařízení Thule Epos 2bike 13pin, černý",
+      "shortDescription": "Sklopný nosič na tažné zařízení pro 2 kola do 30 kg, 13 pin, zámky v balení, 17,3 kg.",
+      "description": "Thule Epos 2bike 13pin v černé barvě je nosič na tažné zařízení pro dvě kola o hmotnosti až 30 kg každé. K jeho nejpraktičtějším vlastnostem patří sklápění: nosič nakloníte i s upevněnými koly a kufr stále otevřete. Zámky jsou součástí balení a vyrábí se v Polsku.\n\n## Hlavní technické údaje\n- Počet kol: 2\n- Zatížení: max. 30 kg na kolo, celkem 60 kg\n- Rozvor: max. 1350 mm\n- Průměr rámových trubek: 20-90 mm\n- Rozestup kol: 25 cm\n- Velikost kol: 16-32 palců\n- Šířka pláště: do 3 palců, do 5 palců s přídavným doplňkem\n- Zástrčka: 13pinová\n- Hmotnost: 17,3 kg\n- Složený: 69 x 27 x 73 cm\n- Rozložený: 69 x 126 x 22 cm\n- Zámky: v balení\n\n## Jak poslouží v běžném provozu\nBalení na dovolenou málokdy proběhne ve správném pořadí. Epos se sklopí i naložený, takže se dostanete k zapomenuté bundě, tašce se svačinou nebo psímu vodítku, aniž byste sundávali obě kola. Než dveře kufru otevřete naplno, ujistěte se, že o sklopený nosič nezavadí, hlavně u vysokých nebo širokých pátých dveří.\n\nPřiložené zámky přidávají vrstvu ochrany během zastávky na kávu. Zloděje mohou odradit, ale zárukou nejsou, proto drahá kola nenechávejte dlouho bez dozoru.\n\nPo návratu nosič složíte na 69 x 27 x 73 cm. V tak štíhlé podobě se opře o stěnu garáže nebo se vejde do kouta ve sklepě.\n\n## Co ověřit před objednávkou\nZjistěte povolené zatížení tažného zařízení. Nosič váží 17,3 kg, takže se dvěma koly o maximální hmotnosti vychází celkem 77,3 kg. Má-li vaše zařízení nižší hodnotu, musíte vozit odpovídajícím způsobem lehčí kola.\n\nOvěřte, že vůz má 13pinový konektor. Rozvor každého kola porovnejte s maximem 1350 mm a zkontrolujte, že uchopovaná trubka má od 20 do 90 mm. Podporována jsou kola od 16 do 32 palců. Pláště širší než 3 palce, až do 5 palců, vyžadují přídavný doplněk.\n\nU neobvyklých tvarů rámu se vyplatí kolo vyzkoušet a u jemných trubek si zjistit doporučení výrobce kola k upínání.\n\n## Montáž a péče\nNosič na kouli nasazujte podle návodu a před naložením zkontrolujte, že pevně drží. Zapojte 13pinový konektor a prověřte světla. Z kol sundejte volné předměty, těžší umístěte blíž k vozu a dotáhněte všechny držáky i popruhy. Zamkněte a klíče vezměte s sebou.\n\nUpevnění překontrolujte po krátkém úseku a při každé delší pauze. Smývejte posypovou sůl a špínu, sušte pohyblivé části a udržujte v čistotě vložky zámků.\n\n## Doprava a platba\nEpos zasíláme balíkovou přepravou do Německa, každé země EU-27, Švýcarska a Velké Británie. Limit 199 € pro dopravu zdarma platí pro drobné díly a příslušenství. Vyberte si převod SEPA, Klarna, iDEAL nebo BLIK, nebo zaplaťte v Bitcoinu či USDT a ušetříte 5 %. Je to řešení pro řidiče, kteří chtějí vézt dvě kola a neztratit přístup do kufru.",
+      "legalNotice": "Údaje výrobce se mohou lišit podle verze a modelového roku.",
+      "specs": {
+        "weight": "17,3 kg",
+        "compatibility": "tažné zařízení; 13 pin; kola 16-32 palců; trubky 20-90 mm; rozvor do 1350 mm",
+        "features": "sklopení s koly pro přístup do kufru; zámky v balení; rozestup kol 25 cm",
+        "usage": "převoz dvou kol či elektrokol na tažném zařízení",
+        "capacity": "2 kola, max. 30 kg na kolo, celkem 60 kg"
+      },
+      "keywords": {
+        "primary": "thule epos 2",
+        "secondary": [],
+        "tags": [
+          "koupit thule epos 2",
+          "thule epos 2 cena",
+          "thule epos 2 e-shop",
+          "thule epos 2 akce",
+          "objednat thule epos 2",
+          "thule epos 2 originál",
+          "thule epos 2 online"
+        ]
+      },
+      "metaTitle": "Koupit nosič Thule Epos 2bike 13pin | E-MOTO Europe"
+    },
+    {
+      "slug": "ortlieb-quick-rack",
+      "name": "Odnímatelný zadní nosič Ortlieb Quick-Rack (F78104)",
+      "shortDescription": "Odnímatelný hliníkový zadní nosič, 580 g, nosnost 20 kg, se sadou úchytů QL3/QL3.1.",
+      "description": "Ortlieb Quick-Rack (F78104) je zadní nosič, který můžete zase sundat. Hodí se pro kolo, které má jeden den vézt zavazadla a jindy jet úplně nalehko. Je z hliníku, váží 580 g a unese až 20 kg, tedy 10 kg na každé straně.\n\n## Hlavní technické údaje\n- Rozměry: 39 x 18,5 x 40 cm\n- Nosnost: 20 kg, 10 kg na stranu\n- Hmotnost: 580 g\n- Materiál: hliník\n- Trubky pro brašny: 10 mm\n- Upevnění: závity M5 nebo M6, konektor na pevnou osu nebo adaptér na horní zadní vzpěry\n- V balení: sada úchytů QL3/QL3.1\n\n## Jak poslouží v běžném provozu\nVe všední den dojíždění s brašnou, o víkendu vyjížďka na holém kole: právě s tímto rytmem nosič počítá. Nasaďte ho, když potřebujete odvézt oblečení do práce, nákup nebo věci na přespání, a sundejte ho, když ho nepotřebujete.\n\nNa trubky o průměru 10 mm zavěsíte háky brašen a přiložená sada QL3/QL3.1 poskytuje kování pro tento systém Ortlieb. Náklad pokud možno rozdělujte rovnoměrně. Každá strana má limit 10 kg, takže velmi těžká brašna vlevo není v pořádku jen proto, že pravá strana zůstala prázdná.\n\n## Co ověřit před objednávkou\nTomuto kroku věnujte nejvíc času. Nosič lze upevnit několika způsoby: do závitových ok M5 nebo M6 na rámu, pomocí konektoru na pevnou osu nebo adaptérem na zadní vzpěry. Rám si dobře prohlédněte a určete, která varianta se vás týká.\n\nAdaptéry se mohou prodávat samostatně, nepředpokládejte proto, že díl potřebný pro vaše kolo je v krabici. Porovnejte rám s montážními informacemi Ortlieb a v případě potřeby vyberte správný adaptér.\n\nZkontrolujte vůli kolem pláště, blatníku, brzdy a případného odpružení. U karbonových rámů nebo rámů bez montážních ok se před upnutím na vzpěry poraďte s výrobcem kola. U elektrokola ověřte také, že nosič nebrání přístupu k akumulátoru a nezakrývá světlo.\n\nNakonec posuďte místo pro paty se zavěšenou brašnou, zejména u malých rámů s krátkou zadní stavbou.\n\n## Montáž a péče\nNosič sestavte a namontujte podle návodu a použijte spojovací díly určené pro zvolený způsob uchycení. Dotahujte rovnoměrně a držte se uvedených utahovacích momentů. Připevněte úchyty, zavěste prázdnou brašnu, roztočte kolo a několikrát šlápněte, abyste ověřili, že se nic nedotýká.\n\nPo první jízdě s nákladem spoje dotáhněte a pravidelně je kontrolujte, hlavně po sundání a opětovné montáži. Splachujte písek, nosič sušte a hledejte deformace. Ohnutý nebo prasklý nosič už nezatěžujte.\n\n## Doprava a platba\nBalíky posíláme do Německa, všech členských států EU-27, Švýcarska a Velké Británie. Drobné díly a příslušenství od 199 € doručujeme zdarma. Plaťte převodem SEPA, přes Klarna, iDEAL nebo BLIK, případně zvolte Bitcoin či USDT se slevou 5 %. Nejprve zkontrolujte upevňovací body na rámu a pak objednejte Quick-Rack i s potřebným adaptérem.",
+      "legalNotice": "Údaje výrobce se mohou lišit podle verze a modelového roku.",
+      "specs": {
+        "weight": "580 g",
+        "compatibility": "závity M5/M6, konektor na pevnou osu nebo adaptér na zadní vzpěry; brašny QL3/QL3.1",
+        "features": "odnímatelný; trubky 10 mm pro háky brašen; sada QL3/QL3.1 v balení",
+        "material": "hliník",
+        "usage": "převoz brašen na zadní části kola",
+        "capacity": "celkem 20 kg, 10 kg na stranu"
+      },
+      "keywords": {
+        "primary": "ortlieb quick rack",
+        "secondary": [],
+        "tags": [
+          "koupit ortlieb quick rack",
+          "ortlieb quick rack cena",
+          "ortlieb quick rack e-shop",
+          "ortlieb quick rack akce",
+          "objednat ortlieb quick rack",
+          "ortlieb quick rack originál",
+          "ortlieb quick rack online"
+        ]
+      },
+      "metaTitle": "Koupit nosič Ortlieb Quick-Rack F78104 | E-MOTO Europe"
+    },
+    {
+      "slug": "ortlieb-back-roller",
+      "name": "Brašna Ortlieb Back-Roller 20L Zip-Pocket, černá, 1 kus (F5115)",
+      "shortDescription": "Jedna zadní brašna 20 l s kapsou na zip, IP64, svařované švy, uchycení Quick-Lock 2.2.",
+      "description": "Ortlieb Back-Roller 20L Zip-Pocket (F5115) je černá brašna na zadní nosič s objemem 20 litrů a kapsou na zip navíc. Upozorňujeme hned na úvod: nabídka platí pro jednu brašnu, nikoli pro pár. Chcete-li zavazadla po obou stranách, potřebujete dvě.\n\n## Hlavní technické údaje\n- Objem: 20 l\n- Rozměry: 42 x 32 x 22 cm\n- Hmotnost: 960 g\n- Maximální zatížení: 12,5 kg\n- Stupeň krytí: IP64 pro hlavní komoru a přední kapsu\n- Materiál: TIDURA, polyester s vrstvou TPU\n- Švy: svařované\n- Uchycení: Quick-Lock 2.2\n- Záruka: 5 let záruky výrobce\n- Počet: jedna brašna\n\n## Jak poslouží v běžném provozu\nDo dvaceti litrů se vejde obvyklá výbava na pracovní den, například oblečení na převlečení a oběd, nebo menší nákup cestou domů. Na výpravě tvoří brašna jednu část většího zavazadlového kompletu.\n\nPolyester s vrstvou TPU a svařované švy mají držet vodu venku a hlavní komora i přední kapsa mají krytí IP64. To znamená ochranu proti prachu a stříkající vodě v rozsahu této třídy. Nejde o odolnost proti ponoření, takže po pádu do řeky suchý obsah nečekejte.\n\nKapsa na zip dává vlastní místo drobnostem, jako jsou klíče nebo sada na opravu, a nemusíte je lovit v hlavní komoře.\n\n## Co ověřit před objednávkou\nBrašna používá uchycení Quick-Lock 2.2. Zkontrolujte, že trubky vašeho zadního nosiče odpovídají hákům a že v místě zavěšení nic nepřekáží. Průměr trubek porovnejte s pokyny Ortlieb.\n\nPodívejte se na limit nosiče. Samotná brašna pojme až 12,5 kg, ale pokud nosič nebo jeho strana dovoluje méně, platí nižší hodnota.\n\nOvěřte i prostor pro paty. Brašna je 42 cm vysoká, 32 cm široká a 22 cm hluboká a u krátkého rámu by o ni pata mohla při šlapání zavadit. Zajistěte, aby nezakrývala zadní světlo.\n\n## Montáž a péče\nZavěste háky na horní trubku, jejich polohu nastavte podle svého nosiče dle návodu a upevněte spodní hák, aby se brašna nehoupala. Zvedněte a pusťte madlo a přesvědčte se, že se háky správně zavírají.\n\nPřed jízdou horní okraj pečlivě srolujte, protože otevřená nebo ledabyle svinutá brašna vodu neudrží. Těžší věci ukládejte dolů a blíž ke kolu. Čistěte vlažnou vodou a měkkým hadříkem a nechte vyschnout otevřenou. Doklad o koupi si uschovejte pro záruku výrobce.\n\n## Doprava a platba\nBalíky zasíláme do Německa, zemí EU-27, Švýcarska a Velké Británie. Objednávky drobných dílů a příslušenství od 199 € posíláme zdarma. Zaplatíte převodem SEPA, přes Klarna, iDEAL, BLIK, nebo v Bitcoinu a USDT se slevou 5 %. Chcete-li nosič zatížit z obou stran stejně, objednejte dva kusy. Před nákupem ještě jednou porovnejte rozměry brašny s místem, které máte na zadní části kola, a zvažte, zda jedna brašna o objemu 20 litrů pokryje to, co si s sebou obvykle berete na cestu.",
+      "legalNotice": "Údaje výrobce se mohou lišit podle verze a modelového roku.",
+      "specs": {
+        "weight": "960 g",
+        "compatibility": "uchycení Quick-Lock 2.2",
+        "features": "kapsa na zip; svařované švy; IP64 hlavní komory a přední kapsy",
+        "material": "polyester TIDURA s vrstvou TPU",
+        "usage": "dojíždění, nákupy a cykloturistika",
+        "capacity": "20 l; max. zatížení 12,5 kg"
+      },
+      "keywords": {
+        "primary": "ortlieb back roller",
+        "secondary": [],
+        "tags": [
+          "koupit ortlieb back roller",
+          "ortlieb back roller cena",
+          "ortlieb back roller e-shop",
+          "ortlieb back roller akce",
+          "objednat ortlieb back roller",
+          "ortlieb back roller originál",
+          "ortlieb back roller online"
+        ]
+      },
+      "metaTitle": "Koupit brašnu Ortlieb Back-Roller 20L | E-MOTO Europe"
+    },
+    {
+      "slug": "thule-yepp-nexxt-2-maxi",
+      "name": "Zadní dětská sedačka Thule Yepp Nexxt 2 maxi na nosič, deep khaki",
+      "shortDescription": "Sedačka na nosič s 5bodovými popruhy, do 22 kg a 110 cm, orientačně od 1 do 5 let.",
+      "description": "Thule Yepp Nexxt 2 maxi v barvě deep khaki je zadní dětská sedačka, která se upevňuje na nosič. Je určena pro děti do hmotnosti 22 kg a výšky 110 cm, orientačně od 1 do 5 let, a drží je 5bodové popruhy. Vyrábí se v Polsku.\n\n## Hlavní technické údaje\n- Typ: zadní dětská sedačka na kolo\n- Montáž: pouze na nosič\n- Popruhy: 5bodové\n- Hmotnost dítěte: do 22 kg\n- Výška dítěte: do 110 cm\n- Orientační věk: 1 až 5 let\n- Hmotnost sedačky: 2,8 kg\n- Požadovaný nosič: EN ISO 11243, nosnost 27 kg\n- Barva: deep khaki\n\n## Jak poslouží v běžném provozu\nCestou do školky, na návštěvu k přátelům nebo na pohodový rodinný výlet sedí dítě za vámi na vašem vlastním kole. 5bodové popruhy zajišťují ramena, pas i rozkrok a jejich délku je dobré upravit při každém nasednutí, protože s ročním obdobím se mění i oblečení.\n\nSedačka váží 2,8 kg. Spolu s dítětem to změní chování kola: zadní část je těžší, zvlášť při rozjezdu, brzdění a nasedání. Nejprve si jízdu vyzkoušejte na klidném místě s bezpečnou náhradní zátěží.\n\nDítě by mělo mít vždy na hlavě přilbu. Na delších trasách sledujte, zda se mu sedí pohodlně, a dělejte přestávky, protože spolujezdec, který nešlape, rychle prochladne.\n\n## Co ověřit před objednávkou\nToto si přečtěte před nákupem. Sedačku lze montovat pouze na nosič a potřebuje zadní nosič vyhovující normě EN ISO 11243 s nosností 27 kg. Mnoho nosičů na elektrokolech má nižší limit. Hledejte označení na nosiči nebo se podívejte do dokumentace kola. Nosič s nosností pod 27 kg nevyhovuje, ani když je dítě zatím lehké.\n\nZeptejte se také výrobce kola, zda je na vašem rámu a nosiči dětská sedačka povolena. Ověřte, že nic nebrání upevnění a že dokážete bezpečně nasedat i sesedat.\n\nVěk je jen vodítko. Dítě musí umět stabilně sedět vzpřímeně s přilbou a limity hmotnosti i výšky je třeba dodržet současně. V případě pochybností se poraďte s pediatrem.\n\n## Montáž a péče\nSedačku namontujte přesně podle návodu a před první jízdou vyzkoušejte, že je pevně zajištěná. Dbejte, aby nohy dítěte nedosáhly ke kolu, a volné popruhy zajistěte, aby se nemohly zachytit. Nikdy nenechávejte dítě v sedačce na zaparkovaném kole bez dozoru.\n\nPřed každou jízdou zkontrolujte upevnění, popruhy i sponu. Sedačku otírejte vodou s jemným mýdlem a nechte uschnout. Po silném nárazu nebo při prasklinách ji vyměňte.\n\n## Doprava a platba\nSedačku posíláme balíkovou přepravou do Německa, všech zemí EU-27, Švýcarska a Velké Británie. Doprava zdarma od 199 € platí pro drobné díly a příslušenství. Platební možnosti jsou převod SEPA, Klarna, iDEAL, BLIK a Bitcoin či USDT se slevou 5 %. Před koupí si potvrďte nosnost svého nosiče.",
+      "legalNotice": "Údaje výrobce se mohou lišit podle verze a modelového roku.",
+      "specs": {
+        "weight": "2,8 kg",
+        "compatibility": "pouze montáž na nosič; nosič dle EN ISO 11243 s nosností 27 kg",
+        "features": "5bodové popruhy",
+        "usage": "děti cca 1-5 let, do 110 cm",
+        "capacity": "dítě do 22 kg"
+      },
+      "keywords": {
+        "primary": "thule yepp",
+        "secondary": [],
+        "tags": [
+          "thule yepp nexxt 2 maxi",
+          "koupit thule yepp nexxt 2 maxi",
+          "thule yepp nexxt 2 maxi cena",
+          "thule yepp nexxt 2 maxi e-shop",
+          "thule yepp nexxt 2 maxi akce",
+          "objednat thule yepp nexxt 2 maxi",
+          "thule yepp nexxt 2 maxi originál"
+        ]
+      },
+      "metaTitle": "Koupit sedačku Thule Yepp Nexxt 2 maxi | E-MOTO Europe"
     }
   ],
   "posts": [

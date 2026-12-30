@@ -7895,6 +7895,293 @@
         ]
       },
       "metaTitle": "Kup Kayo eC2i-TXE z homologacją L3e-A1"
+    },
+    {
+      "slug": "bosch-purion-200",
+      "name": "Wyświetlacz z panelem sterowania Bosch Purion 200 (BRC3800)",
+      "shortDescription": "Kompaktowy wyświetlacz i pilot na lewą stronę kierownicy, kolorowy TFT 1,6 cala, dla Bosch smart system.",
+      "description": "Bosch Purion 200 (BRC3800) łączy wyświetlacz i sterowanie rowerem elektrycznym w jednym niewielkim module montowanym po lewej stronie kierownicy. Zamiast ekranu na środku i osobnego pilota obok chwytu masz pojedynczy korpus w kształcie litery L, umieszczony tam, gdzie i tak spoczywa kciuk. To propozycja dla osób, które cenią porządek w kokpicie i chcą widzieć najważniejsze informacje bez dużego ekranu przed sobą.\n\n## Najważniejsze dane techniczne\n- Ekran: kolorowy TFT 1,6 cala, 320 x 160 px\n- Kształt: korpus w kształcie litery L\n- Montaż: lewa strona kierownicy, obejma 22,2 mm\n- Akumulator buforowy: 75 mAh, ładowany z akumulatora roweru\n- Port: USB-C do diagnostyki\n- Stopień ochrony: IP55\n- Ustawienia: w aplikacji eBike Flow\n- System: wyłącznie Bosch smart system\n\n## Jak sprawdza się na co dzień\nPodczas jazdy to właśnie przez ten moduł porozumiewasz się z napędem. Odczytujesz kolorowy ekran i obsługujesz przyciski w jednym miejscu, więc dłonie mogą pozostać blisko chwytów. Ekran celowo jest mały, dzięki czemu na kierownicy zostaje miejsce na dzwonek, lampkę albo uchwyt na telefon.\n\nWbudowany akumulator buforowy o pojemności 75 mAh doładowuje się z akumulatora roweru, więc nie potrzebujesz do niego osobnej ładowarki. Warto też wiedzieć, do czego służy gniazdo USB-C: to port diagnostyczny. Nie naładujesz z niego telefonu, dlatego na długie trasy zaplanuj inne źródło zasilania.\n\nUstawienia osobiste zmienisz w aplikacji eBike Flow. Tam dopasujesz działanie systemu do swoich przyzwyczajeń.\n\n## Co sprawdzić przed zamówieniem\nNajważniejsze na początek: Purion 200 działa wyłącznie z Bosch smart system. Nie jest uniwersalnym wyświetlaczem do e-bike'ów i nie pasuje do rowerów z innym systemem. Jeśli nie masz pewności, którą generację ma Twój rower, zajrzyj do jego dokumentacji lub zapytaj sprzedawcę, zanim złożysz zamówienie.\n\nNastępnie obejrzyj kierownicę. Obejma jest przeznaczona na średnicę 22,2 mm w miejscu po lewej stronie, w którym znajdzie się moduł. Sprawdź, czy obok chwytu jest dość wolnej przestrzeni i czy klamka hamulca oraz manetki zostawiają miejsce na korpus.\n\nPrzy doposażaniu roweru, czyli gdy nie wymieniasz tego samego modelu, urządzenie musi skonfigurować sprzedawca za pomocą Bosch DiagnosticTool. Samo przykręcenie obejmy nie wystarczy, więc od razu zaplanuj wizytę w serwisie.\n\n## Montaż i pielęgnacja\nW pudełku znajdują się: moduł, gumowa podkładka obejmy, śruba obejmy i instrukcja. Przed montażem przeczytaj instrukcję, umieść gumę pod obejmą, ustaw moduł tak, by wygodnie do niego sięgać, i dokręć śrubę zgodnie z zaleceniami. Przy doposażaniu konfigurację dokończy serwis.\n\nKlasa IP55 określa ochronę przed pyłem i strumieniem wody w tym zakresie. Ekran przecieraj miękką, lekko wilgotną ściereczką, unikaj agresywnych środków i nie kieruj na urządzenie silnego strumienia. Nieużywany port diagnostyczny powinien pozostawać zamknięty.\n\n## Dostawa i płatność\nE-MOTO Europe wysyła Purion 200 paczką do Niemiec, wszystkich 27 państw Unii Europejskiej, Szwajcarii i Wielkiej Brytanii. Darmowa wysyłka obowiązuje od 199 € dla drobnych części i akcesoriów. Zapłacisz przelewem SEPA, przez Klarna, iDEAL lub BLIK, a przy płatności Bitcoinem albo USDT otrzymasz 5% rabatu. Przed potwierdzeniem zamówienia upewnij się jeszcze raz, że rower ma Bosch smart system, a w razie doposażenia serwis może wykonać konfigurację.",
+      "legalNotice": "Dane producenta mogą różnić się w zależności od wersji i roku modelowego.",
+      "specs": {
+        "compatibility": "tylko Bosch smart system; obejma 22,2 mm",
+        "features": "kolorowy TFT 1,6 cala, 320 x 160 px; IP55; port diagnostyczny USB-C; ustawienia w aplikacji eBike Flow",
+        "usage": "montaż z lewej strony kierownicy, wyświetlacz i sterowanie w jednym",
+        "capacity": "akumulator buforowy 75 mAh, ładowany z akumulatora roweru"
+      },
+      "keywords": {
+        "primary": "bosch purion",
+        "secondary": [],
+        "tags": [
+          "bosch purion 200",
+          "kup bosch purion 200",
+          "bosch purion 200 cena",
+          "bosch purion 200 sklep",
+          "bosch purion 200 promocja",
+          "zamów bosch purion 200",
+          "bosch purion 200 oryginał"
+        ]
+      },
+      "metaTitle": "Kup Bosch Purion 200 (BRC3800) | E-MOTO Europe"
+    },
+    {
+      "slug": "bosch-kiox-300",
+      "name": "Wyświetlacz Bosch Kiox 300 (BHU3600)",
+      "shortDescription": "Lekki kolorowy wyświetlacz 2 cale dla Bosch smart system, ok. 32 g, obsługa przez LED Remote lub System Controller.",
+      "description": "Bosch Kiox 300 (BHU3600) to mały i lekki kolorowy wyświetlacz do rowerów elektrycznych z Bosch smart system. Waży około 32 g i mierzy 48 x 66 x 15 mm, więc prawie nie obciąża kokpitu, a jednocześnie daje pełnoprawny kolorowy ekran, na który wystarczy rzucić okiem. Czarna obudowa dyskretnie wygląda na kierownicy.\n\n## Najważniejsze dane techniczne\n- Ekran: kolorowy TFT LCD 2,0 cala, 240 x 320 px\n- Jasność: regulowana\n- Wymiary: 48 x 66 x 15 mm\n- Masa: około 32 g\n- Kolor: czarny\n- Stopień ochrony: IP54\n- Temperatura pracy: od -5 do +40 °C\n- Temperatura przechowywania: od +10 do +40 °C\n- Połączenie: przewodowe\n- Obsługa: LED Remote lub System Controller\n- System: wyłącznie Bosch smart system\n\n## Jak sprawdza się na co dzień\nKiox 300 służy do czytania, nie do klikania. Sterujesz nim za pomocą LED Remote albo System Controller należącego do Twojej konfiguracji smart system, a efekt widzisz na ekranie. Dzięki temu ręce zostają na kierownicy, a po informacje sięgasz samym wzrokiem.\n\nPionowy układ ekranu, z większą liczbą pikseli w wysokości niż w szerokości, pozwala wygodnie ułożyć wartości jedna pod drugą. Jasność można regulować, dopasowując ją do ostrego południowego słońca lub powrotu z pracy o zmierzchu. Ponieważ wyświetlacz jest przewodowy i korzysta z instalacji roweru, to o jeden drobiazg mniej do pilnowania w domu.\n\nDla kogoś, komu ekran zintegrowany z pilotem wydaje się zbyt mały, a duży panel zbyt masywny, rozmiar 2,0 cala będzie rozsądnym kompromisem.\n\n## Co sprawdzić przed zamówieniem\nZacznij od napędu. Kiox 300 jest przeznaczony tylko dla Bosch smart system. Rower z inną generacją Boscha lub silnikiem innej marki nie będzie właściwym wyborem.\n\nPotem sprawdź sterowanie. Do obsługi potrzebujesz LED Remote lub System Controller, więc upewnij się, że jeden z nich jest w Twoim rowerze.\n\nNa koniec mocowanie. Przed zamówieniem sprawdź, jaki uchwyt wyświetlacza ma Twój rower, ponieważ uchwyt nie jest wymieniony w zestawie. Jeśli masz wątpliwości, pokaż sprzedawcy zdjęcie swojego kokpitu. Upewnij się też, że przewód do uchwytu jest poprowadzony, bo połączenie jest kablowe.\n\n## Montaż i pielęgnacja\nZamocuj wyświetlacz w pasującym uchwycie i wykonaj połączenie zgodnie z instrukcją producenta. Jeżeli rower wymaga nowego uchwytu lub przewodu, powierz pracę serwisowi, aby prowadzenie kabla i ustawienia były prawidłowe.\n\nPamiętaj o zakresach temperatur. Wyświetlacz pracuje od -5 do +40 °C, a przechowywać go należy od +10 do +40 °C. Uwzględnij to, parkując zimą na zewnątrz albo zostawiając rower w nagrzanym aucie. Klasa IP54 oznacza ochronę przed pyłem i bryzgami wody w tym zakresie, nie przed zanurzeniem, więc nie myj urządzenia myjką ciśnieniową. Ekran czyść miękką ściereczką.\n\n## Dostawa i płatność\nKiox 300 wysyłamy paczką na terenie Niemiec, do wszystkich 27 krajów UE, do Szwajcarii i Wielkiej Brytanii. Wysyłka jest darmowa od 199 € dla drobnych części i akcesoriów, więc połączenie kilku pozycji w jednym zamówieniu może pomóc osiągnąć tę kwotę. Dostępne formy płatności to przelew SEPA, Klarna, iDEAL i BLIK, a także Bitcoin lub USDT z rabatem 5%. Najpierw sprawdź uchwyt i sterowanie, a potem zamawiaj spokojnie.",
+      "legalNotice": "Dane producenta mogą różnić się w zależności od wersji i roku modelowego.",
+      "specs": {
+        "weight": "ok. 32 g",
+        "compatibility": "tylko Bosch smart system; obsługa przez LED Remote lub System Controller",
+        "features": "kolorowy TFT LCD 2,0 cala, 240 x 320 px; regulacja jasności; IP54",
+        "usage": "przewodowy wyświetlacz na kierownicę; praca od -5 do +40 °C"
+      },
+      "keywords": {
+        "primary": "bosch kiox 300",
+        "secondary": [],
+        "tags": [
+          "kup bosch kiox 300",
+          "bosch kiox 300 cena",
+          "bosch kiox 300 sklep",
+          "bosch kiox 300 promocja",
+          "zamów bosch kiox 300",
+          "bosch kiox 300 oryginał",
+          "bosch kiox 300 online"
+        ]
+      },
+      "metaTitle": "Kup wyświetlacz Bosch Kiox 300 | E-MOTO Europe"
+    },
+    {
+      "slug": "bosch-intuvia-100",
+      "name": "Wyświetlacz Bosch Intuvia 100 (BHU3200)",
+      "shortDescription": "Czytelny czarno-biały wyświetlacz 2,5 cala dla Bosch smart system, bateria CR2450 i Bluetooth LE.",
+      "description": "Bosch Intuvia 100 (BHU3200) to prosty, czarno-biały wyświetlacz do Bosch smart system. Powstał z myślą o osobach, które wolą spokojne, przejrzyste informacje od kolorowego ekranu. Przy przekątnej 2,5 cala i masie 63 g jest czytelny i nie zagraca kierownicy.\n\n## Najważniejsze dane techniczne\n- Ekran: czarno-biały 2,5 cala, 100 x 25 px\n- Wymiary: 64 x 74 x 18 mm\n- Masa: 63 g\n- Zasilanie: bateria pastylkowa CR2450\n- Łączność: Bluetooth 5.0 LE\n- Obsługa: LED Remote lub System Controller, Mini Remote opcjonalnie\n- Aplikacja: Android 7.1 lub nowszy, iOS 14.0 lub nowszy\n- System: wyłącznie Bosch smart system\n- W zestawie: wyświetlacz\n\n## Jak sprawdza się na co dzień\nIntuvia 100 stawia na prostotę. Monochromatyczny ekran pokazuje informacje bez kolorów i ozdobników rozpraszających uwagę, co docenią dojeżdżający do pracy i turyści rowerowi. Systemem sterujesz za pomocą LED Remote lub System Controller, a jeśli chcesz, możesz dołożyć Mini Remote, choć nie jest to konieczne.\n\nWyświetlacz zasilany jest baterią CR2450. To popularny format ogniwa guzikowego i oznacza, że urządzenie ma własne małe źródło energii. Zapasowa bateria w domu to dobry nawyk, dzięki któremu nic nie zaskoczy Cię przed dłuższą wyprawą.\n\nPołączenie bezprzewodowe zapewnia Bluetooth 5.0 LE. Do korzystania z aplikacji potrzebny jest telefon z Androidem 7.1 lub nowszym albo z systemem iOS 14.0 lub nowszym, więc warto sprawdzić wersję oprogramowania w swoim smartfonie.\n\n## Co sprawdzić przed zamówieniem\nTen wyświetlacz należy wyłącznie do Bosch smart system. Nie jest przeznaczony do innych generacji Boscha ani do napędów innych marek. Potwierdź system swojego e-bike'a w dokumentach lub u sprzedawcy.\n\nSprawdź, czy masz odpowiednie sterowanie: LED Remote albo System Controller. Mini Remote jest tylko dodatkiem.\n\nZwróć uwagę na zawartość opakowania. W zestawie jest sam wyświetlacz. Jeżeli na kierownicy nie ma jeszcze pasującego uchwytu lub potrzebujesz innych elementów montażowych, zadbaj o nie osobno przed zamówieniem. Na koniec upewnij się, że telefon spełnia podane minimalne wymagania systemowe.\n\n## Montaż i pielęgnacja\nZamontuj wyświetlacz zgodnie z instrukcją producenta, a jeśli smart system ma rozpoznać nowy podzespół lub nie masz pewności co do uchwytu, poproś o pomoc serwis. Baterię CR2450 wkładaj i wymieniaj tak, jak opisano w instrukcji, pilnując biegunowości.\n\nObudowę i ekran przecieraj miękką, lekko wilgotną ściereczką. Nie używaj rozpuszczalników i nie kieruj na urządzenie silnego strumienia wody. Gdy rower długo stoi, najlepiej trzymać go w suchym pomieszczeniu. Zużyte baterie oddawaj do punktu zbiórki, nie wyrzucaj ich z odpadami domowymi i przechowuj poza zasięgiem dzieci.\n\n## Dostawa i płatność\nE-MOTO Europe dostarcza paczki do Niemiec, wszystkich państw UE-27, Szwajcarii i Wielkiej Brytanii. Darmowa wysyłka zaczyna się od 199 € dla drobnych części i akcesoriów. Płacisz przelewem SEPA, przez Klarna, iDEAL, BLIK albo Bitcoinem i USDT z rabatem 5%. Intuvia 100 to rozsądny wybór, gdy chcesz czytelnego, nieskomplikowanego wyświetlacza, Twój rower ma Bosch smart system i pasujące sterowanie.",
+      "legalNotice": "Dane producenta mogą różnić się w zależności od wersji i roku modelowego.",
+      "specs": {
+        "weight": "63 g",
+        "compatibility": "tylko Bosch smart system; LED Remote lub System Controller; Mini Remote opcjonalnie",
+        "features": "czarno-biały ekran 2,5 cala; Bluetooth 5.0 LE; obsługa aplikacji: Android 7.1+ i iOS 14.0+",
+        "usage": "wyświetlacz na kierownicę do codziennej jazdy",
+        "capacity": "zasilanie baterią pastylkową CR2450"
+      },
+      "keywords": {
+        "primary": "bosch intuvia",
+        "secondary": [
+          "wyświetlacz bosch intuvia"
+        ],
+        "tags": [
+          "bosch intuvia 100",
+          "kup bosch intuvia 100",
+          "bosch intuvia 100 cena",
+          "bosch intuvia 100 sklep",
+          "bosch intuvia 100 promocja",
+          "zamów bosch intuvia 100",
+          "bosch intuvia 100 oryginał"
+        ]
+      },
+      "metaTitle": "Kup Bosch Intuvia 100 (BHU3200) | E-MOTO Europe"
+    },
+    {
+      "slug": "garmin-edge-explore-2",
+      "name": "Licznik rowerowy GPS Garmin Edge Explore 2",
+      "shortDescription": "Licznik GPS z ekranem dotykowym 3 cale, IPX7, do 16 h pracy, 16 GB pamięci, Bluetooth, ANT+ i Wi-Fi.",
+      "description": "Garmin Edge Explore 2 to rowerowy komputer GPS z dotykowym ekranem o przekątnej 3 cali dla tych, którzy lubią wiedzieć, gdzie są i jaką trasę mają za sobą. To samodzielne urządzenie z własnym akumulatorem i odbiornikiem satelitarnym, więc można z niego korzystać na e-bike'u i na zwykłym rowerze, bez zależności od konkretnego systemu napędowego.\n\n## Najważniejsze dane techniczne\n- Ekran: dotykowy 3 cale, 240 x 400 px\n- Wymiary: 106,1 x 55,7 x 20,6 mm\n- Masa: około 104 g\n- Czas pracy: do 16 h, do 24 h w trybie oszczędzania energii\n- Stopień ochrony: IPX7\n- Pamięć: 16 GB\n- Systemy satelitarne: GPS, GLONASS, Galileo\n- Czujnik: wysokościomierz barometryczny\n- Łączność: Bluetooth, ANT+, Wi-Fi\n\n## Jak sprawdza się na co dzień\nDuży ekran dotykowy to główny powód, by wybrać to urządzenie zamiast maleńkiego licznika z przyciskami. Trzy cale dają danym z jazdy więcej miejsca, a potrzebne elementy wybierasz bezpośrednio palcem.\n\nPozycja wyznaczana jest na podstawie trzech systemów satelitarnych: GPS, GLONASS i Galileo. Wysokościomierz barometryczny śledzi zmiany wysokości na podstawie ciśnienia powietrza, co przydaje się na pagórkowatych trasach. Pamięć 16 GB zapewnia sporo miejsca na dane.\n\nProducent podaje do 16 godzin pracy, a w trybie oszczędzania energii do 24 godzin. Traktuj te liczby jako wartości maksymalne: jasność ekranu, temperatura i używane funkcje wpływają na to, na jak długo wystarczy ładowanie. Na kilkudniowej wyprawie zaplanuj doładowywanie między etapami.\n\nBluetooth, ANT+ i Wi-Fi to trzy drogi bezprzewodowego połączenia z innym sprzętem. Zakres możliwości każdej z nich opisuje dokumentacja Garmin.\n\n## Co sprawdzić przed zamówieniem\nPomyśl o miejscu na kierownicy. Urządzenie ma 106,1 x 55,7 x 20,6 mm, więc potrzebuje wolnej przestrzeni przy mostku lub przed kierownicą, gdzie nie będzie kolidować z wyświetlaczem e-bike'a, lampką ani przewodami.\n\nJeśli planujesz łączyć czujniki, telefon lub inne urządzenia, sprawdź wcześniej, czy korzystają ze standardu dostępnego w Edge Explore 2 i czy Garmin wymienia je jako obsługiwane. Sam wspólny standard radiowy nie gwarantuje wszystkich funkcji.\n\nZastanów się też, jak chcesz zamocować licznik i jakich elementów montażowych wymaga Twoja kierownica lub mostek.\n\n## Montaż i pielęgnacja\nPrzed pierwszą jazdą naładuj urządzenie do pełna i wykonaj kroki konfiguracji podane przez Garmin. Solidnie przykręć uchwyt, a następnie sprawdź, czy ekran jest dobrze widoczny z Twojej pozycji i czy kierownica obraca się swobodnie, o nic nie zahaczając.\n\nKlasa IPX7 dotyczy ochrony przed krótkotrwałym zanurzeniem w określonych warunkach testowych, więc przelotny deszcz mieści się w tym zakresie. Mimo to błoto zmywaj delikatnie, osusz port ładowania przed podłączeniem kabla, a ekran przecieraj miękką ściereczką. Przechowuj licznik w suchym miejscu i nie wystawiaj go długo na silne ciepło.\n\n## Dostawa i płatność\nEdge Explore 2 wysyłamy paczką do Niemiec, krajów UE-27, Szwajcarii i Wielkiej Brytanii. Od 199 € drobne części i akcesoria dostarczamy bezpłatnie. Zamówienie opłacisz przelewem SEPA, przez Klarna, iDEAL lub BLIK. Płatność Bitcoinem lub USDT oznacza 5% rabatu. To dobry wybór, jeśli duży ekran, trzy systemy satelitarne i pomiar wysokości odpowiadają Twojemu stylowi jazdy.",
+      "legalNotice": "Dane producenta mogą różnić się w zależności od wersji i roku modelowego.",
+      "specs": {
+        "weight": "ok. 104 g",
+        "compatibility": "Bluetooth, ANT+, Wi-Fi",
+        "features": "ekran dotykowy 3 cale, 240 x 400 px; GPS, GLONASS, Galileo; wysokościomierz barometryczny; IPX7",
+        "usage": "turystyka i codzienna jazda rowerem",
+        "capacity": "16 GB pamięci; do 16 h pracy, 24 h w trybie oszczędzania energii"
+      },
+      "keywords": {
+        "primary": "garmin edge explore 2",
+        "secondary": [],
+        "tags": [
+          "kup garmin edge explore 2",
+          "garmin edge explore 2 cena",
+          "garmin edge explore 2 sklep",
+          "garmin edge explore 2 promocja",
+          "zamów garmin edge explore 2",
+          "garmin edge explore 2 oryginał",
+          "garmin edge explore 2 online"
+        ]
+      },
+      "metaTitle": "Kup licznik Garmin Edge Explore 2 | E-MOTO Europe"
+    },
+    {
+      "slug": "abus-bordo-6000k-90",
+      "name": "Zapięcie składane Abus Bordo 6000K/90 z uchwytem SH",
+      "shortDescription": "Zapięcie składane 90 cm, wkładka XPlus, stalowe płaskowniki 5 mm, uchwyt SH i 2 klucze. Poziom 10 z 15.",
+      "description": "Abus Bordo 6000K/90 to zapięcie składane, które łączy praktyczną długość z formą łatwą do schowania. Po rozłożeniu 90 cm połączonych płaskowników obejmie ramę i stały element. Po złożeniu trafia do uchwytu SH na ramie i czeka na kolejny postój.\n\n## Najważniejsze dane techniczne\n- Rodzaj: zapięcie składane na klucz\n- Długość: 90 cm\n- Wkładka: ABUS XPlus\n- Płaskowniki: stal 5 mm w silikonowej osłonie\n- Poziom bezpieczeństwa ABUS: 10 z 15\n- Masa: około 1,3 kg\n- Kolor: czarny\n- W zestawie: uchwyt na ramę SH i 2 klucze\n\n## Jak sprawdza się na co dzień\nZapięcie składane plasuje się między linką a sztywnym U-lockiem. Przeguby pozwalają stalowym elementom ułożyć się wokół nietypowych kształtów, dzięki czemu często przypniesz ramę do stojaka lub słupka, którego mały U-lock by nie objął. Silikonowa osłona chroni lakier w miejscach, gdzie zapięcie dotyka roweru.\n\nZamek wykorzystuje wkładkę ABUS XPlus. Otrzymujesz dwa klucze: jeden noś przy sobie, drugi trzymaj w bezpiecznym miejscu w domu, z dala od roweru.\n\nABUS ocenia ten model na 10 w swojej 15-stopniowej skali. To wewnętrzna klasyfikacja producenta, pomocna przy porównywaniu zapięć tej marki. Żadne zabezpieczenie nie wyklucza kradzieży, dlatego to, gdzie i jak przypinasz rower, liczy się tak samo jak sam sprzęt.\n\nMasę około 1,3 kg poczujesz, ale uchwyt na ramie sprawia, że nie musisz dźwigać jej na plecach.\n\n## Co sprawdzić przed zamówieniem\nZmierz, zanim kupisz. Pomyśl o miejscach, w których zwykle parkujesz, i o tym, czy 90 cm wystarczy, by przełożyć zapięcie przez ramę i wokół stojaka, najlepiej obejmując również koło.\n\nNastępnie poszukaj na ramie miejsca, w którym uchwyt SH ze złożonym zapięciem nie będzie przeszkadzał kolanom, korbom, koszykowi na bidon, akumulatorowi ani elementom amortyzacji. Ramy o szerokich lub nietypowych rurach oraz małe rozmiary wymagają szczególnej uwagi.\n\nJeśli ubezpieczyciel oczekuje zapięcia określonej klasy, porównaj to wymaganie z dokumentacją produktu przed zamówieniem.\n\n## Montaż i pielęgnacja\nPrzymocuj uchwyt SH zgodnie z dołączoną instrukcją, dokręć go równomiernie i zrób krótką rundę próbną, by sprawdzić, czy nic nie stuka i nie przeszkadza. Od czasu do czasu kontroluj mocowanie.\n\nPrzypinając rower, przełóż płaskowniki przez ramę i wokół solidnego elementu zakotwiczonego w podłożu. W miarę możliwości nie kładź zapięcia na chodniku. Usuwaj brud z przegubów i otworu na klucz, a preparatu do wkładek używaj oszczędnie. Zanotuj dane klucza zgodnie z zaleceniami producenta, aby wiedzieć, jak zamówić zapasowy.\n\n## Dostawa i płatność\nZapięcie wysyłamy paczką do Niemiec, wszystkich krajów UE-27, Szwajcarii i Wielkiej Brytanii. Drobne części i akcesoria od 199 € dostarczamy gratis, więc dodanie innych produktów do koszyka może się opłacić. Przyjmujemy przelew SEPA, Klarna, iDEAL, BLIK oraz, z 5% rabatem, Bitcoin i USDT. Zamów, jeśli szukasz zapięcia 90 cm, które jeździ na ramie.",
+      "legalNotice": "Dane producenta mogą różnić się w zależności od wersji i roku modelowego.",
+      "specs": {
+        "weight": "ok. 1,3 kg",
+        "compatibility": "uchwyt na ramę SH w zestawie",
+        "features": "wkładka na klucz ABUS XPlus; poziom bezpieczeństwa ABUS 10 z 15; 2 klucze",
+        "material": "stalowe płaskowniki 5 mm w osłonie silikonowej",
+        "usage": "przypinanie rowerów i e-bike'ów do stałych elementów",
+        "capacity": "długość 90 cm"
+      },
+      "keywords": {
+        "primary": "abus bordo",
+        "secondary": [
+          "abus bordo 6000 opinie"
+        ],
+        "tags": [
+          "abus bordo 6000k",
+          "kup abus bordo 6000k",
+          "abus bordo 6000k cena",
+          "abus bordo 6000k sklep",
+          "abus bordo 6000k promocja",
+          "zamów abus bordo 6000k",
+          "abus bordo 6000k oryginał"
+        ]
+      },
+      "metaTitle": "Kup zapięcie Abus Bordo 6000K/90 | E-MOTO Europe"
+    },
+    {
+      "slug": "thule-easyfold-3",
+      "name": "Bagażnik rowerowy na hak Thule EasyFold 3, na 2 rowery (944100)",
+      "shortDescription": "Składany bagażnik na hak na 2 rowery po maks. 30 kg, wtyk 13-pin, zintegrowane światła, ramię na jedną rękę.",
+      "description": "Thule EasyFold 3 (944100) to bagażnik na hak dla dwóch rowerów, który po użyciu składa się w zwartą bryłę. Udźwig do 30 kg na rower i 60 kg łącznie pozwala przewozić dwa e-bike'i, o ile mieszczą się w tych limitach. Produkt powstaje w Polsce.\n\n## Najważniejsze dane techniczne\n- Liczba rowerów: 2\n- Obciążenie: maks. 30 kg na rower, 60 kg łącznie\n- Rozstaw osi: maks. 1350 mm\n- Średnica rur ramy: 20-90 mm\n- Rozmiar kół: 16-32 cale\n- Szerokość opon: do 3 cali, do 5 cali z przedłużonymi paskami (poza zestawem)\n- Odstęp między rowerami: 25 cm\n- Wtyk: 13-pinowy\n- Masa: 18,2 kg\n- Po złożeniu: 31 x 70 x 81 cm\n- Po rozłożeniu: 126 x 70 x 81 cm\n\n## Jak sprawdza się na co dzień\nRowery jadą z tyłu samochodu, a nie na dachu, gdzie podnoszenie ciężkiego e-bike'a byłoby kłopotliwe. Ramię obsługiwane jedną ręką pomaga chwycić i zabezpieczyć rower, podczas gdy drugą dłonią przytrzymujesz ramę. Zintegrowane światła podłącza się wtykiem 13-pinowym, więc tył pojazdu pozostaje oświetlony.\n\nOdstęp 25 cm zostawia miejsce na kierownice i pedały. Po podróży bagażnik złożysz do wymiarów 31 x 70 x 81 cm, dzięki czemu znacznie łatwiej schować go w garażu lub bagażniku niż konstrukcję stałą.\n\n## Co sprawdzić przed zamówieniem\nNajpierw samochód. Hak ma własne dopuszczalne obciążenie pionowe, które musi obejmować bagażnik razem z rowerami. Przy masie 18,2 kg i pełnych 60 kg rowerów daje to 78,2 kg. Wartości szukaj na tabliczce haka lub w dokumentach pojazdu.\n\nAuto musi mieć również gniazdo 13-pinowe albo rozwiązanie, które warsztat uzna za właściwe.\n\nPotem zmierz rowery. Zważ każdy w stanie, w jakim będzie przewożony, najlepiej po zdjęciu akumulatora i akcesoriów, jeśli to możliwe. Porównaj rozstaw osi z limitem 1350 mm, sprawdź, czy chwytana rura mieści się w przedziale 20-90 mm, i potwierdź rozmiary kół oraz opon. Rowery typu fat z oponami powyżej 3 cali wymagają przedłużonych pasków, które trzeba dokupić osobno.\n\n## Montaż i pielęgnacja\nPrzed pierwszym użyciem przeczytaj instrukcję. Zamocuj bagażnik na haku, podłącz wtyk i sprawdź wszystkie światła. Cięższy rower ustaw bliżej auta, zabezpiecz ramiona i paski kół, po czym poruszaj każdym rowerem. Po kilku kilometrach zatrzymaj się i skontroluj mocowania. Przestrzegaj zaleceń dotyczących prędkości z instrukcji.\n\nPo jeździe w deszczu lub po solonych drogach opłucz i osusz bagażnik, utrzymuj styki wtyku w czystości i obejrzyj paski przed następnym wyjazdem. Podnoś go ostrożnie, bo 18,2 kg to spory ciężar.\n\n## Dostawa i płatność\nE-MOTO Europe wysyła paczki do Niemiec, całej UE-27, Szwajcarii i Wielkiej Brytanii. Próg darmowej wysyłki 199 € dotyczy drobnych części i akcesoriów. Możesz zapłacić przelewem SEPA, przez Klarna, iDEAL lub BLIK, a także Bitcoinem lub USDT z 5% rabatu. Przed zamówieniem potwierdź nośność haka i wymiary rowerów.",
+      "legalNotice": "Dane producenta mogą różnić się w zależności od wersji i roku modelowego.",
+      "specs": {
+        "weight": "18,2 kg",
+        "compatibility": "hak holowniczy; wtyk 13-pin; koła 16-32 cale; rury 20-90 mm; rozstaw osi do 1350 mm",
+        "features": "składana konstrukcja; ramię obsługiwane jedną ręką; zintegrowane światła; 25 cm między rowerami",
+        "usage": "przewóz dwóch rowerów lub e-bike'ów na haku samochodu",
+        "capacity": "2 rowery, maks. 30 kg każdy, łącznie 60 kg"
+      },
+      "keywords": {
+        "primary": "thule easyfold 3",
+        "secondary": [],
+        "tags": [
+          "kup thule easyfold 3",
+          "thule easyfold 3 cena",
+          "thule easyfold 3 sklep",
+          "thule easyfold 3 promocja",
+          "zamów thule easyfold 3",
+          "thule easyfold 3 oryginał",
+          "thule easyfold 3 online"
+        ]
+      },
+      "metaTitle": "Kup bagażnik Thule EasyFold 3 944100 | E-MOTO Europe"
+    },
+    {
+      "slug": "thule-epos-2",
+      "name": "Bagażnik rowerowy na hak Thule Epos 2bike 13pin, czarny",
+      "shortDescription": "Uchylny bagażnik na hak na 2 rowery po maks. 30 kg, wtyk 13-pin, zamki w zestawie, 17,3 kg.",
+      "description": "Thule Epos 2bike 13pin w kolorze czarnym to bagażnik na hak dla dwóch rowerów o masie do 30 kg każdy. Jedną z najpraktyczniejszych cech jest funkcja odchylania: przechylisz go razem z zamocowanymi rowerami i nadal otworzysz klapę. W zestawie są zamki, a bagażnik produkowany jest w Polsce.\n\n## Najważniejsze dane techniczne\n- Liczba rowerów: 2\n- Obciążenie: maks. 30 kg na rower, 60 kg łącznie\n- Rozstaw osi: maks. 1350 mm\n- Średnica rur ramy: 20-90 mm\n- Odstęp między rowerami: 25 cm\n- Rozmiar kół: 16-32 cale\n- Szerokość opon: do 3 cali, do 5 cali z dodatkowym akcesorium\n- Wtyk: 13-pinowy\n- Masa: 17,3 kg\n- Po złożeniu: 69 x 27 x 73 cm\n- Po rozłożeniu: 69 x 126 x 22 cm\n- Zamki: w zestawie\n\n## Jak sprawdza się na co dzień\nPakowanie na urlop rzadko przebiega we właściwej kolejności. Ponieważ Epos odchyla się z ładunkiem, sięgniesz po zapomnianą kurtkę, torbę z prowiantem czy smycz psa bez zdejmowania obu rowerów. Zanim otworzysz klapę do końca, upewnij się, że nie zahaczy o przechylony bagażnik, zwłaszcza przy wysokich lub szerokich drzwiach.\n\nDołączone zamki dodają warstwę ochrony podczas postoju na kawę. To środek odstraszający, a nie gwarancja, więc nie zostawiaj cennych rowerów długo bez nadzoru.\n\nPo powrocie bagażnik złożysz do 69 x 27 x 73 cm. W tak smukłej formie stanie przy ścianie garażu albo zmieści się w kącie piwnicy.\n\n## Co sprawdzić przed zamówieniem\nUstal dopuszczalne obciążenie haka. Bagażnik waży 17,3 kg, więc z dwoma rowerami o maksymalnej masie łączny ciężar wyniesie 77,3 kg. Jeśli hak ma niższą wartość, rowery muszą być odpowiednio lżejsze.\n\nPotwierdź, że pojazd ma złącze 13-pinowe. Zmierz rozstaw osi każdego roweru względem limitu 1350 mm i sprawdź, czy chwytana rura ma od 20 do 90 mm. Obsługiwane są koła od 16 do 32 cali. Opony szersze niż 3 cale, do 5 cali, wymagają dodatkowego akcesorium.\n\nPrzy nietypowym kształcie ramy warto przymierzyć rower, a przy delikatnych rurach sprawdzić zalecenia producenta roweru dotyczące zaciskania.\n\n## Montaż i pielęgnacja\nZakładaj bagażnik na hak zgodnie z instrukcją i przed załadunkiem upewnij się, że siedzi pewnie. Podłącz złącze 13-pinowe i sprawdź światła. Zdejmij z rowerów luźne przedmioty, cięższy ustaw bliżej auta i dociągnij wszystkie uchwyty oraz paski. Zamknij zamki i zabierz klucze ze sobą.\n\nSkontroluj mocowania po krótkim odcinku i przy każdej dłuższej przerwie. Zmywaj sól i brud, osuszaj ruchome elementy oraz dbaj o czystość wkładek zamków.\n\n## Dostawa i płatność\nEpos wysyłamy paczką do Niemiec, każdego kraju UE-27, Szwajcarii i Wielkiej Brytanii. Limit darmowej wysyłki od 199 € odnosi się do drobnych części i akcesoriów. Wybierz przelew SEPA, Klarna, iDEAL lub BLIK albo zapłać Bitcoinem czy USDT i zyskaj 5% rabatu. To rozwiązanie dla kierowców, którzy chcą wozić dwa rowery i nie tracić dostępu do bagażnika.",
+      "legalNotice": "Dane producenta mogą różnić się w zależności od wersji i roku modelowego.",
+      "specs": {
+        "weight": "17,3 kg",
+        "compatibility": "hak holowniczy; 13-pin; koła 16-32 cale; rury 20-90 mm; rozstaw osi do 1350 mm",
+        "features": "odchylanie z rowerami dla dostępu do bagażnika; zamki w zestawie; 25 cm między rowerami",
+        "usage": "przewóz dwóch rowerów lub e-bike'ów na haku samochodu",
+        "capacity": "2 rowery, maks. 30 kg każdy, łącznie 60 kg"
+      },
+      "keywords": {
+        "primary": "thule epos 2",
+        "secondary": [],
+        "tags": [
+          "kup thule epos 2",
+          "thule epos 2 cena",
+          "thule epos 2 sklep",
+          "thule epos 2 promocja",
+          "zamów thule epos 2",
+          "thule epos 2 oryginał",
+          "thule epos 2 online"
+        ]
+      },
+      "metaTitle": "Kup bagażnik Thule Epos 2bike 13pin | E-MOTO Europe"
+    },
+    {
+      "slug": "ortlieb-quick-rack",
+      "name": "Zdejmowany bagażnik tylny Ortlieb Quick-Rack (F78104)",
+      "shortDescription": "Zdejmowany aluminiowy bagażnik tylny, 580 g, udźwig 20 kg, z kompletem zaczepów QL3/QL3.1.",
+      "description": "Ortlieb Quick-Rack (F78104) to tylny bagażnik, który można z powrotem zdjąć. Sprawdzi się w rowerze, który jednego dnia ma wozić bagaż, a innego jechać bez żadnych dodatków. Wykonany z aluminium, waży 580 g i przenosi do 20 kg, po 10 kg na stronę.\n\n## Najważniejsze dane techniczne\n- Wymiary: 39 x 18,5 x 40 cm\n- Udźwig: 20 kg, 10 kg na stronę\n- Masa: 580 g\n- Materiał: aluminium\n- Rurki pod sakwy: 10 mm\n- Mocowanie: gwinty M5 lub M6, łącznik na oś sztywną albo adapter na górne rurki tylnego trójkąta\n- W zestawie: komplet zaczepów QL3/QL3.1\n\n## Jak sprawdza się na co dzień\nW tygodniu dojazd z sakwą, w weekend przejażdżka na czystym rowerze: właśnie pod taki rytm zaprojektowano ten model. Załóż go, gdy musisz przewieźć ubranie do pracy, zakupy lub rzeczy na nocleg, a zdejmij, gdy nie jest potrzebny.\n\nNa rurkach o średnicy 10 mm zawiesisz haki sakw, a dołączony komplet QL3/QL3.1 daje osprzęt do tego systemu Ortlieb. W miarę możliwości rozkładaj ładunek równo po obu stronach. Każda ma limit 10 kg, więc bardzo ciężka torba po lewej nie staje się dopuszczalna tylko dlatego, że prawa strona jest pusta.\n\n## Co sprawdzić przed zamówieniem\nTemu etapowi warto poświęcić najwięcej czasu. Bagażnik można zamocować na kilka sposobów: w gwintowanych otworach M5 lub M6 na ramie, za pomocą łącznika na oś sztywną albo adaptera na rurki tylnego trójkąta. Obejrzyj dokładnie ramę i ustal, która metoda ma zastosowanie.\n\nAdaptery mogą być sprzedawane osobno, więc nie zakładaj, że element potrzebny do Twojego roweru jest w pudełku. Porównaj ramę z informacjami montażowymi Ortlieb i w razie potrzeby dobierz właściwy adapter.\n\nSprawdź prześwit wokół opony, błotnika, hamulca i ewentualnego zawieszenia. Przy ramach karbonowych lub bez otworów montażowych skonsultuj się z producentem roweru, zanim cokolwiek zaciśniesz na rurkach. W e-bike'u upewnij się też, że bagażnik nie blokuje akumulatora ani lampy.\n\nNa koniec oceń miejsce na pięty przy zawieszonej sakwie, szczególnie w małych ramach z krótkim tyłem.\n\n## Montaż i pielęgnacja\nZłóż i zamontuj bagażnik według instrukcji, używając elementów przeznaczonych dla wybranego sposobu mocowania. Dokręcaj równomiernie i trzymaj się podanych momentów. Załóż zaczepy, zawieś pustą sakwę, zakręć kołem i wykonaj kilka obrotów korbami, sprawdzając, czy nic nie ociera.\n\nPo pierwszej jeździe z obciążeniem dokręć połączenia i kontroluj je regularnie, zwłaszcza po zdejmowaniu i ponownym zakładaniu. Spłukuj piasek, osuszaj bagażnik i szukaj odkształceń. Wygiętego lub pękniętego nie należy więcej obciążać.\n\n## Dostawa i płatność\nWysyłamy paczki do Niemiec, wszystkich państw UE-27, Szwajcarii i Wielkiej Brytanii. Drobne części i akcesoria od 199 € dostarczamy bezpłatnie. Płać przelewem SEPA, przez Klarna, iDEAL lub BLIK albo wybierz Bitcoin czy USDT z rabatem 5%. Najpierw sprawdź punkty mocowania na ramie, potem zamów Quick-Rack z potrzebnym adapterem.",
+      "legalNotice": "Dane producenta mogą różnić się w zależności od wersji i roku modelowego.",
+      "specs": {
+        "weight": "580 g",
+        "compatibility": "gwinty M5/M6, łącznik na oś sztywną lub adapter na rurki tylnego trójkąta; sakwy QL3/QL3.1",
+        "features": "zdejmowany; rurki 10 mm na haki sakw; komplet QL3/QL3.1 w zestawie",
+        "material": "aluminium",
+        "usage": "przewóz sakw z tyłu roweru",
+        "capacity": "20 kg łącznie, 10 kg na stronę"
+      },
+      "keywords": {
+        "primary": "ortlieb quick rack",
+        "secondary": [],
+        "tags": [
+          "kup ortlieb quick rack",
+          "ortlieb quick rack cena",
+          "ortlieb quick rack sklep",
+          "ortlieb quick rack promocja",
+          "zamów ortlieb quick rack",
+          "ortlieb quick rack oryginał",
+          "ortlieb quick rack online"
+        ]
+      },
+      "metaTitle": "Kup bagażnik Ortlieb Quick-Rack F78104 | E-MOTO Europe"
+    },
+    {
+      "slug": "ortlieb-back-roller",
+      "name": "Sakwa Ortlieb Back-Roller 20L Zip-Pocket, czarna, pojedyncza (F5115)",
+      "shortDescription": "Pojedyncza tylna sakwa 20 l z kieszenią na zamek, IP64, zgrzewane szwy, mocowanie Quick-Lock 2.2.",
+      "description": "Ortlieb Back-Roller 20L Zip-Pocket (F5115) to czarna sakwa na tylny bagażnik o pojemności 20 litrów z dodatkową kieszenią zamykaną na zamek. Od razu zaznaczamy: oferta dotyczy jednej torby, nie pary. Jeśli chcesz mieć bagaż po obu stronach, potrzebujesz dwóch sztuk.\n\n## Najważniejsze dane techniczne\n- Pojemność: 20 l\n- Wymiary: 42 x 32 x 22 cm\n- Masa: 960 g\n- Maksymalne obciążenie: 12,5 kg\n- Stopień ochrony: IP64 dla komory głównej i przedniej kieszeni\n- Materiał: TIDURA, poliester powlekany TPU\n- Szwy: zgrzewane\n- Mocowanie: Quick-Lock 2.2\n- Gwarancja: 5 lat gwarancji producenta\n- Ilość: jedna sakwa\n\n## Jak sprawdza się na co dzień\nDwadzieścia litrów pomieści typowy zestaw na dzień pracy, na przykład ubranie na zmianę i lunch, albo umiarkowane zakupy w drodze do domu. Na wyprawie sakwa stanowi jeden z elementów większego zestawu bagażu.\n\nPoliester powlekany TPU i zgrzewane szwy mają trzymać wodę na zewnątrz, a komora główna i przednia kieszeń mają klasę IP64. Oznacza to ochronę przed pyłem i bryzgami wody w tym zakresie. Nie jest to odporność na zanurzenie, więc po wpadnięciu do rzeki nie należy liczyć na suchą zawartość.\n\nKieszeń na zamek daje osobne miejsce drobiazgom, takim jak klucze czy zestaw naprawczy, dzięki czemu nie trzeba przekopywać głównej komory.\n\n## Co sprawdzić przed zamówieniem\nSakwa korzysta z mocowania Quick-Lock 2.2. Sprawdź, czy rurki tylnego bagażnika pasują do haków i czy w miejscu ich zaczepienia nic nie przeszkadza. Porównaj średnicę rurek ze wskazówkami Ortlieb.\n\nZwróć uwagę na limit bagażnika. Sama torba przyjmie do 12,5 kg, ale jeśli bagażnik lub jego strona pozwala na mniej, obowiązuje niższa wartość.\n\nSprawdź także miejsce na pięty. Sakwa ma 42 cm wysokości, 32 cm szerokości i 22 cm głębokości, a przy krótkiej ramie pięta mogłaby o nią zahaczać podczas pedałowania. Upewnij się, że nie zasłania tylnej lampki.\n\n## Montaż i pielęgnacja\nZawieś haki na górnej rurce, ustaw ich położenie pod swój bagażnik zgodnie z instrukcją i zamocuj dolny zaczep, aby torba się nie kołysała. Unieś i opuść uchwyt, sprawdzając, czy haki prawidłowo się zamykają.\n\nPrzed jazdą starannie zroluj górę, bo otwarta lub luźno zwinięta sakwa nie zatrzyma wody. Cięższe rzeczy pakuj nisko i blisko koła. Czyść letnią wodą i miękką ściereczką, a potem susz otwartą. Zachowaj dowód zakupu na potrzeby gwarancji producenta.\n\n## Dostawa i płatność\nPaczki wysyłamy do Niemiec, krajów UE-27, Szwajcarii i Wielkiej Brytanii. Zamówienia na drobne części i akcesoria od 199 € mają darmową wysyłkę. Zapłacisz przelewem SEPA, przez Klarna, iDEAL, BLIK albo Bitcoinem i USDT z 5% zniżką. Zamów dwie sztuki, jeśli chcesz równo obciążyć obie strony bagażnika. Przed zakupem warto jeszcze raz porównać wymiary torby z miejscem, jakie masz z tyłu roweru, i zastanowić się, czy pojedyncza sakwa o pojemności 20 litrów wystarczy na to, co zwykle zabierasz ze sobą w drogę.",
+      "legalNotice": "Dane producenta mogą różnić się w zależności od wersji i roku modelowego.",
+      "specs": {
+        "weight": "960 g",
+        "compatibility": "mocowanie Quick-Lock 2.2",
+        "features": "kieszeń na zamek; zgrzewane szwy; IP64 komory głównej i przedniej kieszeni",
+        "material": "poliester TIDURA powlekany TPU",
+        "usage": "dojazdy, zakupy i turystyka",
+        "capacity": "20 l; maks. obciążenie 12,5 kg"
+      },
+      "keywords": {
+        "primary": "ortlieb back roller",
+        "secondary": [],
+        "tags": [
+          "kup ortlieb back roller",
+          "ortlieb back roller cena",
+          "ortlieb back roller sklep",
+          "ortlieb back roller promocja",
+          "zamów ortlieb back roller",
+          "ortlieb back roller oryginał",
+          "ortlieb back roller online"
+        ]
+      },
+      "metaTitle": "Kup sakwę Ortlieb Back-Roller 20L | E-MOTO Europe"
+    },
+    {
+      "slug": "thule-yepp-nexxt-2-maxi",
+      "name": "Tylny fotelik rowerowy Thule Yepp Nexxt 2 maxi na bagażnik, deep khaki",
+      "shortDescription": "Fotelik na bagażnik z 5-punktowymi szelkami, do 22 kg i 110 cm, orientacyjnie 1-5 lat.",
+      "description": "Thule Yepp Nexxt 2 maxi w kolorze deep khaki to tylny fotelik dziecięcy montowany na bagażniku. Przeznaczony jest dla dzieci o masie do 22 kg i wzroście do 110 cm, orientacyjnie od 1 do 5 lat, a utrzymują je 5-punktowe szelki. Fotelik produkowany jest w Polsce.\n\n## Najważniejsze dane techniczne\n- Typ: tylny fotelik rowerowy dla dziecka\n- Montaż: wyłącznie na bagażniku\n- Szelki: 5-punktowe\n- Masa dziecka: do 22 kg\n- Wzrost dziecka: do 110 cm\n- Orientacyjny wiek: 1-5 lat\n- Masa fotelika: 2,8 kg\n- Wymagany bagażnik: EN ISO 11243, nośność 27 kg\n- Kolor: deep khaki\n\n## Jak sprawdza się na co dzień\nW drodze do przedszkola, w odwiedziny do znajomych czy na spokojną rodzinną wycieczkę dziecko jedzie za Tobą na Twoim rowerze. Szelki 5-punktowe zabezpieczają barki, biodra i krocze, a ich długość warto dopasowywać przy każdym wsiadaniu, bo ubranie zmienia się wraz z porą roku.\n\nFotelik waży 2,8 kg. Razem z dzieckiem zmienia to prowadzenie roweru: tył staje się cięższy, szczególnie przy ruszaniu, hamowaniu i wsiadaniu. Najpierw poćwicz w spokojnym miejscu z bezpiecznym obciążeniem zastępczym.\n\nDziecko powinno zawsze mieć na głowie kask. Na dłuższych trasach sprawdzaj, czy jest mu wygodnie, i rób przerwy, ponieważ pasażer, który nie pedałuje, szybko marznie.\n\n## Co sprawdzić przed zamówieniem\nPrzeczytaj to przed zakupem. Fotelik można montować tylko na bagażniku i potrzebny jest tylny bagażnik zgodny z EN ISO 11243, o nośności 27 kg. Wiele bagażników w rowerach elektrycznych ma niższy limit. Poszukaj oznaczenia na bagażniku lub sprawdź dokumentację roweru. Bagażnik o nośności poniżej 27 kg się nie nadaje, nawet jeśli dziecko jest dziś lekkie.\n\nZapytaj też producenta roweru, czy na Twojej ramie i bagażniku wolno montować fotelik. Upewnij się, że nic nie blokuje mocowania i że nadal bezpiecznie wsiądziesz i zsiądziesz.\n\nWiek to tylko wskazówka. Dziecko musi stabilnie siedzieć prosto w kasku, a limity masy i wzrostu trzeba respektować jednocześnie. W razie wątpliwości porozmawiaj z pediatrą.\n\n## Montaż i pielęgnacja\nZamocuj fotelik dokładnie według instrukcji i przed pierwszą jazdą sprawdź, czy jest pewnie zablokowany. Pilnuj, by stopy dziecka nie sięgały koła, a luźne paski zabezpiecz, aby się nie wkręciły. Nigdy nie zostawiaj dziecka bez opieki w foteliku na zaparkowanym rowerze.\n\nPrzed każdym wyjazdem skontroluj mocowanie, szelki i klamrę. Przecieraj fotelik wodą z łagodnym mydłem i pozwól mu wyschnąć. Po silnym uderzeniu lub w razie pęknięć wymień go.\n\n## Dostawa i płatność\nFotelik wysyłamy paczką do Niemiec, wszystkich krajów UE-27, Szwajcarii i Wielkiej Brytanii. Darmowa wysyłka od 199 € dotyczy drobnych części i akcesoriów. Formy płatności to przelew SEPA, Klarna, iDEAL, BLIK oraz Bitcoin lub USDT z 5% rabatu. Przed zakupem potwierdź nośność swojego bagażnika.",
+      "legalNotice": "Dane producenta mogą różnić się w zależności od wersji i roku modelowego.",
+      "specs": {
+        "weight": "2,8 kg",
+        "compatibility": "tylko montaż na bagażniku; bagażnik wg EN ISO 11243 o nośności 27 kg",
+        "features": "5-punktowe szelki",
+        "usage": "dzieci w wieku ok. 1-5 lat, do 110 cm",
+        "capacity": "dziecko do 22 kg"
+      },
+      "keywords": {
+        "primary": "thule yepp maxi",
+        "secondary": [
+          "thule yepp"
+        ],
+        "tags": [
+          "thule yepp nexxt 2 maxi",
+          "kup thule yepp nexxt 2 maxi",
+          "thule yepp nexxt 2 maxi cena",
+          "thule yepp nexxt 2 maxi sklep",
+          "thule yepp nexxt 2 maxi promocja",
+          "zamów thule yepp nexxt 2 maxi",
+          "thule yepp nexxt 2 maxi oryginał"
+        ]
+      },
+      "metaTitle": "Kup fotelik Thule Yepp Nexxt 2 maxi | E-MOTO Europe"
     }
   ],
   "posts": [

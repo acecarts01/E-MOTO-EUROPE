@@ -1,6 +1,6 @@
 {
   "/": {"h":"e98eb7504fdb","d":"2026-12-25"},
-  "/shop": {"h":"9d3cd7f0870e","d":"2026-12-30"},
+  "/shop": {"h":"8683f3ac4a53","d":"2026-12-30"},
   "/about": {"h":"6b44d130cec1","d":"2026-12-25"},
   "/contact": {"h":"ac358e12149d","d":"2026-12-25"},
   "/faq": {"h":"6db984d0f69d","d":"2026-12-25"},
@@ -19,7 +19,7 @@
   "category:e-bike-umbausaetze": {"h":"f371109ec5a4","d":"2026-12-25"},
   "category:akkus-ladetechnik": {"h":"6d120d7b1a3f","d":"2026-12-30"},
   "category:komponenten-drivetrain": {"h":"3130889a83cf","d":"2026-12-25"},
-  "category:sicherheitsausruestung": {"h":"6f137a7027a8","d":"2026-12-25"},
+  "category:sicherheitsausruestung": {"h":"ba08a88c93bf","d":"2026-12-30"},
   "category:e-bikes-pedelecs": {"h":"a93a263a370b","d":"2026-12-25"},
   "product:hyper-drive-2000w-motor-52v-akku-bundle": {"h":"402da84c5365","d":"2026-12-26"},
   "product:2026-etm-rtr-sport-elektro-dirt-bike": {"h":"12e37719ce8a","d":"2026-12-26"},
@@ -254,5 +254,15 @@
   "product:bosch-6a-fast-charger": {"h":"fbe471555a6d","d":"2026-12-30"},
   "product:gazelle-panasonic-4a-ladegeraet": {"h":"66c26033e52c","d":"2026-12-30"},
   "product:bosch-2a-charger-bpc3200": {"h":"9081c0a295a0","d":"2026-12-30"},
-  "product:kayo-ec2i-txe": {"h":"c7ca61ce5160","d":"2026-12-30"}
+  "product:kayo-ec2i-txe": {"h":"c7ca61ce5160","d":"2026-12-30"},
+  "product:bosch-purion-200": {"h":"c9d7f65bb455","d":"2026-12-30"},
+  "product:bosch-kiox-300": {"h":"693f9cc38bc0","d":"2026-12-30"},
+  "product:bosch-intuvia-100": {"h":"4778cbefe7c5","d":"2026-12-30"},
+  "product:garmin-edge-explore-2": {"h":"0bfe34c351c3","d":"2026-12-30"},
+  "product:abus-bordo-6000k-90": {"h":"07f1e098450c","d":"2026-12-30"},
+  "product:thule-easyfold-3": {"h":"9f27a7376076","d":"2026-12-30"},
+  "product:thule-epos-2": {"h":"f9e21a594377","d":"2026-12-30"},
+  "product:ortlieb-quick-rack": {"h":"be49b7b7d4ac","d":"2026-12-30"},
+  "product:ortlieb-back-roller": {"h":"c1e0c5cac9e1","d":"2026-12-30"},
+  "product:thule-yepp-nexxt-2-maxi": {"h":"88ca2bfe6f90","d":"2026-12-30"}
 }
