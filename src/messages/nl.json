@@ -448,6 +448,9 @@
     "free": "Gratis",
     "cryptoLine": "Cryptokorting (bij betaling met crypto):",
     "regularTotal": "Normaal totaal:",
+    "shipCalc": "Wordt bij de kassa berekend",
+    "shipQuote": "Levering van een voertuig op deze postcode vraagt een offerte op maat.",
+    "freightNote": "Accu’s en voertuigen: vrachtkosten worden per land bij de kassa berekend.",
     "freeReached": "Gratis pakketverzending bereikt! (vanaf € 2.000)",
     "freeGap": "Nog € {amount} tot gratis verzending",
     "cryptoSaved": "Cryptoprijs (5% bespaard):",
@@ -535,7 +538,7 @@
     },
     {
       "question": "Naar welke landen levert u en vanaf wanneer is verzending gratis?",
-      "answer": "Wij leveren naar Duitsland, alle EU-27-landen, Zwitserland en het Verenigd Koninkrijk. Verzending is gratis voor kleine onderdelen en accessoires vanaf €2.000; de vrachtkosten voor complete voertuigen ziet u vóór de bestelling. Onder €2.000 kost pakketverzending €6,90 binnen Duitsland en €14,95 naar andere landen."
+      "answer": "Wij leveren naar Duitsland, alle EU-27-landen, Zwitserland en het Verenigd Koninkrijk. Verzending is gratis voor kleine onderdelen en accessoires vanaf €2.000; de vrachtkosten voor complete voertuigen ziet u vóór de bestelling. Onder €2.000 kost een pakket €6,90 binnen Duitsland, €14,95 naar andere EU-landen en €26,99 naar Zwitserland en het VK. Accu’s en voertuigen hebben een eigen vrachtprijs per land."
     },
     {
       "question": "Is er garantie op de producten?",

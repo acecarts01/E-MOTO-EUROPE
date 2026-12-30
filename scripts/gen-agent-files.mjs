@@ -474,14 +474,16 @@ Canonical: ${BASE_URL}/.well-known/security.txt
 
 // 12e. src/config/site-client.ts: the part of site.js the browser needs. Guide texts, product
 // descriptions and specs stay on the server; pages send the few entries they show (src/lib/client-messages.ts).
-const clientProducts = PRODUCTS.map((p) => ({ slug: p.slug, name: p.name, price: p.price, category: p.category, categoryName: p.categoryName, badge: p.badge, featured: p.featured, isStVZO: p.isStVZO, images: p.images.slice(0, 1) }));
+// How an item travels: decides the delivery rate (src/lib/shipping.ts)
+const shipClass = (p) => p.category === 'e-bikes-pedelecs' ? 'ebike' : p.category === 'komplette-e-motos' ? 'moto' : /UN\s?3480|UN\s?3481/.test(p.legalNotice) ? 'hazmat' : 'parcel';
+const clientProducts = PRODUCTS.map((p) => ({ ship: shipClass(p), slug: p.slug, name: p.name, price: p.price, category: p.category, categoryName: p.categoryName, badge: p.badge, featured: p.featured, isStVZO: p.isStVZO, images: p.images.slice(0, 1) }));
 const clientPosts = POSTS.map((p) => ({ slug: p.slug, title: p.title, date: p.date, updated: p.updated, image: p.image, author: p.author, related: p.related }));
 const lines = (list) => `[\n${list.map((x) => `  ${JSON.stringify(x)},`).join('\n')}\n]`;
 const siteClientTs = `// GENERATED from src/config/site.js by scripts/gen-agent-files.mjs (npm run gen). Do not edit.
 // Browser-safe subset: import this file (not ./site) in client components.
 import type { Category, Post, Product } from './site';
 
-export type ClientProduct = Pick<Product, 'slug' | 'name' | 'price' | 'category' | 'categoryName' | 'badge' | 'featured' | 'isStVZO' | 'images'>;
+export type ClientProduct = Pick<Product, 'slug' | 'name' | 'price' | 'category' | 'categoryName' | 'badge' | 'featured' | 'isStVZO' | 'images'> & { ship: 'parcel' | 'hazmat' | 'ebike' | 'moto' };
 export type ClientPost = Pick<Post, 'slug' | 'title' | 'date' | 'updated' | 'image' | 'author' | 'related'>;
 
 export const SITE: (typeof import('./site'))['SITE'] = ${JSON.stringify(SITE)};

@@ -1,5 +1,6 @@
 import { randomInt } from 'crypto';
 import { PRODUCTS, SHOP } from '@/src/config/site';
+import { PRODUCTS as CATALOGUE } from '@/src/config/site-client';
 import { shippingFor } from '@/src/lib/shipping';
 
 export interface OrderLine { slug: string; name: string; quantity: number; price: number }
@@ -10,7 +11,7 @@ const cents = (n: number) => Math.round(n * 100) / 100;
  * Prices an order from the catalogue. Only slug and quantity are taken from the browser;
  * names, prices, shipping and discount are never trusted. Returns null for an unusable cart.
  */
-export function priceOrder(items: unknown, paymentMethod: string, country: string) {
+export function priceOrder(items: unknown, paymentMethod: string, country: string, zip: string) {
   if (!Array.isArray(items) || items.length === 0 || items.length > 50) return null;
   const lines: OrderLine[] = [];
   for (const item of items) {
@@ -21,7 +22,11 @@ export function priceOrder(items: unknown, paymentMethod: string, country: strin
   }
   // Same rules as the cart (src/lib/cart-context.tsx)
   const subtotal = cents(lines.reduce((sum, l) => sum + l.price * l.quantity, 0));
-  const shipping = shippingFor(subtotal, country, SHOP);
+  const shipping = shippingFor(
+    lines.map((l) => ({ ...l, ship: CATALOGUE.find((p) => p.slug === l.slug)?.ship ?? 'parcel' })),
+    country, zip, SHOP,
+  );
+  if (shipping === null) return 'no-rate' as const;
   const cryptoDiscount = paymentMethod.startsWith('crypto') ? cents(subtotal * (SHOP.cryptoDiscount / 100)) : 0;
   return { lines, subtotal, shipping, cryptoDiscount, finalTotal: cents(subtotal - cryptoDiscount + shipping) };
 }

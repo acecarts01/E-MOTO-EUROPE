@@ -448,6 +448,9 @@
     "free": "Free",
     "cryptoLine": "Crypto discount (when paying with crypto):",
     "regularTotal": "Regular total:",
+    "shipCalc": "Calculated at checkout",
+    "shipQuote": "Delivery of a vehicle to this postcode needs an individual quote.",
+    "freightNote": "Batteries and vehicles: freight is calculated by country at checkout.",
     "freeReached": "Free parcel shipping reached! (from €2,000)",
     "freeGap": "€{amount} to go until free shipping",
     "cryptoSaved": "Crypto price (5% saved):",
@@ -535,7 +538,7 @@
     },
     {
       "question": "Which countries do you ship to, and when is shipping free?",
-      "answer": "We ship to Germany, all EU-27 states, Switzerland and the United Kingdom. Shipping is free for small parts and accessories from €2,000; freight costs for complete vehicles are shown before you order. Below €2,000, parcel shipping costs €6.90 within Germany and €14.95 to other countries."
+      "answer": "We ship to Germany, all EU-27 states, Switzerland and the United Kingdom. Shipping is free for small parts and accessories from €2,000; freight costs for complete vehicles are shown before you order. Parcels below €2,000 cost €6.90 within Germany, €14.95 to other EU countries and €26.99 to Switzerland and the UK. Batteries and vehicles have their own freight price per country."
     },
     {
       "question": "Is there a warranty on the products?",

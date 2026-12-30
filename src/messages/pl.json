@@ -448,6 +448,9 @@
     "free": "Bezpłatnie",
     "cryptoLine": "Rabat krypto (przy płatności kryptowalutą):",
     "regularTotal": "Suma standardowa:",
+    "shipCalc": "Obliczane w kasie",
+    "shipQuote": "Dostawa pojazdu pod ten kod pocztowy wymaga indywidualnej wyceny.",
+    "freightNote": "Akumulatory i pojazdy: koszt spedycji liczony w kasie według kraju.",
     "freeReached": "Darmowa wysyłka paczki! (od 2000 €)",
     "freeGap": "Brakuje {amount} € do darmowej wysyłki",
     "cryptoSaved": "Cena w krypto (5% taniej):",
@@ -535,7 +538,7 @@
     },
     {
       "question": "Do jakich krajów wysyłacie i od kiedy wysyłka jest darmowa?",
-      "answer": "Wysyłamy do Niemiec, wszystkich krajów UE-27, Szwajcarii i Wielkiej Brytanii. Wysyłka jest darmowa dla drobnych części i akcesoriów od 2000 €; koszty spedycji kompletnych pojazdów widzisz przed złożeniem zamówienia. Poniżej 2000 € wysyłka paczką kosztuje 6,90 € na terenie Niemiec i 14,95 € do innych krajów."
+      "answer": "Wysyłamy do Niemiec, wszystkich krajów UE-27, Szwajcarii i Wielkiej Brytanii. Wysyłka jest darmowa dla drobnych części i akcesoriów od 2000 €; koszty spedycji kompletnych pojazdów widzisz przed złożeniem zamówienia. Poniżej 2000 € paczka kosztuje 6,90 € w Niemczech, 14,95 € do krajów UE i 26,99 € do Szwajcarii i Wielkiej Brytanii. Akumulatory i pojazdy mają osobne stawki dla każdego kraju."
     },
     {
       "question": "Czy produkty objęte są gwarancją?",

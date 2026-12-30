@@ -448,6 +448,9 @@
     "free": "Gratuita",
     "cryptoLine": "Sconto cripto (pagando in cripto):",
     "regularTotal": "Totale ordinario:",
+    "shipCalc": "Calcolate alla cassa",
+    "shipQuote": "La consegna di un veicolo a questo CAP richiede un preventivo individuale.",
+    "freightNote": "Batterie e veicoli: il trasporto è calcolato alla cassa in base al Paese.",
     "freeReached": "Spedizione pacchi gratuita raggiunta! (da 2.000 €)",
     "freeGap": "Ancora {amount} € per la spedizione gratuita",
     "cryptoSaved": "Prezzo cripto (5% di risparmio):",
@@ -535,7 +538,7 @@
     },
     {
       "question": "In quali Paesi spedite e da quando la spedizione è gratuita?",
-      "answer": "Spediamo in Germania, in tutti i Paesi UE-27, in Svizzera e nel Regno Unito. La spedizione è gratuita per piccoli ricambi e accessori da 2.000 €; i costi di trasporto dei veicoli completi sono mostrati prima dell’ordine. Sotto i 2.000 €, la spedizione a pacco costa 6,90 € in Germania e 14,95 € verso gli altri Paesi."
+      "answer": "Spediamo in Germania, in tutti i Paesi UE-27, in Svizzera e nel Regno Unito. La spedizione è gratuita per piccoli ricambi e accessori da 2.000 €; i costi di trasporto dei veicoli completi sono mostrati prima dell’ordine. Sotto i 2.000 €, un pacco costa 6,90 € in Germania, 14,95 € nell’UE e 26,99 € in Svizzera e Regno Unito. Batterie e veicoli hanno tariffe di trasporto per Paese."
     },
     {
       "question": "I prodotti hanno una garanzia?",

@@ -5,9 +5,9 @@ import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { Link } from '@/src/i18n/routing';
 import { useCart } from '@/src/lib/cart-context';
-import { SHOP, SITE, CONTACT } from '@/src/config/site-client';
+import { SHOP, SITE, CONTACT, PRODUCTS } from '@/src/config/site-client';
 import { isOffroad } from '@/src/lib/road-status';
-import { shippingFor } from '@/src/lib/shipping';
+import { shippingFor, countryFromPostcode, COUNTRIES, type ShipClass } from '@/src/lib/shipping';
 import {
   X,
   Plus,
@@ -57,9 +57,15 @@ export function CartDrawer() {
   const [errorMsg, setErrorMsg] = useState('');
 
   // Shipping depends on the delivery country chosen in the form
-  const shippingFee = shippingFor(subtotal, formData.country, SHOP);
+  const shipLines = items.map((i) => ({ price: i.price, quantity: i.quantity, ship: (PRODUCTS.find((p) => p.slug === i.slug)?.ship ?? 'parcel') as ShipClass }));
+  const quote = shippingFor(shipLines, formData.country, formData.zip, SHOP);
+  const needsQuote = quote === null;
+  const shippingFee = quote ?? 0;
   const total = subtotal + shippingFee;
   const cryptoTotal = subtotal - cryptoDiscountAmount + shippingFee;
+  const hasFreight = shipLines.some((l) => l.ship !== 'parcel');
+  const countryOptions = COUNTRIES.map(([code, value]) => ({ value, label: regionName(code, value) }))
+    .sort((a, b) => a.label.localeCompare(b.label, locale));
 
   if (!isCartOpen) return null;
 
@@ -69,6 +75,11 @@ export function CartDrawer() {
 
     if (!formData.name || !formData.email || !formData.street || !formData.city || !formData.zip) {
       setErrorMsg((t.cart as any).errFields || 'Please fill in all required delivery details.');
+      return;
+    }
+
+    if (needsQuote) {
+      setErrorMsg((t.cart as any).shipQuote);
       return;
     }
 
@@ -172,7 +183,12 @@ export function CartDrawer() {
 
           {/* Free Shipping Progress Meter */}
           <div className="px-5 py-3 bg-[#171920] border-b border-[#24262D] text-xs">
-            {isFreeShipping ? (
+            {hasFreight ? (
+              <div className="flex items-center gap-2 text-slate-300">
+                <Truck className="w-4 h-4 shrink-0 text-[#7FA8FF]" />
+                <span>{(t.cart as any).freightNote}</span>
+              </div>
+            ) : isFreeShipping ? (
               <div className="flex items-center gap-2 text-emerald-400 font-medium">
                 <CheckCircle2 className="w-4 h-4 shrink-0" />
                 <span>{(t.cart as any).freeReached}</span>
@@ -393,7 +409,12 @@ export function CartDrawer() {
                         type="text"
                         required
                         value={formData.zip}
-                        onChange={e => setFormData({ ...formData, zip: e.target.value })}
+                        onChange={e => {
+                          const zip = e.target.value;
+                          // A postcode that only fits one country selects it
+                          const found = COUNTRIES.find(([code]) => code === countryFromPostcode(zip));
+                          setFormData({ ...formData, zip, country: found ? found[1] : formData.country });
+                        }}
                         placeholder="80331"
                         className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3 py-2 text-white placeholder-slate-400 focus:outline-none focus:border-[#2F6BFF]"
                       />
@@ -426,15 +447,7 @@ export function CartDrawer() {
                       onChange={e => setFormData({ ...formData, country: e.target.value })}
                       className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3 py-2 text-white focus:outline-none focus:border-[#2F6BFF]"
                     >
-                      <option value="Deutschland">{regionName('DE', 'Deutschland')}</option>
-                      <option value="Österreich">{regionName('AT', 'Österreich')}</option>
-                      <option value="Schweiz">{regionName('CH', 'Schweiz')}</option>
-                      <option value="Niederlande">{regionName('NL', 'Niederlande')}</option>
-                      <option value="Polen">{regionName('PL', 'Polen')}</option>
-                      <option value="Frankreich">{regionName('FR', 'Frankreich')}</option>
-                      <option value="Italien">{regionName('IT', 'Italien')}</option>
-                      <option value="Spanien">{regionName('ES', 'Spanien')}</option>
-                      <option value="Vereinigtes Königreich">{regionName('GB', 'Vereinigtes Königreich')}</option>
+                      {countryOptions.map(o => <option key={o.value} value={o.value}>{o.label}</option>)}
                     </select>
                   </div>
 
@@ -503,7 +516,7 @@ export function CartDrawer() {
                   ))}
                   <div className="flex justify-between gap-3">
                     <span>{t.cart.shipping}</span>
-                    <span className="shrink-0 font-mono">{shippingFee === 0 ? (t.cart as any).free : `€${shippingFee.toFixed(2)}`}</span>
+                    <span className="shrink-0 font-mono">{needsQuote ? '—' : shippingFee === 0 ? (t.cart as any).free : `€${shippingFee.toFixed(2)}`}</span>
                   </div>
                   {selectedPayment.startsWith('crypto') && (
                     <div className="flex justify-between gap-3 text-emerald-400">
@@ -518,9 +531,16 @@ export function CartDrawer() {
                   <div className="text-[10px] text-slate-400">{String(t.product?.vatNotice || SHOP.taxNotice).split(/[,;]/)[0]}</div>
                 </div>
 
+                {needsQuote && (
+                  <p role="status" className="text-[11px] text-amber-300">
+                    {(t.cart as any).shipQuote}{' '}
+                    <Link href="/contact" onClick={closeCart} className="underline">{(t.nav as any).contactShort}</Link>
+                  </p>
+                )}
+
                 <button
                   type="submit"
-                  disabled={isSubmitting}
+                  disabled={isSubmitting || needsQuote}
                   className="w-full py-3 bg-[#285FE8] hover:bg-[#2459E0] disabled:opacity-50 text-white rounded font-bold font-mono tracking-wide text-xs transition-colors flex items-center justify-center gap-2 mt-4"
                 >
                   {isSubmitting ? (
@@ -555,7 +575,7 @@ export function CartDrawer() {
                 </div>
                 <div className="flex justify-between text-slate-400 text-[11px]">
                   <span>{t.cart.shipping}:</span>
-                  <span>{shippingFee === 0 ? (t.cart as any).free : `€${shippingFee.toFixed(2)}`}</span>
+                  <span className="text-right">{(t.cart as any).shipCalc}</span>
                 </div>
                 <div className="flex justify-between text-emerald-400 text-[11px]">
                   <span>{(t.cart as any).cryptoLine}</span>
@@ -563,11 +583,11 @@ export function CartDrawer() {
                 </div>
                 <div className="border-t border-[#26282F] pt-2 flex justify-between items-baseline font-bold text-white text-sm">
                   <span>{(t.cart as any).regularTotal}</span>
-                  <span className="text-base text-[#7FA8FF]">€{total.toFixed(2)}</span>
+                  <span className="text-base text-[#7FA8FF]">€{subtotal.toFixed(2)}</span>
                 </div>
                 <div className="flex justify-between text-[11px] text-amber-300 font-bold bg-[#21232A] p-1.5 rounded">
                   <span>{(t.cart as any).cryptoSaved}</span>
-                  <span>€{cryptoTotal.toFixed(2)}</span>
+                  <span>€{(subtotal - cryptoDiscountAmount).toFixed(2)}</span>
                 </div>
               </div>
 

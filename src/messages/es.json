@@ -448,6 +448,9 @@
     "free": "Gratis",
     "cryptoLine": "Descuento cripto (al pagar con cripto):",
     "regularTotal": "Total habitual:",
+    "shipCalc": "Se calculan al pagar",
+    "shipQuote": "La entrega de un vehículo en este código postal requiere un presupuesto individual.",
+    "freightNote": "Baterías y vehículos: el transporte se calcula según el país al pagar.",
     "freeReached": "¡Envío de paquetes gratis! (desde 2000 €)",
     "freeGap": "Faltan {amount} € para el envío gratis",
     "cryptoSaved": "Precio cripto (5 % de ahorro):",
@@ -535,7 +538,7 @@
     },
     {
       "question": "¿A qué países envían y desde cuándo el envío es gratis?",
-      "answer": "Enviamos a Alemania, a todos los países de la UE-27, a Suiza y al Reino Unido. El envío es gratis en piezas pequeñas y accesorios desde 2000 €; los costes de transporte de vehículos completos se muestran antes del pedido. Por debajo de 2000 €, el envío en paquete cuesta 6,90 € en Alemania y 14,95 € a otros países."
+      "answer": "Enviamos a Alemania, a todos los países de la UE-27, a Suiza y al Reino Unido. El envío es gratis en piezas pequeñas y accesorios desde 2000 €; los costes de transporte de vehículos completos se muestran antes del pedido. Por debajo de 2000 €, un paquete cuesta 6,90 € en Alemania, 14,95 € a la UE y 26,99 € a Suiza y Reino Unido. Baterías y vehículos tienen tarifa de transporte por país."
     },
     {
       "question": "¿Los productos tienen garantía?",

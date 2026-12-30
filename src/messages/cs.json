@@ -448,6 +448,9 @@
     "free": "Zdarma",
     "cryptoLine": "Sleva při platbě kryptem:",
     "regularTotal": "Běžná celková částka:",
+    "shipCalc": "Vypočítá se v pokladně",
+    "shipQuote": "Doručení vozidla na toto PSČ vyžaduje individuální nabídku.",
+    "freightNote": "Baterie a vozidla: přepravné se počítá v pokladně podle země.",
     "freeReached": "Doprava balíku zdarma! (od 2 000 €)",
     "freeGap": "Do dopravy zdarma zbývá {amount} €",
     "cryptoSaved": "Cena v kryptu (sleva 5 %):",
@@ -535,7 +538,7 @@
     },
     {
       "question": "Do jakých zemí dodáváte a od kdy je doprava zdarma?",
-      "answer": "Dodáváme do Německa, všech zemí EU-27, Švýcarska a Spojeného království. Doprava je zdarma u drobných dílů a příslušenství od 2 000 €; náklady na spedici kompletních vozidel uvidíte před objednávkou. Pod 2 000 € stojí zaslání balíku 6,90 € v rámci Německa a 14,95 € do ostatních zemí."
+      "answer": "Dodáváme do Německa, všech zemí EU-27, Švýcarska a Spojeného království. Doprava je zdarma u drobných dílů a příslušenství od 2 000 €; náklady na spedici kompletních vozidel uvidíte před objednávkou. Pod 2 000 € stojí balík 6,90 € v Německu, 14,95 € do zemí EU a 26,99 € do Švýcarska a Británie. Baterie a vozidla mají vlastní cenu přepravy podle země."
     },
     {
       "question": "Mají produkty záruku?",

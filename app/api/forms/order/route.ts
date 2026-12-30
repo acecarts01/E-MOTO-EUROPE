@@ -52,7 +52,10 @@ export async function POST(req: NextRequest) {
     }
 
     // Totals are calculated here from the catalogue; amounts sent by the browser are ignored
-    const priced = priceOrder(data.items, paymentMethod, country);
+    const priced = priceOrder(data.items, paymentMethod, country, zip);
+    if (priced === 'no-rate') {
+      return NextResponse.json({ success: false, error: 'Für diese Lieferadresse ist ein individuelles Frachtangebot nötig. Bitte kontaktieren Sie uns.' }, { status: 400 });
+    }
     if (!priced) {
       return NextResponse.json({ success: false, error: 'Warenkorb ist leer oder enthält einen nicht mehr verfügbaren Artikel' }, { status: 400 });
     }

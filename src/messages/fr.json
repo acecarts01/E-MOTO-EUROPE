@@ -448,6 +448,9 @@
     "free": "Gratuite",
     "cryptoLine": "Remise crypto (en cas de paiement en crypto) :",
     "regularTotal": "Total normal :",
+    "shipCalc": "Calculés à la caisse",
+    "shipQuote": "La livraison d’un véhicule à ce code postal nécessite un devis individuel.",
+    "freightNote": "Batteries et véhicules : le transport est calculé selon le pays à la caisse.",
     "freeReached": "Livraison colis offerte ! (dès 2 000 €)",
     "freeGap": "Encore {amount} € pour la livraison offerte",
     "cryptoSaved": "Prix crypto (5 % économisés) :",
@@ -535,7 +538,7 @@
     },
     {
       "question": "Dans quels pays livrez-vous et à partir de quand la livraison est-elle gratuite ?",
-      "answer": "Nous livrons en Allemagne, dans tous les pays de l’UE-27, en Suisse et au Royaume-Uni. La livraison est gratuite pour les petites pièces et accessoires dès 2 000 € ; les frais de transport des véhicules complets sont affichés avant la commande. En dessous de 2 000 €, l’envoi en colis coûte 6,90 € en Allemagne et 14,95 € vers les autres pays."
+      "answer": "Nous livrons en Allemagne, dans tous les pays de l’UE-27, en Suisse et au Royaume-Uni. La livraison est gratuite pour les petites pièces et accessoires dès 2 000 € ; les frais de transport des véhicules complets sont affichés avant la commande. Sous 2 000 €, un colis coûte 6,90 € en Allemagne, 14,95 € vers l’UE et 26,99 € vers la Suisse et le Royaume-Uni. Batteries et véhicules ont un tarif de transport par pays."
     },
     {
       "question": "Les produits sont-ils garantis ?",

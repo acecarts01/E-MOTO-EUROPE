@@ -420,6 +420,9 @@
     "free": "Kostenlos",
     "cryptoLine": "Krypto-Rabatt (bei Krypto-Zahlung):",
     "regularTotal": "Regulärer Gesamtbetrag:",
+    "shipCalc": "wird an der Kasse berechnet",
+    "shipQuote": "Für die Lieferung eines Fahrzeugs an diese Postleitzahl erstellen wir ein individuelles Angebot.",
+    "freightNote": "Akkus und Fahrzeuge: Fracht wird nach Lieferland an der Kasse berechnet.",
     "freeReached": "Kostenloser Paketversand erreicht! (ab €2.000)",
     "freeGap": "Noch €{amount} bis zum Gratisversand",
     "cryptoSaved": "Krypto-Preis (5% gespart):",
@@ -507,7 +510,7 @@
     },
     {
       "question": "In welche Länder liefern Sie und ab wann ist der Versand kostenlos?",
-      "answer": "Wir liefern nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Für Kleinteile und Zubehör ist der Versand ab 2.000 € kostenlos; für Spedition und Komplettfahrzeuge werden die Kosten vor der Bestellung angezeigt. Unter 2.000 € kostet der Paketversand 6,90 € innerhalb Deutschlands und 14,95 € in andere Länder."
+      "answer": "Wir liefern nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Für Kleinteile und Zubehör ist der Versand ab 2.000 € kostenlos; für Spedition und Komplettfahrzeuge werden die Kosten vor der Bestellung angezeigt. Pakete unter 2.000 € kosten 6,90 € innerhalb Deutschlands, 14,95 € in andere EU-Länder und 26,99 € in die Schweiz und das Vereinigte Königreich. Akkus und Fahrzeuge haben eigene Frachtpreise je Land."
     },
     {
       "question": "Gibt es Gewährleistung auf die Produkte?",
