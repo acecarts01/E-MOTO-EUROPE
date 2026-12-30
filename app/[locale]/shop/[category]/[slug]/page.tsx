@@ -36,10 +36,14 @@ export async function generateMetadata({
   const loc = getTranslation(locale as Locale).products?.find((p: any) => p.slug === slug) || {};
   const kw = loc.keywords;
 
+  // The shop name is appended only while the whole title stays within 60 characters.
+  const base: string = loc.metaTitle || product.name;
+  const withShop = `${base} | ${SITE.name}`;
+
   return pageMetadata({
     locale,
     path: `/shop/${product.category}/${product.slug}`,
-    title: `${loc.metaTitle || product.name} | ${SITE.name}`,
+    title: withShop.length <= 60 ? withShop : base,
     description: productDescription(locale, loc.shortDescription || product.shortDescription),
     updated: lastmodOf(`product:${slug}`),
     image: { url: `https://${SITE.domain}${product.images[0]}`, alt: loc.name || product.name },

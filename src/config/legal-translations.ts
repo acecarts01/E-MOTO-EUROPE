@@ -156,30 +156,37 @@ export const LEGAL_TRANSLATIONS: Record<LegalPage, Record<Lang, string>> = {
     fr: page(
       ['Droit de rétractation', 'Vous avez le droit de vous rétracter du présent contrat dans un délai de quatorze jours sans donner de motif.', 'Le délai de rétractation expire quatorze jours après le jour où vous-même, ou un tiers désigné par vous et autre que le transporteur, avez pris possession des biens.'],
       ['Exclusion du droit de rétractation', 'Le droit de rétractation ne s’applique pas aux contrats portant sur la livraison de biens qui ne sont pas préfabriqués et dont la fabrication repose sur un choix individuel ou une décision du consommateur, ou qui sont clairement adaptés à ses besoins personnels (par exemple les kits de conversion sur mesure).'],
+      ['Frais de retour', 'Nous prenons en charge les frais de renvoi des marchandises.'],
     ),
     it: page(
       ['Diritto di recesso', 'Avete il diritto di recedere dal presente contratto entro quattordici giorni senza indicarne le ragioni.', 'Il periodo di recesso scade dopo quattordici giorni dal giorno in cui voi, o un terzo da voi designato e diverso dal vettore, avete acquisito il possesso fisico dei beni.'],
       ['Esclusione del diritto di recesso', 'Il diritto di recesso non si applica ai contratti per la fornitura di beni non prefabbricati, realizzati sulla base di una scelta o decisione individuale del consumatore o chiaramente personalizzati in base alle sue esigenze (ad esempio kit di conversione su misura).'],
+      ['Spese di restituzione', 'Le spese per la restituzione della merce sono a nostro carico.'],
     ),
     es: page(
       ['Derecho de desistimiento', 'Tiene derecho a desistir del presente contrato en un plazo de catorce días sin necesidad de justificación.', 'El plazo de desistimiento expira a los catorce días del día en que usted, o un tercero indicado por usted distinto del transportista, adquirió la posesión material de los bienes.'],
       ['Exclusión del derecho de desistimiento', 'El derecho de desistimiento no se aplica a los contratos de suministro de bienes no prefabricados, para cuya fabricación sea determinante una elección o decisión individual del consumidor, o que estén claramente adaptados a sus necesidades personales (por ejemplo, kits de conversión a medida).'],
+      ['Gastos de devolución', 'Nosotros asumimos los gastos de devolución de los bienes.'],
     ),
     pt: page(
       ['Direito de livre resolução', 'Tem o direito de resolver o presente contrato no prazo de catorze dias sem necessidade de indicar qualquer motivo.', 'O prazo de resolução termina catorze dias a contar do dia em que o consumidor, ou um terceiro por si indicado que não seja o transportador, adquiriu a posse física dos bens.'],
       ['Exclusão do direito de livre resolução', 'O direito de livre resolução não se aplica a contratos de fornecimento de bens não pré-fabricados, para cuja produção seja determinante uma escolha ou decisão individual do consumidor, ou que sejam claramente personalizados de acordo com as suas necessidades (por exemplo, kits de conversão à medida).'],
+      ['Custos de devolução', 'Os custos da devolução dos bens são suportados por nós.'],
     ),
     nl: page(
       ['Herroepingsrecht', 'U heeft het recht om deze overeenkomst binnen veertien dagen zonder opgave van redenen te herroepen.', 'De herroepingstermijn verstrijkt veertien dagen na de dag waarop u, of een door u aangewezen derde die niet de vervoerder is, de goederen fysiek in bezit heeft gekregen.'],
       ['Uitsluiting van het herroepingsrecht', 'Het herroepingsrecht geldt niet voor overeenkomsten voor de levering van goederen die niet geprefabriceerd zijn en die worden vervaardigd op basis van een individuele keuze of beslissing van de consument, of die duidelijk zijn afgestemd op de persoonlijke behoeften van de consument (bijvoorbeeld ombouwsets op maat).'],
+      ['Retourkosten', 'Wij dragen de kosten voor het terugzenden van de goederen.'],
     ),
     pl: page(
       ['Prawo do odstąpienia od umowy', 'Mają Państwo prawo odstąpić od niniejszej umowy w terminie czternastu dni bez podania przyczyny.', 'Termin do odstąpienia od umowy wygasa po upływie czternastu dni od dnia, w którym Państwo lub wskazana przez Państwa osoba trzecia, inna niż przewoźnik, weszli w posiadanie towaru.'],
       ['Wyłączenie prawa do odstąpienia', 'Prawo do odstąpienia nie przysługuje w przypadku umów o dostawę towarów, które nie są prefabrykowane i do których wytworzenia decydujący jest indywidualny wybór lub decyzja konsumenta, albo które są wyraźnie dostosowane do jego osobistych potrzeb (np. zestawy konwersyjne na zamówienie).'],
+      ['Koszty zwrotu', 'Koszty zwrotu towarów ponosimy my.'],
     ),
     cs: page(
       ['Právo na odstoupení od smlouvy', 'Máte právo odstoupit od této smlouvy do čtrnácti dnů bez udání důvodu.', 'Lhůta pro odstoupení činí čtrnáct dnů ode dne, kdy jste vy nebo vámi určená třetí osoba, která není dopravcem, převzali zboží.'],
       ['Vyloučení práva na odstoupení', 'Právo na odstoupení se nevztahuje na smlouvy o dodání zboží, které není předem vyrobené a pro jehož výrobu je rozhodující individuální volba nebo rozhodnutí spotřebitele, nebo které je zjevně přizpůsobeno jeho osobním potřebám (např. přestavbové sady na zakázku).'],
+      ['Náklady na vrácení', 'Náklady na vrácení zboží neseme my.'],
     ),
   },
   batteriehinweise: {
