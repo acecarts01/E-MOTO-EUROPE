@@ -1,6 +1,6 @@
 {
   "/": {"h":"e98eb7504fdb","d":"2026-12-25"},
-  "/shop": {"h":"f5b0be2a3fd8","d":"2026-12-30"},
+  "/shop": {"h":"c506f3c01eb7","d":"2026-12-30"},
   "/about": {"h":"6b44d130cec1","d":"2026-12-25"},
   "/contact": {"h":"ac358e12149d","d":"2026-12-25"},
   "/faq": {"h":"6db984d0f69d","d":"2026-12-25"},
@@ -19,7 +19,7 @@
   "category:e-bike-umbausaetze": {"h":"f371109ec5a4","d":"2026-12-25"},
   "category:akkus-ladetechnik": {"h":"6d120d7b1a3f","d":"2026-12-30"},
   "category:komponenten-drivetrain": {"h":"3130889a83cf","d":"2026-12-25"},
-  "category:sicherheitsausruestung": {"h":"df8f4925984b","d":"2026-12-30"},
+  "category:sicherheitsausruestung": {"h":"cf1b7738056e","d":"2026-12-30"},
   "category:e-bikes-pedelecs": {"h":"a93a263a370b","d":"2026-12-25"},
   "product:hyper-drive-2000w-motor-52v-akku-bundle": {"h":"402da84c5365","d":"2026-12-26"},
   "product:2026-etm-rtr-sport-elektro-dirt-bike": {"h":"12e37719ce8a","d":"2026-12-26"},
@@ -285,5 +285,15 @@
   "product:thule-velospace-3": {"h":"ea5dc76c00bc","d":"2026-12-30"},
   "product:kryptonite-new-york-standard": {"h":"cb98863016c1","d":"2026-12-30"},
   "product:sigma-buster-800-hl": {"h":"c09760028fee","d":"2026-12-30"},
-  "product:burley-honey-bee": {"h":"2a071fb5d85c","d":"2026-12-30"}
+  "product:burley-honey-bee": {"h":"2a071fb5d85c","d":"2026-12-30"},
+  "product:tongsheng-tsdz8-motor": {"h":"f4d8b95fd537","d":"2026-12-30"},
+  "product:tongsheng-tsdz2-city-kit": {"h":"5d56b7e35a36","d":"2026-12-30"},
+  "product:bafang-m400-g330-motor": {"h":"e11d8d430d21","d":"2026-12-30"},
+  "product:yose-power-36v-250w-rear-kit": {"h":"27f8c565861f","d":"2026-12-30"},
+  "product:abus-pedelec-2-0": {"h":"c3e0583e7dca","d":"2026-12-30"},
+  "product:abus-hyban-2-0-led": {"h":"21e30e01c61b","d":"2026-12-30"},
+  "product:thule-loading-ramp-933410": {"h":"5f41f449c47b","d":"2026-12-30"},
+  "product:abus-bordo-granit-6500k": {"h":"e01a3720c63b","d":"2026-12-30"},
+  "product:abus-ivy-chain-9210": {"h":"a84f97c3c4d7","d":"2026-12-30"},
+  "product:abus-aduro-3-0-led": {"h":"fb8fbda87dd3","d":"2026-12-30"}
 }
