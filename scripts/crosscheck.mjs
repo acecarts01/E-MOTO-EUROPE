@@ -162,6 +162,22 @@ for (const faq of FAQ) {
 }
 pass(`Checked ${FAQ.length} FAQ direct answers`);
 
+// Vercel deploy limits. A local build succeeds past these; the deploy does not.
+{
+  const { existsSync, readFileSync } = await import('node:fs');
+  const { gzipSync } = await import('node:zlib');
+  const files = ['.next/server/middleware.js', '.next/server/edge-runtime-webpack.js'];
+  if (files.every(f => existsSync(f))) {
+    const kb = Math.round(files.reduce((n, f) => n + gzipSync(readFileSync(f)).length, 0) / 1024);
+    if (kb > 1024) fail(`Middleware is ${kb} KB compressed (Vercel limit 2 MB). Check what middleware.ts imports.`);
+    else pass(`Middleware is ${kb} KB compressed (Vercel limit 2 MB)`);
+  } else {
+    warn('Middleware size not checked: run npm run build first');
+  }
+  // /api/products returns about 3.8 KB per product; Vercel rejects function responses over 4.5 MB.
+  if (PRODUCTS.length > 900) warn(`${PRODUCTS.length} products: /api/products nears the 4.5 MB response limit, add paging`);
+}
+
 console.log('----------------------------------------------------');
 if (failures > 0) {
   console.error(`❌ Crosscheck failed with ${failures} failure(s) and ${warnings} warning(s).`);
