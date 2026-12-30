@@ -1,6 +1,6 @@
 {
   "/": {"h":"e98eb7504fdb","d":"2026-12-25"},
-  "/shop": {"h":"bfc4f0827db5","d":"2026-12-30"},
+  "/shop": {"h":"d8af46753ed5","d":"2026-12-30"},
   "/about": {"h":"6b44d130cec1","d":"2026-12-25"},
   "/contact": {"h":"ac358e12149d","d":"2026-12-25"},
   "/faq": {"h":"6db984d0f69d","d":"2026-12-25"},
@@ -20,7 +20,7 @@
   "category:akkus-ladetechnik": {"h":"6d120d7b1a3f","d":"2026-12-30"},
   "category:komponenten-drivetrain": {"h":"3130889a83cf","d":"2026-12-25"},
   "category:sicherheitsausruestung": {"h":"cf1b7738056e","d":"2026-12-30"},
-  "category:e-bikes-pedelecs": {"h":"244cedf63bc2","d":"2026-12-30"},
+  "category:e-bikes-pedelecs": {"h":"44d29e724139","d":"2026-12-30"},
   "product:hyper-drive-2000w-motor-52v-akku-bundle": {"h":"402da84c5365","d":"2026-12-26"},
   "product:2026-etm-rtr-sport-elektro-dirt-bike": {"h":"12e37719ce8a","d":"2026-12-26"},
   "product:strike-cycles-shadow-72v-7kw-dirt-bike": {"h":"c5ee74436679","d":"2026-12-26"},
@@ -313,5 +313,10 @@
   "product:engwe-p20": {"h":"f8be21842a9f","d":"2026-12-30"},
   "product:zuendapp-green-7-7": {"h":"8f414741ecef","d":"2026-12-30"},
   "product:veloretti-ivy-two-lite": {"h":"ccce9c9c93a4","d":"2026-12-30"},
-  "product:fischer-viator-6-8i": {"h":"e6fa451586b6","d":"2026-12-30"}
+  "product:fischer-viator-6-8i": {"h":"e6fa451586b6","d":"2026-12-30"},
+  "product:fiido-c700": {"h":"dd0ff390b9b0","d":"2026-12-30"},
+  "product:touroll-u1": {"h":"236d313ba761","d":"2026-12-30"},
+  "product:batavus-finez-e-go-power-n8": {"h":"d508cea443b8","d":"2026-12-30"},
+  "product:samebike-lo26-ii": {"h":"1ffb3f2d755f","d":"2026-12-30"},
+  "product:legend-siena": {"h":"fb4025c32b10","d":"2026-12-30"}
 }
