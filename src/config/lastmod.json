@@ -1,6 +1,6 @@
 {
   "/": {"h":"e98eb7504fdb","d":"2026-12-25"},
-  "/shop": {"h":"5779165dd729","d":"2026-12-30"},
+  "/shop": {"h":"f5b0be2a3fd8","d":"2026-12-30"},
   "/about": {"h":"6b44d130cec1","d":"2026-12-25"},
   "/contact": {"h":"ac358e12149d","d":"2026-12-25"},
   "/faq": {"h":"6db984d0f69d","d":"2026-12-25"},
@@ -19,7 +19,7 @@
   "category:e-bike-umbausaetze": {"h":"f371109ec5a4","d":"2026-12-25"},
   "category:akkus-ladetechnik": {"h":"6d120d7b1a3f","d":"2026-12-30"},
   "category:komponenten-drivetrain": {"h":"3130889a83cf","d":"2026-12-25"},
-  "category:sicherheitsausruestung": {"h":"3a22dc35c2e5","d":"2026-12-30"},
+  "category:sicherheitsausruestung": {"h":"df8f4925984b","d":"2026-12-30"},
   "category:e-bikes-pedelecs": {"h":"a93a263a370b","d":"2026-12-25"},
   "product:hyper-drive-2000w-motor-52v-akku-bundle": {"h":"402da84c5365","d":"2026-12-26"},
   "product:2026-etm-rtr-sport-elektro-dirt-bike": {"h":"12e37719ce8a","d":"2026-12-26"},
@@ -274,5 +274,16 @@
   "product:ergon-gp3-evo": {"h":"9f3f0204c573","d":"2026-12-30"},
   "product:schwalbe-marathon-e-plus": {"h":"156d4c3f5c9b","d":"2026-12-30"},
   "product:sks-airchecker": {"h":"39fe56e1fd2d","d":"2026-12-30"},
-  "product:lupine-sl-x": {"h":"241835c6dd62","d":"2026-12-30"}
+  "product:lupine-sl-x": {"h":"241835c6dd62","d":"2026-12-30"},
+  "product:bosch-led-remote": {"h":"25338b86fd8c","d":"2026-12-30"},
+  "product:bosch-mini-remote": {"h":"f05dff26b041","d":"2026-12-30"},
+  "product:bosch-connectmodule": {"h":"9c6513daffd4","d":"2026-12-30"},
+  "product:shimano-sc-en600": {"h":"9982b899f04a","d":"2026-12-30"},
+  "product:powunity-biketrax": {"h":"c8bb7b6744f5","d":"2026-12-30"},
+  "product:supernova-m99-mini-pro-25": {"h":"6e8e52a33a05","d":"2026-12-30"},
+  "product:eufab-premium-2": {"h":"28a74eddcc59","d":"2026-12-30"},
+  "product:thule-velospace-3": {"h":"ea5dc76c00bc","d":"2026-12-30"},
+  "product:kryptonite-new-york-standard": {"h":"cb98863016c1","d":"2026-12-30"},
+  "product:sigma-buster-800-hl": {"h":"c09760028fee","d":"2026-12-30"},
+  "product:burley-honey-bee": {"h":"2a071fb5d85c","d":"2026-12-30"}
 }

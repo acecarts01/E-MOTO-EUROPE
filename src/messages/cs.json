@@ -8402,6 +8402,306 @@
         ]
       },
       "metaTitle": "Koupit světlo Lupine SL X pro e-bike | E-MOTO Europe"
+    },
+    {
+      "slug": "bosch-led-remote",
+      "name": "Ovladač Bosch LED Remote (BRC3600) pro Bosch smart system",
+      "shortDescription": "Ovládací jednotka na řídítka s LED displejem, 5 tlačítek plus vypínač, Bluetooth LE 5.0. Bez držáku.",
+      "description": "Bosch LED Remote (BRC3600) je ovládací jednotka na řídítka pro elektrokola s Bosch smart system. Tlačítka máte pod palcem, k tomu malý LED displej a jednotka spolupracuje s Kiox 300, Kiox 500 nebo s obrazovkou jízdy ve smartphonu. Upozorňujeme, že Bosch má i novější jednotku s názvem LED Controller. Tato nabídka se týká modelu LED Remote.\n\n## Hlavní technické údaje\n- Tlačítka: 5 tlačítek a vypínač\n- Displej: LED, jas automatický nebo ruční\n- Senzor: snímač okolního světla pro automatický režim\n- Ovládá: Kiox 300, Kiox 500 a obrazovku jízdy ve smartphonu\n- Aplikace: propojí se s eBike Flow\n- Port: diagnostický USB-C\n- Bezdrátové spojení: Bluetooth LE 5.0\n- Baterie: vestavěná Li-ion, 3,7 V, 75 mAh\n- Hmotnost: 30 g\n- Rozměry bez držáku: 74 x 53 x 35 mm\n- Stupeň krytí: IP54\n- Provozní teplota: -5 až +40 °C\n- Teplota nabíjení: 0 až +45 °C\n- Držák: není součástí\n\n## Jak poslouží v běžném provozu\nJe to ta část systému, ke které se ruka vrací nejčastěji. Elektrokolo s ní obsluhujete, aniž byste sahali daleko od gripu, a určujete, co ukazuje připojený displej Kiox. Dáváte-li přednost telefonu jako obrazovce, ovladač řídí i zobrazení jízdy v aplikaci. Samotný smartphone součástí dodávky není.\n\nJas můžete přenechat snímači okolního světla, který diody přizpůsobí slunci i soumraku, nebo si ho nastavit ručně. Jednotka má vlastní malý akumulátor 75 mAh. Zdířka USB-C je diagnostický port, nepočítejte tedy s ní jako se zdrojem proudu pro telefon.\n\nPři hmotnosti 30 g a rozměrech 74 x 53 x 35 mm zabírá ovladač málo místa, takže na řídítkách zůstává prostor pro zvonek, světlo nebo displej uprostřed.\n\n## Co ověřit před objednávkou\nNejprve si potvrďte, že vaše elektrokolo používá Bosch smart system. LED Remote k němu patří a není univerzálním ovladačem pro jiné pohony.\n\nZa druhé myslete na držák, protože v balení není. Pokud měníte stejný ovladač, zkontrolujte, že dosavadní držák není poškozený a hodí se. Chystáte-li na řídítkách nové místo, naplánujte držák i případnou kabeláž zvlášť a zeptejte se prodejce, které díly vaše kolo potřebuje.\n\nZa třetí se ujistěte, že vybíráte správnou jednotku. LED Remote a novější LED Controller jsou odlišné výrobky. Porovnejte kód modelu na současném ovladači nebo v dokumentaci kola s označením BRC3600.\n\n## Montáž a péče\nMontáž a spárování je nejlepší svěřit prodejci, zejména když má systém rozpoznat novou součást. Ovladač umístěte tak, aby palec dosáhl na všechna tlačítka bez natahování a aby nekolidoval s brzdovou pákou ani řazením.\n\nKrytí IP54 znamená ochranu proti prachu a stříkající vodě v rozsahu této třídy. Nejde o odolnost proti ponoření a tlakovou myčku držte od jednotky dál. Otírejte ji měkkým vlhkým hadříkem a diagnostický port mějte zavřený. Nabíjejte v rozmezí 0 až +45 °C a pamatujte, že provozní rozsah je -5 až +40 °C.\n\n## Doprava a platba\nE-MOTO Europe posílá LED Remote balíkovou přepravou do Německa, všech 27 zemí EU, Švýcarska a Velké Británie. Doprava zdarma od 199 € platí pro drobné díly a příslušenství. Zaplatit můžete převodem SEPA, přes Klarna, iDEAL nebo BLIK a za platbu v Bitcoinu či USDT dostanete slevu 5 %. Před objednáním si ještě jednou ověřte systém, kód modelu i držák.",
+      "legalNotice": "Údaje výrobce se mohou lišit podle verze a modelového roku.",
+      "specs": {
+        "weight": "30 g bez držáku",
+        "compatibility": "Bosch smart system; Kiox 300, Kiox 500; aplikace eBike Flow",
+        "features": "5 tlačítek a vypínač; LED displej; diagnostický port USB-C; Bluetooth LE 5.0; IP54",
+        "usage": "ovládání na řídítkách; držák není součástí",
+        "capacity": "Li-ion 3,7 V, 75 mAh"
+      },
+      "keywords": {
+        "primary": "bosch led remote",
+        "secondary": [],
+        "tags": [
+          "koupit bosch led remote",
+          "bosch led remote cena",
+          "bosch led remote e-shop",
+          "bosch led remote akce",
+          "objednat bosch led remote",
+          "bosch led remote originál",
+          "bosch led remote online"
+        ]
+      },
+      "metaTitle": "Koupit Bosch LED Remote (BRC3600) | E-MOTO Europe"
+    },
+    {
+      "slug": "bosch-mini-remote",
+      "name": "Ovladač Bosch Mini Remote (BRC3300), řídítka 22,2 mm",
+      "shortDescription": "Malý bezdrátový ovladač Bluetooth se 3 dvoufunkčními tlačítky pro Bosch smart system.",
+      "description": "Bosch Mini Remote (BRC3300) je malý bezdrátový ovladač pro elektrokola s Bosch smart system. Má tři tlačítka, každé se dvěma funkcemi, a se System Controller komunikuje přes Bluetooth. Po řídítkách k němu nevede žádný kabel a funguje s displejem i bez něj.\n\n## Hlavní technické údaje\n- Tlačítka: 3 dvoufunkční\n- Funkce: režim jízdy, světlo, asistent vedení, displej\n- Spojení: bezdrátové Bluetooth se System Controller\n- Displej: funguje s ním i bez něj\n- Napájení: knoflíková baterie CR1620\n- Řídítka: 22,2 mm\n- Provozní teplota: -5 až +40 °C\n- Systém: pouze Bosch smart system\n\n## Jak poslouží v běžném provozu\nU mnoha kol se smart system je System Controller zabudovaný v horní rámové trubce. Sahat k němu za jízdy není příjemné. Mini Remote přenáší každodenní úkony na řídítka, hned vedle gripu. Změníte režim jízdy, rozsvítíte, použijete asistenta vedení a ovládnete displej, aniž byste hledali tlačítko na rámu.\n\nDíky tomu, že každé ze tří tlačítek má i druhou funkci, mohlo zařízení zůstat malé. Než vyjedete do provozu, věnujte pár klidných minut tomu, co které stisknutí dělá. Asistent vedení se hodí, když těžké elektrokolo vytlačujete ze sklepa nebo po rampě.\n\nBez displeje dovoluje Mini Remote velmi čistý kokpit: grip, malý ovladač a skoro nic dalšího. S displejem slouží jako ovládání pod palcem.\n\nEnergii dodává knoflíková baterie CR1620. Žádný nabíjecí kabel není potřeba. Náhradní článek v zásobě je jednoduchý způsob, jak předejít překvapení.\n\n## Co ověřit před objednávkou\nMini Remote je určen výhradně pro Bosch smart system. Se staršími generacemi Bosch ani s pohony jiných značek nefunguje, před objednáním proto nahlédněte do dokumentace kola nebo se zeptejte prodejce.\n\nOvladač komunikuje se System Controller, ověřte tedy, že ho vaše kolo má. Nevíte-li, jaká řídicí jednotka je namontována, fotografie horní trubky a řídítek pomůže prodejci ji poznat.\n\nPotom změřte řídítka. Tato verze je pro průměr 22,2 mm, měřený v místě montáže, obvykle těsně u gripu. Řídítka se směrem k představci často rozšiřují, měřte proto tam, kde bude ovladač sedět, ne uprostřed. Zkontrolujte, že mezi gripem, brzdovou pákou a řazením zbývá volné místo.\n\n## Montáž a péče\nObjímku rozevřete podle návodu, ovladač nastavte tak, aby palec dosáhl na všechna tlačítka, a utáhněte bez zbytečné síly. Poté ho spárujte se systémem podle pokynů Bosch nebo to nechte na prodejci. Každou funkci vyzkoušejte na stojícím kole.\n\nBaterii CR1620 vkládejte se správnou polaritou. Vybité knoflíkové články odevzdejte na sběrné místo a držte je mimo dosah dětí. Provozní rozsah je -5 až +40 °C. Ovladač čistěte měkkým, lehce navlhčeným hadříkem, vyhněte se rozpouštědlům a nemiřte na něj silným proudem vody. Parkujete-li v zimě venku, myslete na teplotní meze.\n\nObčas zkontrolujte, že se objímka neuvolnila, zvlášť po převozu na nosiči nebo po pádu.\n\n## Doprava a platba\nMini Remote zasíláme balíkovou přepravou do Německa, každé země EU-27, Švýcarska a Velké Británie. Drobné díly a příslušenství od 199 € doručujeme zdarma. Platit lze převodem SEPA, přes Klarna, iDEAL, BLIK, nebo v Bitcoinu či USDT se slevou 5 %. Potvrďte si systém a průměr 22,2 mm a poté objednejte.",
+      "legalNotice": "Údaje výrobce se mohou lišit podle verze a modelového roku.",
+      "specs": {
+        "compatibility": "pouze Bosch smart system; řídítka 22,2 mm",
+        "features": "3 dvoufunkční tlačítka; bezdrátový Bluetooth se System Controller",
+        "usage": "režim jízdy, světlo, asistent vedení, displej; s displejem i bez",
+        "capacity": "knoflíková baterie CR1620"
+      },
+      "keywords": {
+        "primary": "bosch mini remote",
+        "secondary": [],
+        "tags": [
+          "koupit bosch mini remote",
+          "bosch mini remote cena",
+          "bosch mini remote e-shop",
+          "bosch mini remote akce",
+          "objednat bosch mini remote",
+          "bosch mini remote originál",
+          "bosch mini remote online"
+        ]
+      },
+      "metaTitle": "Koupit Bosch Mini Remote (BRC3300) | E-MOTO Europe"
+    },
+    {
+      "slug": "bosch-connectmodule",
+      "name": "Modul Bosch ConnectModule (BCM3101) pro Bosch smart system",
+      "shortDescription": "Konektivní modul s GPS, mobilní sítí, senzory pohybu a vestavěnou SIM. Plné funkce vyžadují Flow+.",
+      "description": "Bosch ConnectModule (BCM3101) přidává konektivitu elektrokolům s Bosch smart system. Obsahuje GPS, mobilní modul a senzory pohybu a využívá Bluetooth LE. SIM karta je vestavěná, takže neuzavíráte zvláštní smlouvu s operátorem. Plná funkčnost však vyžaduje placené předplatné Bosch Flow+, počítejte s tím ještě před koupí.\n\n## Hlavní technické údaje\n- Model: BCM3101\n- Systém: Bosch smart system\n- Senzory: GPS, mobilní síť a senzory pohybu\n- Bezdrátové spojení: Bluetooth LE\n- SIM: vestavěná, bez samostatné mobilní smlouvy\n- Baterie: integrovaná, vyměnitelná v servisu\n- Nabíjení: automatické\n- Náhrada: přímá náhrada za BCM3100, mechanicky shodná\n- Předplatné: plné funkce vyžadují placené Bosch Flow+\n\n## Jak poslouží v běžném provozu\nModul má být v kole a tiše dělat svou práci. Jeho baterie se nabíjí automaticky, takže nemusíte myslet na další nabíječku ani po jízdě nic zapojovat. GPS umožňuje určit polohu, mobilní připojení dovoluje komunikaci, i když telefon není poblíž, a senzory pohybu zaznamenávají hnutí. Bluetooth LE obstarává spojení na krátkou vzdálenost.\n\nCo skutečně využijete, závisí na vaší sestavě a na předplatném Flow+. Přečtěte si aktuální popis Flow+ od Bosch, abyste věděli, které funkce zahrnuje a za jakých podmínek. Cenu předplatného zde neuvádíme, protože ji stanovuje Bosch.\n\nPřipojený modul ocení ti, kdo nechávají elektrokolo ve městě, u práce nebo ve společném sklepě a chtějí o něm mít více informací. Dobrý zámek však nenahrazuje. Kolo dál zamykejte k pevnému předmětu.\n\n## Co ověřit před objednávkou\nVhodnost závisí na kole. Modul se montuje do místa připraveného výrobcem kola a ne každý rám nabízí stejné podmínky. Před objednáním nám pošlete model kola a pohonnou jednotku, abychom mohli prověřit, zda pasuje. Pomůže i fotografie okolí pohonu a výrobního štítku.\n\nMáte-li už BCM3100, je BCM3101 jeho přímou náhradou a mechanicky je totožný. Výměna je tím jednodušší, montáž a aktivace ale musí proběhnout správně.\n\nOvěřte, že kolo používá Bosch smart system. Modul není určen pro jiné generace Bosch ani jiné značky. Chcete-li nastavit funkce, připravte si aplikaci eBike Flow a účet.\n\n## Montáž a péče\nInstalaci svěřte prodejci elektrokol Bosch. Montážní místo bývá skryté, pracuje se s elektrickými spoji a systém musí součást rozpoznat. Integrovanou baterii může vyměnit servis, modul proto sami neotevírejte.\n\nBěžná péče je nenáročná. Nemiřte tlakovou myčkou do okolí pohonu, kolo myjte vodou a měkkým kartáčem a dbejte na řádně zavřené kryty. Při prodeji kola nebo přemístění modulu ho nejprve odpojte od svého účtu, aby ho mohl používat další majitel.\n\n## Doprava a platba\nBalíky doručujeme do Německa, všech států EU-27, Švýcarska a Velké Británie. Doprava zdarma začíná na 199 € u drobných dílů a příslušenství. Zvolte převod SEPA, Klarna, iDEAL, BLIK, nebo Bitcoin či USDT se slevou 5 %. Nejprve nám pošlete model kola a pohon, zkontrolujte podmínky Flow+ a pak s klidem objednejte.",
+      "legalNotice": "Údaje výrobce se mohou lišit podle verze a modelového roku.",
+      "specs": {
+        "compatibility": "Bosch smart system; náhrada za BCM3100; vhodnost závisí na kole",
+        "features": "GPS, mobilní síť a senzory pohybu; Bluetooth LE; vestavěná SIM",
+        "usage": "plné funkce vyžadují placené Bosch Flow+",
+        "capacity": "integrovaná baterie, nabíjí se automaticky, vyměnitelná v servisu"
+      },
+      "keywords": {
+        "primary": "bosch connectmodule",
+        "secondary": [],
+        "tags": [
+          "koupit bosch connectmodule",
+          "bosch connectmodule cena",
+          "bosch connectmodule e-shop",
+          "bosch connectmodule akce",
+          "objednat bosch connectmodule",
+          "bosch connectmodule originál",
+          "bosch connectmodule online"
+        ]
+      },
+      "metaTitle": "Koupit Bosch ConnectModule (BCM3101) | E-MOTO Europe"
+    },
+    {
+      "slug": "shimano-sc-en600",
+      "name": "Displej Shimano STEPS SC-EN600 (ISCEN600)",
+      "shortDescription": "Barevný LCD displej pro pohony Shimano STEPS EP801, EP600, EP8 a EP6, objímka 31,8 mm v balení.",
+      "description": "Shimano STEPS SC-EN600 (ISCEN600) je barevný LCD displej pro elektrokola s pohonem Shimano STEPS. Je určen pro jednotky EP801, EP600, EP8 a EP6 a hodí se na silniční i horská elektrokola. V balení je objímka na řídítka o průměru 31,8 mm.\n\n## Hlavní technické údaje\n- Model: SC-EN600 (ISCEN600)\n- Obrazovka: barevný LCD\n- Konektor: EW-SD300, 3 porty\n- Pohony: Shimano STEPS EP801, EP600, EP8, EP6\n- Přiložená objímka: 31,8 mm\n- Objímka 35,0 mm: potřeba samostatně\n- Konfigurace: Shimano E-TUBE PROJECT\n- Typy kol: e-silniční a e-MTB\n\n## Jak poslouží v běžném provozu\nNa displeji během jízdy čtete údaje z pohonu. Barevný LCD usnadňuje rozlišit jednotlivé prvky ve srovnání s prostým černobílým panelem. Co se na obrazovce objeví, nastavíte v Shimano E-TUBE PROJECT, takže si obsah uspořádáte podle svých priorit a nepotřebné vynecháte.\n\nNa silničním elektrokole úhledný displej dobře doplní kokpit se zahnutými řídítky. Na horském drží údaje v zorném poli, zatímco ruce zůstávají na gripech. V obou případech si chvíli pohrajte s náklonem, abyste obrazovku přečetli z obvyklé polohy v sedle, a ne jen když stojíte vedle kola.\n\nTři porty konektoru EW-SD300 slouží k zapojení displeje do kabeláže systému. Než cokoli odpojíte od stávající sestavy, rozmyslete si, který kabel kam povede.\n\n## Co ověřit před objednávkou\nNejprve zjistěte svou pohonnou jednotku. Kód obvykle najdete v dokumentaci kola nebo ho zjistí prodejce. Tento displej je uveden pro EP801, EP600, EP8 a EP6. Jiné jednotky Shimano uvedeny nejsou a pohony jiných značek kompatibilní nejsou.\n\nPotom změřte řídítka v místě objímky. Při 31,8 mm použijete tu přiloženou. Při 35,0 mm potřebujete samostatnou objímku, objednejte ji tedy včas. Menší objímku na silnější řídítka násilím nenasazujte.\n\nZkontrolujte také současnou kabeláž. Ověřte, že typ konektorů na kole odpovídá systému EW-SD300 a že kabel dosáhne na nové místo. V případě pochybností porovná prodejce vaše díly s displejem ještě před koupí.\n\n## Montáž a péče\nVypněte systém a, pokud to výrobce žádá, vyjměte akumulátor, než budete pracovat s konektory. Nasaďte objímku, upevněte displej, zapojte kabely správným nástrojem a veďte je tak, aby je natočení řídítek nenapínalo. U karbonových řídítek dodržte utahovací moment udaný jejich výrobcem.\n\nPoté zkontrolujte nastavení a firmware v E-TUBE PROJECT, případně to svěřte prodejci. Před jízdou ověřte, že všechna tlačítka reagují a obrazovka ukazuje, co očekáváte.\n\nDisplej otírejte měkkým vlhkým hadříkem. Vyhněte se rozpouštědlům, abrazivním materiálům a silnému proudu vody. Objímku občas překontrolujte, zvláště po ostré jízdě terénem nebo po pádu.\n\n## Doprava a platba\nE-MOTO Europe doručuje balíky do Německa, všech 27 států EU, Švýcarska a Velké Británie. Doprava zdarma od 199 € platí pro drobné díly a příslušenství. Plaťte převodem SEPA, přes Klarna, iDEAL nebo BLIK, případně využijte Bitcoin či USDT se slevou 5 %.",
+      "legalNotice": "Údaje výrobce se mohou lišit podle verze a modelového roku.",
+      "specs": {
+        "compatibility": "Shimano STEPS EP801, EP600, EP8, EP6; 31,8 mm (35,0 mm se samostatnou objímkou)",
+        "features": "barevný LCD; konektor EW-SD300 se 3 porty; konfigurace v E-TUBE PROJECT",
+        "usage": "e-silniční kola a e-MTB"
+      },
+      "keywords": {
+        "primary": "shimano sc-en600",
+        "secondary": [],
+        "tags": [
+          "koupit shimano sc-en600",
+          "shimano sc-en600 cena",
+          "shimano sc-en600 e-shop",
+          "shimano sc-en600 akce",
+          "objednat shimano sc-en600",
+          "shimano sc-en600 originál",
+          "shimano sc-en600 online"
+        ]
+      },
+      "metaTitle": "Koupit displej Shimano SC-EN600 | E-MOTO Europe"
+    },
+    {
+      "slug": "powunity-biketrax",
+      "name": "GPS lokátor PowUnity BikeTrax pro Bosch Gen 4/5 smart system",
+      "shortDescription": "Skrytý GPS lokátor. První rok v ceně, pak 3,95 EUR/měs. nebo 39,50 EUR/rok; bez předplatného nesleduje.",
+      "description": "PowUnity BikeTrax je GPS lokátor pro elektrokola s Bosch Gen 4/5 smart system, připojovaný přes HighPowerPort. Schovává se v rámu, napájí ho akumulátor elektrokola a zůstává aktivní, i když je kolo vypnuté.\n\nDůležité před koupí: lokátor vyžaduje předplatné. První rok je v ceně. Poté stojí 3,95 EUR měsíčně nebo 39,50 EUR ročně. Bez aktivního předplatného sledování nefunguje.\n\n## Hlavní technické údaje\n- Kompatibilita: Bosch Gen 4/5 smart system, HighPowerPort\n- Poloha: v reálném čase, každých 10 s během sledování\n- Napájení: akumulátor elektrokola, aktivní i při vypnutém kole\n- Záložní baterie: 1000 mAh\n- Výdrž zálohy: asi 14 h aktivního sledování, až 3 týdny v pohotovosti\n- Nabití zálohy: asi 1,5 h\n- Síť: vestavěná SIM, LTE-M a NB-IoT\n- Upozornění: na pohyb a manipulaci v aplikaci PowUnity\n- Deník tras: s exportem GPX\n- Pokrytí: téměř celá Evropa\n- Předplatné: první rok v ceně, pak 3,95 EUR/měs. nebo 39,50 EUR/rok\n\n## Jak poslouží v běžném provozu\nNamontujete ho jednou a pak na něj zapomenete, dokud ho nebudete potřebovat. Protože je skrytý v rámu, nepadne hned do oka tomu, kdo si kolo prohlíží. Když s kolem někdo pohne nebo se o něj pokouší, může vás aplikace PowUnity upozornit. Během sledování přichází nová poloha každých 10 sekund.\n\nJe-li hlavní akumulátor vyjmut, přebírá úlohu záloha 1000 mAh. Výrobce udává asi 14 hodin aktivního sledování nebo až 3 týdny pohotovosti. Jde o orientační hodnoty, které ovlivňuje signál i teplota.\n\nDeník tras uchovává vaše jízdy a umožňuje je exportovat jako soubory GPX, které zná mnoho mapových programů.\n\nLokátor pomáhá kolo hledat, krádeži ale nezabrání, takže dál používejte pevný zámek. Pokud kolo zmizí, obraťte se na policii a předejte jí údaje z aplikace. Nepokoušejte se ho získat zpět sami.\n\n## Co ověřit před objednávkou\nPřed koupí si potvrďte pohonný systém. Tato verze je pro Bosch Gen 4/5 smart system s HighPowerPort. Nejste-li si jistí, pošlete nám model kola a pohon, nebo se zeptejte prodejce, zda je port volný a přístupný. Obsazený port jiným dílem může být překážkou.\n\nMyslete na signál. Zařízení používá sítě LTE-M a NB-IoT a pokrytí zahrnuje téměř celou Evropu. Podzemní garáže a podobná místa mohou satelitní i mobilní signál oslabit.\n\nJezdí-li na kole i jiní lidé, dejte jim vědět, že ho lze sledovat.\n\n## Montáž a péče\nMontáž svěřte prodejci nebo se přesně držte návodu. Před otevřením prostoru u pohonu vypněte kolo a vyjměte akumulátor, pokud to výrobce požaduje. Kabel veďte tak, aby se neodíral, a jednotku upevněte, aby nedrnčela.\n\nPotom nastavte aplikaci, zařízení aktivujte a vyvolejte zkušební upozornění. Občas zkontrolujte, že aplikace ukazuje aktuální polohu. Čistit není skoro co, lokátor je uvnitř rámu.\n\n## Doprava a platba\nBikeTrax posíláme balíkovou přepravou do Německa, všech zemí EU-27, Švýcarska a Velké Británie. Cena 199,90 € překračuje hranici 199 € pro dopravu zdarma u drobných dílů a příslušenství. Zaplatíte převodem SEPA, přes Klarna, iDEAL, BLIK, nebo v Bitcoinu či USDT se slevou 5 %.",
+      "legalNotice": "Údaje výrobce se mohou lišit podle verze a modelového roku.",
+      "specs": {
+        "compatibility": "Bosch Gen 4/5 smart system, HighPowerPort",
+        "features": "GPS v reálném čase po 10 s; upozornění na pohyb a manipulaci; LTE-M a NB-IoT; export GPX",
+        "usage": "skrytý v rámu; po prvním roce nutné předplatné",
+        "capacity": "záloha 1000 mAh; asi 14 h sledování, až 3 týdny pohotovosti"
+      },
+      "keywords": {
+        "primary": "powunity biketrax",
+        "secondary": [],
+        "tags": [
+          "koupit powunity biketrax",
+          "powunity biketrax cena",
+          "powunity biketrax e-shop",
+          "powunity biketrax akce",
+          "objednat powunity biketrax",
+          "powunity biketrax originál",
+          "powunity biketrax online"
+        ]
+      },
+      "metaTitle": "Koupit GPS lokátor PowUnity BikeTrax | E-MOTO Europe"
+    },
+    {
+      "slug": "supernova-m99-mini-pro-25",
+      "name": "Přední světlo na elektrokolo Supernova M99 Mini Pro-25, černé matné",
+      "shortDescription": "Světlo pro pedeleky do 25 km/h, dálkové až 1500 lm, 137 g. Sdělte nám systém motoru.",
+      "description": "Supernova M99 Mini Pro-25 je kompaktní přední světlo v černém matném provedení pro pedeleky s asistencí do 25 km/h. Napájí se z akumulátoru elektrokola a nabízí potkávací i dálkové světlo ovládané tlačítkem.\n\n## Hlavní technické údaje\n- Určení: pedeleky do 25 km/h\n- Dálkové světlo: až 1500 lumenů\n- Paprsek: potkávací a dálkový ovládaný tlačítkem\n- Režim: volitelný 21 W\n- Napájení: z akumulátoru elektrokola, výkon se přizpůsobuje napětí\n- Hmotnost: 137 g\n- Barva: černá matná\n- Záruka výrobce: 5 let\n- Opravitelnost: nejméně 10 let\n- Systémy: mnoho, mimo jiné Bosch smart system, Shimano EP8, TQ, Specialized, Yamaha PW-X3\n\n## Jak poslouží v běžném provozu\nSvětlo napájené z kola znamená jediný akumulátor k nabíjení a žádnou svítilnu, na kterou byste museli myslet. Potkávací paprsek je pro běžnou jízdu, a je-li cesta před vámi prázdná a tmavá, tlačítkem přepnete na dálkový. Vraťte se k potkávacímu pokaždé, když by mohl někdo být oslněn.\n\nVýkon se přizpůsobuje napájecímu napětí pohonu. Skutečné množství světla se tak může mezi koly lišit a hodnota až 1500 lumenů je maximem, nikoli příslibem pro každou instalaci. Volitelný režim 21 W patří k parametrům lampy, a zda ho půjde využít, záleží na vašem systému.\n\nPři hmotnosti 137 g lampa přední část příliš nezatíží. Supernova poskytuje pětiletou záruku a uvádí nejméně 10 let opravitelnosti, což stojí za zmínku, pokud si vybavení rádi necháváte dlouho.\n\n## Co ověřit před objednávkou\nNejdůležitější krok: v objednávce uveďte systém motoru. Lampa se hodí k mnoha systémům včetně Bosch smart system, Shimano EP8, TQ, Specialized a Yamaha PW-X3, správné zapojení však závisí na konkrétním pohonu. Nejste-li si jistí, pošlete nám název pohonné jednotky z dokumentace.\n\nPotvrďte si, že vaše kolo je pedelek s asistencí do 25 km/h. Tento model je určen právě pro tuto třídu.\n\nPromyslete, kde bude světlo umístěno a jaké montážní díly vaše kolo vyžaduje. Ujistěte se, že je pro lampu místo, že paprsek nezakrývá kabel ani nosič a že se řídítka volně otáčejí. Prodejce vám řekne, zda je třeba výstup pro osvětlení na elektrokole aktivovat.\n\nPravidla pro osvětlení se v jednotlivých zemích liší, ověřte si proto požadavky tam, kde jezdíte.\n\n## Montáž a péče\nPřipojení k pohonu svěřte odbornému servisu. Než se dotknete kabeláže, kolo vypněte a vyjměte akumulátor, pokud to výrobce ukládá. Kabel zajistěte tak, aby ho řízení neskřípalo.\n\nPaprsek seřiďte, aby osvětloval cestu a neoslňoval protijedoucí, a před první noční jízdou vyzkoušejte obě světla. Sklo čistěte vodou a měkkým hadříkem. Nepoužívejte abrazivní prostředky ani tlakovou myčku. Čas od času zkontrolujte uchycení, aby se nezměnil sklon.\n\n## Doprava a platba\nE-MOTO Europe posílá balíky do Německa, všech zemí EU-27, Švýcarska a Velké Británie. Doprava zdarma od 199 € platí pro drobné díly a příslušenství. Zaplatit lze převodem SEPA, přes Klarna, iDEAL, BLIK, nebo v Bitcoinu či USDT se slevou 5 %. Nezapomeňte k objednávce připsat systém motoru.",
+      "legalNotice": "Údaje výrobce se mohou lišit podle verze a modelového roku.",
+      "specs": {
+        "weight": "137 g",
+        "compatibility": "Bosch smart system, Shimano EP8, TQ, Specialized, Yamaha PW-X3 a další; uveďte systém motoru",
+        "features": "dálkové světlo až 1500 lm; potkávací světlo; volitelný režim 21 W",
+        "usage": "pedeleky do 25 km/h; napájení z akumulátoru kola"
+      },
+      "keywords": {
+        "primary": "supernova m99 mini pro",
+        "secondary": [],
+        "tags": [
+          "koupit supernova m99 mini pro",
+          "supernova m99 mini pro cena",
+          "supernova m99 mini pro e-shop",
+          "supernova m99 mini pro akce",
+          "objednat supernova m99 mini pro",
+          "supernova m99 mini pro originál",
+          "supernova m99 mini pro online"
+        ]
+      },
+      "metaTitle": "Koupit světlo Supernova M99 Mini Pro-25 | E-MOTO Europe"
+    },
+    {
+      "slug": "eufab-premium-2",
+      "name": "Nosič kol na tažné zařízení Eufab Premium 2 pro 2 kola (11521)",
+      "shortDescription": "Nosič na tažné zařízení pro 2 kola i elektrokola, nosnost 60 kg, cca 17 kg, 13 pin, zámky držáků.",
+      "description": "Eufab Premium 2 (11521) je nosič na tažné zařízení pro dvě kola, včetně elektrokol. Unese náklad do 60 kg, sám váží přibližně 17 kg a má sklopný mechanismus i rychloupínání. Nese značku ES schválení typu. Na třetí kolo ho rozšířit nelze.\n\n## Hlavní technické údaje\n- Počet kol: 2, bez možnosti rozšíření\n- Maximální zatížení: 60 kg\n- Vlastní hmotnost: cca 17 kg\n- Maximální rozvor: 135 cm\n- Maximální šířka pláště: 56 mm (2,2 palce)\n- Rozestup lišt: cca 22 cm\n- Rozměry (šířka x délka x výška): cca 115 x 54 x 67 cm\n- Materiály: lišty z hliníkových profilů, hliník, ocel a plast\n- Zástrčka: 13pinová\n- Funkce: sklopný mechanismus, rychloupínání\n- Zabezpečení: uzamykatelné držáky rámu, ochrana nosiče proti krádeži\n- Schválení: značka ES typu\n\n## Jak poslouží v běžném provozu\nKola stojí na hliníkových lištách za vozem. Zvednout je do této výšky je mnohem snazší než na střechu, což u těžkých elektrokol znamená hodně. Sklopný mechanismus pomáhá, když potřebujete přístup k zadní části auta. Než otevřete kufr, prověřte, kolik místa mají pátá dveře právě u vašeho vozu.\n\nDržáky rámu lze zamknout a nosič má i vlastní ochranu proti odcizení. Náhodné nenechavce tím při zastávce odradíte, záruku to však nedává, proto parkujte tam, kde máte kola na očích.\n\nRychloupínání usnadňuje nasazování a sundávání, takže nosič nemusí být na autě celý rok.\n\n## Co ověřit před objednávkou\nZaprvé tažné zařízení. Má povolené zatížení, které musí pokrýt nosič i s koly. Při zhruba 17 kg nosiče a plných 60 kg to dělá asi 77 kg. Hodnotu najdete na štítku zařízení nebo v dokladech vozu.\n\nZadruhé zástrčka. Auto potřebuje přípojku vhodnou pro 13pinovou zástrčku.\n\nZatřetí kola. Změřte rozvor každého a porovnejte s maximem 135 cm. Zkontrolujte šířku plášťů: lišty jsou určeny pro pláště do 56 mm, tedy 2,2 palce. Fatbiky a mnoho širokých terénních plášťů je proto mimo specifikaci. Při rozestupu lišt asi 22 cm si rozmyslete, jak se vedle sebe srovnají řídítka a pedály.\n\nElektrokola zvažte a pokud možno sundejte akumulátory a brašny, ať snížíte zatížení.\n\n## Montáž a péče\nNejprve si přečtěte návod. Nosič nasaďte na kouli, ověřte, že pevně drží, zapojte zástrčku a vyzkoušejte světla. Těžší kolo dejte blíž k autu, upevněte držáky i popruhy kol, držáky zamkněte a každým kolem zatřeste. Po několika kilometrech a na každé delší zastávce upevnění zkontrolujte a řiďte se pokyny k rychlosti.\n\nDbejte, aby registrační značka a světla zůstaly viditelné. Po dešti a soli nosič opláchněte a nechte oschnout. Zámky i kontakty zástrčky udržujte čisté a opotřebené popruhy vyměňte.\n\n## Doprava a platba\nNosič posíláme balíkovou přepravou do Německa, každé země EU-27, Švýcarska a Velké Británie. Hranice 199 € pro dopravu zdarma se týká drobných dílů a příslušenství. Zaplatíte převodem SEPA, přes Klarna, iDEAL nebo BLIK, případně v Bitcoinu či USDT se slevou 5 %.",
+      "legalNotice": "Údaje výrobce se mohou lišit podle verze a modelového roku.",
+      "specs": {
+        "weight": "cca 17 kg",
+        "compatibility": "tažné zařízení; 13 pin; rozvor do 135 cm; pláště do 56 mm",
+        "features": "sklopný mechanismus; rychloupínání; uzamykatelné držáky rámu; ochrana proti krádeži",
+        "material": "lišty z hliníkových profilů; hliník, ocel a plast",
+        "capacity": "2 kola, max. 60 kg"
+      },
+      "keywords": {
+        "primary": "eufab premium 2",
+        "secondary": [],
+        "tags": [
+          "koupit eufab premium 2",
+          "eufab premium 2 cena",
+          "eufab premium 2 e-shop",
+          "eufab premium 2 akce",
+          "objednat eufab premium 2",
+          "eufab premium 2 originál",
+          "eufab premium 2 online"
+        ]
+      },
+      "metaTitle": "Koupit nosič Eufab Premium 2 11521 | E-MOTO Europe"
+    },
+    {
+      "slug": "thule-velospace-3",
+      "name": "Nosič kol na tažné zařízení Thule VeloSpace 3 pro 2 kola (9032100)",
+      "shortDescription": "Skládací a sklopný nosič pro 2 kola do 30 kg, 13 pin; třetí kolo se samostatným adaptérem.",
+      "description": "Thule VeloSpace 3 (9032100) je nosič na tažné zařízení pro dvě kola, který se samostatně prodávaným adaptérem uveze i třetí. Skládá se a sklápí, lze ho na autě zamknout a vyrábí se v Polsku. Celkový limit je 60 kg, přičemž jedno kolo smí vážit nejvýše 30 kg.\n\n## Hlavní technické údaje\n- Počet kol: 2, nebo 3 se samostatně prodávaným adaptérem\n- Zatížení: max. 60 kg celkem, max. 30 kg na kolo\n- Vlastní hmotnost: 18,7 kg\n- Maximální rozvor: 135 cm\n- Rozměry: 133 x 66 x 82 cm\n- Složený: 133 x 66 x 25 cm\n- Rámové trubky: 20 až 90 mm\n- Pláště: do 3 palců, 4,7 palce s prodlouženými popruhy kol\n- Kola: 16 až 29 palců\n- Rozestup kol: 25 cm\n- Zástrčka: 13pinová\n- Vlastnosti: skládací, sklopný, uzamykatelný na voze, kompatibilní s One-Key\n- Rámy: vhodný pro karbonové\n\n## Jak poslouží v běžném provozu\nNakládání ve výšce tažného zařízení šetří záda více než střešní nosič. Rozestup 25 cm dává prostor řídítkům i pedálům. Potřebujete-li něco ze zadní části auta, sklápění odsune naložený nosič z cesty. Než dveře kufru otevřete úplně, ověřte si volný prostor u svého vozu.\n\nPo výletě se nosič složí na výšku 25 cm, takže se snáze uloží ke stěně nebo pod polici.\n\nKonstrukci lze na autě zamknout. Je kompatibilní se systémem Thule One-Key, což se hodí, máte-li už výrobky Thule s odpovídajícími zámky a chcete používat jeden klíč.\n\nTřetí místo vyžaduje samostatný adaptér. Limit 60 kg přitom platí dál, takže se do něj musí vejít všechna tři kola.\n\n## Co ověřit před objednávkou\nZjistěte povolené zatížení tažného zařízení. Musí pokrýt nosič a vše na něm. Při 18,7 kg nosiče a 60 kg kol je to 78,7 kg. Adaptér přidává vlastní hmotnost.\n\nUjistěte se, že vůz má přípojku pro 13pinovou zástrčku.\n\nZměřte každé kolo: rozvor nesmí přesáhnout 135 cm, uchopovaná trubka má mít 20 až 90 mm a podporována jsou kola od 16 do 29 palců. Pláště do 3 palců se vejdou bez úprav. Pro šířku až 4,7 palce potřebujete prodloužené popruhy, obstarejte je tedy předem.\n\nNosič je vhodný pro karbonové rámy. Přesto se řiďte doporučením výrobce kola k upínání a držák dotahujte jen tak, jak popisuje návod.\n\n## Montáž a péče\nNosič upevněte na kouli podle návodu a zamkněte. Zapojte zástrčku a vyzkoušejte světla. Nejtěžší kolo postavte nejblíž k autu, zajistěte držáky i popruhy a každým kolem zatřeste. Po krátkém úseku zastavte a zkontrolujte vše znovu.\n\nSmývejte sůl a nečistoty, sušte pohyblivé části a před další cestou prohlédněte popruhy. Nosič o hmotnosti 18,7 kg zvedejte s pokrčenými koleny a klíče uchovávejte na bezpečném místě.\n\n## Doprava a platba\nE-MOTO Europe doručuje balíky do Německa, zemí EU-27, Švýcarska a Velké Británie. Doprava zdarma od 199 € platí pro drobné díly a příslušenství. Zaplatit lze převodem SEPA, přes Klarna, iDEAL, BLIK, nebo v Bitcoinu či USDT se slevou 5 %.",
+      "legalNotice": "Údaje výrobce se mohou lišit podle verze a modelového roku.",
+      "specs": {
+        "weight": "18,7 kg",
+        "compatibility": "tažné zařízení; 13 pin; trubky 20-90 mm; kola 16-29 palců; rozvor do 135 cm",
+        "features": "skládací; sklopný; uzamykatelný; kompatibilní s One-Key; pro karbonové rámy",
+        "capacity": "2 kola (3 s adaptérem), max. 30 kg na kolo, celkem 60 kg"
+      },
+      "keywords": {
+        "primary": "thule velospace 3",
+        "secondary": [],
+        "tags": [
+          "koupit thule velospace 3",
+          "thule velospace 3 cena",
+          "thule velospace 3 e-shop",
+          "thule velospace 3 akce",
+          "objednat thule velospace 3",
+          "thule velospace 3 originál",
+          "thule velospace 3 online"
+        ]
+      },
+      "metaTitle": "Koupit nosič Thule VeloSpace 3 | E-MOTO Europe"
+    },
+    {
+      "slug": "kryptonite-new-york-standard",
+      "name": "Třmenový zámek Kryptonite New York Lock Standard (002154)",
+      "shortDescription": "Třmenový zámek s 16mm třmenem z kalené oceli, dvojitá závora, 3 klíče a držák FlexFrame-U. 2,02 kg.",
+      "description": "Kryptonite New York Lock Standard (002154) je těžký třmenový zámek s třmenem o průměru 16 mm z kalené oceli. V balení jsou tři klíče z nerezové oceli a držák FlexFrame-U pro převoz na kole. Při hmotnosti 2,02 kg jde o zámek vybíraný pro robustnost, nikoli pro nízkou váhu.\n\n## Hlavní technické údaje\n- Typ: třmenový zámek\n- Třmen: kalená ocel 16 mm\n- Uzamykání: kalená dvojitá závora\n- Vložka: diskového typu\n- Ochrana klíčové dírky: posuvná protiprachová krytka\n- Rozměry: 10,2 x 20,3 cm\n- Hmotnost: 2,02 kg\n- Klíče: 3, nerezová ocel\n- Držák: FlexFrame-U\n- Povrch: ochranný vinylový potah\n\n## Jak poslouží v běžném provozu\nTřmenový zámek jistí kolo tak, že spojí rám s něčím pevným, třeba se stojanem nebo masivním sloupkem. Dvojitá závora drží třmen na obou koncích příčky. Diskovou vložku ovládáte dodanými klíči a posuvná krytka pomáhá chránit dírku před špínou a vodou.\n\nVinylový potah šetří lak v místech, kde se zámek kola dotýká. Díky třem klíčům můžete mít jeden u sebe, druhý doma a třetí jako další rezervu. Náhradní uchovávejte odděleně od kola.\n\nVnitřní rozměr třmenu omezuje, co všechno lze obejmout. Kompaktní tvar nechává zloději méně místa na práci, ale vyžaduje také pečlivou volbu parkovacího místa.\n\nŽádný zámek krádež nevyloučí. Vybírejte rušná a dobře osvětlená místa, zamykejte rám, nejen kolo, a odnímatelné díly, například displej, si berte s sebou.\n\n## Co ověřit před objednávkou\nUváděný rozměr je 10,2 x 20,3 cm. Vezměte metr a přeměřte své kolo i stojany, které používáte nejčastěji. Třmen musí zároveň obejmout rámovou trubku i pevný předmět. Silné trubky elektrokol s integrovaným akumulátorem potřebují hodně místa, proto je zkontrolujte zvlášť důkladně. Šablona z kartonu v této velikosti je snadný způsob, jak si vše vyzkoušet doma.\n\nPotom najděte místo pro držák. FlexFrame-U nese zámek na rámu. Ujistěte se, že kolena, kliky, košíky na lahev, kabely i odpružení mají volnost.\n\nZvažte i hmotnost. Zámek váží 2,02 kg, což poznáte při zvedání kola.\n\n## Montáž a péče\nDržák namontujte podle návodu, dotáhněte rovnoměrně a po prvních jízdách zkontrolujte. Ověřte, že v něm zámek sedí pevně a nedrnčí.\n\nPři zamykání obejměte třmenem rám i pevný předmět, příčku zasuňte až na doraz a otočte klíčem. Pokud to jde, nenechávejte zámek na zemi. Po použití zavřete krytku. Zámek čistěte hadříkem a vložku mažte střídmě přípravkem určeným pro zámky. Poznamenejte si číslo klíče podle doporučení výrobce, abyste mohli objednat náhradní.\n\n## Doprava a platba\nBalíky posíláme do Německa, všech zemí EU-27, Švýcarska a Velké Británie. Doprava zdarma začíná na 199 € u drobných dílů a příslušenství. Vyberte převod SEPA, Klarna, iDEAL, BLIK, nebo zaplaťte v Bitcoinu či USDT se slevou 5 %. Než objednáte, porovnejte uvedené rozměry se svým rámem a s místy, kde kolo obvykle necháváte.",
+      "legalNotice": "Údaje výrobce se mohou lišit podle verze a modelového roku.",
+      "specs": {
+        "weight": "2,02 kg",
+        "features": "kalená dvojitá závora; disková vložka; protiprachová krytka; 3 klíče; držák FlexFrame-U",
+        "material": "třmen z kalené oceli 16 mm; vinylový potah",
+        "capacity": "10,2 x 20,3 cm"
+      },
+      "keywords": {
+        "primary": "kryptonite new york lock",
+        "secondary": [],
+        "tags": [
+          "koupit kryptonite new york lock",
+          "kryptonite new york lock cena",
+          "kryptonite new york lock e-shop",
+          "kryptonite new york lock akce",
+          "objednat kryptonite new york lock",
+          "kryptonite new york lock originál",
+          "kryptonite new york lock online"
+        ]
+      },
+      "metaTitle": "Koupit zámek Kryptonite New York Standard | E-MOTO Europe"
+    },
+    {
+      "slug": "sigma-buster-800-hl",
+      "name": "Světlo na přilbu Sigma Buster 800 HL (19810)",
+      "shortDescription": "Světlo na přilbu 800 lm, dosvit 170 m, nabíjení USB-C a univerzální držák na přilbu, 150 g.",
+      "description": "Sigma Buster 800 HL (19810) je světlo na přilbu. Upozorňujeme, že nejde o přední světlo na řídítka: dodává se s univerzálním držákem na přilbu a svítí tam, kam otočíte hlavu. Nabízí až 800 lumenů s dosvitem 170 m.\n\n## Hlavní technické údaje\n- Typ: světlo na přilbu\n- Maximální světelný tok: 800 lumenů\n- Dosvit: 170 m\n- Režimy: High 800, Mid 400, Low 150 lm, noční a denní blikání\n- Doba svícení v režimu High: asi 2 h\n- Nabíjení: USB-C, 4 h\n- Použití během nabíjení: možné\n- Stupeň krytí: IPX4\n- Hmotnost: 150 g včetně držáku\n- Rozměry: 38 x 105 x 35 mm\n- Montáž: bez nářadí\n- V balení: univerzální držák na přilbu a kabel USB-C\n- Záruka: 2 roky od výrobce\n\n## Jak poslouží v běžném provozu\nSvětlo na přilbě sleduje váš pohled. Pomůže přečíst ukazatel, nahlédnout do zatáčky nebo zkontrolovat povrch, než postavíte nohu na zem. Na stezce v terénu nebo na tmavé cestě doplňuje lampu na řídítkách, která míří stále vpřed.\n\nTři stálé režimy umožňují přizpůsobit výkon situaci. High dává 800 lumenů a baterie v něm vydrží asi 2 hodiny. Mid se 400 lumeny a Low se 150 lumeny spotřebují méně energie. Noční a denní blikání slouží k upoutání pozornosti. V některých zemích je blikání na silnicích omezené, před použitím si proto zjistěte místní pravidla.\n\nNabíjení přes USB-C trvá 4 hodiny a světlo lze během něj používat.\n\nProtože svítí tam, kam se díváte, dávejte pozor, abyste neoslňovali ostatní, zejména když zastavíte na kus řeči.\n\n## Co ověřit před objednávkou\nProhlédněte si svou přilbu. Držák je univerzální a nasazuje se bez nářadí, potřebuje však vhodné místo na vrchu skořepiny. Velmi hladká uzavřená skořepina, neobvyklé ventilační otvory, integrovaný štít nebo doplněk nahoře mohou ovlivnit polohu.\n\nZvažte hmotnost. Světlo s držákem váží 150 g a nesete je na hlavě. Ujistěte se, že je přilba pevně nastavená a nepřeklápí se dopředu.\n\nPamatujte, že toto světlo nenahrazuje osvětlení, které musí mít kolo.\n\n## Montáž a péče\nPřiložte držák, pásek protáhněte přilbou podle návodu a utáhněte tak, aby se nic nekývalo. Nasuňte světlo a úhel nastavte s přilbou na hlavě: kužel má dopadat na cestu v určité vzdálenosti před vámi, ne do tváří druhých.\n\nKrytí IPX4 značí ochranu proti stříkající vodě z libovolného směru, rozstřik deště tedy do této třídy patří, ale světlo není určeno k ponoření. Před připojením kabelu osušte port USB-C a zavřete krytku. Čočku otírejte měkkým hadříkem. Nepoužíváte-li světlo delší dobu, občas ho dobijte a skladujte v suchu.\n\nPřilbu kvůli montáži nijak neupravujte, například vrtáním otvorů.\n\n## Doprava a platba\nBalíky doručujeme do Německa, všech států EU-27, Švýcarska a Velké Británie. Drobné díly a příslušenství od 199 € posíláme zdarma. Plaťte převodem SEPA, přes Klarna, iDEAL, BLIK, nebo v Bitcoinu či USDT a získejte slevu 5 %.",
+      "legalNotice": "Údaje výrobce se mohou lišit podle verze a modelového roku.",
+      "specs": {
+        "weight": "150 g včetně držáku",
+        "compatibility": "univerzální držák na přilbu",
+        "features": "800 lm; dosvit 170 m; 5 režimů; IPX4; montáž bez nářadí",
+        "usage": "světlo na přilbu, ne na řídítka",
+        "capacity": "asi 2 h v režimu High; nabíjení USB-C 4 h"
+      },
+      "keywords": {
+        "primary": "sigma buster 800",
+        "secondary": [],
+        "tags": [
+          "koupit sigma buster 800",
+          "sigma buster 800 cena",
+          "sigma buster 800 e-shop",
+          "sigma buster 800 akce",
+          "objednat sigma buster 800",
+          "sigma buster 800 originál",
+          "sigma buster 800 online"
+        ]
+      },
+      "metaTitle": "Koupit světlo na přilbu Sigma Buster 800 HL | E-MOTO Europe"
+    },
+    {
+      "slug": "burley-honey-bee",
+      "name": "Dvoumístný dětský vozík za kolo Burley Honey Bee (949212)",
+      "shortDescription": "Vozík za kolo i kočárek pro 1 nebo 2 děti, max. náklad 45 kg, úložný prostor 49 l.",
+      "description": "Burley Honey Bee (949212) je dvoumístný dětský vozík, který poslouží i jako kočárek. Uveze jedno nebo dvě děti, za kolem od 12 měsíců a jako kočárek od 6 měsíců.\n\n## Hlavní technické údaje\n- Místa: 2, pro 1 nebo 2 děti\n- Věk: od 12 měsíců za kolem, od 6 měsíců jako kočárek\n- Zatížení na dítě: max. 18 kg\n- Celkové zatížení: max. 45 kg\n- Vlastní hmotnost: 13 kg včetně závěsu, spojky a praporku\n- Úložný prostor: 49 l\n- Kola: 20 palců\n- Rozložený: 92,5 x 76,2 x 99,1 cm\n- Složený: 96,3 x 74,2 x 22,6 cm\n- Šířka v ramenou: 53 cm\n- Ochrana okénka: UPF 50+\n- Látka: polyester 600D\n- Rám: hliník 6061-T6\n- Testováno dle: ASTM F1975-09, americké normy\n\n## Jak poslouží v běžném provozu\nZa kolem doveze Honey Bee děti do jeslí, na hřiště nebo na víkendový výlet. V cíli ho přestavíte na kočárek a pokračujete pěšky, aniž byste spícího pasažéra budili víc, než je nutné. Do 49 litrů se vejde náhradní oblečení, svačina a deka.\n\nLimit 45 kg zahrnuje děti i zavazadla. Se dvěma dětmi po 18 kg zbývá 9 kg. Materiál okénka poskytuje sluneční ochranu UPF 50+, v horkých dnech jsou ale stín, čepice a přestávky stále na místě.\n\nSložený vozík má na výšku 22,6 cm, což pomáhá s uložením v předsíni nebo kufru.\n\nNaložený vozík mění, jak kolo zrychluje, brzdí a zatáčí. Jezděte pomaleji, zatáčky berte zeširoka a pamatujte, že je širší, než by řídítka napovídala. Děti by při jízdě na kole měly mít přilbu.\n\n## Co ověřit před objednávkou\nNejprve věk. Za kolem je minimum 12 měsíců, i když jako kočárek ho lze používat od 6 měsíců. Dítě by mělo jistě sedět s přilbou. Máte-li pochybnosti, zeptejte se pediatra.\n\nPotom kolo. Vozík se připojuje závěsem, ověřte tedy, že se hodí k vaší zadní ose. Pevné osy a neobvyklé patky mohou vyžadovat další díly. Zeptejte se výrobce kola, zda je na vašem rámu dovoleno táhnout dětský vozík, zejména u elektrokola, a zjistěte si pravidla ve své zemi.\n\nDveře, branky a cyklostezky porovnejte s rozměry rozloženého vozíku, tedy 92,5 x 76,2 x 99,1 cm, a úložné místo s rozměry složeného.\n\n## Montáž a péče\nVozík sestavte podle návodu. Před každou jízdou zkontrolujte závěs a jeho pojistku, kola, pláště, popruhy a praporek. Děti pokaždé správně připoutejte a volné popruhy držte dál od kol. Děti ve vozíku nikdy nenechávejte bez dozoru.\n\nNež povezete děti, vyzkoušejte si jízdu s prázdným nebo bezpečně zatíženým vozíkem. Látku omývejte vodou s jemným mýdlem a před složením ji nechte úplně vyschnout, aby neplesnivěla. Z kol splachujte bláto a po náročném používání prohlédněte rám.\n\n## Doprava a platba\nE-MOTO Europe posílá vozík balíkovou přepravou do Německa, všech zemí EU-27, Švýcarska a Velké Británie. Hranice 199 € pro dopravu zdarma se týká drobných dílů a příslušenství. Zaplatíte převodem SEPA, přes Klarna, iDEAL, BLIK, nebo v Bitcoinu či USDT se slevou 5 %.",
+      "legalNotice": "Údaje výrobce se mohou lišit podle verze a modelového roku.",
+      "specs": {
+        "weight": "13 kg včetně závěsu, spojky a praporku",
+        "features": "vozík i kočárek; okénko UPF 50+; kola 20 palců; ASTM F1975-09 (norma USA)",
+        "material": "polyester 600D; rám z hliníku 6061-T6",
+        "usage": "od 12 měs. za kolem, od 6 měs. jako kočárek",
+        "capacity": "2 děti po 18 kg, celkem 45 kg; 49 l úložného prostoru"
+      },
+      "keywords": {
+        "primary": "burley honey bee",
+        "secondary": [],
+        "tags": [
+          "koupit burley honey bee",
+          "burley honey bee cena",
+          "burley honey bee e-shop",
+          "burley honey bee akce",
+          "objednat burley honey bee",
+          "burley honey bee originál",
+          "burley honey bee online"
+        ]
+      },
+      "metaTitle": "Koupit vozík Burley Honey Bee | E-MOTO Europe"
     }
   ],
   "posts": [

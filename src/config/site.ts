@@ -6330,6 +6330,247 @@ export const PRODUCTS: Product[] = [
     "images": [
       "/images/products/lupine-sl-x.webp"
     ]
+  },
+  {
+    "slug": "bosch-led-remote",
+    "name": "Bosch LED Remote (BRC3600) Bedieneinheit",
+    "price": 119,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Bedieneinheit für das Bosch smart system mit LED-Anzeige, 5 Tasten plus Ein/Aus, Bluetooth LE 5.0, 30 g.",
+    "description": "Wer sein E-Bike mit dem Bosch smart system fährt, möchte Unterstützung und Anzeige bedienen, ohne die Hand weit vom Griff zu nehmen. Dafür ist die Bosch LED Remote (BRC3600) gedacht: eine kleine Bedieneinheit am Lenker mit fünf Tasten, einem zusätzlichen Ein-Aus-Schalter und einer LED-Anzeige. Bei E-MOTO Europe kostet sie 119 €. Bosch führt als neuere Einheit den LED Controller; hier geht es ausdrücklich um die LED Remote.\n\n## Technische Daten\n- Modell: BRC3600\n- Tasten: 5 und zusätzlich Ein/Aus\n- Anzeige: LED, Helligkeit automatisch per Umgebungslichtsensor oder manuell\n- Funk: Bluetooth LE 5.0\n- Diagnose: USB-C-Anschluss\n- Interner Akku: Li-Ion, 3,7 V, 75 mAh\n- Gewicht: 30 g\n- Abmessungen: 74 x 53 x 35 mm ohne Halterung\n- Schutzart: IP54\n- Betrieb: -5 bis +40 °C\n- Laden: 0 bis +45 °C\n\n## Was Sie damit steuern\nDie LED Remote bedient die Displays Kiox 300 und Kiox 500 sowie die Fahransicht auf dem Smartphone. Sie verbindet sich außerdem mit der App eBike Flow. Ein Smartphone ist nicht Teil der Lieferung. So behalten Sie beide Hände nahe an den Griffen, während Sie durch Anzeigen wechseln. Die LED-Anzeige passt ihre Helligkeit auf Wunsch selbst an das Umgebungslicht an; in greller Sonne oder im dunklen Tunnel müssen Sie dann nichts verstellen. Bevorzugen Sie eine feste Einstellung, wählen Sie den manuellen Modus.\n\nMit 30 g trägt die Einheit am Lenker kaum auf. Der USB-C-Anschluss ist für die Diagnose vorgesehen, etwa beim Händlerbesuch.\n\n## Vor der Bestellung prüfen\nDie wichtigste Frage: Hat Ihr Rad das Bosch smart system? Nur dafür ist die LED Remote gedacht. Zweitens: Die Halterung ist nicht im Lieferumfang. Sehen Sie nach, ob an Ihrem Lenker bereits eine passende Aufnahme montiert ist, etwa weil Sie eine defekte Einheit ersetzen. Fehlt sie, klären Sie vor dem Kauf mit dem Fachhandel, welche Teile Sie zusätzlich benötigen. Messen Sie auch den freien Platz zwischen Griff, Bremshebel und Schalthebel, denn die Einheit misst ohne Halter 74 x 53 x 35 mm. Ein Foto Ihres Cockpits hilft bei der Rückfrage. Lassen Sie im Zweifel prüfen, ob nach dem Austausch eine Einrichtung mit dem Werkstattgerät nötig ist.\n\n## Einbau und Pflege\nBefestigen Sie die Einheit so, dass Ihr Daumen alle Tasten erreicht, ohne den Griff loszulassen. Schalten Sie sie danach ein, verbinden Sie sie mit eBike Flow und führen Sie angebotene Aktualisierungen in Ruhe zu Hause aus. Laden Sie den internen Akku nicht bei Frost, denn der Ladebereich beginnt erst bei 0 °C. Reinigen Sie Tasten und Gehäuse mit einem weichen, leicht feuchten Tuch. IP54 steht für begrenzten Staubschutz und Schutz gegen Spritzwasser; verzichten Sie auf Hochdruckreiniger und tauchen Sie das Gerät nie unter. Die Abdeckung des USB-C-Anschlusses sollte geschlossen bleiben, solange keine Diagnose läuft. Wenn das Rad längere Zeit steht, lagern Sie es möglichst trocken und frostfrei.\n\n## Lieferung und Zahlung\nWir versenden per Paket nach Deutschland, in alle 27 EU-Staaten, in die Schweiz und in das Vereinigte Königreich. Ab 199 € Bestellwert ist der Versand für Kleinteile und Zubehör kostenlos. Zahlen können Sie per SEPA-Überweisung, Klarna, iDEAL oder BLIK. Wählen Sie Bitcoin oder USDT, erhalten Sie 5 % Rabatt.",
+    "badge": "Bosch Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Die Herstellerangaben können je nach Version und Modelljahr abweichen.",
+    "specs": {
+      "weight": "30 g",
+      "compatibility": "Bosch smart system, Kiox 300 und Kiox 500",
+      "features": "LED-Anzeige, 5 Tasten plus Ein/Aus, IP54",
+      "capacity": "Li-Ion 3,7 V / 75 mAh"
+    },
+    "images": [
+      "/images/products/bosch-led-remote.webp"
+    ]
+  },
+  {
+    "slug": "bosch-mini-remote",
+    "name": "Bosch Mini Remote (BRC3300) für 22,2-mm-Lenker",
+    "price": 49,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Kabellose Mini-Fernbedienung für das Bosch smart system: 3 Doppelfunktionstasten, Knopfzelle CR1620, für 22,2 mm.",
+    "description": "Weniger am Lenker, trotzdem alles Wichtige unter dem Daumen: Die Bosch Mini Remote (BRC3300) ist eine kompakte, kabellose Fernbedienung für E-Bikes mit dem Bosch smart system. Drei Tasten mit jeweils doppelter Belegung reichen, um Fahrmodus, Licht, Schiebehilfe und Anzeige anzusprechen. Sie wird für Lenker mit 22,2 mm Durchmesser angeboten und kostet bei E-MOTO Europe 49 €.\n\n## Eckdaten\n- Modell: BRC3300\n- Tasten: 3, jeweils mit zwei Funktionen\n- Funktionen: Fahrmodus, Licht, Schiebehilfe, Display\n- Verbindung: kabellos per Bluetooth zum System Controller\n- Energie: Knopfzelle CR1620\n- Lenkerdurchmesser: 22,2 mm\n- Betriebstemperatur: -5 bis +40 °C\n- System: ausschließlich Bosch smart system\n\n## Wofür sie praktisch ist\nDer System Controller sitzt an vielen Rädern so, dass man beim Fahren nur mit Umgreifen heranreicht. Die Mini Remote bringt die häufigsten Befehle dorthin, wo die Hand ohnehin liegt. Sie funkt per Bluetooth, deshalb verläuft kein zusätzliches Kabel zum Lenker, das beim Einschlagen hängen bleiben könnte. Ein Display ist dafür nicht zwingend: Die Fernbedienung funktioniert mit und ohne. Das kommt allen entgegen, die ihr Cockpit bewusst schlicht halten.\n\nDie doppelte Tastenbelegung braucht anfangs etwas Gewöhnung. Probieren Sie die Funktionen im Stand aus, bevor Sie sich in den Verkehr oder ins Gelände begeben, und schlagen Sie die Bedeutung in der Anleitung nach. So wissen Sie später ohne hinzusehen, welche Taste was auslöst.\n\n## Passt sie zu Ihrem E-Bike?\nZwei Punkte sind vor dem Kauf zu klären. Erstens muss ein Bosch smart system mit System Controller vorhanden sein; ältere Systemgenerationen und andere Antriebshersteller sind nicht vorgesehen. Zweitens braucht Ihr Lenker an der Montagestelle 22,2 mm Durchmesser. Prüfen Sie das mit einem Messschieber neben dem Griff, denn zur Mitte hin werden viele Lenker dicker. Achten Sie außerdem darauf, dass zwischen Bremse, Schalthebel und Griff eine Lücke bleibt. Ob an Ihrem Rad vor der ersten Nutzung eine Einrichtung beim Händler nötig ist, erfragen Sie am besten dort, unter Angabe von Marke, Modell und Baujahr.\n\n## Montage, Batterie und Pflege\nSetzen Sie die Fernbedienung an eine Stelle, die Ihr Daumen natürlich erreicht, und befestigen Sie sie nach der beiliegenden beziehungsweise online bereitgestellten Anleitung. Koppeln Sie sie anschließend mit dem System. Die Knopfzelle CR1620 wird nicht geladen, sondern bei Bedarf ersetzt; eine Reservezelle in der Werkzeugtasche schadet nicht. Achten Sie beim Wechsel auf die Polung und die Dichtung. Verbrauchte Zellen gehören in die Batteriesammlung, neue außerhalb der Reichweite von Kindern. Säubern Sie die Tasten mit einem feuchten Tuch und vermeiden Sie einen harten Wasserstrahl. Im Winter beachten Sie die untere Betriebsgrenze von -5 °C.\n\n## Versand und Bezahlung\nDie Mini Remote kommt als Paket zu Ihnen, ob in Deutschland, in einem anderen der 27 EU-Länder, in der Schweiz oder im Vereinigten Königreich. Kostenfrei versenden wir Zubehör und Kleinteile ab 199 €. Zur Auswahl stehen SEPA-Überweisung, Klarna, iDEAL, BLIK sowie Bitcoin und USDT mit 5 % Nachlass.",
+    "badge": "Bosch Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Angaben des Herstellers können sich je nach Ausführung und Modelljahr unterscheiden.",
+    "specs": {
+      "compatibility": "Bosch smart system, Lenker 22,2 mm",
+      "features": "3 Tasten mit Doppelfunktion, Bluetooth",
+      "usage": "Betrieb -5 bis +40 °C",
+      "capacity": "Knopfzelle CR1620"
+    },
+    "images": [
+      "/images/products/bosch-mini-remote.webp"
+    ]
+  },
+  {
+    "slug": "bosch-connectmodule",
+    "name": "Bosch ConnectModule (BCM3101) für das smart system",
+    "price": 99.99,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "GPS- und Mobilfunkmodul mit integrierter SIM für das Bosch smart system; volle Funktionen mit kostenpflichtigem Flow+.",
+    "description": "Mit dem Bosch ConnectModule (BCM3101) bekommt ein E-Bike mit Bosch smart system eine eigene Verbindung nach außen. Das Modul vereint GPS, Mobilfunk, Bewegungssensoren und Bluetooth LE. Eine SIM ist bereits eingebaut, ein separater Mobilfunkvertrag entfällt. E-MOTO Europe bietet es für 99,99 € an. Wichtig vorab: Den vollen Funktionsumfang erhalten Sie nur mit dem kostenpflichtigen Abonnement Bosch Flow+.\n\n## Das steckt drin\n- Modell: BCM3101\n- Ortung: GPS\n- Übertragung: Mobilfunk mit integrierter SIM\n- Sensorik: Bewegungssensoren\n- Nahfunk: Bluetooth LE\n- Akku: integriert, durch den Händler austauschbar\n- Laden: automatisch\n- Nachfolge: direkter Ersatz für BCM3100, mechanisch identisch\n- Abo: Bosch Flow+ für alle Funktionen erforderlich\n\n## Nutzen im Alltag\nDas Modul ist für Menschen interessant, die ihr E-Bike vernetzen möchten, ohne dafür ein sichtbares Zusatzgerät an den Lenker zu schrauben. GPS und Sensoren erfassen Position und Bewegung, die Daten laufen über die eingebaute SIM. Um das Aufladen müssen Sie sich nicht kümmern, denn der interne Akku wird automatisch geladen. Lässt seine Leistung irgendwann nach, kann ein Händler ihn tauschen.\n\nWelche Funktionen Sie in der App nutzen können, hängt vom Abonnement Flow+ ab. Informieren Sie sich vor dem Kauf direkt bei Bosch über die aktuellen Konditionen; wir nennen hier bewusst keinen Abopreis. Ein vernetztes Modul ist zudem kein Ersatz für ein gutes Schloss und eine umsichtige Wahl des Abstellorts.\n\n## Passt es an Ihr Rad?\nOb das ConnectModule eingebaut werden kann, hängt vom jeweiligen Fahrrad ab. Deshalb unsere Bitte: Senden Sie uns vor der Bestellung das Modell Ihres Rades und die Bezeichnung der Antriebseinheit. Hilfreich sind außerdem das Baujahr und ein Foto des Typenschilds. Wenn Sie bereits ein BCM3100 verbaut haben, ist die neue Version der direkte Ersatz mit gleichen mechanischen Abmessungen. Fragen Sie in diesem Fall Ihren Händler, wie die Umstellung in Ihrem Konto und am Rad abläuft.\n\n## Einbau, Einrichtung und Pflege\nDas Modul gehört in die dafür vorgesehene Aufnahme des Rades. Der Zugang führt oft an Antrieb und Verkleidungen vorbei, daher empfehlen wir den Einbau durch eine Fachwerkstatt. Nach der Montage richten Sie die Verbindung in der App eBike Flow ein und schließen bei Bedarf das Abonnement ab. Prüfen Sie anschließend, ob Ihr Rad in der App korrekt erscheint. Eine besondere Pflege braucht das eingebaute Bauteil nicht. Achten Sie dennoch darauf, das Rad nicht mit Hochdruck zu reinigen, und installieren Sie angebotene Software-Aktualisierungen. Bei Verkauf des Rades sollten Sie die Verknüpfung mit Ihrem Konto lösen, damit der neue Besitzer das Rad selbst einrichten kann.\n\n## Lieferung und Zahlung\nDer Versand erfolgt per Paket nach Deutschland, in die EU-27, in die Schweiz und in das Vereinigte Königreich. Die versandkostenfreie Lieferung ab 199 € gilt für Kleinteile und Zubehör. Bezahlen Sie per SEPA-Überweisung, Klarna, iDEAL oder BLIK; bei Bitcoin und USDT gewähren wir 5 % Rabatt.",
+    "badge": "Bosch Original",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Je nach Version und Modelljahr sind Abweichungen von den Herstellerangaben möglich.",
+    "specs": {
+      "compatibility": "Bosch smart system, abhängig vom Rad",
+      "features": "GPS, Mobilfunk, Bewegungssensoren, Bluetooth LE",
+      "usage": "Volle Funktionen mit Bosch Flow+ (kostenpflichtig)"
+    },
+    "images": [
+      "/images/products/bosch-connectmodule.webp"
+    ]
+  },
+  {
+    "slug": "shimano-sc-en600",
+    "name": "Shimano STEPS SC-EN600 Display (ISCEN600)",
+    "price": 119.9,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Farbdisplay für Shimano STEPS EP801, EP600, EP8 und EP6, 3 Anschlüsse EW-SD300, mit 31,8-mm-Klemme.",
+    "description": "Das Shimano STEPS SC-EN600 (ISCEN600) ist ein Farbdisplay für E-Bikes mit Shimano-Antrieb, ausgelegt auf E-Rennräder und E-Mountainbikes. Es zeigt Informationen auf einem farbigen LCD und wird über Kabel vom Typ EW-SD300 angebunden. Bei E-MOTO Europe erhalten Sie es für 119,90 €.\n\n## Daten\n- Modell: SC-EN600 (ISCEN600)\n- Anzeige: Farb-LCD\n- Anschlusssystem: EW-SD300\n- Anschlüsse: 3\n- Antriebe: Shimano STEPS EP801, EP600, EP8, EP6\n- Klemme im Lieferumfang: 31,8 mm\n- Für 35,0 mm: separate Klemme erforderlich\n- Konfiguration: Anzeigeinhalte über Shimano E-TUBE PROJECT\n- Einsatz: E-Road und E-MTB\n\n## Was das Display für Sie tut\nEin farbiges Display am Lenker erspart den Blick aufs Telefon und zeigt die Angaben, die Ihnen wichtig sind. Welche Inhalte erscheinen, legen Sie in der Software Shimano E-TUBE PROJECT fest. So lässt sich die Darstellung an Ihre Gewohnheiten anpassen: Wer am Berg andere Werte braucht als auf der flachen Ausfahrt, stellt das vorab ein. Drei Anschlüsse am Gerät nehmen die Leitungen des Systems auf, was eine geordnete Verkabelung im Cockpit erleichtert.\n\nGerade am E-Mountainbike lohnt es, die Position so zu wählen, dass das Display bei einem Sturz oder beim Abstellen auf dem Kopf nicht als Erstes aufschlägt. Am E-Rennrad zählt eher, dass Hände am Oberlenker nicht gestört werden.\n\n## Vor der Bestellung prüfen\nSehen Sie nach, welche Antriebseinheit verbaut ist. Unterstützt werden EP801, EP600, EP8 und EP6; die Bezeichnung steht meist auf dem Motorgehäuse oder in den Unterlagen des Rades. Messen Sie dann den Lenkerdurchmesser an der Klemmstelle. Die beigelegte Klemme ist für 31,8 mm. Hat Ihr Lenker 35,0 mm, bestellen Sie die passende Klemme zusätzlich; sie ist nicht Teil dieser Lieferung. Prüfen Sie auch, welche Kabel an Ihrem Rad vorhanden sind, denn das Display nutzt den Standard EW-SD300. Leitungen in ausreichender Länge müssen gegebenenfalls getrennt beschafft werden. Bei Unsicherheit schicken Sie uns Rahmenmodell, Baujahr und Motorbezeichnung.\n\n## Montage und Pflege\nSchalten Sie das System aus und entnehmen Sie nach Möglichkeit den Akku, bevor Sie Stecker lösen oder verbinden. Verwenden Sie für die EW-SD300-Stecker das passende Werkzeug, damit die Kontakte nicht beschädigt werden. Ziehen Sie die Klemme nach Herstellervorgabe an, besonders bei Carbonlenkern. Danach richten Sie in E-TUBE PROJECT die Anzeige ein und prüfen, ob Unterstützung und Anzeigen reagieren. Wer keine Erfahrung mit der Verkabelung hat, überlässt das der Werkstatt. Wischen Sie den Bildschirm mit einem weichen Tuch ab und sprühen Sie nicht mit Hochdruck auf Stecker und Gehäuse. Kontrollieren Sie die Leitungen nach Geländefahrten auf Beschädigungen.\n\n## Versand und Bezahlung\nIhr Display wird als Paket in Deutschland, der gesamten EU der 27, der Schweiz und dem Vereinigten Königreich zugestellt. Zubehör und Kleinteile liefern wir ab 199 € kostenlos. Sie zahlen per SEPA-Überweisung, Klarna, iDEAL, BLIK oder mit Bitcoin beziehungsweise USDT, dann mit 5 % Nachlass.",
+    "badge": "Shimano",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Die vom Hersteller genannten Werte können je nach Version und Modelljahr abweichen.",
+    "specs": {
+      "compatibility": "EP801, EP600, EP8, EP6",
+      "features": "Farb-LCD, EW-SD300, 3 Anschlüsse",
+      "usage": "E-Rennrad und E-MTB"
+    },
+    "images": [
+      "/images/products/shimano-sc-en600.webp"
+    ]
+  },
+  {
+    "slug": "powunity-biketrax",
+    "name": "PowUnity BikeTrax GPS-Tracker für Bosch Gen 4/5 smart system",
+    "price": 199.9,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Versteckter GPS-Tracker für Bosch smart system. 1. Jahr Abo inklusive, dann 3,95 €/Monat oder 39,50 €/Jahr.",
+    "description": "Ein E-Bike ist eine Anschaffung, die man ungern verliert. Der PowUnity BikeTrax ist ein GPS-Tracker für Räder mit Bosch Gen 4 oder Gen 5 im smart system, angeschlossen am HighPowerPort. Er verschwindet im Rahmen und ist von außen nicht als Zusatzgerät erkennbar. Bei E-MOTO Europe kostet er 199,90 €.\n\n## Das Abonnement, klar gesagt\nDas erste Jahr ist im Kauf enthalten. Danach kostet der Dienst 3,95 € pro Monat oder 39,50 € pro Jahr. Ohne aktives Abonnement findet keine Ortung statt. Bitte rechnen Sie diese laufenden Kosten vor dem Kauf mit ein.\n\n## Technik\n- Ortung: GPS in Echtzeit, beim Tracking alle 10 Sekunden eine Position\n- Funk: integrierte SIM, LTE-M und NB-IoT\n- Versorgung: E-Bike-Akku\n- Reserveakku: 1000 mAh\n- Aktives Tracking mit Reserve: etwa 14 Stunden\n- Standby: bis zu 3 Wochen\n- Nachladen: etwa 1,5 Stunden\n- Alarme: Bewegung und Manipulation in der PowUnity-App\n- Fahrtenbuch: Routen mit GPX-Export\n- Abdeckung: nahezu ganz Europa\n\n## So arbeitet er im Alltag\nDer Tracker bleibt auch dann aktiv, wenn das Rad ausgeschaltet ist. Bewegt sich das Rad oder wird daran manipuliert, meldet die App dies. Im Ernstfall sehen Sie die Position laufend aktualisiert. Wird der Hauptakku entnommen, springt der Reserveakku ein. Die Zeitangaben sind Richtwerte, die von Empfang, Temperatur und Nutzung abhängen. Nebenbei führt die App ein Fahrtenbuch, und Sie können Strecken als GPX-Datei exportieren.\n\nEin Tracker verhindert keinen Diebstahl. Er ergänzt ein gutes Schloss. Holen Sie ein gestohlenes Rad nicht auf eigene Faust zurück, sondern übergeben Sie die Daten der Polizei.\n\n## Bitte vor der Bestellung klären\nBestätigen Sie, welches Motorsystem Ihr Rad hat. Gedacht ist diese Ausführung für Bosch Gen 4 und Gen 5 smart system mit HighPowerPort. Nennen Sie uns am besten Marke, Modell, Baujahr und Antriebseinheit. Bedenken Sie zudem, dass tief in Kellern oder Tiefgaragen weder GPS noch Mobilfunk zuverlässig sein müssen. Die Abdeckung reicht über nahezu ganz Europa, aber nicht über jeden Ort.\n\n## Einbau und Betrieb\nDer Einbau erfolgt im Rahmenbereich am Antrieb. Dafür müssen meist Abdeckungen gelöst werden, weshalb eine Fachwerkstatt die sichere Wahl ist. Entfernen Sie vorher den Akku. Nach dem Einbau legen Sie Ihr Konto in der App an, lassen die erste Position im Freien ermitteln und testen den Bewegungsalarm. Prüfen Sie gelegentlich, ob der Tracker sich noch meldet, vor allem nach Wartungen am Motor. Beim Verkauf des Rades sollten Sie Konto und Abonnement regeln.\n\n## Lieferung und Zahlung\nWir schicken den Tracker per Paket nach Deutschland, in alle EU-Staaten, in die Schweiz und ins Vereinigte Königreich. Ab 199 € entfallen die Versandkosten für Kleinteile und Zubehör. Zahlbar per SEPA-Überweisung, Klarna, iDEAL, BLIK oder Bitcoin und USDT mit 5 % Rabatt. Der Rabatt bezieht sich auf den Kauf bei uns.",
+    "badge": "PowUnity",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Angaben zu Laufzeit, Abdeckung und Konditionen können je nach Version und Zeitpunkt abweichen.",
+    "specs": {
+      "compatibility": "Bosch Gen 4/5 smart system (HighPowerPort)",
+      "features": "Echtzeit-GPS, Bewegungs- und Manipulationsalarm, GPX-Export",
+      "usage": "Abo erforderlich, erstes Jahr inklusive",
+      "capacity": "Reserveakku 1000 mAh"
+    },
+    "images": [
+      "/images/products/powunity-biketrax.webp"
+    ]
+  },
+  {
+    "slug": "supernova-m99-mini-pro-25",
+    "name": "Supernova M99 Mini Pro-25 E-Bike-Scheinwerfer, mattschwarz",
+    "price": 299,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "E-Bike-Scheinwerfer für Pedelecs bis 25 km/h mit bis 1500 Lumen Fernlicht, 137 g, mattschwarz.",
+    "description": "Der Supernova M99 Mini Pro-25 ist ein kompakter Frontscheinwerfer in Mattschwarz für Pedelecs bis 25 km/h. Er bezieht seinen Strom aus dem E-Bike-Akku, bietet Abblendlicht und ein per Taste schaltbares Fernlicht mit bis zu 1500 Lumen und wiegt nur 137 g. Bei E-MOTO Europe liegt der Preis bei 299 €.\n\n## Daten\n- Fahrzeugklasse: Pedelec bis 25 km/h\n- Fernlicht: bis 1500 Lumen\n- Lichtfunktionen: Abblendlicht, Fernlicht auf Tastendruck\n- Zusatzmodus: optional 21 W\n- Versorgung: E-Bike-Akku, Ausgabe passt sich der Versorgungsspannung an\n- Gewicht: 137 g\n- Farbe: Mattschwarz\n- Systeme: unter anderem Bosch smart system, Shimano EP8, TQ, Specialized, Yamaha PW-X3\n- Garantie: 5 Jahre des Herstellers\n- Reparierbarkeit: mindestens 10 Jahre\n\n## Im Fahrbetrieb\nEin Scheinwerfer am Bordakku muss nicht separat geladen werden. Sie schalten ihn mit dem Rad ein und vergessen nie ein Ladekabel. Das Fernlicht aktivieren Sie mit einer Taste und nehmen es zurück, sobald Ihnen jemand entgegenkommt. Da sich die Leistung an die anliegende Spannung anpasst, hängt die tatsächliche Helligkeit davon ab, was Ihr Antrieb liefert. Die genannten 1500 Lumen sind ein Höchstwert.\n\nLanglebigkeit gehört zum Angebot: Supernova gewährt 5 Jahre Garantie und sagt Reparierbarkeit für mindestens 10 Jahre zu. Heben Sie dafür Ihre Rechnung auf.\n\n## Bestellung: Motorsystem nennen\nDamit die Anschlussvariante stimmt, teilen Sie uns bitte Ihr Motorsystem mit. Hilfreich sind Marke, Modell und Baujahr des Rades sowie die Bezeichnung der Antriebseinheit. Klären Sie außerdem, ob der Lichtausgang an Ihrem Antrieb freigeschaltet ist; manche Räder wurden ohne Licht ausgeliefert, dann ist die Werkstatt gefragt. Überlegen Sie auch, wo der Scheinwerfer sitzen soll und ob Züge oder ein Korb den Lichtkegel verdecken würden. Ob ein bestimmter Halter beiliegt, ist hier nicht angegeben; fragen Sie nach, falls Sie ihn voraussetzen.\n\n## Montage, Vorschriften und Pflege\nLassen Sie den Stromanschluss von einer Fachwerkstatt herstellen, wenn Sie mit der Elektrik Ihres Rades nicht vertraut sind. Schalten Sie vor Arbeiten das System aus und entnehmen Sie den Akku. Richten Sie das Abblendlicht so aus, dass andere nicht geblendet werden. Informieren Sie sich über die Beleuchtungsvorschriften an Ihrem Wohnort, bevor Sie Fernlicht oder den 21-W-Modus im öffentlichen Raum nutzen; eine Aussage zur Straßenzulassung treffen wir hier nicht. Reinigen Sie die Linse mit klarem Wasser und einem weichen Tuch und prüfen Sie Kabel und Schrauben in regelmäßigen Abständen, besonders nach ruppigen Strecken.\n\nKontrollieren Sie die Ausrichtung nach den ersten Fahrten noch einmal in der Dämmerung, idealerweise mit beladenem Rad und in normaler Sitzhaltung.\n\n## Versand und Zahlungsarten\nDie Lieferung erfolgt per Paket in Deutschland, der EU, der Schweiz und dem Vereinigten Königreich. Der Gratisversand ab 199 € betrifft Kleinteile und Zubehör. Sie bezahlen per SEPA-Überweisung, Klarna, iDEAL oder BLIK. Alternativ nutzen Sie Bitcoin oder USDT und sparen 5 %.",
+    "badge": "Supernova",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Die Angaben des Herstellers können je nach Version und Modelljahr unterschiedlich sein.",
+    "specs": {
+      "weight": "137 g",
+      "compatibility": "Bosch smart system, EP8, TQ, Specialized, PW-X3",
+      "features": "Abblendlicht, Fernlicht per Taste, optional 21 W",
+      "capacity": "bis 1500 Lumen Fernlicht"
+    },
+    "images": [
+      "/images/products/supernova-m99-mini-pro-25.webp"
+    ]
+  },
+  {
+    "slug": "eufab-premium-2",
+    "name": "Eufab Premium 2 (11521) Kupplungsträger für 2 Räder",
+    "price": 469.95,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Kupplungsträger für 2 Räder und E-Bikes, 60 kg Zuladung, ca. 17 kg, abklappbar, 13-poliger Stecker.",
+    "description": "Der Eufab Premium 2 (11521) bringt zwei Fahrräder auf die Anhängerkupplung, auch E-Bikes im Rahmen der Gewichtsgrenze. Er arbeitet mit Aluminiumprofilschienen, lässt sich abklappen und wird über einen 13-poligen Stecker mit dem Auto verbunden. E-MOTO Europe führt ihn für 469,95 €.\n\n## Kennwerte\n- Plätze: 2, nicht erweiterbar\n- Maximale Zuladung: 60 kg\n- Eigengewicht: ca. 17 kg\n- Radstand: maximal 135 cm\n- Reifenbreite: maximal 56 mm (2,2 Zoll)\n- Schienenabstand: ca. 22 cm\n- Maße: ca. 115 x 54 x 67 cm (Breite x Länge x Höhe)\n- Material: Aluminiumprofilschienen, Aluminium, Stahl, Kunststoff\n- Stecker: 13-polig\n- Sicherung: abschließbare Rahmenhalter, Diebstahlschutz für den Träger\n- Weiteres: Schnellverschluss, Abklappmechanismus, EG-Typgenehmigungszeichen\n\n## Was er im Alltag bietet\nDer Schnellverschluss erleichtert das Befestigen auf der Kupplung. Der Abklappmechanismus hilft, wenn Sie mit montiertem Träger noch an das Gepäck möchten. Die Rahmenhalter lassen sich abschließen, und der Träger selbst hat einen Diebstahlschutz; das ist beim Zwischenstopp beruhigend, ersetzt aber keine Aufmerksamkeit. Das EG-Typgenehmigungszeichen bezieht sich auf den Träger.\n\nWenn Sie öfter mit mehr als zwei Rädern unterwegs sind, ist dieses Modell die falsche Wahl, denn eine Erweiterung gibt es nicht.\n\n## Vor der Bestellung nachmessen\nBeginnen Sie beim Auto: Die zulässige Stützlast der Anhängerkupplung finden Sie in den Fahrzeugpapieren, im Handbuch oder auf dem Typenschild. Trägergewicht plus beide Räder müssen darunter bleiben. Die 60 kg des Trägers sind nur nutzbar, wenn das Fahrzeug das erlaubt. Prüfen Sie zudem die 13-polige Steckdose.\n\nDann die Räder. Messen Sie den Radstand von Nabe zu Nabe; 135 cm ist das Maximum. Lesen Sie die Reifenbreite an der Flanke ab: Breiter als 56 mm darf der Reifen nicht sein. Viele grobe MTB-Reifen und alle Fatbike-Reifen liegen darüber. Bei etwa 22 cm Schienenabstand kann bei breiten Lenkern ein Höhenversatz der Sättel oder Lenker sinnvoll sein.\n\n## Aufbau, Beladung und Pflege\nSetzen Sie den Träger nach Anleitung auf die saubere Kupplungskugel und prüfen Sie den festen Sitz. Stellen Sie das schwerere Rad nach Möglichkeit auf die fahrzeugnahe Schiene, befestigen Sie Räder und Rahmenhalter und schließen Sie ab. Entnehmen Sie E-Bike-Akkus und transportieren Sie sie im Innenraum. Testen Sie vor der Abfahrt Blinker, Brems- und Rücklicht und kontrollieren Sie nach kurzer Strecke erneut alle Verschlüsse. Passen Sie Tempo und Kurvenfahrt an das veränderte Heck an. Nach Regen oder Streusalz spülen Sie den Träger ab, lassen ihn trocknen und lagern ihn geschützt.\n\n## Lieferung und Bezahlung\nVersendet wird als Paket nach Deutschland, in die 27 EU-Länder, in die Schweiz und in das Vereinigte Königreich. Die Versandkostenfreiheit ab 199 € gilt für Kleinteile und Zubehör. Bezahlen Sie per SEPA-Überweisung, Klarna, iDEAL, BLIK, Bitcoin oder USDT; bei den Kryptowährungen ziehen wir 5 % ab.",
+    "badge": "Eufab",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Herstellerwerte können je nach Version und Modelljahr voneinander abweichen.",
+    "specs": {
+      "weight": "ca. 17 kg",
+      "compatibility": "Radstand bis 135 cm, Reifen bis 56 mm",
+      "features": "Abklappbar, Schnellverschluss, Diebstahlschutz",
+      "material": "Aluminium, Stahl und Kunststoff",
+      "capacity": "2 Räder, 60 kg"
+    },
+    "images": [
+      "/images/products/eufab-premium-2.webp"
+    ]
+  },
+  {
+    "slug": "thule-velospace-3",
+    "name": "Thule VeloSpace 3 (9032100) Kupplungsträger für 2 Räder",
+    "price": 849.95,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Falt- und kippbarer Kupplungsträger für 2 Räder, 30 kg je Rad, 60 kg gesamt, mit Adapter für 3 Räder.",
+    "description": "Der Thule VeloSpace 3 (9032100) ist ein Kupplungsträger, der sich falten und kippen lässt. In der Grundausführung transportiert er zwei Räder; mit einem separat erhältlichen Adapter werden es drei. Er wird in Polen hergestellt und eignet sich laut Angabe auch für Carbonrahmen. Bei E-MOTO Europe kostet er 849,95 €.\n\n## Technische Angaben\n- Räder: 2, mit separatem Adapter 3\n- Maximale Last gesamt: 60 kg\n- Maximale Last je Rad: 30 kg\n- Eigengewicht: 18,7 kg\n- Radstand: maximal 135 cm\n- Maße: 133 x 66 x 82 cm\n- Gefaltet: 133 x 66 x 25 cm\n- Rahmenrohre: 20 bis 90 mm\n- Reifen: bis 3 Zoll, mit extralangen Riemen bis 4,7 Zoll\n- Laufräder: 16 bis 29 Zoll\n- Radabstand: 25 cm\n- Stecker: 13-polig\n- Schloss: am Auto abschließbar, One-Key-kompatibel\n\n## Vorzüge im Gebrauch\nGefaltet ist der Träger nur 25 cm hoch beziehungsweise tief und lässt sich flach verstauen, etwa an der Kellerwand oder im Kofferraum, sofern dort 133 cm Platz sind. Durch die Kippfunktion kommen Sie auch mit aufgeladenen Rädern leichter an das Gepäck. Die 25 cm zwischen den Rädern geben beim Aufladen Bewegungsfreiheit. Wer schon Thule-Schlösser mit One-Key-System besitzt, kann die Schlüssel vereinheitlichen.\n\nBreite Reifen sind möglich: bis 3 Zoll ohne Zubehör, bis 4,7 Zoll mit extralangen Riemen. Damit kommen auch viele Fatbikes in Betracht, sofern Radstand und Gewicht passen.\n\n## Vor dem Kauf prüfen\nDie Anhängerkupplung Ihres Fahrzeugs begrenzt, was Sie laden dürfen. Addieren Sie 18,7 kg Trägergewicht, alle Räder und gegebenenfalls den Adapter und vergleichen Sie das mit der Stützlast. Wiegen Sie Ihre E-Bikes; über 30 kg pro Rad ist nicht zulässig. Messen Sie Radstand, Rohrstärke und Reifen. Kontrollieren Sie, ob am Auto eine 13-polige Steckdose vorhanden ist. Bei Carbonrahmen beachten Sie zusätzlich die Vorgaben des Rahmenherstellers zum Klemmen.\n\n## Montage und Instandhaltung\nBefestigen Sie den Träger nach Anleitung, schließen Sie ihn am Fahrzeug ab und stecken Sie die Beleuchtung an. Beladen Sie zuerst den Platz nahe am Heck mit dem schwersten Rad. Ziehen Sie alle Riemen fest und entnehmen Sie abnehmbare Akkus. Kippen Sie den beladenen Träger nur kontrolliert und prüfen Sie anschließend, ob er wieder verriegelt ist. Machen Sie nach einigen Kilometern eine Sichtkontrolle. Salz und Sand spülen Sie mit Wasser ab; Gelenke lassen Sie vor dem Falten und Einlagern trocknen. Die Schlüssel notieren und verwahren Sie getrennt.\n\nPlanen Sie vor der ersten Reise eine Probebeladung zu Hause ein. So sehen Sie ohne Zeitdruck, wie Lenker, Pedale und Sättel zueinander stehen und wo ein Riemen nachgestellt werden sollte.\n\n## Versand und Zahlung\nWir liefern per Paket nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Kleinteile und Zubehör sind ab 199 € versandkostenfrei. Zur Wahl stehen SEPA-Überweisung, Klarna, iDEAL, BLIK sowie Bitcoin oder USDT; Letztere bringen 5 % Rabatt, bei diesem Preis eine spürbare Ersparnis.",
+    "badge": "Thule",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Die Daten des Herstellers können je nach Version und Modelljahr abweichen.",
+    "specs": {
+      "weight": "18,7 kg",
+      "compatibility": "Rohre 20–90 mm, Räder 16–29 Zoll, auch Carbonrahmen",
+      "features": "Faltbar, kippbar, abschließbar, One-Key-fähig",
+      "capacity": "30 kg je Rad, 60 kg gesamt"
+    },
+    "images": [
+      "/images/products/thule-velospace-3.webp"
+    ]
+  },
+  {
+    "slug": "kryptonite-new-york-standard",
+    "name": "Kryptonite New York Lock Standard Bügelschloss (002154)",
+    "price": 144.9,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Bügelschloss mit 16-mm-Bügel aus gehärtetem Stahl, doppeltem Riegel, 3 Schlüsseln und FlexFrame-U-Halter.",
+    "description": "Ein Bügelschloss ist kompakt, starr und geradlinig im Gebrauch. Das Kryptonite New York Lock Standard (002154) setzt auf einen 16 mm starken Bügel aus gehärtetem Stahl und einen gehärteten doppelten Riegel. Drei Schlüssel aus Edelstahl gehören dazu. Sie bekommen es bei E-MOTO Europe für 144,90 €.\n\n## Ausstattung\n- Bügel: 16 mm gehärteter Stahl\n- Verriegelung: gehärteter doppelter Riegel\n- Zylinder: Scheibenbauart\n- Schutz: Staubschutzschieber über dem Schlüsselloch\n- Maße: 10,2 x 20,3 cm\n- Gewicht: 2,02 kg\n- Schlüssel: 3 Stück, Edelstahl\n- Halter: FlexFrame-U\n- Oberfläche: schützende Vinylbeschichtung\n\n## Im Alltag\nDer Schieber hält Schmutz und Feuchtigkeit vom Zylinder fern, was sich bei Wind und Wetter bezahlt macht. Die Vinylschicht soll den Lack Ihres Rahmens beim Anlegen schonen. Mit dem FlexFrame-U-Halter fährt das Schloss am Rad mit und muss nicht in den Rucksack. Drei Schlüssel erlauben es, einen am Bund zu tragen, einen zu Hause zu deponieren und einen in Reserve zu behalten.\n\nMit 2,02 kg ist es schwer, und das sollten Sie ehrlich einplanen. Es eignet sich für Menschen, denen Gewicht weniger wichtig ist als ein massiver Bügel. Kein Schloss ist unüberwindbar; wir machen keine Aussage zu Sicherheitseinstufungen oder zur Anerkennung durch Versicherungen.\n\n## Passt die Größe?\nDas Format 10,2 x 20,3 cm ist überschaubar. Messen Sie, ob Rahmen oder Rad zusammen mit einem Bügelständer oder Pfosten hineinpassen. Dicke Laternenmasten sind oft zu groß, und kräftige E-Bike-Unterrohre nehmen viel Raum ein. Probieren Sie es mit einer Pappschablone in den genannten Maßen aus. Prüfen Sie außerdem, wo der Halter am Rahmen Platz findet, ohne Trinkflasche, Kurbel oder Akku zu stören.\n\n## Richtig anschließen und pflegen\nFühren Sie den Bügel möglichst um Rahmen und festen Gegenstand und lassen Sie wenig Leerraum darin. Schließen Sie nicht nur das Vorderrad an, das sich rasch ausbauen lässt. Wählen Sie belebte, beleuchtete Stellplätze. Halten Sie den Zylinder mit einem für Schlösser geeigneten Schmiermittel gängig und schließen Sie den Staubschieber nach dem Gebrauch. Nach Winterfahrten wischen Sie das Schloss trocken. Befestigen Sie den Halter fest und kontrollieren Sie die Schrauben nach den ersten Fahrten. Notieren Sie Angaben zu Ihren Schlüsseln, bevor einer verloren geht.\n\nÜberlegen Sie vor dem Kauf auch, wo Sie Ihr Rad üblicherweise abstellen: am Bahnhof, vor dem Büro oder im Hof. Für diese Orte sollte das kompakte Format des Bügels reichen. Schließen Sie abnehmbare Teile wie Lampen oder Displays nicht einfach mit ab, sondern nehmen Sie sie mit. Versuchen Sie außerdem, den Schließzylinder möglichst nach unten zeigen zu lassen, ohne dass das Schloss auf dem Boden aufliegt.\n\n## Lieferung und Zahlung\nDer Versand läuft per Paket nach Deutschland, in die EU-27, in die Schweiz und in das Vereinigte Königreich. Ab 199 € Bestellwert versenden wir Zubehör und Kleinteile ohne Kosten. Sie zahlen per SEPA-Überweisung, Klarna, iDEAL oder BLIK; mit Bitcoin oder USDT sinkt der Preis um 5 %.",
+    "badge": "Kryptonite",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Abweichungen zu den Herstellerangaben sind je nach Version und Modelljahr möglich.",
+    "specs": {
+      "weight": "2,02 kg",
+      "features": "Doppelter Riegel, Scheibenzylinder, Staubschutzschieber",
+      "material": "Gehärteter Stahl, Vinylbeschichtung",
+      "usage": "Transport mit FlexFrame-U-Halter"
+    },
+    "images": [
+      "/images/products/kryptonite-new-york-standard.webp"
+    ]
+  },
+  {
+    "slug": "sigma-buster-800-hl",
+    "name": "Sigma Buster 800 HL Helmlampe (19810)",
+    "price": 69.95,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Helmlampe mit 800 Lumen und 170 m Reichweite, USB-C, IPX4, 150 g mit Halter. Keine Lenkerleuchte.",
+    "description": "Die Sigma Buster 800 HL (19810) ist eine Helmleuchte, ausdrücklich kein Scheinwerfer für den Lenker. Sie sitzt auf dem Helm und leuchtet dorthin, wohin Sie den Kopf drehen. Mit bis zu 800 Lumen und 170 m Reichweite ergänzt sie die Beleuchtung am Rad. E-MOTO Europe bietet sie für 69,95 € an.\n\n## Daten\n- Einsatz: Helm\n- Lichtstrom: 800 Lumen\n- Reichweite: 170 m\n- Modi: High 800 lm, Mid 400 lm, Low 150 lm, Nachtblinken, Tagblinken\n- Brenndauer im High-Modus: etwa 2 Stunden\n- Laden: USB-C, 4 Stunden, Nutzung während des Ladens möglich\n- Schutzart: IPX4\n- Gewicht: 150 g inklusive Halter\n- Maße: 38 x 105 x 35 mm\n- Montage: ohne Werkzeug\n- Lieferumfang: unter anderem universeller Helmhalter und USB-C-Kabel\n- Garantie: 2 Jahre des Herstellers\n\n## Wofür ein Helmlicht taugt\nIm Wald, auf unbeleuchteten Wegen oder beim Flicken eines Reifens am Straßenrand ist Licht in Blickrichtung Gold wert. Sie sehen in die Kurve, lesen Wegweiser und finden das Werkzeug in der Tasche. Die drei Helligkeitsstufen erlauben es, Licht zu sparen, wenn die Umgebung mehr nicht verlangt. Blinkmodi für Tag und Nacht erhöhen die Auffälligkeit; ob Blinklicht im öffentlichen Verkehr zulässig ist, hängt vom jeweiligen Land ab.\n\nIm stärksten Modus sollten Sie mit rund zwei Stunden rechnen. Planen Sie längere Fahrten in der Dunkelheit entsprechend. Da sich die Lampe beim Laden nutzen lässt, kann eine passende Stromquelle helfen.\n\n## Vor der Bestellung\nSehen Sie sich Ihren Helm an. Der mitgelieferte Halter ist universell gedacht, doch braucht er eine geeignete Stelle, zum Beispiel mit Lüftungsöffnungen für die Befestigung. Glatte, geschlossene Schalen oder integrierte Visiere können die Position einschränken. Bedenken Sie auch die 150 g zusätzlich auf dem Kopf. Suchen Sie eine reine Fahrradbeleuchtung für den Lenker, ist dies nicht das richtige Produkt; die am Rad vorgeschriebene Beleuchtung ersetzt die Helmlampe nicht.\n\n## Anbringen und Pflegen\nSetzen Sie den Halter mittig auf den Helm, spannen Sie ihn fest und richten Sie den Lichtkegel leicht nach unten, damit Entgegenkommende nicht geblendet werden. Bohren oder kleben Sie nichts an der Helmschale, ohne die Herstellerhinweise zum Helm zu beachten. Laden Sie die Lampe vor der ersten Fahrt. IPX4 bedeutet Schutz gegen Spritzwasser, nicht gegen Untertauchen; trocknen Sie den USB-C-Anschluss vor dem Laden. Wischen Sie die Linse mit einem weichen Tuch ab und lagern Sie die Leuchte trocken.\n\nMachen Sie vor einer Nachtfahrt eine kurze Probe mit allen Modi, damit Sie den Wechsel auch mit Handschuhen sicher beherrschen. So müssen Sie unterwegs nicht suchen.\n\n## Versand und Bezahlung\nDie Helmlampe kommt per Paket nach Deutschland, in die EU, in die Schweiz oder ins Vereinigte Königreich. Ab 199 € entfällt das Porto für Kleinteile und Zubehör. Möglich sind SEPA-Überweisung, Klarna, iDEAL, BLIK sowie Bitcoin und USDT mit 5 % Preisvorteil.",
+    "badge": "Sigma",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Die Herstellerangaben, auch zur Brenndauer, können je nach Version und Nutzung abweichen.",
+    "specs": {
+      "weight": "150 g inkl. Halter",
+      "features": "5 Leuchtmodi, USB-C, IPX4, werkzeuglose Montage",
+      "usage": "Am Helm, nicht als Lenkerscheinwerfer",
+      "capacity": "800 Lumen"
+    },
+    "images": [
+      "/images/products/sigma-buster-800-hl.webp"
+    ]
+  },
+  {
+    "slug": "burley-honey-bee",
+    "name": "Burley Honey Bee Kinderanhänger, 2-Sitzer (949212)",
+    "price": 579,
+    "category": "sicherheitsausruestung",
+    "categoryName": "Sicherheitsausrüstung & Zubehör",
+    "shortDescription": "Kinderanhänger für 1–2 Kinder, auch als Buggy nutzbar, 45 kg Gesamtlast, 49 l Stauraum, 20-Zoll-Räder.",
+    "description": "Der Burley Honey Bee (949212) bietet Platz für ein oder zwei Kinder und lässt sich vom Fahrradanhänger zum Kinderwagen umbauen. Für das Radfahren ist er ab 12 Monaten vorgesehen, zum Spazierengehen ab 6 Monaten. E-MOTO Europe verkauft ihn für 579 €.\n\n## Zahlen und Fakten\n- Sitze: 2\n- Alter: Radfahren ab 12 Monaten, Schieben ab 6 Monaten\n- Je Kind: maximal 18 kg\n- Gesamtzuladung: maximal 45 kg\n- Eigengewicht: 13 kg inklusive Deichsel, Kupplung und Wimpel\n- Stauraum: 49 l\n- Räder: 20 Zoll\n- Offen: 92,5 x 76,2 x 99,1 cm\n- Gefaltet: 96,3 x 74,2 x 22,6 cm\n- Schulterbreite: 53 cm\n- Fenster: UPF 50+\n- Material: 600D-Polyester, Rahmen aus Aluminium 6061-T6\n- Geprüft nach ASTM F1975-09, einer US-amerikanischen Norm\n\n## Familienalltag\nMorgens zur Kita, nachmittags zum Markt: Der Anhänger wird am Ziel zum Buggy, ohne dass Kinder umsteigen müssen. In den Stauraum passen Wickeltasche, Jacken und kleine Einkäufe; zählen Sie deren Gewicht zur Gesamtlast. Die Fenster mit UPF 50+ halten einen Teil der UV-Strahlung ab, dennoch sollten Sie an heißen Tagen auf Schatten, Trinken und Belüftung achten. Beim Radfahren sollten die Kinder Helme tragen.\n\nGefaltet ist der Honey Bee nur 22,6 cm hoch und lässt sich so im Flur oder Kofferraum unterbringen.\n\n## Vor der Bestellung prüfen\nMessen Sie Türen, Gartentore und Aufzüge: Aufgebaut ist der Anhänger 76,2 cm breit. Zwei größere Kinder teilen sich 53 cm Schulterbreite; schauen Sie, ob das für Ihre beiden bequem ist. Klären Sie, ob Ihr Fahrrad für Anhänger zugelassen ist, und wie sich die Kupplung an Ihrer Hinterachse montieren lässt; bei Steckachsen und besonderen Ausfallenden fragen Sie den Fachhandel nach benötigten Teilen. Bei E-Bikes lesen Sie die Vorgaben des Radherstellers. Die Prüfung nach ASTM F1975-09 ist ein US-Standard und kein europäisches Zeichen.\n\n## Aufbau, Fahrt und Pflege\nFolgen Sie der Anleitung beim Aufklappen, Ankuppeln und beim Umbau zum Buggy. Kontrollieren Sie vor jeder Fahrt Kupplung, Sicherung, Räder, Reifendruck und Gurte und bringen Sie den Wimpel an. Schnallen Sie jedes Kind an und lassen Sie es nie unbeaufsichtigt. Der Anhänger verlängert und verbreitert Ihr Gespann: Üben Sie Kurven, Bordsteine und Bremsen zuerst ohne Kinder. Reinigen Sie den Stoff mit Wasser und milder Seife, lassen Sie ihn vollständig trocknen und lagern Sie ihn geschützt vor Sonne und Feuchtigkeit.\n\nÜberlegen Sie außerdem, wo der Anhänger zu Hause stehen soll und ob Sie ihn lieber gefaltet oder aufgebaut aufbewahren. Planen Sie die erste Ausfahrt kurz und auf ruhigen Wegen.\n\n## Lieferung und Zahlung\nWir versenden per Paket nach Deutschland, in alle 27 EU-Staaten, in die Schweiz und in das Vereinigte Königreich. Der kostenlose Versand ab 199 € gilt für Kleinteile und Zubehör. Bezahlen Sie per SEPA-Überweisung, Klarna, iDEAL oder BLIK, oder wählen Sie Bitcoin beziehungsweise USDT und erhalten Sie 5 % Rabatt.",
+    "badge": "Burley",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Je nach Version und Modelljahr können die Angaben des Herstellers abweichen.",
+    "specs": {
+      "weight": "13 kg inkl. Deichsel und Wimpel",
+      "features": "Anhänger und Buggy, Fenster UPF 50+",
+      "material": "600D-Polyester, Aluminiumrahmen 6061-T6",
+      "capacity": "Max. 45 kg, 18 kg je Kind"
+    },
+    "images": [
+      "/images/products/burley-honey-bee.webp"
+    ]
   }
 ];
 
