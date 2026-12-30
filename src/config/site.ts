@@ -5602,6 +5602,39 @@ export const PRODUCTS: Product[] = [
       "/images/products/bafang-bbs02-48v-kit-mit-akku.webp",
       "/images/products/bafang-bbs02-48v-kit-mit-akku-2.webp"
     ]
+  },
+  {
+    "slug": "kayo-ec2i-txe",
+    "name": "Kayo eC2i-TXE (L3e-A1, CoC)",
+    "price": 5990,
+    "category": "komplette-e-motos",
+    "categoryName": "Komplette E-Motos & Dirt Bikes",
+    "shortDescription": "Kayo eC2i-TXE – Elektro-Enduro mit L3e-A1-Typgenehmigung und CoC, 21 kW Spitze, 96 km/h. Kaufen bei E-MOTO Europe – Versand EU, Schweiz & UK.",
+    "description": "Die Kayo eC2i-TXE ist eine vollwertige Elektro-Enduro mit EU-Typgenehmigung in der Klasse L3e-A1. Sie wird mit CoC (Übereinstimmungsbescheinigung) geliefert und kann damit zugelassen und auf öffentlichen Straßen gefahren werden. Gleichzeitig bringt sie das Fahrwerk und die Radgrößen mit, die man für Feldwege und Gelände braucht.\n\n## Technische Eckdaten\n- Klasse: L3e-A1 mit CoC\n- Spitzenleistung: 21 kW\n- Drehmoment am Hinterrad: 720 Nm\n- Höchstgeschwindigkeit: 96 km/h\n- Akku: Lithium, 73 V / 50 Ah (3,65 kWh)\n- Reichweite: bis 100 km\n- Gewicht: 108 kg\n- Sitzhöhe: 920 mm, Bodenfreiheit: 340 mm\n- Räder: vorn 80/100-21, hinten 110/90-18\n\n## Motor und Fahrmodi\nDer gekapselte Elektromotor ist nach IP67 gegen Staub und Wasser geschützt. Vier Fahrmodi (Eco, Trail, Sport und Turbo) passen die Leistungsabgabe an Strecke und Erfahrung an. Von 0 auf 50 km/h nennt der Anbieter 2,3 Sekunden. Kuppeln und Schalten entfallen: Das Drehmoment liegt sofort an, und die Kraft geht über eine Kette an das Hinterrad.\n\n## Fahrwerk, Bremsen und Cockpit\nVorn arbeitet eine FASTACE-Upside-down-Gabel mit 43 mm Durchmesser und 195 mm Federweg, hinten ein FASTACE-Federbein mit 70 mm Hub. Hydraulische Scheibenbremsen mit 240 mm verzögern vorn und hinten. Das 4,3-Zoll-TFT-Display zeigt die wichtigsten Fahrdaten und regelt die Helligkeit selbst. Beleuchtung, Blinker, Spiegel und Kennzeichenhalter gehören zur Straßenausstattung.\n\n## Akku, Reichweite und Laden\nDer Akku speichert rund 3,65 kWh. Die Reichweite von bis zu 100 km gilt laut Anbieter im Eco-Modus bei konstant 40 km/h, mit 75 kg Fahrergewicht und günstigen Bedingungen. Im Sport- oder Turbo-Modus, bergauf oder im Winter ist sie deutlich kürzer. Geladen wird an einer normalen Haushaltssteckdose in etwa 4 bis 5 Stunden.\n\n## Führerschein und Zulassung\nFür L3e-A1 benötigen Sie eine Fahrerlaubnis der Klasse A1, A2 oder A; in Deutschland genügt auch B mit der Schlüsselzahl 196 nach den dafür geltenden Voraussetzungen. Vor der ersten Fahrt muss das Fahrzeug bei der Zulassungsstelle angemeldet und versichert werden. Außerhalb der EU, etwa in der Schweiz oder im Vereinigten Königreich, gelten die nationalen Zulassungsregeln; fragen Sie vorab bei Ihrer Behörde nach.\n\n## Für wen es passt\nDie eC2i-TXE passt zu Fahrern, die ein leises Zweirad für Arbeitsweg und Wochenendtouren auf Schotter suchen und dafür nicht zwei Fahrzeuge halten wollen. Mit 920 mm Sitzhöhe fühlen sich eher mittelgroße und große Personen wohl.\n\n## Farben, Pflege und Gut zu wissen\nErhältlich in Grau, Rot, Schwarz und Gelb; nennen Sie uns Ihre Wunschfarbe bei der Bestellung. Prüfen Sie vor jeder Fahrt Reifendruck, Kette, Bremsen und Beleuchtung. Lagern Sie den Akku bei längeren Pausen trocken und etwa halb geladen.\n\n## Versand und Zahlung\nAngaben nach Anbieterangabe; je nach Ausführung können Werte abweichen. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481). Wir liefern per Spedition mit Hebebühne nach Deutschland, in alle EU-27-Staaten, in die Schweiz und ins Vereinigte Königreich. Bezahlen Sie per SEPA-Vorkasse, Klarna, iDEAL, BLIK oder Krypto (5 % Rabatt bei BTC und USDT).",
+    "badge": "Kayo",
+    "featured": false,
+    "isStVZO": false,
+    "legalNotice": "Typgenehmigt als L3e-A1 mit CoC. Auf öffentlichen Straßen nur nach Zulassung mit Kennzeichen, Haftpflichtversicherung, Schutzhelm und passender Fahrerlaubnis. Gefahrguttransport gemäß ADR Klasse 9 (UN 3480 / UN 3481).",
+    "specs": {
+      "power": "21 kW Peak",
+      "torque": "720 Nm",
+      "battery": "73 V / 50 Ah (3,65 kWh)",
+      "range": "bis 100 km (ECO, 40 km/h, 75 kg Fahrer)",
+      "topSpeed": "96 km/h",
+      "weight": "108 kg",
+      "suspension": "FASTACE USD-Gabel 43 mm, 195 mm Federweg; FASTACE Federbein, 70 mm",
+      "brakes": "Hydraulische Scheibenbremsen 240 mm",
+      "rim": "21\" / 18\"",
+      "motor": "Elektromotor IP67",
+      "compatibility": "L3e-A1 mit CoC"
+    },
+    "images": [
+      "/images/products/kayo-ec2i-txe.webp",
+      "/images/products/kayo-ec2i-txe-2.webp",
+      "/images/products/kayo-ec2i-txe-3.webp",
+      "/images/products/kayo-ec2i-txe-4.webp",
+      "/images/products/kayo-ec2i-txe-5.webp"
+    ]
   }
 ];
 

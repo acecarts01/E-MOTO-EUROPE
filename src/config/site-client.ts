@@ -239,6 +239,7 @@ export const PRODUCTS: ClientProduct[] = [
   {"slug":"fiido-c11-pro","name":"Fiido C11 Pro","price":1099,"category":"e-bikes-pedelecs","categoryName":"E-Bikes & Pedelecs","badge":"Fiido","featured":false,"isStVZO":false,"images":["/images/products/fiido-c11-pro.webp"]},
   {"slug":"bafang-bbs01-36v-kit-mit-akku","name":"Bafang BBS01 Umbausatz 36V mit Akku 20Ah","price":898,"category":"e-bike-umbausaetze","categoryName":"E-Bike Umbausätze & Motoren","badge":"Bafang + 720 Wh","featured":false,"isStVZO":false,"images":["/images/products/bafang-bbs01-36v-kit-mit-akku.webp"]},
   {"slug":"bafang-bbs02-48v-kit-mit-akku","name":"Bafang BBS02 Umbausatz 48V mit Akku 20Ah","price":1108,"category":"e-bike-umbausaetze","categoryName":"E-Bike Umbausätze & Motoren","badge":"Bafang + 960 Wh","featured":false,"isStVZO":false,"images":["/images/products/bafang-bbs02-48v-kit-mit-akku.webp"]},
+  {"slug":"kayo-ec2i-txe","name":"Kayo eC2i-TXE (L3e-A1, CoC)","price":5990,"category":"komplette-e-motos","categoryName":"Komplette E-Motos & Dirt Bikes","badge":"Kayo","featured":false,"isStVZO":false,"images":["/images/products/kayo-ec2i-txe.webp"]},
 ];
 export const POSTS: ClientPost[] = [
   {"slug":"best-ebike-conversion-kit","title":"Best Ebike Conversion Kit: Umbausatz richtig wählen","date":"2026-12-16","updated":"2026-12-22","image":"/images/blog/blog-best-ebike-conversion-kit.webp","author":"E-MOTO Europe Redaktion","related":["bafang-bbs01-mid-drive-kit","bafang-hub-motor-kit","bafang-bbs02-mid-drive-kit","bafang-e-bike-display"]},
