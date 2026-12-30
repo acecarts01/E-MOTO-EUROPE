@@ -1,6 +1,6 @@
 {
   "/": {"h":"e98eb7504fdb","d":"2026-12-25"},
-  "/shop": {"h":"c506f3c01eb7","d":"2026-12-30"},
+  "/shop": {"h":"1c3afaaf944c","d":"2026-12-30"},
   "/about": {"h":"6b44d130cec1","d":"2026-12-25"},
   "/contact": {"h":"ac358e12149d","d":"2026-12-25"},
   "/faq": {"h":"6db984d0f69d","d":"2026-12-25"},
@@ -20,7 +20,7 @@
   "category:akkus-ladetechnik": {"h":"6d120d7b1a3f","d":"2026-12-30"},
   "category:komponenten-drivetrain": {"h":"3130889a83cf","d":"2026-12-25"},
   "category:sicherheitsausruestung": {"h":"cf1b7738056e","d":"2026-12-30"},
-  "category:e-bikes-pedelecs": {"h":"a93a263a370b","d":"2026-12-25"},
+  "category:e-bikes-pedelecs": {"h":"8aa3231073c4","d":"2026-12-30"},
   "product:hyper-drive-2000w-motor-52v-akku-bundle": {"h":"402da84c5365","d":"2026-12-26"},
   "product:2026-etm-rtr-sport-elektro-dirt-bike": {"h":"12e37719ce8a","d":"2026-12-26"},
   "product:strike-cycles-shadow-72v-7kw-dirt-bike": {"h":"c5ee74436679","d":"2026-12-26"},
@@ -295,5 +295,17 @@
   "product:thule-loading-ramp-933410": {"h":"5f41f449c47b","d":"2026-12-30"},
   "product:abus-bordo-granit-6500k": {"h":"e01a3720c63b","d":"2026-12-30"},
   "product:abus-ivy-chain-9210": {"h":"a84f97c3c4d7","d":"2026-12-30"},
-  "product:abus-aduro-3-0-led": {"h":"fb8fbda87dd3","d":"2026-12-30"}
+  "product:abus-aduro-3-0-led": {"h":"fb8fbda87dd3","d":"2026-12-30"},
+  "product:tenways-cgo800s": {"h":"261e29eb01bb","d":"2026-12-30"},
+  "product:fiido-t2-cargo": {"h":"9bb2eac4ba1d","d":"2026-12-30"},
+  "product:fiido-nomads": {"h":"3a72af0b9c05","d":"2026-12-30"},
+  "product:engwe-l20-boost": {"h":"0fe9bbb378ca","d":"2026-12-30"},
+  "product:fafrees-f20": {"h":"42bbdd0aabaf","d":"2026-12-30"},
+  "product:flyer-upstreet-sl-3-10": {"h":"dc162f750294","d":"2026-12-30"},
+  "product:kalkhoff-image-3-advance": {"h":"e2da54719dfb","d":"2026-12-30"},
+  "product:cortina-e-u4-transport": {"h":"685edc9a5e01","d":"2026-12-30"},
+  "product:tenways-ago-t": {"h":"78a5eeeec54f","d":"2026-12-30"},
+  "product:hitway-bk6s": {"h":"5cd64abdcf2a","d":"2026-12-30"},
+  "product:cube-cargo-hybrid-800": {"h":"16c1085e7cbe","d":"2026-12-30"},
+  "product:duotts-c29": {"h":"90c863750b50","d":"2026-12-30"}
 }
