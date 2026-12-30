@@ -451,7 +451,7 @@
     "freeReached": "Livraison colis offerte ! (dès 199 €)",
     "freeGap": "Encore {amount} € pour la livraison offerte",
     "cryptoSaved": "Prix crypto (5 % économisés) :",
-    "submitOrder": "Envoyer la commande",
+    "submitOrder": "Commander avec obligation de paiement",
     "removeItem": "Retirer {name} du panier"
   },
   "checkout": {

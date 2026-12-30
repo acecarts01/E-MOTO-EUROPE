@@ -451,7 +451,7 @@
     "freeReached": "Spedizione pacchi gratuita raggiunta! (da 199 €)",
     "freeGap": "Ancora {amount} € per la spedizione gratuita",
     "cryptoSaved": "Prezzo cripto (5% di risparmio):",
-    "submitOrder": "Invia l’ordine",
+    "submitOrder": "Ordina con obbligo di pagare",
     "removeItem": "Rimuovi {name} dal carrello"
   },
   "checkout": {
@@ -498,7 +498,7 @@
     "impressum": "Note Legali",
     "privacy": "Informativa sulla privacy (GDPR)",
     "terms": "Condizioni Generali",
-    "revocation": "Droit de Rétractation",
+    "revocation": "Diritto di Recesso",
     "batteryNotice": "Nota Batterie & Riciclo",
     "tracking": "Traccia Spedizione",
     "subsidies": "Incentivi E-Mobility",

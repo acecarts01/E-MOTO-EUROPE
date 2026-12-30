@@ -451,7 +451,7 @@
     "freeReached": "Doprava balíku zdarma! (od 199 €)",
     "freeGap": "Do dopravy zdarma zbývá {amount} €",
     "cryptoSaved": "Cena v kryptu (sleva 5 %):",
-    "submitOrder": "Odeslat objednávku",
+    "submitOrder": "Objednávka zavazující k platbě",
     "removeItem": "Odebrat {name} z košíku"
   },
   "checkout": {

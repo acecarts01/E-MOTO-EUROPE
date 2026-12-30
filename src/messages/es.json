@@ -451,7 +451,7 @@
     "freeReached": "¡Envío de paquetes gratis! (desde 199 €)",
     "freeGap": "Faltan {amount} € para el envío gratis",
     "cryptoSaved": "Precio cripto (5 % de ahorro):",
-    "submitOrder": "Enviar pedido",
+    "submitOrder": "Pedido con obligación de pago",
     "removeItem": "Quitar {name} del carrito"
   },
   "checkout": {

@@ -76,7 +76,7 @@ export function TrackingClient() {
                 required
                 value={trackingNumber}
                 onChange={e => setTrackingNumber(e.target.value)}
-                placeholder="z. B. EMO-849201-DE"
+                placeholder="z. B. EMO-261230-7K4QM-EU"
                 className="flex-1 bg-[#171920] border border-[#2C2E35] rounded px-4 py-3 text-white text-xs font-mono uppercase placeholder-slate-400 focus:outline-none focus:border-[#2F6BFF]"
               />
               <button

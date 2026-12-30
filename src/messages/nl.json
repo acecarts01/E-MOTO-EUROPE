@@ -451,7 +451,7 @@
     "freeReached": "Gratis pakketverzending bereikt! (vanaf € 199)",
     "freeGap": "Nog € {amount} tot gratis verzending",
     "cryptoSaved": "Cryptoprijs (5% bespaard):",
-    "submitOrder": "Bestelling verzenden",
+    "submitOrder": "Bestelling met betalingsverplichting",
     "removeItem": "{name} uit de winkelwagen verwijderen"
   },
   "checkout": {

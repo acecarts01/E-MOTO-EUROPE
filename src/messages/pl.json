@@ -451,7 +451,7 @@
     "freeReached": "Darmowa wysyłka paczki! (od 199 €)",
     "freeGap": "Brakuje {amount} € do darmowej wysyłki",
     "cryptoSaved": "Cena w krypto (5% taniej):",
-    "submitOrder": "Wyślij zamówienie",
+    "submitOrder": "Zamawiam z obowiązkiem zapłaty",
     "removeItem": "Usuń {name} z koszyka"
   },
   "checkout": {

@@ -1524,7 +1524,7 @@ const it = createDictionary({
     impressum: "Note Legali",
     privacy: "Privacy Policy (GDPR)",
     terms: "Condizioni Generali",
-    revocation: "Droit de Rétractation",
+    revocation: "Diritto di Recesso",
     batteryNotice: "Nota Batterie & Riciclo",
     tracking: "Traccia Spedizione",
     subsidies: "Incentivi E-Mobility",
@@ -2110,7 +2110,7 @@ const pt = createDictionary({
     impressum: "Notas Legales",
     privacy: "Política de Privacidade (RGPD)",
     terms: "Condições Gerais",
-    revocation: "Direito de Livre Resolución",
+    revocation: "Direito de Livre Resolução",
     batteryNotice: "Nota Baterias & Reciclagem",
     tracking: "Rastreio de Encomenda",
     subsidies: "Incentivos E-Mobility",
@@ -2260,7 +2260,7 @@ const pt = createDictionary({
     agbTitle: "Condições Gerais",
     privacyTitle: "Política de Privacidade (RGPD)",
     impressumTitle: "Notas Legais",
-    widerrufTitle: "Direito de Livre Resolución",
+    widerrufTitle: "Direito de Livre Resolução",
     batteryTitle: "Nota Baterias & Reciclagem"
   },
   confirmation: {

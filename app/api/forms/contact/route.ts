@@ -79,7 +79,7 @@ export async function POST(req: NextRequest) {
       success: true,
       ticketNumber,
       message: 'Ihre Nachricht wurde erfolgreich an unsere technische Werkstatt übermittelt.',
-      redirect: `/inquiry-confirmation/?ticket=${ticketNumber}&name=${encodeURIComponent(name)}&email=${encodeURIComponent(email)}`
+      redirect: `/inquiry-confirmation/?ticket=${ticketNumber}&name=${encodeURIComponent(name)}`
     });
 
   } catch (error: unknown) {

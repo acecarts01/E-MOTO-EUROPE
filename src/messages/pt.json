@@ -451,7 +451,7 @@
     "freeReached": "Envio de encomendas grátis! (a partir de 199 €)",
     "freeGap": "Faltam {amount} € para o envio grátis",
     "cryptoSaved": "Preço cripto (5% de poupança):",
-    "submitOrder": "Enviar encomenda",
+    "submitOrder": "Encomendar com obrigação de pagar",
     "removeItem": "Remover {name} do carrinho"
   },
   "checkout": {
@@ -498,7 +498,7 @@
     "impressum": "Notas Legales",
     "privacy": "Política de Privacidade (RGPD)",
     "terms": "Condições Gerais",
-    "revocation": "Direito de Livre Resolución",
+    "revocation": "Direito de Livre Resolução",
     "batteryNotice": "Nota Baterias & Reciclagem",
     "tracking": "Rastreio de Encomenda",
     "subsidies": "Incentivos E-Mobility",
@@ -9788,7 +9788,7 @@
     "agbTitle": "Condições Gerais",
     "privacyTitle": "Política de Privacidade (RGPD)",
     "impressumTitle": "Notas Legais",
-    "widerrufTitle": "Direito de Livre Resolución",
+    "widerrufTitle": "Direito de Livre Resolução",
     "batteryTitle": "Nota Baterias & Reciclagem"
   },
   "seoBlock": {

@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { notifyOrder, notifyEnquiry } from '@/src/lib/reply/notify';
 import { localeFromRequest } from '@/src/lib/reply/text';
+import { priceOrder, newOrderNumber } from '@/src/lib/order-pricing';
+import { SHOP } from '@/src/config/site';
 
 function sanitize(str: unknown): string {
   if (typeof str !== 'string') return '';
@@ -24,10 +26,6 @@ export async function POST(req: NextRequest) {
     const country = sanitize(data.country) || 'Deutschland';
     const paymentMethod = sanitize(data.paymentMethod) || 'sepa-vorkasse';
     const notes = sanitize(data.notes);
-    const items = Array.isArray(data.items) ? data.items : [];
-    const total = typeof data.total === 'number' ? data.total : 0;
-    const cryptoDiscount = typeof data.cryptoDiscount === 'number' ? data.cryptoDiscount : 0;
-    const finalTotal = typeof data.finalTotal === 'number' ? data.finalTotal : total;
     const ageConfirmed = Boolean(data.ageConfirmed);
 
     if (!name || name.length < 2) {
@@ -46,12 +44,19 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ success: false, error: 'Bitte bestätigen Sie das Mindestalter von 16 Jahren' }, { status: 400 });
     }
 
-    if (!items || items.length === 0) {
-      return NextResponse.json({ success: false, error: 'Warenkorb ist leer' }, { status: 400 });
+    if (!SHOP.paymentMethods.some((m) => m.id === paymentMethod)) {
+      return NextResponse.json({ success: false, error: 'Unbekannte Zahlungsart' }, { status: 400 });
     }
 
+    // Totals are calculated here from the catalogue; amounts sent by the browser are ignored
+    const priced = priceOrder(data.items, paymentMethod, country);
+    if (!priced) {
+      return NextResponse.json({ success: false, error: 'Warenkorb ist leer oder enthält einen nicht mehr verfügbaren Artikel' }, { status: 400 });
+    }
+    const { lines: items, subtotal: total, cryptoDiscount, finalTotal } = priced;
+
     // Auto-generate clean order number
-    const orderNumber = `EMO-${Date.now().toString().slice(-6)}-EU`;
+    const orderNumber = newOrderNumber();
 
     // Forward to CRM / Webhook if configured
     const webhookUrl = process.env.ZOHO_ORDER_WEBHOOK_URL;
@@ -89,7 +94,7 @@ export async function POST(req: NextRequest) {
       name, email, phone,
       address: `${street}, ${zip} ${city}, ${country}`,
       paymentMethod,
-      items: items.map((i: any) => ({ name: String(i.name || ''), quantity: Number(i.quantity) || 1, price: Number(i.price) || 0 })),
+      items: items.map(({ name, quantity, price }) => ({ name, quantity, price })),
       subtotal: total,
       cryptoDiscount,
       finalTotal,

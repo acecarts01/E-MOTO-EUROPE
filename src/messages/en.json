@@ -451,7 +451,7 @@
     "freeReached": "Free parcel shipping reached! (from €199)",
     "freeGap": "€{amount} to go until free shipping",
     "cryptoSaved": "Crypto price (5% saved):",
-    "submitOrder": "Submit order",
+    "submitOrder": "Order with obligation to pay",
     "removeItem": "Remove {name} from the cart"
   },
   "checkout": {

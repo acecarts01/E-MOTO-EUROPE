@@ -445,7 +445,7 @@ const webmcpJs = `(function () {
 
 // 12b. public/.well-known/ai-catalog.json (Agentic Resource Discovery)
 const aiCatalog = {
-  specVersion: "0.9",
+  specVersion: "1.0",
   host: { displayName: SITE.name, identifier: `did:web:${DOMAIN}` },
   entries: [
     { identifier: `urn:air:${DOMAIN}:catalog:mcp`, displayName: `${SITE.name} catalogue (MCP)`, type: "application/mcp-server-card+json", url: `${BASE_URL}/.well-known/mcp/server-card.json`, representativeQueries: ["Which batteries fit the Sur-Ron Light Bee X?", "Find an off-road electric motorbike under 5000 euros", "What are the shipping and payment terms?"] },

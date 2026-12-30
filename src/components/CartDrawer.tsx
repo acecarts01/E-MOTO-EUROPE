@@ -3,9 +3,11 @@
 import React, { useState } from 'react';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
+import { Link } from '@/src/i18n/routing';
 import { useCart } from '@/src/lib/cart-context';
 import { SHOP, SITE, CONTACT } from '@/src/config/site-client';
 import { isOffroad } from '@/src/lib/road-status';
+import { shippingFor } from '@/src/lib/shipping';
 import {
   X,
   Plus,
@@ -29,12 +31,9 @@ export function CartDrawer() {
     removeItem,
     updateQuantity,
     subtotal,
-    shippingFee,
     isFreeShipping,
     freeShippingGap,
     cryptoDiscountAmount,
-    total,
-    cryptoTotal,
     clearCart,
     t,
     locale
@@ -56,6 +55,11 @@ export function CartDrawer() {
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
+
+  // Shipping depends on the delivery country chosen in the form
+  const shippingFee = shippingFor(subtotal, formData.country, SHOP);
+  const total = subtotal + shippingFee;
+  const cryptoTotal = subtotal - cryptoDiscountAmount + shippingFee;
 
   if (!isCartOpen) return null;
 
@@ -314,10 +318,12 @@ export function CartDrawer() {
 
                 <div className="space-y-2">
                   <div>
-                    <label className="block text-[11px] text-slate-300 font-medium mb-1">
+                    <label htmlFor="co-name" className="block text-[11px] text-slate-300 font-medium mb-1">
                       {t.checkout.name} *
                     </label>
                     <input
+                      id="co-name"
+                      autoComplete="name"
                       type="text"
                       required
                       value={formData.name}
@@ -329,10 +335,12 @@ export function CartDrawer() {
 
                   <div className="grid grid-cols-2 gap-2">
                     <div>
-                      <label className="block text-[11px] text-slate-300 font-medium mb-1">
+                      <label htmlFor="co-email" className="block text-[11px] text-slate-300 font-medium mb-1">
                         {t.checkout.email} *
                       </label>
                       <input
+                        id="co-email"
+                        autoComplete="email"
                         type="email"
                         required
                         value={formData.email}
@@ -342,10 +350,12 @@ export function CartDrawer() {
                       />
                     </div>
                     <div>
-                      <label className="block text-[11px] text-slate-300 font-medium mb-1">
+                      <label htmlFor="co-phone" className="block text-[11px] text-slate-300 font-medium mb-1">
                         {t.checkout.phone} *
                       </label>
                       <input
+                        id="co-phone"
+                        autoComplete="tel"
                         type="tel"
                         required
                         value={formData.phone}
@@ -357,10 +367,12 @@ export function CartDrawer() {
                   </div>
 
                   <div>
-                    <label className="block text-[11px] text-slate-300 font-medium mb-1">
+                    <label htmlFor="co-street" className="block text-[11px] text-slate-300 font-medium mb-1">
                       {t.checkout.address} *
                     </label>
                     <input
+                      id="co-street"
+                      autoComplete="street-address"
                       type="text"
                       required
                       value={formData.street}
@@ -372,10 +384,12 @@ export function CartDrawer() {
 
                   <div className="grid grid-cols-2 gap-2">
                     <div>
-                      <label className="block text-[11px] text-slate-300 font-medium mb-1">
+                      <label htmlFor="co-zip" className="block text-[11px] text-slate-300 font-medium mb-1">
                         {t.checkout.zip} *
                       </label>
                       <input
+                        id="co-zip"
+                        autoComplete="postal-code"
                         type="text"
                         required
                         value={formData.zip}
@@ -385,10 +399,12 @@ export function CartDrawer() {
                       />
                     </div>
                     <div>
-                      <label className="block text-[11px] text-slate-300 font-medium mb-1">
+                      <label htmlFor="co-city" className="block text-[11px] text-slate-300 font-medium mb-1">
                         {t.checkout.city} *
                       </label>
                       <input
+                        id="co-city"
+                        autoComplete="address-level2"
                         type="text"
                         required
                         value={formData.city}
@@ -400,10 +416,12 @@ export function CartDrawer() {
                   </div>
 
                   <div>
-                    <label className="block text-[11px] text-slate-300 font-medium mb-1">
+                    <label htmlFor="co-country" className="block text-[11px] text-slate-300 font-medium mb-1">
                       {t.checkout.country}
                     </label>
                     <select
+                      id="co-country"
+                      autoComplete="country-name"
                       value={formData.country}
                       onChange={e => setFormData({ ...formData, country: e.target.value })}
                       className="w-full bg-[#171920] border border-[#2C2E35] rounded px-3 py-2 text-white focus:outline-none focus:border-[#2F6BFF]"
@@ -475,6 +493,31 @@ export function CartDrawer() {
                   </div>
                 </div>
 
+                {/* Order summary directly above the order button (§ 312j BGB) */}
+                <div className="bg-[#171920] border border-[#2C2E35] rounded p-2.5 space-y-1 text-[11px] text-slate-300">
+                  {items.map(item => (
+                    <div key={item.slug} className="flex justify-between gap-3">
+                      <span>{item.quantity} × {item.name}</span>
+                      <span className="shrink-0 font-mono">€{(item.price * item.quantity).toFixed(2)}</span>
+                    </div>
+                  ))}
+                  <div className="flex justify-between gap-3">
+                    <span>{t.cart.shipping}</span>
+                    <span className="shrink-0 font-mono">{shippingFee === 0 ? (t.cart as any).free : `€${shippingFee.toFixed(2)}`}</span>
+                  </div>
+                  {selectedPayment.startsWith('crypto') && (
+                    <div className="flex justify-between gap-3 text-emerald-400">
+                      <span>{(t.cart as any).cryptoLine}</span>
+                      <span className="shrink-0 font-mono">-€{cryptoDiscountAmount.toFixed(2)}</span>
+                    </div>
+                  )}
+                  <div className="flex justify-between gap-3 border-t border-[#2C2E35] pt-1 font-bold text-white text-xs">
+                    <span>{(t.cart as any).total || (t.cart as any).regularTotal}</span>
+                    <span className="shrink-0 font-mono">€{(selectedPayment.startsWith('crypto') ? cryptoTotal : total).toFixed(2)}</span>
+                  </div>
+                  <div className="text-[10px] text-slate-400">{t.product?.vatNotice || SHOP.taxNotice}</div>
+                </div>
+
                 <button
                   type="submit"
                   disabled={isSubmitting}
@@ -489,6 +532,15 @@ export function CartDrawer() {
                     </span>
                   )}
                 </button>
+
+                {/* Terms, privacy and withdrawal must be reachable before the order is sent */}
+                <div className="flex flex-wrap justify-center gap-x-3 gap-y-1 text-[11px]">
+                  {([['/agb', 'terms'], ['/datenschutz', 'privacy'], ['/widerruf', 'revocation']] as const).map(([href, key]) => (
+                    <Link key={href} href={href} onClick={closeCart} className="text-slate-300 underline hover:text-white py-1">
+                      {(t as any).footer?.[key]}
+                    </Link>
+                  ))}
+                </div>
               </form>
             )}
           </div>

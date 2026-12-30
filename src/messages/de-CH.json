@@ -423,7 +423,7 @@
     "freeReached": "Kostenloser Paketversand erreicht! (ab €199)",
     "freeGap": "Noch €{amount} bis zum Gratisversand",
     "cryptoSaved": "Krypto-Preis (5% gespart):",
-    "submitOrder": "Bestellung absenden",
+    "submitOrder": "Zahlungspflichtig bestellen",
     "removeItem": "{name} aus dem Warenkorb entfernen"
   },
   "checkout": {
