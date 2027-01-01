@@ -20,7 +20,7 @@
       "type": "skill-md",
       "description": "Prepare an order draft with totals and a WhatsApp link. A person checks and completes the order; nothing is charged.",
       "url": "/.well-known/agent-skills/order-draft/SKILL.md",
-      "digest": "sha256:655b7495ba696f6f44891010a37b8235ab12bdb65cb506c75fcb33f9e177abe5"
+      "digest": "sha256:cf74f396085abd716931de41f73025b1a2788175bea312292bd7e74d8b1c5295"
     },
     {
       "name": "wholesale-inquiry",

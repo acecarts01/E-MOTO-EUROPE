@@ -21,11 +21,10 @@
     "ordering": "human-assisted",
     "payment_methods": [
       "sepa-vorkasse",
+      "sepa-instant",
+      "credit-card",
       "crypto-BTC",
-      "crypto-USDT",
-      "klarna-rechnung",
-      "ideal",
-      "blik"
+      "crypto-USDT"
     ],
     "currency": "EUR",
     "minimum_order": 0,

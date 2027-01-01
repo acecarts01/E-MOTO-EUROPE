@@ -14,7 +14,7 @@ Europas spezialisierter Fachbetrieb für High-Performance E-Motos, Hochvolt-Umba
 - Liefergebiet: Deutschland, Österreich, Schweiz, alle EU-Mitgliedstaaten und das Vereinigte Königreich
 - Versandkostenfrei ab: €2000 (Zubehör & Kleinteile; E-Motos und Traktionsakkus per Spedition)
 - Krypto-Rabatt: 5% automatischer Sofortrabatt bei Zahlung mit BTC oder USDT
-- Zahlungsmethoden: SEPA Banküberweisung (Vorkasse), Klarna Rechnungskauf/Sofort, iDEAL, BLIK, Krypto (BTC, USDT), WhatsApp Concierge. (Kein PayPal, keine direkte Kreditkarten-Eingabe).
+- Zahlungsmethoden: SEPA Banküberweisung (Vorkasse), SEPA Instant, Kreditkarte (per Zahlungslink), Krypto (BTC, USDT), WhatsApp Concierge. (Kein PayPal, keine Karteneingabe auf der Website).
 
 ## Rechtliche Einordnung (StVZO & Offroad Sportgeräte)
 - Pedelec-konform nach EN 15194:2017+A1:2024 (250W, 25 km/h): 250W Pedelec Umbausätze; die Zulässigkeit im Straßenverkehr hängt vom fertig umgebauten Fahrrad ab.
@@ -359,7 +359,7 @@ Europas spezialisierter Fachbetrieb für High-Performance E-Motos, Hochvolt-Umba
 - [E-Bike Fully kaufen: E-MTB Fully oder Hardtail?](https://emoto-europe.com/magazin/e-bike-fully-kaufen/): E-Bike Fully kaufen: E-MTB Fully, Hardtail und Light E-MTB aus dem Katalog nach Preis, Gewicht, Akku und Drehmoment, mit Bosch-Daten, Testkriterien und 5 % Krypto-Rabatt.
 - [Herren E-Bike günstig kaufen: Deals & Kaufberatung](https://emoto-europe.com/magazin/herren-e-bike-guenstig-kaufen/): Herren E-Bike günstig kaufen: Katalogmodelle nach Preis, Akku und Drehmoment, Mittelmotor ab 1.699 €, Akku-Tipps nach Bosch und ADFC sowie 5 % Krypto-Rabatt.
 - [Damen E-Bike kaufen: Modelle, Preise & Größe im Check](https://emoto-europe.com/magazin/damen-e-bike-kaufen/): Damen E-Bike kaufen: Katalogmodelle nach Gewicht, Akku und Preis, Tipps zu Rahmengröße und Probefahrt nach ADFC sowie 5 % Krypto-Rabatt.
-- [E-Bike auf Raten kaufen: Klarna, Rechte & Alternativen](https://emoto-europe.com/magazin/e-bike-auf-raten-kaufen/): E-Bike auf Raten kaufen: Zahlarten im Shop, Klarna, Widerrufsrecht, Rechenbeispiele ohne Zinsen und 5 % Krypto-Rabatt auf reale Katalogpreise.
+- [E-Bike auf Raten kaufen: Rechte & Alternativen](https://emoto-europe.com/magazin/e-bike-auf-raten-kaufen/): E-Bike auf Raten kaufen: Zahlarten im Shop, Widerrufsrecht, Rechenbeispiele ohne Zinsen und 5 % Krypto-Rabatt auf reale Katalogpreise.
 - [E-Bike Orbea kaufen: Rise, Wild & Kemen im Überblick](https://emoto-europe.com/magazin/e-bike-orbea-kaufen/): E-Bike Orbea kaufen: Rise, Wild und Kemen im Vergleich mit Preisen, Motor, Akku und Pedelec-Einstufung. Dazu Alternativen von Cube und KTM.
 - [E-Bike Akkus kaufen: 52V & 72V Akkus im Vergleich](https://emoto-europe.com/magazin/e-bike-akkus-kaufen/): E-Bike Akkus kaufen: Spannung, Kapazität (Wh), Controller und Ladegerät richtig wählen. 52V- und 72V-Akkus mit Preisen, ADR-Versand und Sicherheit.
 - [Elektro Motorrad 125 ccm kaufen: Offroad-Guide 2026](https://emoto-europe.com/magazin/elektro-motorrad-125-ccm-kaufen/): Elektro Motorrad 125 ccm kaufen: Was die 125er-Klasse (A1, 11 kW) bedeutet, Modellvergleich mit Preisen, L1e-B und Versand per Spedition.

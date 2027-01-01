@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { notifyOrder, notifyEnquiry } from '@/src/lib/reply/notify';
-import { localeFromRequest } from '@/src/lib/reply/text';
+import { localeFromRequest, normLocale } from '@/src/lib/reply/text';
+import { productName, countryName } from '@/src/lib/reply/names';
 import { rateLimit } from '@/src/lib/rate-limit';
 import { priceOrder, newOrderNumber } from '@/src/lib/order-pricing';
 import { SHOP } from '@/src/config/site';
@@ -59,7 +60,10 @@ export async function POST(req: NextRequest) {
     if (!priced) {
       return NextResponse.json({ success: false, error: 'Warenkorb ist leer oder enthält einen nicht mehr verfügbaren Artikel' }, { status: 400 });
     }
-    const { lines: items, subtotal: total, cryptoDiscount, finalTotal } = priced;
+    const { lines: items, subtotal: total, shipping, cryptoDiscount, finalTotal } = priced;
+    // The dashboard and shop emails are in English; the customer's email follows their language
+    const locale = data.locale ? normLocale(data.locale) : localeFromRequest(req);
+    const englishItems = items.map((l) => ({ ...l, name: productName('en', l.slug, l.name) }));
 
     // Auto-generate clean order number
     const orderNumber = newOrderNumber();
@@ -94,18 +98,18 @@ export async function POST(req: NextRequest) {
     await notifyOrder({
       id: orderNumber,
       createdAt: new Date().toISOString(),
-      locale: localeFromRequest(req),
+      locale,
       channel: paymentMethod === 'whatsapp-concierge' ? 'whatsapp' : 'email',
       status: 'new',
       name, email, phone,
-      address: `${street}, ${zip} ${city}, ${country}`,
+      address: `${street}, ${zip} ${city}, ${countryName('en', country)}`,
       paymentMethod,
-      items: items.map(({ name, quantity, price }) => ({ name, quantity, price })),
+      items: englishItems.map(({ name, quantity, price }) => ({ name, quantity, price })),
       subtotal: total,
       cryptoDiscount,
       finalTotal,
       notes,
-    });
+    }, { items, shipping, street: `${street}, ${zip} ${city}`, country });
 
     return NextResponse.json({
       success: true,

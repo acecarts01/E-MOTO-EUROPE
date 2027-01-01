@@ -80,7 +80,7 @@ const de = {
     plugAndPlay: "Rechtliche Klarheit",
     plugAndPlaySub: "Strikte Trennung zwischen 250W StVZO Pedelecs und Offroad-Sportgeräten",
     payment: "Sichere Bezahlung",
-    paymentSub: "SEPA Vorkasse, Klarna, iDEAL, BLIK & 5% Krypto-Rabatt (Kein PayPal)"
+    paymentSub: "SEPA Vorkasse, SEPA Instant, credit card & 5% Krypto-Rabatt (Kein PayPal)"
   },
   bento: {
     badge: "INGENIEURSKUNST & SICHERHEIT",
@@ -384,7 +384,7 @@ const de = {
     },
     {
       question: 'Warum bieten Sie weder PayPal noch direkte Kreditkarteneingabe an?',
-      answer: 'High-Power E-Motos, Lithium-Traktionsbatterien nach ADR Klasse 9 und Motorsportkomponenten werden von Standard-US-Konsumenten-Gateways häufig wegen regulatorischer Pauschalklauseln blockiert. Wir setzen daher auf hochgradig sichere europäische Banküberweisung (SEPA Vorkasse / Instant), verifizierte Zahlarten wie Klarna, iDEAL, BLIK sowie Kryptowährungen mit 5% Direktrabatt.'
+      answer: 'High-Power E-Motos, Lithium-Traktionsbatterien nach ADR Klasse 9 und Motorsportkomponenten werden von Standard-US-Konsumenten-Gateways häufig wegen regulatorischer Pauschalklauseln blockiert. Wir setzen daher auf hochgradig sichere europäische Banküberweisung (SEPA Vorkasse / Instant), verifizierte Zahlarten wie SEPA Instant, credit card sowie Kryptowährungen mit 5% Direktrabatt.'
     },
     {
       question: 'Wie funktioniert der 5% Krypto-Rabatt (Bitcoin & USDT)?',
@@ -620,7 +620,7 @@ const en = {
     plugAndPlay: "Legal Transparency",
     plugAndPlaySub: "Strict separation between 250W Pedelecs and Off-Road machines",
     payment: "Secure Payments",
-    paymentSub: "SEPA wire transfer, Klarna, iDEAL, BLIK & 5% crypto discount (No PayPal)"
+    paymentSub: "SEPA wire transfer, SEPA Instant, credit card & 5% crypto discount (No PayPal)"
   },
   bento: {
     badge: "ENGINEERING EXCELLENCE & SAFETY",
@@ -924,7 +924,7 @@ const en = {
     },
     {
       question: 'Why don\'t you offer PayPal or direct credit card entry?',
-      answer: 'High-power e-motos, ADR Class 9 traction batteries, and racing components are often blocked by US consumer payment gateways due to automated regulatory flags. We utilize secure European bank transfers (SEPA Instant), Klarna, iDEAL, BLIK, and cryptocurrencies with a 5% instant discount.'
+      answer: 'High-power e-motos, ADR Class 9 traction batteries, and racing components are often blocked by US consumer payment gateways due to automated regulatory flags. We utilize secure European bank transfers (SEPA Instant), SEPA Instant, credit card, and cryptocurrencies with a 5% instant discount.'
     },
     {
       question: 'How does the 5% Crypto discount (Bitcoin & USDT) work?',
@@ -1180,7 +1180,7 @@ const fr = createDictionary({
     plugAndPlay: "Conformité Légale",
     plugAndPlaySub: "Distinction stricte entre VAE 250W homologués et machines Off-Road",
     payment: "Paiements Sécurisés",
-    paymentSub: "Virement SEPA, Klarna, iDEAL, BLIK & 5% de remise Crypto (Pas de PayPal)"
+    paymentSub: "Virement SEPA, SEPA Instant, credit card & 5% de remise Crypto (Pas de PayPal)"
   },
   shopPage: {
     breadcrumb: "Boutique",
@@ -1244,7 +1244,7 @@ const fr = createDictionary({
     },
     {
       question: "Pourquoi ne proposez-vous pas PayPal ou de saisie directe de carte bancaire ?",
-      answer: "Les équipements haute puissance et batteries ADR 9 sont souvent bloqués par les passerelles de paiement standard en raison de flags réglementaires. Nous utilisons des virements SEPA sécurisés, Klarna, iDEAL, BLIK et des cryptomonnaies avec une remise immédiate de 5%."
+      answer: "Les équipements haute puissance et batteries ADR 9 sont souvent bloqués par les passerelles de paiement standard en raison de flags réglementaires. Nous utilisons des virements SEPA sécurisés, SEPA Instant, credit card et des cryptomonnaies avec une remise immédiate de 5%."
     },
     {
       question: "Comment fonctionne la remise Crypto de 5% (Bitcoin & USDT) ?",
@@ -1473,7 +1473,7 @@ const it = createDictionary({
     plugAndPlay: "Trasparenza Legale",
     plugAndPlaySub: "Separazione netta tra Pedelec 250W stradali e veicoli da gara",
     payment: "Pagamenti Sicuri",
-    paymentSub: "Bonifico SEPA, Klarna, iDEAL, BLIK e sconto 5% Crypto (No PayPal)"
+    paymentSub: "Bonifico SEPA, SEPA Instant, credit card e sconto 5% Crypto (No PayPal)"
   },
   shopPage: {
     breadcrumb: "Negozio",
@@ -1537,7 +1537,7 @@ const it = createDictionary({
     },
     {
       question: "Perché non offrite PayPal o l'inserimento diretto della carta di credito?",
-      answer: "Le attrezzature ad alta potenza e le batterie ADR 9 sono spesso bloccate dai gateway di pagamento standard per motivi normativi. Utilizziamo bonifici SEPA sicuri, Klarna, iDEAL, BLIK e criptovalute con uno sconto immediato del 5%."
+      answer: "Le attrezzature ad alta potenza e le batterie ADR 9 sono spesso bloccate dai gateway di pagamento standard per motivi normativi. Utilizziamo bonifici SEPA sicuri, SEPA Instant, credit card e criptovalute con uno sconto immediato del 5%."
     },
     {
       question: "Come funziona lo sconto Crypto del 5% (Bitcoin & USDT)?",
@@ -1766,7 +1766,7 @@ const es = createDictionary({
     plugAndPlay: "Claridad Legal",
     plugAndPlaySub: "Distinción estricta entre Pedelec 250W de calle y máquinas de circuito",
     payment: "Pagos Seguros",
-    paymentSub: "Transferencia SEPA, Klarna, iDEAL, BLIK y 5% descuento Cripto (Sin PayPal)"
+    paymentSub: "Transferencia SEPA, SEPA Instant, credit card y 5% descuento Cripto (Sin PayPal)"
   },
   shopPage: {
     breadcrumb: "Tienda",
@@ -1830,7 +1830,7 @@ const es = createDictionary({
     },
     {
       question: "¿Por qué no ofrecen PayPal o la introducción directa de tarjeta de crédito?",
-      answer: "Los equipos de alta potencia y las baterías ADR 9 suelen ser bloqueados por las pasarelas de pago estándar por motivos normativos. Utilizamos transferencias SEPA seguras, Klarna, iDEAL, BLIK y criptomonedas con un descuento inmediato del 5%."
+      answer: "Los equipos de alta potencia y las baterías ADR 9 suelen ser bloqueados por las pasarelas de pago estándar por motivos normativos. Utilizamos transferencias SEPA seguras, SEPA Instant, credit card y criptomonedas con un descuento inmediato del 5%."
     },
     {
       question: "¿Cómo funciona el descuento Cripto del 5% (Bitcoin & USDT)?",
@@ -2059,7 +2059,7 @@ const pt = createDictionary({
     plugAndPlay: "Claridade Legal",
     plugAndPlaySub: "Distinção estrita entre Pedelec 250W de estrada e máquinas de circuito",
     payment: "Pagamentos Seguros",
-    paymentSub: "Transferência SEPA, Klarna, iDEAL, BLIK e 5% desconto Cripto (Sem PayPal)"
+    paymentSub: "Transferência SEPA, SEPA Instant, credit card e 5% desconto Cripto (Sem PayPal)"
   },
   shopPage: {
     breadcrumb: "Loja",
@@ -2123,7 +2123,7 @@ const pt = createDictionary({
     },
     {
       question: "Por que não oferecem PayPal ou a introdução direta de cartão de crédito?",
-      answer: "Os equipamentos de alta potência e as baterias ADR 9 são frequentemente bloqueados pelos gateways de pagamento padrão por motivos normativos. Utilizamos transferências SEPA seguras, Klarna, iDEAL, BLIK e criptomoedas com um desconto imediato de 5%."
+      answer: "Os equipamentos de alta potência e as baterias ADR 9 são frequentemente bloqueados pelos gateways de pagamento padrão por motivos normativos. Utilizamos transferências SEPA seguras, SEPA Instant, credit card e criptomoedas com um desconto imediato de 5%."
     },
     {
       question: "Como funciona o desconto Cripto de 5% (Bitcoin & USDT)?",
@@ -2352,7 +2352,7 @@ const nl = createDictionary({
     plugAndPlay: "Wettelijke Duidelijkheid",
     plugAndPlaySub: "Strikt onderscheid tussen 250W straatlegale pedelecs en offroad racers",
     payment: "Veilig Betalen",
-    paymentSub: "SEPA overboeking, iDEAL, Klarna, BLIK en 5% Crypto korting (Geen PayPal)"
+    paymentSub: "SEPA overboeking, SEPA Instant, credit card en 5% Crypto korting (Geen PayPal)"
   },
   shopPage: {
     breadcrumb: "Winkel",
@@ -2416,7 +2416,7 @@ const nl = createDictionary({
     },
     {
       question: "Waarom biedt u geen PayPal of directe creditcardbetaling aan?",
-      answer: "High-power apparatuur en ADR 9 accu's worden vaak geblokkeerd door standaard betaalsystemen vanwege regelgeving. Wij gebruiken beveiligde SEPA-overboekingen, Klarna, iDEAL, BLIK en cryptovaluta met 5% directe korting."
+      answer: "High-power apparatuur en ADR 9 accu's worden vaak geblokkeerd door standaard betaalsystemen vanwege regelgeving. Wij gebruiken beveiligde SEPA-overboekingen, SEPA Instant, credit card en cryptovaluta met 5% directe korting."
     },
     {
       question: "Hoe werkt de 5% Crypto-korting (Bitcoin & USDT)?",
@@ -2645,7 +2645,7 @@ const pl = createDictionary({
     plugAndPlay: "Przejrzystość Prawna",
     plugAndPlaySub: "Ścisłe rozgraniczenie rowerów miejskich 250W od maszyn torowych",
     payment: "Bezpieczne Płatności",
-    paymentSub: "Przelew SEPA, BLIK, Klarna, iDEAL oraz 5% rabatu na Krypto (Bez PayPal)"
+    paymentSub: "Przelew SEPA, SEPA Instant, credit card oraz 5% rabatu na Krypto (Bez PayPal)"
   },
   shopPage: {
     breadcrumb: "Sklep",
@@ -2709,7 +2709,7 @@ const pl = createDictionary({
     },
     {
       question: "Dlaczego nie oferujecie PayPal ani bezpośredniej płatności kartą kredytową?",
-      answer: "Sprzęt o wysokiej mocy i akumulatory ADR 9 są często blokowane przez standardowe systemy płatności ze względu na regulacje. Stosujemy bezpieczne przelewy SEPA, Klarna, iDEAL, BLIK oraz kryptowaluty z 5% natychmiastowym rabatem."
+      answer: "Sprzęt o wysokiej mocy i akumulatory ADR 9 są często blokowane przez standardowe systemy płatności ze względu na regulacje. Stosujemy bezpieczne przelewy SEPA, SEPA Instant, credit card oraz kryptowaluty z 5% natychmiastowym rabatem."
     },
     {
       question: "Jak działa 5% rabatu Krypto (Bitcoin & USDT)?",
@@ -2938,7 +2938,7 @@ const cs = createDictionary({
     plugAndPlay: "Právní Jistota",
     plugAndPlaySub: "Přísné oddělení 250W silničních pedeleců od závodních strojů",
     payment: "Bezpečné Platby",
-    paymentSub: "SEPA bankovní převod, Klarna, iDEAL, BLIK a 5% sleva na Krypto (Bez PayPal)"
+    paymentSub: "SEPA bankovní převod, SEPA Instant, credit card a 5% sleva na Krypto (Bez PayPal)"
   },
   shopPage: {
     breadcrumb: "Obchod",
@@ -3002,7 +3002,7 @@ const cs = createDictionary({
     },
     {
       question: "Proč nenabízíte PayPal ani přímou platbu kreditní kartou?",
-      answer: "Výkonná technika a baterie ADR 9 jsou často blokovány standardními platebními systémy kvůli regulacím. Používáme bezpečné bankovní převody SEPA, Klarna, iDEAL, BLIK a kryptoměny s okamžitou slevou 5 %."
+      answer: "Výkonná technika a baterie ADR 9 jsou často blokovány standardními platebními systémy kvůli regulacím. Používáme bezpečné bankovní převody SEPA, SEPA Instant, credit card a kryptoměny s okamžitou slevou 5 %."
     },
     {
       question: "Jak funguje krypto sleva 5 % (Bitcoin & USDT)?",

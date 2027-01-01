@@ -6,6 +6,8 @@
  *  - heavy freight (e-motos, dirt bikes): Stadler freight table, 99 in Germany and 199 elsewhere
  *  - batteries (dangerous goods): Stadler bulky parcel; CH/GB: DHL zone 2, 20 kg
  *  - parcels: the shop's own 6.90 / 14.95; CH/GB: DHL zone 2, 5 kg
+ *  - island surcharge per vehicle: lucky-bike.de freight, German islands 109 vs. mainland 29 (1 Jan 2027),
+ *    applied to remote areas of every country
  */
 export type ShipClass = 'parcel' | 'hazmat' | 'ebike' | 'moto';
 
@@ -23,7 +25,8 @@ export const COUNTRIES = [
 
 const outsideEU = (code: string) => code === 'CH' || code === 'GB';
 
-// Islands and remote areas where a vehicle needs an individual freight quote
+// Islands and remote areas, where vehicle freight costs more
+const ISLAND_SURCHARGE = 80;
 const REMOTE: Record<string, RegExp> = {
   DE: /^(18565|25849|25859|25863|25869|259[3-9]\d|264[6-9]\d|2657\d|27498)/,
   DK: /^37/,
@@ -58,7 +61,7 @@ export function countryFromPostcode(zip: string): string | null {
 /**
  * Shipping for a cart. Vehicles pay freight per unit and everything else travels with them;
  * otherwise a battery sets the dangerous-goods rate; otherwise the parcel rate, free from the threshold.
- * Returns null when there is no fixed price (unknown country, or a vehicle going to a remote area).
+ * Returns null only for a country we do not deliver to.
  */
 export function shippingFor(
   lines: { ship: ShipClass; price: number; quantity: number }[],
@@ -72,9 +75,9 @@ export function shippingFor(
   if (lines.length === 0) return 0;
   const vehicles = lines.filter((l) => l.ship === 'ebike' || l.ship === 'moto');
   if (vehicles.length) {
-    if (REMOTE[code]?.test(clean(zip).replace(/^[A-Z]{1,2}-\s?/, ''))) return null;
+    const extra = REMOTE[code]?.test(clean(zip).replace(/^[A-Z]{1,2}-\s?/, '')) ? ISLAND_SURCHARGE : 0;
     const moto = code === 'DE' ? 99 : Math.max(199, ebike);
-    const sum = vehicles.reduce((s, l) => s + (l.ship === 'moto' ? moto : ebike) * l.quantity, 0);
+    const sum = vehicles.reduce((s, l) => s + ((l.ship === 'moto' ? moto : ebike) + extra) * l.quantity, 0);
     return Math.round(sum * 100) / 100;
   }
   if (lines.some((l) => l.ship === 'hazmat')) return code === 'DE' ? 14.95 : outsideEU(code) ? 48.99 : 24.9;

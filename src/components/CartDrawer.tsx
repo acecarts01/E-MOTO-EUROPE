@@ -2,8 +2,7 @@
 
 import React, { useState } from 'react';
 import Image from 'next/image';
-import { useRouter } from 'next/navigation';
-import { Link } from '@/src/i18n/routing';
+import { Link, useRouter } from '@/src/i18n/routing';
 import { useCart } from '@/src/lib/cart-context';
 import { SHOP, SITE, CONTACT, PRODUCTS } from '@/src/config/site-client';
 import { isOffroad } from '@/src/lib/road-status';
@@ -39,6 +38,10 @@ export function CartDrawer() {
     locale
   } = useCart();
   const regionName = (code: string, fallback: string) => { try { return new Intl.DisplayNames([locale], { type: 'region' }).of(code) || fallback; } catch { return fallback; } };
+
+  // Items keep the name from the page they were added on; show them in the current language
+  const catalogue = Object.values((t as any).products || {}) as { slug: string; name: string }[];
+  const itemName = (i: { slug: string; name: string }) => catalogue.find((p) => p.slug === i.slug)?.name || i.name;
 
   const [isCheckingOut, setIsCheckingOut] = useState(false);
   const [selectedPayment, setSelectedPayment] = useState('sepa-vorkasse');
@@ -93,8 +96,8 @@ export function CartDrawer() {
     try {
       // If WhatsApp Concierge is chosen, open WhatsApp directly with prefilled draft
       if (selectedPayment === 'whatsapp-concierge') {
-        const itemSummary = items.map(i => `${i.quantity}x ${i.name} (€${(i.price * i.quantity).toFixed(2)})`).join('\n');
-        const text = ((t.cart as any).waGreeting || 'Hello {shop} workshop,\nI would like to enquire about:\n\n{items}\n\nTotal: €{total}\nName: {name}\nDelivery to: {place}').replace('{shop}', SITE.name).replace('{items}', itemSummary).replace('{total}', total.toFixed(2)).replace('{name}', formData.name).replace('{place}', `${formData.zip} ${formData.city}, ${formData.country}`);
+        const itemSummary = items.map(i => `${i.quantity}x ${itemName(i)} (€${(i.price * i.quantity).toFixed(2)})`).join('\n');
+        const text = ((t.cart as any).waGreeting || 'Hello {shop} workshop,\nI would like to enquire about:\n\n{items}\n\nTotal: €{total}\nName: {name}\nDelivery to: {place}').replace('{shop}', SITE.name).replace('{items}', itemSummary).replace('{total}', total.toFixed(2)).replace('{name}', formData.name).replace('{place}', `${formData.zip} ${formData.city}, ${countryOptions.find((o) => o.value === formData.country)?.label || formData.country}`);
         // Save the order to the dashboard first, so WhatsApp checkout is never a bare chat link.
         let savedRef = '';
         let confirmation = `/order-confirmation/?method=whatsapp-concierge&total=${total.toFixed(2)}&name=${encodeURIComponent(formData.name)}`;
@@ -104,6 +107,7 @@ export function CartDrawer() {
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
               ...formData,
+              locale,
               paymentMethod: selectedPayment,
               items,
               total: subtotal,
@@ -118,7 +122,7 @@ export function CartDrawer() {
         window.open(`https://wa.me/${CONTACT.whatsappClean}?text=${encodeURIComponent(waText)}`, '_blank');
         clearCart();
         closeCart();
-        router.push(confirmation);
+        router.push(confirmation as any);
         return;
       }
 
@@ -127,6 +131,7 @@ export function CartDrawer() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           ...formData,
+          locale,
           paymentMethod: selectedPayment,
           items,
           total: subtotal,
@@ -139,9 +144,9 @@ export function CartDrawer() {
       if (resData.success) {
         clearCart();
         closeCart();
-        router.push(resData.redirect || '/thank-you-order/');
+        router.push((resData.redirect || '/thank-you-order/') as any);
       } else {
-        setErrorMsg(resData.error || (t as any).ui.sendError);
+        setErrorMsg((t as any).ui.sendError);
       }
     } catch {
       setErrorMsg((t as any).ui.sendError);
@@ -238,7 +243,7 @@ export function CartDrawer() {
                     <div className="w-16 h-16 bg-[#0F1118] rounded overflow-hidden shrink-0 relative">
                       <Image
                         src={item.image || '/favicon.svg'}
-                        alt={item.name}
+                        alt={itemName(item)}
                         width={64}
                         height={64}
                         className="w-full h-full object-cover"
@@ -247,7 +252,7 @@ export function CartDrawer() {
 
                     <div className="flex-1 min-w-0 pr-6">
                       <h4 className="text-xs font-bold text-slate-100 line-clamp-2 leading-tight">
-                        {item.name}
+                        {itemName(item)}
                       </h4>
                       <div className="text-[11px] font-mono text-slate-400 mt-0.5">
                         {item.isStVZO ? (
@@ -510,7 +515,7 @@ export function CartDrawer() {
                 <div className="bg-[#171920] border border-[#2C2E35] rounded p-2.5 space-y-1 text-[11px] text-slate-300">
                   {items.map(item => (
                     <div key={item.slug} className="flex justify-between gap-3">
-                      <span>{item.quantity} × {item.name}</span>
+                      <span>{item.quantity} × {itemName(item)}</span>
                       <span className="shrink-0 font-mono">€{(item.price * item.quantity).toFixed(2)}</span>
                     </div>
                   ))}

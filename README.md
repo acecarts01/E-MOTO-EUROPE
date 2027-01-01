@@ -34,8 +34,7 @@ Production-grade Next.js 15 App Router store built with WebForge v9.1 standards 
 4. **Payment Methods (Strictly No PayPal, No Unvetted Card Forms)**:
    - SEPA Banküberweisung / Vorkasse with automated IBAN/BIC reference.
    - Cryptocurrency (Bitcoin BTC, USDT TRC20/ERC20) with automated 5% instant discount.
-   - Klarna Rechnungskauf / Sofort.
-   - iDEAL (Netherlands) & BLIK (Poland).
+   - SEPA Instant and credit card (payment link by email).
    - Direct WhatsApp Concierge Advisory.
 
 5. **Live Agent-Ready Layer (V1–V6)**:

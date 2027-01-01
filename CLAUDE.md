@@ -15,7 +15,7 @@ Never hand-edit generated files (llms.txt, .well-known/*, vercel.json) — edit 
 ## Rules
 - `npm run build && npm run crosscheck` must pass before every push.
 - One <h1> per page. Meta descriptions ~150 chars. Titles ≤60 chars.
-- Strictly NO PayPal and NO direct credit card gateways. Permitted: SEPA Vorkasse, Crypto (BTC, USDT with 5% discount), Klarna, iDEAL, BLIK, WhatsApp.
+- Strictly NO PayPal and NO direct credit card gateways. Permitted: SEPA bank transfer, SEPA Instant, credit card (payment link sent by email, never card entry on the site), Crypto (BTC, USDT with 5% discount), WhatsApp ordering. No Klarna, iDEAL or BLIK.
 - Traktionsakkus >100Wh require ADR Klasse 9 danger labels and freight notices.
 - Emails entity-encoded (&#64;) everywhere, including in JSON-LD.
 - Never commit node_modules/, .next/, docs/ to public/.

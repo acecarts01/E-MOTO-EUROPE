@@ -213,13 +213,10 @@ export function Footer() {
               USDT (TRC20/ERC20) -5%{locale.startsWith('de') ? ' Rabatt' : ''}
             </span>
             <span className="bg-[#13151C] border border-[#26282F] px-2.5 py-1 rounded text-[11px] text-slate-300">
-              Klarna Rechnungskauf / Sofort
+              {(t as any).payMethods?.['sepa-instant']?.name}
             </span>
             <span className="bg-[#13151C] border border-[#26282F] px-2.5 py-1 rounded text-[11px] text-slate-300">
-              iDEAL (NL)
-            </span>
-            <span className="bg-[#13151C] border border-[#26282F] px-2.5 py-1 rounded text-[11px] text-slate-300">
-              BLIK (PL)
+              {(t as any).payMethods?.['credit-card']?.name}
             </span>
           </div>
 

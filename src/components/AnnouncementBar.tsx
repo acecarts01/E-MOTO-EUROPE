@@ -16,7 +16,7 @@ export function AnnouncementBar() {
     },
     {
       icon: <Zap className="w-3.5 h-3.5 text-[#FFB020]" />,
-      text: t.announcements?.payments || 'Pay by SEPA, Klarna, iDEAL, BLIK or crypto: 5% off with BTC & USDT'
+      text: t.announcements?.payments || 'Pay by SEPA, SEPA Instant, credit card or crypto: 5% off with BTC & USDT'
     },
     {
       icon: <Truck className="w-3.5 h-3.5 text-[#7FA8FF]" />,

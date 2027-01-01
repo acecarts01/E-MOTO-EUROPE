@@ -102,7 +102,7 @@ ${BRAND.description}
 - Liefergebiet: ${CONTACT.serving}
 - Versandkostenfrei ab: €${SHOP.freeShippingThreshold} (Zubehör & Kleinteile; E-Motos und Traktionsakkus per Spedition)
 - Krypto-Rabatt: ${SHOP.cryptoDiscount}% automatischer Sofortrabatt bei Zahlung mit BTC oder USDT
-- Zahlungsmethoden: SEPA Banküberweisung (Vorkasse), Klarna Rechnungskauf/Sofort, iDEAL, BLIK, Krypto (BTC, USDT), WhatsApp Concierge. (Kein PayPal, keine direkte Kreditkarten-Eingabe).
+- Zahlungsmethoden: SEPA Banküberweisung (Vorkasse), SEPA Instant, Kreditkarte (per Zahlungslink), Krypto (BTC, USDT), WhatsApp Concierge. (Kein PayPal, keine Karteneingabe auf der Website).
 
 ## Rechtliche Einordnung (StVZO & Offroad Sportgeräte)
 - Pedelec-konform nach EN 15194:2017+A1:2024 (250W, 25 km/h): 250W Pedelec Umbausätze; die Zulässigkeit im Straßenverkehr hängt vom fertig umgebauten Fahrrad ab.
@@ -288,7 +288,7 @@ const mcpServerCard = {
     ],
     commerce: {
       ordering: "human-assisted-sepa-or-whatsapp",
-      payment: ["sepa-vorkasse", "crypto-BTC", "crypto-USDT", "klarna-rechnung", "ideal", "blik"],
+      payment: ["sepa-vorkasse", "sepa-instant", "credit-card", "crypto-BTC", "crypto-USDT"],
       currency: SITE.currency,
       minimumOrder: SHOP.minOrder,
       freeShipping: SHOP.freeShippingThreshold
@@ -369,7 +369,7 @@ const acpJson = {
   capabilities: {
     services: ["product-catalog", "wholesale", "magazin", "faq", "mcp-server"],
     ordering: "human-assisted",
-    payment_methods: ["sepa-vorkasse", "crypto-BTC", "crypto-USDT", "klarna-rechnung", "ideal", "blik"],
+    payment_methods: ["sepa-vorkasse", "sepa-instant", "credit-card", "crypto-BTC", "crypto-USDT"],
     currency: SITE.currency,
     minimum_order: SHOP.minOrder,
     free_shipping_threshold: SHOP.freeShippingThreshold
@@ -411,7 +411,7 @@ const ucpJson = {
   },
   currency: SITE.currency,
   minimum_order: SHOP.minOrder,
-  payment_methods: ["sepa-vorkasse", "crypto-BTC", "crypto-USDT", "klarna-rechnung", "ideal", "blik"],
+  payment_methods: ["sepa-vorkasse", "sepa-instant", "credit-card", "crypto-BTC", "crypto-USDT"],
   legal: {
     age_restriction: "16+",
     product_type: "E-Motos, Conversion Kits, Traction Batteries",

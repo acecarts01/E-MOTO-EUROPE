@@ -46,7 +46,7 @@ export function OrderConfirmationClient({ params, searchParams }: OrderConfirmat
   const methodName = (t as any).payMethods?.[paymentMethod]?.name as string | undefined;
   const reference = [orderNumber, searchParams.name].filter(Boolean).join(' - ');
 
-  const whatsappMessage = `Hello ${SITE.name}, I just prepared order draft ${orderNumber}${payable ? ` (Total: €${finalPayable})` : ''}. Please verify availability. Thanks!`;
+  const whatsappMessage = String((t.confirmation as any)?.waMessage || '').replace('{shop}', SITE.name).replace('{order}', orderNumber).replace('{total}', `€${finalPayable}`);
 
   return (
     <div className="py-12 sm:py-20 bg-[#070910] text-slate-100 min-h-screen font-mono uppercase tracking-tight text-xs sm:text-sm">

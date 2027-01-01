@@ -100,7 +100,7 @@ function callTool(name: string, args: any) {
       ...(unknown.length ? { unknownItems: unknown } : {}),
       whatsappOrderUrl: `https://wa.me/${CONTACT.whatsappClean}?text=${encodeURIComponent(summary)}`,
       humanCompletionRequired: true,
-      paymentNote: 'Payment is completed via SEPA Vorkasse, Klarna or Crypto. No card auto-charge.',
+      paymentNote: 'Payment is completed via SEPA transfer, SEPA Instant, credit card (secure payment link) or crypto. No card auto-charge.',
     });
   }
   return null;

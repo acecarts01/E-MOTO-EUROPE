@@ -53,11 +53,10 @@
   "minimum_order": 0,
   "payment_methods": [
     "sepa-vorkasse",
+    "sepa-instant",
+    "credit-card",
     "crypto-BTC",
-    "crypto-USDT",
-    "klarna-rechnung",
-    "ideal",
-    "blik"
+    "crypto-USDT"
   ],
   "legal": {
     "age_restriction": "16+",

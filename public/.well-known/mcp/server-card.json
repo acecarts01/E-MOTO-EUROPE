@@ -103,11 +103,10 @@
       "ordering": "human-assisted-sepa-or-whatsapp",
       "payment": [
         "sepa-vorkasse",
+        "sepa-instant",
+        "credit-card",
         "crypto-BTC",
-        "crypto-USDT",
-        "klarna-rechnung",
-        "ideal",
-        "blik"
+        "crypto-USDT"
       ],
       "currency": "EUR",
       "minimumOrder": 0,
