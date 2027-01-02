@@ -7356,7 +7356,7 @@ export const POSTS: Post[] = [
     excerpt: 'Best Ebike Conversion Kit finden: Nabenmotor oder Mittelmotor, 250 W oder Offroad, Kits ab 482 €, Regeln in EU und UK und Lieferumfang im Vergleich.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-22',
+    updated: '2027-01-02',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-best-ebike-conversion-kit.webp',
     imageAlt: 'Grafik zum Best Ebike Conversion Kit: Nabenmotor 482 €, BBS01 549 €, 250W-Kit 689 € laut Katalog',
@@ -7444,6 +7444,14 @@ Mehr zu den Bauarten steht im Ratgeber [E-Bike Umbausätze](/magazin/e-bike-moto
 
 Ein Kit lohnt sich, wenn dein Rad gut ist und du gern daran arbeitest. Ein neues E-Bike lohnt sich, wenn du eine Garantie, einen Servicepartner und eine fertige Pedelec-Einstufung willst. Vergleiche die Gesamtkosten aus Kit, Akku, Ladegerät, Bremsen und Montagezeit mit dem Preis eines Komplettrads.
 
+## Vor der Bestellung: Diese Angaben solltest du am Rad prüfen {#vor-bestellung}
+
+Ein Umbausatz passt nur, wenn dein Rahmen dazu passt. Miss bei einem Mittelmotor wie dem BBS01 die Breite und den Innendurchmesser des Tretlagergehäuses und sieh nach, ob Bremsleitungen oder Züge darunter verlaufen. Beim Nabenmotor zählen die Einbaubreite der Ausfallenden, die Laufradgröße und die Art der Bremse, also Felgenbremse oder Scheibe.
+
+Prüfe außerdem die Spannung. Die Kits BBS01 und Nabenmotor sind im Katalog mit 36 oder 48 V angegeben, der Akku muss genau dazu passen. Das Bafang Display für 111 € ist für Bafang Mittel- und Nabenmotoren angegeben und zeigt Tempo, Akkustand und Unterstützungsstufe.
+
+Schick uns am besten vier Fotos per WhatsApp: Tretlager von unten, beide Ausfallenden, Lenker mit Bremshebeln und die Rahmengröße oder das Typenschild. So lässt sich vor dem Kauf klären, welche Bauart in Frage kommt und welche Teile du zusätzlich brauchst.
+
 ## Versand, Gewährleistung und Rückgabe {#service}
 
 Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 2.000 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
@@ -7482,7 +7490,7 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
     excerpt: 'Electric Dirt Bikes for sale: elektrische Dirtbikes von 3.350 € bis 7.820 €, Leistung, Akku und Gewicht im Vergleich. Nur für Privatgelände.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-22',
+    updated: '2027-01-02',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-electric-dirt-bikes-for-sale.webp',
     imageAlt: 'Grafik zu Electric Dirt Bikes for sale: Preise 3.350 € bis 7.820 €, bis 32 kW Spitzenleistung, 39 bis 127 kg, nur Off-Road',
@@ -7577,6 +7585,14 @@ Nutze nur das mitgelieferte oder für den Akku freigegebene Ladegerät, lade auf
 
 Kontrolliere Reifen, Kette und Bremsbeläge regelmäßig. Ein Ersatzakku ist schwer und ebenfalls Gefahrgut; verschicke ihn nicht mit der normalen Post.
 
+## Übergabe-Check: Das prüfst du vor der ersten Fahrt {#uebergabe}
+
+Kommt das Fahrzeug per Spedition, sieh dir Verpackung und Rahmen an, solange der Fahrer noch da ist, und vermerke sichtbare Schäden auf dem Lieferschein. Mach Fotos vom Karton, von der Gabel, den Felgen und dem Akkufach. Das erleichtert jede spätere Klärung.
+
+Vor dem ersten Einsatz prüfst du Bremsdruck, Kettenspannung, Speichen, Reifendruck und den festen Sitz von Lenker, Achsen und Fußrasten. Lade den Akku nur mit dem passenden Ladegerät und auf einem nicht brennbaren Untergrund.
+
+Fang mit der niedrigsten Leistungsstufe an, besonders bei Modellen mit 25 kW oder mehr Spitzenleistung wie E Ride Pro SR oder Talaria Komodo. Diese Fahrzeuge sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt.
+
 ## Versand, Gewährleistung und Rückgabe {#service}
 
 Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 2.000 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
@@ -7615,7 +7631,7 @@ Nein. Die Fahrzeuge sind ausschließlich für den Einsatz auf Privatgelände und
     excerpt: 'E-Bikes online kaufen: Preise ab 582 €, Akku, Lieferung per Spedition, Widerruf und Zahlarten erklärt, mit 5 % Krypto-Rabatt und Kaufcheck.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-22',
+    updated: '2027-01-02',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-e-bikes-online-kaufen.webp',
     imageAlt: 'Grafik zu E-Bikes online kaufen: Preise von 582 € bis 4.599 €, 14 Tage Widerruf und Lieferung in EU, Schweiz und Vereinigtes Königreich',
@@ -7720,6 +7736,14 @@ Zahlst du mit Bitcoin oder USDT, erhältst du 5 % Rabatt direkt im Warenkorb. Di
 | Cube Kathmandu Hybrid | 3.599 € | 179,95 € | 3.419,05 € |
 | KTM Macina | 4.599 € | 229,95 € | 4.369,05 € |
 
+## Was der Aufpreis wirklich bringt: drei Modelle im Vergleich {#preisunterschied}
+
+Der Preis allein sagt wenig. Zwischen dem ENGWE T14 für 582 € und dem Eleglide T1 für 849 € liegen 267 €. Dafür steigt das Drehmoment von 30 auf 45 Nm, der Akku ist mit 468 statt 480 Wh etwas kleiner, und das Rad wiegt mit 29 kg gut 6 kg mehr.
+
+Das Fiido C21 kostet 864 €, also nur 15 € mehr als das T1, wiegt aber 11,5 kg weniger. Dafür fasst sein Akku nur 360 Wh. Wer das Rad Treppen hochträgt, profitiert vom Gewicht, wer lange Strecken fährt, eher von den Wattstunden.
+
+Lege deshalb vor dem Bestellen fest, was dir am wichtigsten ist: Gewicht, Akku oder Drehmoment. Steht im Katalog „k. A.“, frag uns nach dem Wert, bevor du zwei Angebote nur nach dem Preis vergleichst.
+
 ## Versand, Gewährleistung und Rückgabe {#service}
 
 Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 2.000 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
@@ -7762,7 +7786,7 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
     excerpt: 'E-Bike Motor kaufen: Mittelmotor, Nabenmotor oder Umbausatz? Bafang-Kits ab 482 €, Pedelec-Regeln und fertige E-Bikes mit Bosch CX im Vergleich.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-17',
+    updated: '2027-01-02',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-e-bike-motor-kaufen-mittelmotor.webp',
     imageAlt: 'Grafik zu E-Bike Motor kaufen: Nabenmotor 482 €, Bafang BBS01 549 € und BBS02 659 € laut Katalog',
@@ -7858,6 +7882,14 @@ Der Einstieg ist das [Bafang BBS01 kaufen](/shop/e-bike-umbausaetze/bafang-bbs01
 - **Garantie:** Ein Umbau kann Herstellergarantie des Rads berühren; frag den Rahmenhersteller.
 
 Der Ratgeber zum passenden Akku steht unter [E-Bike Akkus kaufen](/magazin/e-bike-akkus-kaufen/). Wer ein Damenrad umbauen oder neu kaufen möchte, liest [Damen E-Bike kaufen](/magazin/damen-e-bike-kaufen/). Alle Kits findest du unter [E-Bike Umbausatz kaufen](/shop/e-bike-umbausaetze/).
+
+## Drehmoment und Preis: Was kostet ein Newtonmeter? {#preis-pro-nm}
+
+Setzt man den Preis ins Verhältnis zum Drehmoment, zeigt sich ein klares Bild. Das BBS01 kommt auf rund 6,86 € je Nm, das BBS02 auf 5,49 €, das BBSHD auf 3,76 € und das M620 Ultra auf 6,18 €. Der günstigste Newtonmeter ist aber nicht automatisch die richtige Wahl.
+
+Im Straßenverkehr zählt zuerst die Nenndauerleistung. Pedelec-konform nach EN 15194:2017+A1:2024 (250W, 25 km/h) kann nur ein passendes 250-W-System sein. BBS02, BBSHD und M620 Ultra sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) gedacht.
+
+Mehr Drehmoment belastet außerdem Kette, Ritzel und Schaltung stärker. Plane beim Umbau mit höherem Verschleiß und schalte vor Anstiegen rechtzeitig herunter.
 
 ## Versand, Gewährleistung und Rückgabe {#service}
 
@@ -8182,7 +8214,7 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
     excerpt: 'Specialized Turbo Levo Alloy kaufen: Turbo Levo und Levo SL im Katalog mit Preisen, Gewicht und Akku, dazu Alternativen von Trek, Canyon und Cube und 5 % Krypto-Rabatt.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-22',
+    updated: '2027-01-02',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-specialized-turbo-levo-alloy-kaufen.webp',
     imageAlt: 'Grafik zum Specialized Turbo Levo Alloy kaufen: Turbo Levo für 4.500 €, bis 111 Nm, 700 bis 840 Wh und 24,72 kg im Katalog',
@@ -8273,6 +8305,14 @@ Die häufigsten Fehler sind ein ungeklärtes Modelljahr, eine falsche Rahmengrö
 - **Service:** Wer wartet Motor und Fahrwerk in deiner Nähe?
 - **Lieferung:** Per Spedition mit Termin; plane jemanden zum Abladen ein.
 
+## Turbo Levo oder Levo SL: Gewicht gegen Reserven {#levo-oder-sl}
+
+Zwischen beiden liegen laut Katalog 5,82 kg: 24,72 kg beim Turbo Levo, 18,9 kg beim Levo SL. Dafür bietet das Levo bis 111 Nm und 700 bis 840 Wh, das SL 50 Nm und 320 bis 360 Wh. Das SL kostet mit 5.919 € zudem 1.419 € mehr.
+
+Wähle das SL, wenn du selbst kräftig mittrittst, das Rad oft über Hindernisse hebst oder ein Fahrgefühl nahe am Bio-Bike suchst. Wähle das Levo, wenn du lange Anstiege mit viel Unterstützung fahren oder mehrere Abfahrten an einem Tag schaffen willst.
+
+Überlege auch, wie du das Rad transportierst. Prüfe vor dem Kauf die zulässige Last deines Heckträgers und nimm für den Transport den Akku heraus, wenn das bei deiner Ausführung möglich ist.
+
 ## Versand, Gewährleistung und Rückgabe {#service}
 
 Wir liefern nach Deutschland, in alle EU-27-Staaten und in die Schweiz; in Deutschland per Express oder per Spedition mit Hebebühne. Lithium-Akkus über 100 Wh sind Gefahrgut: Der Transport erfolgt gemäß ADR Klasse 9 (UN 3480 / UN 3481) per Spedition. Der kostenlose Versand ab 2.000 € gilt nur für Kleinteile und Zubehör, nicht für komplette E-Bikes oder E-Motos.
@@ -8311,7 +8351,7 @@ Die Modelle in diesem Beitrag nennen 250 W und 25 km/h. Die Einstufung als Pedel
     excerpt: 'KTM E-Bikes kaufen: das KTM Macina im Katalog, dazu Kalkhoff, Giant und Cube als Alternativen mit Preisen, Gewicht, Akku-Hinweisen und 5 % Krypto-Rabatt.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-17',
+    updated: '2027-01-02',
     readTime: '10 Min. Lesezeit',
     image: '/images/blog/blog-ktm-e-bikes-kaufen.webp',
     imageAlt: 'Grafik zu KTM E-Bikes kaufen: KTM Macina für 4.599 € mit Bosch Performance Line CX, 23,4 kg, 25 km/h und 5 % Krypto-Rabatt',
@@ -8420,6 +8460,14 @@ Bevor du KTM E-Bikes kaufen gehst, klärst du Lieferzeit, Größe und Service.
 - **Lieferung:** Per Spedition mit Termin; plane jemanden zum Abladen ein.
 
 Die Hersteller informieren auf ihren Seiten über ihre Modelle: [KTM Bikes](https://www.ktm-bikes.at/ktm-bike/macina-style-610.html) zeigt ein Macina-Modell, [Kalkhoff](https://www.kalkhoff-bikes.com/de_de) die aktuelle Reihe. Der ADFC rät bei Elektrorädern zur Probefahrt: [ADFC-Ratgeber zum Elektrorad-Kauf](https://www.adfc.de/artikel/elektrorad-kaufberatung).
+
+## KTM Macina oder Cube Kathmandu: Wofür zahlst du 1.000 € mehr? {#macina-oder-kathmandu}
+
+Beide nennt der Katalog mit Bosch Performance Line CX. Die KTM Macina kostet 4.599 €, das Cube Kathmandu Hybrid 3.599 €. Die Macina wiegt mit 23,4 kg rund 4,1 kg weniger als das Kathmandu mit 27,5 kg.
+
+Beim Akku liegt das Cube mit fest angegebenen 800 Wh vorn, die Macina ist je nach Ausführung mit 500 bis 800 Wh geführt. Prüfe also genau, welche Akkugröße die angebotene Macina hat, bevor du die Preise vergleichst.
+
+Wer das Rad oft in den Keller trägt oder auf den Träger hebt, hat vom geringeren Gewicht täglich etwas. Wer vor allem lange Touren mit Gepäck plant, bekommt beim Kathmandu für weniger Geld die größere Reserve.
 
 ## Versand, Gewährleistung und Rückgabe {#service}
 
@@ -8753,7 +8801,7 @@ In Deutschland liefern wir per Express oder per Spedition mit Hebebühne. Lithiu
     excerpt: 'Kinder Elektro Motorrad kaufen: Sur-Ron Hyper Bee Kids im Datencheck mit Gewicht, Akku, Sicherheitsfragen, Off-Road-Hinweis und Vergleich mit Erwachsenen-Modellen.',
     category: 'Kaufberatung',
     date: '2026-12-16',
-    updated: '2026-12-22',
+    updated: '2027-01-02',
     readTime: '9 Min. Lesezeit',
     image: '/images/blog/blog-kinder-elektro-motorrad-kaufen.webp',
     imageAlt: 'Grafik zum Kinder Elektro Motorrad kaufen: Kids-Modell 3.568 €, 39 kg, 8 kW Spitze, 64 km/h, nur Privatgelände und 5 % Krypto-Rabatt',
@@ -8842,6 +8890,14 @@ Das Kids-Modell des Katalogs kostet 3.568 €. Wenn du mit Bitcoin oder USDT zah
 | Sur-Ron Light Bee X | 4.048 € | 202,40 € | 3.845,60 € |
 
 Eine Übersicht aller Zahlungswege findest du in unserem Ratgeber [E-Bike auf Raten kaufen](/magazin/e-bike-auf-raten-kaufen/). Eine eigene Ratenzahlung bieten wir nicht an.
+
+## Hyper Bee Kids oder Light Bee X: die Zahlen nebeneinander {#hyper-oder-light}
+
+Der Preisunterschied ist mit 480 € kleiner, als viele erwarten, der Unterschied beim Fahren dagegen groß. Das Hyper Bee Kids wiegt 39 kg, das Light Bee X 57 kg, also 18 kg mehr. Die Höchstgeschwindigkeit liegt bei 64 gegenüber 75 km/h, die Laufräder messen 14 und 12 statt 19 und 18 Zoll.
+
+Auch der Akku unterscheidet sich: 1,28 kWh und 56 km angegebene Reichweite beim Kindermodell, 2,4 kWh und 76 km beim Light Bee X. Ein Kind muss das Fahrzeug selbst halten und aufheben können, deshalb ist ein späterer Wechsel sinnvoller als ein zu großes Rad zum Start.
+
+Beide Fahrzeuge sind ausschließlich für den Einsatz auf Privatgelände und Rennstrecken (Off-Road only) bestimmt. Kinder fahren nur mit Schutzausrüstung und unter Aufsicht eines Erwachsenen.
 
 ## Akku, Versand und Rückgabe {#service}
 
@@ -9765,7 +9821,7 @@ Ja, wenn Sie Gewicht, Akku und Passform prüfen statt nur den Preis. Ein niedrig
     excerpt: 'E-Bike auf Raten kaufen: Zahlarten im Shop, Widerrufsrecht, Rechenbeispiele ohne Zinsen und 5 % Krypto-Rabatt auf reale Katalogpreise.',
     category: 'Kaufberatung',
     date: '2026-12-15',
-    updated: '2026-12-15',
+    updated: '2027-01-02',
     readTime: '9 Min. Lesezeit',
     image: '/images/blog/blog-e-bike-auf-raten-kaufen.webp',
     imageAlt: 'Grafik zum E-Bike auf Raten kaufen: SEPA, SEPA Instant, Kreditkarte, BTC und USDT mit 5 % Rabatt',
@@ -9852,6 +9908,14 @@ Alle vier Beispiele sind Bosch-Performance-Line-CX-Modelle mit 250 W (Katalogdat
 Alle weiteren Modelle sehen Sie in unserem [E-Bike Online Shop](/shop/e-bikes-pedelecs/). Wenn Sie ein Orbea Modell vergleichen möchten, hilft unser Beitrag [E-Bike Orbea kaufen](/magazin/e-bike-orbea-kaufen/).
 
 Alle Preise sind Shop-Preise inklusive 19 % MwSt., zuzüglich Versand. Je nach Ausführung und Baujahr können die Herstellerwerte abweichen.
+
+## Ansparen statt finanzieren: ein Rechenbeispiel {#ansparen}
+
+Wer nicht sofort zahlen möchte, kann sein Budget selbst über einige Monate aufbauen und danach in einem Betrag bestellen. Beim Cube Stereo Hybrid für 3.099 € sind das 258,25 € im Monat über ein Jahr. Bei Zahlung mit BTC oder USDT sinkt der Betrag auf 2.944,05 €, also rund 245,34 € im Monat.
+
+Der Vorteil: Es fallen keine Zinsen an, es gibt keine Bonitätsprüfung für einen Kredit und keine laufende Verpflichtung. Der Nachteil: Sie fahren erst später, und Preise oder Verfügbarkeit können sich bis dahin ändern.
+
+Prüfen Sie daher vor der Bestellung den aktuellen Preis auf der Produktseite. Wenn Sie lieber eine Finanzierung Ihrer Bank nutzen, vergleichen Sie Sollzins, Effektivzins und Gesamtbetrag, bevor Sie unterschreiben.
 
 ## Wie wird das E-Bike geliefert? {#versand}
 
